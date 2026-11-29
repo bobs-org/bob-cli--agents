@@ -35,4 +35,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [1hv.1](bbugyi200.athena.1hv.1.md) (session · 3) | 1hv hood | completed 3 |
 | [1hv.2](bbugyi200.athena.1hv.2.md) (session · 3) | 1hv hood | completed 3 |
-| [1hv.4](bbugyi200.athena.1hv.4.md) (session · 3) | 1hv hood | active 1, completed 2 |
+| [1hv.4](bbugyi200.athena.1hv.4.md) (session · 4) | 1hv hood | active 1, completed 3 |
