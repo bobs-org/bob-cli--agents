@@ -2,7 +2,7 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [apollo](../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s0](../users/bbugyi200/machines/apollo/hoods/bob-cli-s0/README.md) / bob-cli-s0.land
 
-Owner: `bbugyi200.apollo` · Hood: `bob-cli-s0` · Members: 6 · Bead: [bob-cli-s0](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s0/README.md)
+Owner: `bbugyi200.apollo` · Hood: `bob-cli-s0` · Members: 8 · Bead: [bob-cli-s0](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s0/README.md)
 
 ## Lineage
 
@@ -11,14 +11,18 @@ flowchart TD
   n0["bob-cli-s0.land--1 [completed]"]
   n1["bob-cli-s0.land--code [completed]"]
   n0 --> n1
-  n2["bob-cli-s0.land--mon [completed]"]
+  n2["bob-cli-s0.land--mon-1 [active]"]
   n0 --> n2
-  n3["bob-cli-s0.land--gate [completed]"]
+  n3["bob-cli-s0.land--mon [completed]"]
   n0 --> n3
-  n4["bob-cli-s0.land--mon-0 [active]"]
+  n4["bob-cli-s0.land--2 [completed]"]
   n0 --> n4
-  n5["bob-cli-s0.land--plan [completed]"]
+  n5["bob-cli-s0.land--gate [completed]"]
   n0 --> n5
+  n6["bob-cli-s0.land--mon-0 [failed]"]
+  n0 --> n6
+  n7["bob-cli-s0.land--plan [completed]"]
+  n0 --> n7
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -27,9 +31,11 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-1"></a>1 | bob-cli-s0.land--1 | completed | gpt-6-luna / codex | 2026-11-29T20:59:15.263674+00:00 → 2026-11-29T21:28:24.766260+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-s0.land--1/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s0.land--1/chat.md) |
 | <a id="member-code"></a>code | bob-cli-s0.land--code | completed | gpt-6-luna / codex | 2026-11-29T20:13:24.207017+00:00 → 2026-11-29T20:55:09.194281+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s0.land--code/chat.md) |
+| <a id="member-mon-1"></a>mon-1 | bob-cli-s0.land--mon-1 | active | gpt-6-luna / codex | 2026-11-29T22:28:12.750647+00:00 | 0 | — | — |
 | <a id="member-mon"></a>mon | bob-cli-s0.land--mon | completed | gpt-6-luna / codex | 2026-11-29T20:52:32.606993+00:00 → 2026-11-29T20:59:15.334652+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s0.land--mon/chat.md) |
+| <a id="member-2"></a>2 | bob-cli-s0.land--2 | completed | gpt-6-luna / codex | 2026-11-29T21:52:29.550690+00:00 → 2026-11-29T22:30:17.068582+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-s0.land--2/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s0.land--2/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-s0.land--gate | completed | gpt-6-astra / codex | 2026-11-29T20:12:12.367122+00:00 → 2026-11-29T20:12:20.103498+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s0.land--gate/chat.md) |
-| <a id="member-mon-0"></a>mon-0 | bob-cli-s0.land--mon-0 | active | gpt-6-luna / codex | 2026-11-29T21:26:12.367074+00:00 | 0 | — | — |
+| <a id="member-mon-0"></a>mon-0 | bob-cli-s0.land--mon-0 | failed | gpt-6-luna / codex | 2026-11-29T21:26:12.367074+00:00 → 2026-11-29T21:52:30.022555+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s0.land--mon-0/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-s0.land--plan | completed | gpt-6-astra / codex | 2026-11-29T20:03:53.879828+00:00 → 2026-11-29T20:55:09.194281+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-s0.land--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s0.land--plan/chat.md) |
 
 ## Neighbors
