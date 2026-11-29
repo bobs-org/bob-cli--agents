@@ -26,3 +26,4 @@
 | [bob-cli-rz.2](../../sessions/bbugyi200.athena.bob-cli-rz.2.md) (session · 3) | bob-cli-rz hood | completed 3 |
 | [bob-cli-rz.3](../bbugyi200.athena.bob-cli-rz.3/README.md) | bob-cli-rz hood | completed |
 | [bob-cli-rz.4](../../sessions/bbugyi200.athena.bob-cli-rz.4.md) (session · 12) | bob-cli-rz hood | completed 6, failed 6 |
+| [bob-cli-rz.4](../bbugyi200.athena.bob-cli-rz.4/README.md) | bob-cli-rz hood | completed |
