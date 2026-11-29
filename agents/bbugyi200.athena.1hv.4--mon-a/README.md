@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [1hv](../../users/bbugyi200/machines/athena/hoods/1hv/README.md) / [1hv.4](../../sessions/bbugyi200.athena.1hv.4.md) / 1hv.4--mon-a
 
-**Global name:** `bbugyi200.athena.1hv.4--mon-a` · **State:** active · **Source run:** `run-2bb6090339821c0b6c13d4c07426f461`
+**Global name:** `bbugyi200.athena.1hv.4--mon-a` · **State:** failed · **Source run:** `run-2bb6090339821c0b6c13d4c07426f461`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** 1hv
 
@@ -10,8 +10,12 @@
 
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-11-29T20:23:27.244050+00:00
+- Timing: 2026-11-29T20:23:27.244050+00:00 → 2026-11-29T20:38:14.952577+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
