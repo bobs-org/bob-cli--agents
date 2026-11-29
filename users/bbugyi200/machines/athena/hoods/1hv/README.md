@@ -2,17 +2,19 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / 1hv
 
-**Global hood:** `bbugyi200.athena.1hv` · **Runs:** 17 · **Sessions:** 4 · **States:** active 1, completed 14, failed 2
+**Global hood:** `bbugyi200.athena.1hv` · **Runs:** 19 · **Sessions:** 4 · **States:** active 1, completed 15, failed 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [1hv.4--code](../../../../../../sessions/bbugyi200.athena.1hv.4.md#member-code) | completed | gpt-6-luna / codex | 2026-11-29T16:09:32.413717+00:00 → 2026-11-29T16:58:10.164049+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.1hv.4--code/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.1hv.4--code/chat.md) |
 | [1hv.2--plan](../../../../../../sessions/bbugyi200.athena.1hv.2.md#member-plan) | completed | opus / claude | 2026-11-29T15:46:08.018814+00:00 → 2026-11-29T15:54:15.706161+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.1hv.2--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.1hv.2--plan/chat.md) |
-| [1hv.4--mon-1](../../../../../../sessions/bbugyi200.athena.1hv.4.md#member-mon-1) | active | gpt-6-luna / codex | 2026-11-29T17:21:02.486631+00:00 | 0 | — |
+| [1hv.4--mon-1](../../../../../../sessions/bbugyi200.athena.1hv.4.md#member-mon-1) | failed | gpt-6-luna / codex | 2026-11-29T17:21:02.486631+00:00 → 2026-11-29T17:33:18.236771+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.1hv.4--mon-1/chat.md) |
 | [1hv.4--2](../../../../../../sessions/bbugyi200.athena.1hv.4.md#member-2) | completed | gpt-6-luna / codex | 2026-11-29T17:15:45.050806+00:00 → 2026-11-29T17:23:00.302678+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.1hv.4--2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.1hv.4--2/chat.md) |
 | [1hv.1--plan](../../../../../../sessions/bbugyi200.athena.1hv.1.md#member-plan) | completed | opus / claude | 2026-11-29T15:46:04.529794+00:00 → 2026-11-29T15:54:44.402823+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.1hv.1--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.1hv.1--plan/chat.md) |
 | [1hv.1--code](../../../../../../sessions/bbugyi200.athena.1hv.1.md#member-code) | completed | gpt-6-luna / codex | 2026-11-29T15:56:10.967995+00:00 → 2026-11-29T16:13:06.583634+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.1hv.1--code/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.1hv.1--code/chat.md) |
 | [1hv.3--code](../../../../../../sessions/bbugyi200.athena.1hv.3.md#member-code) | completed | muse-spark-1.3-contributor / muse | 2026-11-29T15:55:43.298476+00:00 → 2026-11-29T16:12:14.753870+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.1hv.3--code/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.1hv.3--code/chat.md) |
+| [1hv.4--3](../../../../../../sessions/bbugyi200.athena.1hv.4.md#member-3) | completed | gpt-6-luna / codex | 2026-11-29T17:33:17.774267+00:00 → 2026-11-29T17:37:46.166414+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.1hv.4--3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.1hv.4--3/chat.md) |
+| [1hv.4--mon-2](../../../../../../sessions/bbugyi200.athena.1hv.4.md#member-mon-2) | active | gpt-6-luna / codex | 2026-11-29T17:36:38.607108+00:00 | 0 | — |
 | [1hv.3--gate](../../../../../../sessions/bbugyi200.athena.1hv.3.md#member-gate) | completed | opus / claude | 2026-11-29T15:53:35.042064+00:00 → 2026-11-29T15:55:19.552351+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.1hv.3--gate/chat.md) |
 | [1hv.2--code](../../../../../../sessions/bbugyi200.athena.1hv.2.md#member-code) | completed | grok-4.6 / grok | 2026-11-29T15:56:56.123091+00:00 → 2026-11-29T16:18:10.054941+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.1hv.2--code/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.1hv.2--code/chat.md) |
 | [1hv.4--mon](../../../../../../sessions/bbugyi200.athena.1hv.4.md#member-mon) | failed | gpt-6-luna / codex | 2026-11-29T16:56:13.108510+00:00 → 2026-11-29T17:02:00.485036+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.1hv.4--mon/chat.md) |
