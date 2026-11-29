@@ -1,0 +1,23 @@
+# Hood: 1i6
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / 1i6
+
+**Global hood:** `bbugyi200.athena.1i6` · **Runs:** 15 · **Sessions:** 1 · **States:** completed 9, failed 6
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [1i6--3](../../../../../../sessions/bbugyi200.athena.1i6.md#member-3) | completed | gpt-6-astra / codex | 2026-11-29T21:52:22.659247+00:00 → 2026-11-29T21:55:02.017734+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.1i6--3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.1i6--3/chat.md) |
+| [1i6--5](../../../../../../sessions/bbugyi200.athena.1i6.md#member-5) | completed | gpt-6-astra / codex | 2026-11-29T22:14:24.417656+00:00 → 2026-11-29T22:19:37.683888+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.1i6--5/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.1i6--5/chat.md) |
+| [1i6--7](../../../../../../sessions/bbugyi200.athena.1i6.md#member-7) | completed | gpt-6-astra / codex | 2026-11-29T22:59:44.773404+00:00 → 2026-11-29T23:14:27.087246+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.1i6--7/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.1i6--7/chat.md) |
+| [1i6--mon-3](../../../../../../sessions/bbugyi200.athena.1i6.md#member-mon-3) | failed | gpt-6-astra / codex | 2026-11-29T22:05:01.657517+00:00 → 2026-11-29T22:11:52.827891+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.1i6--mon-3/chat.md) |
+| [1i6--mon-5](../../../../../../sessions/bbugyi200.athena.1i6.md#member-mon-5) | completed | gpt-6-astra / codex | 2026-11-29T22:46:03.560430+00:00 → 2026-11-29T22:59:45.088694+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.1i6--mon-5/chat.md) |
+| [1i6--1](../../../../../../sessions/bbugyi200.athena.1i6.md#member-1) | completed | gpt-6-astra / codex | 2026-11-29T21:28:20.690535+00:00 → 2026-11-29T21:32:57.561547+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.1i6--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.1i6--1/chat.md) |
+| [1i6--0](../../../../../../sessions/bbugyi200.athena.1i6.md#member-0) | completed | gpt-6-astra / codex | 2026-11-29T21:12:20.795922+00:00 → 2026-11-29T21:21:37.045909+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.1i6--0/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.1i6--0/chat.md) |
+| [1i6--mon-1](../../../../../../sessions/bbugyi200.athena.1i6.md#member-mon-1) | failed | gpt-6-astra / codex | 2026-11-29T21:45:35.038563+00:00 → 2026-11-29T21:52:23.057306+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.1i6--mon-1/chat.md) |
+| [1i6--mon](../../../../../../sessions/bbugyi200.athena.1i6.md#member-mon) | failed | gpt-6-astra / codex | 2026-11-29T21:20:45.717369+00:00 → 2026-11-29T21:28:14.089519+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.1i6--mon/chat.md) |
+| [1i6--2](../../../../../../sessions/bbugyi200.athena.1i6.md#member-2) | completed | gpt-6-astra / codex | 2026-11-29T21:40:34.985424+00:00 → 2026-11-29T21:46:05.970388+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.1i6--2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.1i6--2/chat.md) |
+| [1i6--mon-2](../../../../../../sessions/bbugyi200.athena.1i6.md#member-mon-2) | failed | gpt-6-astra / codex | 2026-11-29T21:54:30.537058+00:00 → 2026-11-29T22:02:32.741994+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.1i6--mon-2/chat.md) |
+| [1i6--4](../../../../../../sessions/bbugyi200.athena.1i6.md#member-4) | completed | gpt-6-astra / codex | 2026-11-29T22:02:32.326857+00:00 → 2026-11-29T22:05:36.316944+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.1i6--4/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.1i6--4/chat.md) |
+| [1i6--mon-0](../../../../../../sessions/bbugyi200.athena.1i6.md#member-mon-0) | failed | gpt-6-astra / codex | 2026-11-29T21:32:16.648345+00:00 → 2026-11-29T21:40:24.333913+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.1i6--mon-0/chat.md) |
+| [1i6--6](../../../../../../sessions/bbugyi200.athena.1i6.md#member-6) | completed | gpt-6-astra / codex | 2026-11-29T22:31:56.158807+00:00 → 2026-11-29T22:46:43.842803+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.1i6--6/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.1i6--6/chat.md) |
+| [1i6--mon-4](../../../../../../sessions/bbugyi200.athena.1i6.md#member-mon-4) | failed | gpt-6-astra / codex | 2026-11-29T22:18:40.623447+00:00 → 2026-11-29T22:31:39.438080+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.1i6--mon-4/chat.md) |

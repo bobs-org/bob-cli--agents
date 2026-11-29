@@ -1,0 +1,1 @@
+#gh:gh_bobs-org__bob-cli #coder:~/.sase/plans/202611/fix_prose_card_outline.md %m:gpt-6-astra
