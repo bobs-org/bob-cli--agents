@@ -65,3 +65,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-rz.2](bbugyi200.athena.bob-cli-rz.2.md) (session · 3) | bob-cli-rz hood | completed 3 |
 | [bob-cli-rz.3](../agents/bbugyi200.athena.bob-cli-rz.3/README.md) | bob-cli-rz hood | completed |
 | [bob-cli-rz.land](bbugyi200.athena.bob-cli-rz.land.md) (session · 5) | bob-cli-rz hood | completed 5 |
+| [bob-cli-rz.land](../agents/bbugyi200.athena.bob-cli-rz.land/README.md) | bob-cli-rz hood | completed |
