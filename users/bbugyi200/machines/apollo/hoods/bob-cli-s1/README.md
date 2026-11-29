@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / bob-cli-s1
 
-**Global hood:** `bbugyi200.apollo.bob-cli-s1` · **Runs:** 9 · **Sessions:** 1 · **States:** completed 7, waiting 2
+**Global hood:** `bbugyi200.apollo.bob-cli-s1` · **Runs:** 9 · **Sessions:** 1 · **States:** completed 8, waiting 1
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [bob-cli-s1.6](../../../../../../agents/bbugyi200.apollo.bob-cli-s1.6/README.md) | waiting | muse-spark-1.3-contributor / muse | 20261129115422 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-s1.6/prompt.md) |
+| [bob-cli-s1.6](../../../../../../agents/bbugyi200.apollo.bob-cli-s1.6/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-11-29T19:30:01.555543+00:00 → 2026-11-29T19:43:13.920250+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-s1.6/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s1.6/chat.md) |
 | [bob-cli-s1.5](../../../../../../agents/bbugyi200.apollo.bob-cli-s1.5/README.md) | completed | opus / claude | 2026-11-29T17:47:51.488141+00:00 → 2026-11-29T17:54:20.722720+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-s1.5/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s1.5/chat.md) |
 | [bob-cli-s1.4](../../../../../../agents/bbugyi200.apollo.bob-cli-s1.4/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-11-29T17:29:00.122264+00:00 → 2026-11-29T17:47:40.991459+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-s1.4/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s1.4/chat.md) |
 | [bob-cli-s1.2--mon](../../../../../../sessions/bbugyi200.apollo.bob-cli-s1.2.md#member-mon) | completed | grok-4.6 / grok | 2026-11-29T18:05:44.526112+00:00 → 2026-11-29T18:19:35.860984+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s1.2--mon/chat.md) |
