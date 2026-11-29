@@ -25,7 +25,7 @@
 |---|---|---|
 | [bob-cli-s1.1](../bbugyi200.apollo.bob-cli-s1.1/README.md) | bob-cli-s1 hood | completed |
 | [bob-cli-s1.2](../bbugyi200.apollo.bob-cli-s1.2/README.md) | bob-cli-s1 hood | active |
-| [bob-cli-s1.4](../bbugyi200.apollo.bob-cli-s1.4/README.md) | bob-cli-s1 hood | active |
+| [bob-cli-s1.4](../bbugyi200.apollo.bob-cli-s1.4/README.md) | bob-cli-s1 hood | completed |
 | [bob-cli-s1.5](../bbugyi200.apollo.bob-cli-s1.5/README.md) | bob-cli-s1 hood | active |
 | [bob-cli-s1.6](../bbugyi200.apollo.bob-cli-s1.6/README.md) | bob-cli-s1 hood | waiting |
 | [bob-cli-s1.land](../bbugyi200.apollo.bob-cli-s1.land/README.md) | bob-cli-s1 hood | waiting |
