@@ -2,26 +2,29 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [bob-cli-rz](../users/bbugyi200/machines/athena/hoods/bob-cli-rz/README.md) / bob-cli-rz.land
 
-Owner: `bbugyi200.athena` · Hood: `bob-cli-rz` · Members: 3 · Bead: [bob-cli-rz](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-rz/README.md)
+Owner: `bbugyi200.athena` · Hood: `bob-cli-rz` · Members: 4 · Bead: [bob-cli-rz](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-rz/README.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-rz.land--code [active]"]
-  n1["bob-cli-rz.land--gate [completed]"]
+  n0["bob-cli-rz.land--code [completed]"]
+  n1["bob-cli-rz.land--mon [active]"]
   n0 --> n1
-  n2["bob-cli-rz.land--plan [active]"]
+  n2["bob-cli-rz.land--gate [completed]"]
   n0 --> n2
+  n3["bob-cli-rz.land--plan [completed]"]
+  n0 --> n3
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | bob-cli-rz.land--code | active | muse-spark-1.3-contributor / muse | 2026-11-29T16:45:11.181884+00:00 | 0 | — | — |
+| <a id="member-code"></a>code | bob-cli-rz.land--code | completed | muse-spark-1.3-contributor / muse | 2026-11-29T16:45:11.181884+00:00 → 2026-11-29T17:27:23.458729+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-rz.land--code/chat.md) |
+| <a id="member-mon"></a>mon | bob-cli-rz.land--mon | active | muse-spark-1.3-contributor / muse | 2026-11-29T17:23:50.276024+00:00 | 0 | — | — |
 | <a id="member-gate"></a>gate | bob-cli-rz.land--gate | completed | gpt-6-astra / codex | 2026-11-29T16:44:26.039879+00:00 → 2026-11-29T16:44:34.840939+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-rz.land--gate/chat.md) |
-| <a id="member-plan"></a>plan | bob-cli-rz.land--plan | active | gpt-6-astra / codex | 2026-11-29T16:35:02.016610+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-rz.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-rz.land--plan/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-rz.land--plan | completed | gpt-6-astra / codex | 2026-11-29T16:35:02.016610+00:00 → 2026-11-29T17:27:23.458729+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-rz.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-rz.land--plan/chat.md) |
 
 ## Neighbors
 

@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-rz](../../users/bbugyi200/machines/athena/hoods/bob-cli-rz/README.md) / [bob-cli-rz.land](../../sessions/bbugyi200.athena.bob-cli-rz.land.md) / bob-cli-rz.land--code
 
-**Global name:** `bbugyi200.athena.bob-cli-rz.land--code` · **State:** active · **Source run:** `run-95d12c533d3d19b15d23c664b684b5fd`
+**Global name:** `bbugyi200.athena.bob-cli-rz.land--code` · **State:** completed · **Source run:** `run-95d12c533d3d19b15d23c664b684b5fd`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-rz
 
@@ -11,8 +11,12 @@
 - Bead: [bob-cli-rz](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-rz/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-11-29T16:45:11.181884+00:00
+- Timing: 2026-11-29T16:45:11.181884+00:00 → 2026-11-29T17:27:23.458729+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
