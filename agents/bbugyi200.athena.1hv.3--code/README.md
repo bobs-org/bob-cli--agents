@@ -29,4 +29,4 @@
 |---|---|---|
 | [1hv.1](../../sessions/bbugyi200.athena.1hv.1.md) (session · 3) | 1hv hood | completed 3 |
 | [1hv.2](../../sessions/bbugyi200.athena.1hv.2.md) (session · 3) | 1hv hood | completed 3 |
-| [1hv.4](../../sessions/bbugyi200.athena.1hv.4.md) (session · 10) | 1hv hood | active 1, completed 6, failed 3 |
+| [1hv.4](../../sessions/bbugyi200.athena.1hv.4.md) (session · 18) | 1hv hood | active 1, completed 10, failed 7 |
