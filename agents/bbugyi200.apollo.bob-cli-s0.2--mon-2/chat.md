@@ -1,0 +1,203 @@
+# Chat History - ace-run (bob-cli-s0.2--mon-2)
+
+- **TIMESTAMP:** 2026-11-29 14:57:50 EST
+- **MODEL:** codex/gpt-6-luna
+- **AGENT:** bob-cli-s0.2--mon-2
+
+## Prompt
+
+sase monitor start --command 'Scripts/macos-ci-check' --reason 'Run the exact-SHA macOS CI gate for bob-cli-s0.2'
+
+## Response
+
+sase tool run 7b6c4a4c3ecf8192f914fdb60d63c85c
+macos-ci-check: repository bobs-org/bob-mac-capture
+macos-ci-check: base SHA f3f21d67aa6bdb40db03ba1cfd7eb929a5e509b2
+macos-ci-check: snapshot SHA b47e08abceb7660b736729ea3db449f11a85c844
+macos-ci-check: remote branch ci/precommit/590e6a0f22530b14129dea0346acafa2
+macos-ci-check: pushing create-only ref (checkout, HEAD, and index are unchanged)
+macos-ci-check: waiting for matching run (0s elapsed, 300s discovery left; listed runs did not match SHA/branch/event)
+macos-ci-check: run 46301091018 is in_progress (12s elapsed, 5387s left)
+macos-ci-check: run 46301091018 is in_progress (22s elapsed, 5376s left)
+macos-ci-check: run 46301091018 is in_progress (33s elapsed, 5365s left)
+macos-ci-check: run 46301091018 is in_progress (44s elapsed, 5355s left)
+macos-ci-check: run 46301091018 is in_progress (54s elapsed, 5344s left)
+macos-ci-check: run 46301091018 is in_progress (65s elapsed, 5333s left)
+macos-ci-check: run 46301091018 is in_progress (76s elapsed, 5323s left)
+macos-ci-check: run 46301091018 is in_progress (87s elapsed, 5312s left)
+macos-ci-check: run 46301091018 is in_progress (97s elapsed, 5301s left)
+macos-ci-check: run 46301091018 is in_progress (108s elapsed, 5290s left)
+macos-ci-check: run 46301091018 is in_progress (119s elapsed, 5280s left)
+macos-ci-check: run 46301091018 is in_progress (129s elapsed, 5269s left)
+macos-ci-check: run 46301091018 is in_progress (140s elapsed, 5258s left)
+macos-ci-check: run 46301091018 is in_progress (151s elapsed, 5248s left)
+macos-ci-check: run 46301091018 is in_progress (162s elapsed, 5237s left)
+macos-ci-check: run 46301091018 is in_progress (172s elapsed, 5226s left)
+macos-ci-check: run 46301091018 is in_progress (183s elapsed, 5216s left)
+macos-ci-check: run 46301091018 is in_progress (194s elapsed, 5205s left)
+macos-ci-check: run 46301091018 is in_progress (204s elapsed, 5194s left)
+macos-ci-check: run 46301091018 is in_progress (215s elapsed, 5183s left)
+macos-ci-check: run 46301091018 is in_progress (226s elapsed, 5173s left)
+macos-ci-check: run 46301091018 is in_progress (236s elapsed, 5162s left)
+macos-ci-check: run 46301091018 is in_progress (247s elapsed, 5151s left)
+macos-ci-check: run 46301091018 is in_progress (258s elapsed, 5141s left)
+macos-ci-check: run 46301091018 is in_progress (268s elapsed, 5130s left)
+macos-ci-check: run 46301091018 is in_progress (279s elapsed, 5119s left)
+macos-ci-check: run 46301091018 is in_progress (290s elapsed, 5108s left)
+macos-ci-check: run 46301091018 is in_progress (302s elapsed, 5097s left)
+macos-ci-check: run 46301091018 is in_progress (313s elapsed, 5086s left)
+macos-ci-check: run 46301091018 is in_progress (323s elapsed, 5075s left)
+macos-ci-check: run 46301091018 is in_progress (334s elapsed, 5064s left)
+macos-ci-check: run 46301091018 is in_progress (345s elapsed, 5054s left)
+macos-ci-check: run 46301091018 is in_progress (356s elapsed, 5043s left)
+macos-ci-check: run 46301091018 is in_progress (366s elapsed, 5032s left)
+macos-ci-check: run 46301091018 is in_progress (377s elapsed, 5021s left)
+macos-ci-check: run 46301091018 is in_progress (388s elapsed, 5011s left)
+macos-ci-check: run 46301091018 is in_progress (398s elapsed, 5000s left)
+macos-ci-check: run 46301091018 is in_progress (409s elapsed, 4989s left)
+macos-ci-check: run 46301091018 is in_progress (420s elapsed, 4979s left)
+macos-ci-check: run 46301091018 is in_progress (431s elapsed, 4968s left)
+macos-ci-check: run 46301091018 is in_progress (441s elapsed, 4957s left)
+macos-ci-check: run 46301091018 is in_progress (452s elapsed, 4946s left)
+macos-ci-check: run 46301091018 is in_progress (463s elapsed, 4936s left)
+macos-ci-check: run 46301091018 is in_progress (473s elapsed, 4925s left)
+macos-ci-check: run 46301091018 is in_progress (484s elapsed, 4914s left)
+macos-ci-check: run 46301091018 is in_progress (495s elapsed, 4904s left)
+macos-ci-check: run 46301091018 is in_progress (505s elapsed, 4893s left)
+macos-ci-check: run 46301091018 is in_progress (516s elapsed, 4882s left)
+macos-ci-check: run 46301091018 is in_progress (527s elapsed, 4871s left)
+macos-ci-check: run 46301091018 is in_progress (538s elapsed, 4861s left)
+macos-ci-check: run 46301091018 is in_progress (548s elapsed, 4850s left)
+macos-ci-check: run 46301091018 is in_progress (559s elapsed, 4839s left)
+macos-ci-check: run 46301091018 is in_progress (570s elapsed, 4829s left)
+macos-ci-check: run 46301091018 is in_progress (580s elapsed, 4818s left)
+macos-ci-check: run 46301091018 is in_progress (591s elapsed, 4807s left)
+macos-ci-check: run 46301091018 is in_progress (602s elapsed, 4797s left)
+macos-ci-check: run 46301091018 is in_progress (613s elapsed, 4786s left)
+macos-ci-check: run 46301091018 is in_progress (623s elapsed, 4775s left)
+macos-ci-check: run 46301091018 is in_progress (634s elapsed, 4764s left)
+macos-ci-check: run 46301091018 is in_progress (645s elapsed, 4754s left)
+macos-ci-check: run 46301091018 is in_progress (655s elapsed, 4743s left)
+macos-ci-check: run 46301091018 is in_progress (666s elapsed, 4732s left)
+macos-ci-check: run 46301091018 is in_progress (677s elapsed, 4722s left)
+macos-ci-check: run 46301091018 is in_progress (687s elapsed, 4711s left)
+macos-ci-check: run 46301091018 is in_progress (698s elapsed, 4700s left)
+macos-ci-check: run 46301091018 is in_progress (709s elapsed, 4689s left)
+macos-ci-check: run 46301091018 is in_progress (720s elapsed, 4679s left)
+macos-ci-check: run 46301091018 is in_progress (730s elapsed, 4668s left)
+macos-ci-check: run 46301091018 is in_progress (741s elapsed, 4657s left)
+macos-ci-check: run 46301091018 is in_progress (752s elapsed, 4646s left)
+macos-ci-check: run 46301091018 is in_progress (763s elapsed, 4636s left)
+macos-ci-check: run 46301091018 is in_progress (774s elapsed, 4625s left)
+macos-ci-check: run 46301091018 is in_progress (784s elapsed, 4614s left)
+macos-ci-check: run 46301091018 is in_progress (795s elapsed, 4604s left)
+macos-ci-check: run 46301091018 is in_progress (806s elapsed, 4593s left)
+macos-ci-check: run 46301091018 is in_progress (816s elapsed, 4582s left)
+macos-ci-check: run 46301091018 is in_progress (827s elapsed, 4571s left)
+macos-ci-check: run 46301091018 is in_progress (838s elapsed, 4561s left)
+macos-ci-check: run 46301091018 is in_progress (848s elapsed, 4550s left)
+macos-ci-check: run 46301091018 is in_progress (859s elapsed, 4539s left)
+macos-ci-check: run 46301091018 is in_progress (870s elapsed, 4529s left)
+macos-ci-check: run 46301091018 is in_progress (880s elapsed, 4518s left)
+macos-ci-check: run 46301091018 is in_progress (891s elapsed, 4507s left)
+macos-ci-check: run 46301091018 is in_progress (902s elapsed, 4497s left)
+macos-ci-check: run 46301091018 is in_progress (913s elapsed, 4486s left)
+macos-ci-check: run 46301091018 is in_progress (923s elapsed, 4475s left)
+macos-ci-check: run 46301091018 is in_progress (934s elapsed, 4464s left)
+macos-ci-check: run 46301091018 is in_progress (945s elapsed, 4454s left)
+macos-ci-check: run 46301091018 is in_progress (955s elapsed, 4443s left)
+macos-ci-check: run 46301091018 is in_progress (966s elapsed, 4432s left)
+macos-ci-check: run 46301091018 is in_progress (977s elapsed, 4422s left)
+macos-ci-check: run 46301091018 is in_progress (987s elapsed, 4411s left)
+macos-ci-check: run 46301091018 is in_progress (998s elapsed, 4400s left)
+macos-ci-check: run 46301091018 is in_progress (1009s elapsed, 4389s left)
+macos-ci-check: run 46301091018 is in_progress (1020s elapsed, 4379s left)
+macos-ci-check: run 46301091018 is in_progress (1030s elapsed, 4368s left)
+macos-ci-check: run 46301091018 is in_progress (1041s elapsed, 4357s left)
+macos-ci-check: run 46301091018 is in_progress (1052s elapsed, 4347s left)
+macos-ci-check: run 46301091018 is in_progress (1063s elapsed, 4336s left)
+macos-ci-check: run 46301091018 is in_progress (1073s elapsed, 4325s left)
+macos-ci-check: run 46301091018 is in_progress (1084s elapsed, 4314s left)
+macos-ci-check: run 46301091018 is in_progress (1095s elapsed, 4303s left)
+macos-ci-check: run 46301091018 is in_progress (1106s elapsed, 4293s left)
+macos-ci-check: run 46301091018 is in_progress (1116s elapsed, 4282s left)
+macos-ci-check: run 46301091018 is in_progress (1127s elapsed, 4271s left)
+macos-ci-check: run 46301091018 is in_progress (1138s elapsed, 4261s left)
+macos-ci-check: run 46301091018 is in_progress (1148s elapsed, 4250s left)
+macos-ci-check: run 46301091018 is in_progress (1159s elapsed, 4239s left)
+macos-ci-check: run 46301091018 is in_progress (1170s elapsed, 4228s left)
+macos-ci-check: run 46301091018 is in_progress (1181s elapsed, 4218s left)
+macos-ci-check: run 46301091018 is in_progress (1191s elapsed, 4207s left)
+macos-ci-check: run 46301091018 is in_progress (1202s elapsed, 4196s left)
+macos-ci-check: run 46301091018 is in_progress (1213s elapsed, 4186s left)
+macos-ci-check: run 46301091018 is in_progress (1223s elapsed, 4175s left)
+macos-ci-check: run 46301091018 is in_progress (1234s elapsed, 4164s left)
+macos-ci-check: run 46301091018 is in_progress (1245s elapsed, 4154s left)
+macos-ci-check: run 46301091018 is in_progress (1256s elapsed, 4143s left)
+macos-ci-check: run 46301091018 is in_progress (1266s elapsed, 4132s left)
+macos-ci-check: run 46301091018 is in_progress (1277s elapsed, 4121s left)
+macos-ci-check: run 46301091018 is in_progress (1288s elapsed, 4111s left)
+macos-ci-check: run 46301091018 is in_progress (1299s elapsed, 4100s left)
+macos-ci-check: run 46301091018 is in_progress (1309s elapsed, 4089s left)
+macos-ci-check: run 46301091018 is in_progress (1320s elapsed, 4078s left)
+macos-ci-check: run 46301091018 is in_progress (1331s elapsed, 4068s left)
+macos-ci-check: run 46301091018 is in_progress (1342s elapsed, 4057s left)
+macos-ci-check: run 46301091018 is in_progress (1352s elapsed, 4046s left)
+macos-ci-check: run 46301091018 is in_progress (1363s elapsed, 4035s left)
+macos-ci-check: run 46301091018 is in_progress (1374s elapsed, 4025s left)
+macos-ci-check: run 46301091018 is in_progress (1384s elapsed, 4014s left)
+macos-ci-check: run 46301091018 is in_progress (1395s elapsed, 4003s left)
+macos-ci-check: run 46301091018 is in_progress (1406s elapsed, 3993s left)
+macos-ci-check: run 46301091018 is in_progress (1417s elapsed, 3982s left)
+macos-ci-check: run 46301091018 is in_progress (1427s elapsed, 3971s left)
+macos-ci-check: run 46301091018 is in_progress (1438s elapsed, 3960s left)
+macos-ci-check: run 46301091018 is in_progress (1449s elapsed, 3950s left)
+macos-ci-check: run 46301091018 is in_progress (1459s elapsed, 3939s left)
+macos-ci-check: run 46301091018 is in_progress (1470s elapsed, 3928s left)
+macos-ci-check: run 46301091018 is in_progress (1481s elapsed, 3917s left)
+macos-ci-check: run 46301091018 is in_progress (1492s elapsed, 3907s left)
+macos-ci-check: run 46301091018 is in_progress (1502s elapsed, 3896s left)
+macos-ci-check: run 46301091018 is in_progress (1513s elapsed, 3885s left)
+macos-ci-check: run 46301091018 is in_progress (1524s elapsed, 3875s left)
+macos-ci-check: run 46301091018 is in_progress (1534s elapsed, 3864s left)
+macos-ci-check: run 46301091018 is in_progress (1545s elapsed, 3853s left)
+macos-ci-check: run 46301091018 is in_progress (1556s elapsed, 3842s left)
+macos-ci-check: run 46301091018 is in_progress (1567s elapsed, 3832s left)
+macos-ci-check: run 46301091018 is in_progress (1577s elapsed, 3821s left)
+macos-ci-check: run 46301091018 is in_progress (1588s elapsed, 3810s left)
+macos-ci-check: run 46301091018 is in_progress (1599s elapsed, 3799s left)
+macos-ci-check: run 46301091018 is in_progress (1610s elapsed, 3789s left)
+macos-ci-check: run 46301091018 is in_progress (1620s elapsed, 3778s left)
+macos-ci-check: run 46301091018 is in_progress (1631s elapsed, 3767s left)
+macos-ci-check: run 46301091018 is in_progress (1642s elapsed, 3756s left)
+macos-ci-check: run 46301091018 is in_progress (1653s elapsed, 3746s left)
+macos-ci-check: run 46301091018 is in_progress (1664s elapsed, 3735s left)
+macos-ci-check: run 46301091018 is in_progress (1674s elapsed, 3724s left)
+macos-ci-check: run 46301091018 is in_progress (1685s elapsed, 3713s left)
+macos-ci-check: run 46301091018 is in_progress (1696s elapsed, 3703s left)
+macos-ci-check: run 46301091018 is in_progress (1706s elapsed, 3692s left)
+macos-ci-check: run 46301091018 is in_progress (1717s elapsed, 3681s left)
+macos-ci-check: run 46301091018 is in_progress (1728s elapsed, 3670s left)
+macos-ci-check: run https://github.com/bobs-org/bob-mac-capture/actions/runs/46301091018
+macos-ci-check: snapshot SHA b47e08abceb7660b736729ea3db449f11a85c844
+macos-ci-check: macOS job macOS 26 SwiftPM
+  [ok] Set up job
+  [ok] Check out repository
+  [ok] Check scripts
+  [ok] Show toolchain
+  [ok] Lint Swift formatting
+  [ok] Build
+  [ok] Test
+  [ok] Upload render fixtures
+  [skipped] Upload test hang samples
+  [ok] Bundle
+  [ok] Verify plist and signature
+  [ok] Launch smoke test
+  [skipped] Upload launch smoke test diagnostics
+  [ok] Install and reinstall
+  [ok] Post Check out repository
+  [ok] Complete job
+macos-ci-check: selected workflow and required macOS checks passed
+macos-ci-check: deleted remote branch ci/precommit/590e6a0f22530b14129dea0346acafa2
+succeeded  exit=0  duration=1742590ms
+
