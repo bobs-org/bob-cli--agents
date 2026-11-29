@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / apollo
 
-**Project:** bob-cli · **Hoods:** 531 · **Runs:** 6496
+**Project:** bob-cli · **Hoods:** 532 · **Runs:** 6499
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
@@ -519,13 +519,14 @@
 | [gb](hoods/gb/README.md) | 1 | 0 | completed 1 |
 | [gc](hoods/gc/README.md) | 1 | 0 | completed 1 |
 | [gf](hoods/gf/README.md) | 1 | 0 | completed 1 |
+| [gg](hoods/gg/README.md) | 3 | 1 | completed 3 |
 | [gh\_bobs-org\_\_bob-cli-2](hoods/gh_bobs-org__bob-cli-2/README.md) | 4 | 0 | completed 4 |
 | [gh\_bobs-org\_\_bob-cli-5](hoods/gh_bobs-org__bob-cli-5/README.md) | 1 | 0 | completed 1 |
 | [hf](hoods/hf/README.md) | 1 | 0 | completed 1 |
 | [home-2](hoods/home-2/README.md) | 6 | 0 | completed 6 |
 | [jr](hoods/jr/README.md) | 2 | 0 | completed 2 |
 | [m3](hoods/m3/README.md) | 1 | 0 | completed 1 |
-| [research](hoods/research/README.md) | 1535 | 76 | active 123, completed 869, dismissed 500, failed 40, waiting 3 |
+| [research](hoods/research/README.md) | 1535 | 76 | active 122, completed 870, dismissed 500, failed 40, waiting 3 |
 | [research\_swarm](hoods/research_swarm/README.md) | 1 | 0 | completed 1 |
 | [sase-51](hoods/sase-51/README.md) | 1 | 0 | completed 1 |
 | [sase-60](hoods/sase-60/README.md) | 1 | 0 | completed 1 |
