@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.6t.gem
 
-**Global name:** `bbugyi200.apollo.research.6t.gem` · **State:** active · **Source run:** `run-b272493ac7af7bf0d512b1e1c55fdc9c`
+**Global name:** `bbugyi200.apollo.research.6t.gem` · **State:** completed · **Source run:** `run-b272493ac7af7bf0d512b1e1c55fdc9c`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-11-29T18:13:31.560667+00:00
+- Timing: 2026-11-29T18:13:31.560667+00:00 → 2026-11-29T18:33:48.996064+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202611/capture-fresh-and-migrated-directives\_\_gem.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261129131028/capture-fresh-and-migrated-directi… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202611/capture-fresh-and-migrated-directives__gem.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261129131028/capture-fresh-and-migrated-directives__gem-21a1d0415d9a.md
+  ref: file:explicit:a7d4b792a78001a85121aa79
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_18/sase/repos/research/202611/capture-fresh-and-migrated-directives__gem.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
