@@ -12,16 +12,35 @@
 - Provider: grok
 - Timing: 2026-11-29T21:24:37.480620+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
 
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202611/pomodoro\_gap\_time\_inside\_the\_envelope/pomodoro\_gap\_time\_inside\_the\_envelope\_\_grk.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261129162… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202611/pomodoro_gap_time_inside_the_envelope/pomodoro_gap_time_inside_the_envelope__grk.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261129162239/pomodoro_gap_time_inside_the_envelope__grk-b31443342c1e.md
+  ref: file:explicit:e63ddb29a49d37552f765d8e
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_18/sase/repos/research/202611/pomodoro_gap_time_inside_the_envelope/pomodoro_gap_time_inside_the_envelope__grk.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.6u.cdx](../bbugyi200.apollo.research.6u.cdx/README.md) | research.6u hood | active |
+| [research.6u.cdx](../bbugyi200.apollo.research.6u.cdx/README.md) | research.6u hood | completed |
 | [research.6u.cld](../bbugyi200.apollo.research.6u.cld/README.md) | research.6u hood | active |
 | [research.6u.final](../bbugyi200.apollo.research.6u.final/README.md) | research.6u hood | waiting |
 | [research.6u.gem](../bbugyi200.apollo.research.6u.gem/README.md) | research.6u hood | active |
