@@ -21,6 +21,6 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [1hv.2](../../sessions/bbugyi200.athena.1hv.2.md) (session · 3) | 1hv hood | active 1, completed 2 |
+| [1hv.2](../../sessions/bbugyi200.athena.1hv.2.md) (session · 3) | 1hv hood | completed 3 |
 | [1hv.3](../../sessions/bbugyi200.athena.1hv.3.md) (session · 3) | 1hv hood | completed 3 |
 | [1hv.4](../../sessions/bbugyi200.athena.1hv.4.md) (session · 3) | 1hv hood | active 1, completed 2 |
