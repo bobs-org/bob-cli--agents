@@ -1,0 +1,12 @@
+# Hood: gh
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / gh
+
+**Global hood:** `bbugyi200.apollo.gh` · **Runs:** 4 · **Sessions:** 1 · **States:** active 1, completed 3
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [gh--code](../../../../../../sessions/bbugyi200.apollo.gh.md#member-code) | completed | gpt-6-luna / codex | 2026-11-29T21:29:25.321607+00:00 → 2026-11-29T21:53:11.844577+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.gh--code/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.gh--code/chat.md) |
+| [gh--plan](../../../../../../sessions/bbugyi200.apollo.gh.md#member-plan) | completed | opus / claude | 2026-11-29T21:06:39.732042+00:00 → 2026-11-29T21:21:27.021143+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.gh--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.gh--plan/chat.md) |
+| [gh--gate](../../../../../../sessions/bbugyi200.apollo.gh.md#member-gate) | completed | opus / claude | 2026-11-29T21:23:00.719306+00:00 → 2026-11-29T21:26:37.906038+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.gh--gate/chat.md) |
+| [gh--mon](../../../../../../sessions/bbugyi200.apollo.gh.md#member-mon) | active | gpt-6-luna / codex | 2026-11-29T21:51:44.057202+00:00 | 0 | — |
