@@ -1,0 +1,31 @@
+# Agent: bob-cli-s3.5
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s3](../../users/bbugyi200/machines/apollo/hoods/bob-cli-s3/README.md) / bob-cli-s3.5
+
+**Global name:** `bbugyi200.apollo.bob-cli-s3.5` · **State:** waiting · **Source run:** `run-3b26abc734b60c16dda28de3b03b0cf9`
+
+**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-s3
+
+## Summary
+
+- Bead: [bob-cli-s3.5](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s3/bob-cli-s3.5.md)
+- Epic: [bob-cli-s3](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s3/README.md)
+- Model: muse-spark-1.3-contributor
+- Provider: muse
+- Timing: 20261129142748
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-s3.1](../bbugyi200.apollo.bob-cli-s3.1/README.md) | bob-cli-s3 hood | completed |
+| [bob-cli-s3.2](../bbugyi200.apollo.bob-cli-s3.2/README.md) | bob-cli-s3 hood | active |
+| [bob-cli-s3.3](../bbugyi200.apollo.bob-cli-s3.3/README.md) | bob-cli-s3 hood | waiting |
+| [bob-cli-s3.4](../bbugyi200.apollo.bob-cli-s3.4/README.md) | bob-cli-s3 hood | waiting |
+| [bob-cli-s3.6](../bbugyi200.apollo.bob-cli-s3.6/README.md) | bob-cli-s3 hood | waiting |
+| [bob-cli-s3.land](../bbugyi200.apollo.bob-cli-s3.land/README.md) | bob-cli-s3 hood | waiting |

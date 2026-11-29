@@ -1,0 +1,30 @@
+# Agent: bob-cli-s3.land
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s3](../../users/bbugyi200/machines/apollo/hoods/bob-cli-s3/README.md) / bob-cli-s3.land
+
+**Global name:** `bbugyi200.apollo.bob-cli-s3.land` · **State:** waiting · **Source run:** `run-babaf9b0de9d3ae05f285b5cbcbc8d4d`
+
+**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-s3
+
+## Summary
+
+- Bead: [bob-cli-s3](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s3/README.md)
+- Model: opus
+- Provider: claude
+- Timing: 20261129142750
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-s3.1](../bbugyi200.apollo.bob-cli-s3.1/README.md) | bob-cli-s3 hood | completed |
+| [bob-cli-s3.2](../bbugyi200.apollo.bob-cli-s3.2/README.md) | bob-cli-s3 hood | active |
+| [bob-cli-s3.3](../bbugyi200.apollo.bob-cli-s3.3/README.md) | bob-cli-s3 hood | waiting |
+| [bob-cli-s3.4](../bbugyi200.apollo.bob-cli-s3.4/README.md) | bob-cli-s3 hood | waiting |
+| [bob-cli-s3.5](../bbugyi200.apollo.bob-cli-s3.5/README.md) | bob-cli-s3 hood | waiting |
+| [bob-cli-s3.6](../bbugyi200.apollo.bob-cli-s3.6/README.md) | bob-cli-s3 hood | waiting |
