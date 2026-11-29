@@ -45,7 +45,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.6t.gem](../bbugyi200.apollo.research.6t.gem/README.md) | research.6t hood | completed |
 | [research.6t.grk](../bbugyi200.apollo.research.6t.grk/README.md) | research.6t hood | completed |
 | [research.6t.image](../bbugyi200.apollo.research.6t.image/README.md) | research.6t hood | completed |
-| [research.6t.linker](../bbugyi200.apollo.research.6t.linker/README.md) | research.6t hood | waiting |
+| [research.6t.linker](../bbugyi200.apollo.research.6t.linker/README.md) | research.6t hood | completed |
 | [research.6t.linker.w0](../bbugyi200.apollo.research.6t.linker.w0/README.md) | research.6t hood | waiting |
 | [research.6t.mus](../bbugyi200.apollo.research.6t.mus/README.md) | research.6t hood | completed |
 | [research.0.cdx](../bbugyi200.apollo.research.0.cdx/README.md) | research hood | completed |
