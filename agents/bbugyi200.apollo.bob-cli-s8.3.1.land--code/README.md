@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s8](../../users/bbugyi200/machines/apollo/hoods/bob-cli-s8/README.md) / [bob-cli-s8.3.1.land](../../sessions/bbugyi200.apollo.bob-cli-s8.3.1.land.md) / bob-cli-s8.3.1.land--code
 
-**Global name:** `bbugyi200.apollo.bob-cli-s8.3.1.land--code` · **State:** active · **Source run:** `run-bda1379387bbed4c624132939a210dfc`
+**Global name:** `bbugyi200.apollo.bob-cli-s8.3.1.land--code` · **State:** completed · **Source run:** `run-bda1379387bbed4c624132939a210dfc`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-s8
 
@@ -11,8 +11,18 @@
 - Bead: [bob-cli-s8.3.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/bob-cli-s8.3.1.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-11-30T20:07:14.378732+00:00
-- Commits: 0
+- Timing: 2026-11-30T20:07:14.378732+00:00 → 2026-11-30T21:30:40.436629+00:00
+- Commits: [1](#commits)
+
+## Files
+
+[Chat](chat.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`07e03f7`](https://github.com/bobs-org/bob-cli/commit/07e03f79c97c3b03f381453932e00db582c5c91e) | fix(capture): complete clock-pinned past fill contract | 2026-11-30 16:28:27 EST |
 
 ## Neighbors
 
@@ -28,7 +38,7 @@
 | [bob-cli-s8.11](../bbugyi200.apollo.bob-cli-s8.11/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.12](../bbugyi200.apollo.bob-cli-s8.12/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.2](../bbugyi200.apollo.bob-cli-s8.2/README.md) | bob-cli-s8 hood | completed |
-| [bob-cli-s8.4](../bbugyi200.apollo.bob-cli-s8.4/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.4](../../sessions/bbugyi200.apollo.bob-cli-s8.4.md) (session · 3) | bob-cli-s8 hood | active 2, completed 1 |
 | [bob-cli-s8.5](../bbugyi200.apollo.bob-cli-s8.5/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.6](../bbugyi200.apollo.bob-cli-s8.6/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.7](../bbugyi200.apollo.bob-cli-s8.7/README.md) | bob-cli-s8 hood | waiting |
