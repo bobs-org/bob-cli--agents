@@ -2,13 +2,14 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / bob-cli-s8
 
-**Global hood:** `bbugyi200.apollo.bob-cli-s8` · **Runs:** 32 · **Sessions:** 4 · **States:** active 3, completed 17, failed 3, waiting 9
+**Global hood:** `bbugyi200.apollo.bob-cli-s8` · **Runs:** 33 · **Sessions:** 5 · **States:** active 4, completed 18, failed 3, waiting 8
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [bob-cli-s8.1--3](../../../../../../sessions/bbugyi200.apollo.bob-cli-s8.1.md#member-3) | completed | muse-spark-1.3-contributor / muse | 2026-11-30T11:18:09.576410+00:00 → 2026-11-30T11:30:56.038301+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.1--3/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.1--3/chat.md) |
 | [bob-cli-s8.3--mon](../../../../../../sessions/bbugyi200.apollo.bob-cli-s8.3.md#member-mon) | completed | gpt-6-astra / codex | 2026-11-30T11:41:56.568474+00:00 → 2026-11-30T11:44:35.597760+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.3--mon/chat.md) |
 | [bob-cli-s8.1--code](../../../../../../sessions/bbugyi200.apollo.bob-cli-s8.1.md#member-code) | completed | muse-spark-1.3-contributor / muse | 2026-11-30T09:18:44.700995+00:00 → 2026-11-30T10:37:07.198957+00:00 | 1 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.1--code/chat.md) |
+| [bob-cli-s8.5--mon](../../../../../../sessions/bbugyi200.apollo.bob-cli-s8.5.md#member-mon) | active | gpt-6-luna / codex | 2026-11-30T21:57:10.285792+00:00 | 0 | — |
 | [bob-cli-s8.3.1.2](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.3.1.2/README.md) | completed | gpt-6-luna / codex | 2026-11-30T12:54:53.814119+00:00 → 2026-11-30T14:05:37.809494+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.3.1.2/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.3.1.2/chat.md) |
 | [bob-cli-s8.1--mon-0](../../../../../../sessions/bbugyi200.apollo.bob-cli-s8.1.md#member-mon-0) | failed | muse-spark-1.3-contributor / muse | 2026-11-30T10:51:45.015388+00:00 → 2026-11-30T10:54:34.926385+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.1--mon-0/chat.md) |
 | [bob-cli-s8.4--code](../../../../../../sessions/bbugyi200.apollo.bob-cli-s8.4.md#member-code) | active | grok-4.6 / grok | 2026-11-30T21:27:32.478124+00:00 | 0 | — |
@@ -33,7 +34,7 @@
 | [bob-cli-s8.7](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.7/README.md) | waiting | gpt-6-astra / codex | 20261130040812 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.7/prompt.md) |
 | [bob-cli-s8.8](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.8/README.md) | waiting | gpt-6-astra / codex | 20261130040813 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.8/prompt.md) |
 | [bob-cli-s8.4--gate](../../../../../../sessions/bbugyi200.apollo.bob-cli-s8.4.md#member-gate) | completed | gpt-6-astra / codex | 2026-11-30T21:26:45.744381+00:00 → 2026-11-30T21:26:52.869443+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.4--gate/chat.md) |
-| [bob-cli-s8.5](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.5/README.md) | waiting | gpt-6-luna / codex | 20261130040808 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.5/prompt.md) |
+| [bob-cli-s8.5--plan](../../../../../../sessions/bbugyi200.apollo.bob-cli-s8.5.md#member-plan) | completed | gpt-6-luna / codex | 2026-11-30T21:19:58.220838+00:00 → 2026-11-30T21:59:59.155576+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.5--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.5--plan/chat.md) |
 | [bob-cli-s8.1--gate](../../../../../../sessions/bbugyi200.apollo.bob-cli-s8.1.md#member-gate) | completed | gpt-6-astra / codex | 2026-11-30T09:17:57.709002+00:00 → 2026-11-30T09:18:06.123764+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.1--gate/chat.md) |
 | [bob-cli-s8.3--gate](../../../../../../sessions/bbugyi200.apollo.bob-cli-s8.3.md#member-gate) | completed | gpt-6-astra / codex | 2026-11-30T11:41:39.652066+00:00 → 2026-11-30T11:41:57.864191+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.3--gate/chat.md) |
 | [bob-cli-s8.1--mon-1](../../../../../../sessions/bbugyi200.apollo.bob-cli-s8.1.md#member-mon-1) | failed | muse-spark-1.3-contributor / muse | 2026-11-30T11:09:03.926583+00:00 → 2026-11-30T11:18:10.030629+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s8.1--mon-1/chat.md) |
