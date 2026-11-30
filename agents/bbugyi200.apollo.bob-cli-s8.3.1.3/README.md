@@ -2,22 +2,27 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s8](../../users/bbugyi200/machines/apollo/hoods/bob-cli-s8/README.md) / bob-cli-s8.3.1.3
 
-**Global name:** `bbugyi200.apollo.bob-cli-s8.3.1.3` · **State:** waiting · **Source run:** `run-b1a04a0c85ebc2e78b9e59f23b9f2632`
+**Global name:** `bbugyi200.apollo.bob-cli-s8.3.1.3` · **State:** completed · **Source run:** `run-9e658bf7f60effb81d5073900ffde574`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-s8
 
 ## Summary
 
 - Bead: [bob-cli-s8.3.1.3](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/bob-cli-s8.3.1.3.md)
-- Epic: [bob-cli-s8.3.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/bob-cli-s8.3.1.md)
-- Model: muse-spark-1.3-contributor
-- Provider: muse
-- Timing: 20261130064307
-- Commits: 0
+- Model: opus
+- Provider: claude
+- Timing: 2026-11-30T17:24:51.968735+00:00 → 2026-11-30T18:39:20.064055+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`e726d46`](https://github.com/bobs-org/bob-cli/commit/e726d467e576e9145c5406423f50d27d19ed370e) | feat(capture): complete whole-gap clock pins and x= link tails | 2026-11-30 13:38:02 EST |
 
 ## Neighbors
 
@@ -26,7 +31,7 @@
 | [bob-cli-s8.3](../../sessions/bbugyi200.apollo.bob-cli-s8.3.md) (session · 3) | ancestor | active 1, completed 2 |
 | [bob-cli-s8.3.1.1](../bbugyi200.apollo.bob-cli-s8.3.1.1/README.md) | bob-cli-s8.3.1 hood | completed |
 | [bob-cli-s8.3.1.2](../bbugyi200.apollo.bob-cli-s8.3.1.2/README.md) | bob-cli-s8.3.1 hood | completed |
-| [bob-cli-s8.3.1.4](../bbugyi200.apollo.bob-cli-s8.3.1.4/README.md) | bob-cli-s8.3.1 hood | waiting |
+| [bob-cli-s8.3.1.4](../bbugyi200.apollo.bob-cli-s8.3.1.4/README.md) | bob-cli-s8.3.1 hood | active |
 | [bob-cli-s8.3.1.land](../bbugyi200.apollo.bob-cli-s8.3.1.land/README.md) | bob-cli-s8.3.1 hood | waiting |
 | [bob-cli-s8.1](../../sessions/bbugyi200.apollo.bob-cli-s8.1.md) (session · 9) | bob-cli-s8 hood | completed 6, failed 3 |
 | [bob-cli-s8.10](../bbugyi200.apollo.bob-cli-s8.10/README.md) | bob-cli-s8 hood | waiting |

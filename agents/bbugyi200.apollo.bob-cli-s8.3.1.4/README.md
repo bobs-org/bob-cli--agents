@@ -2,17 +2,16 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s8](../../users/bbugyi200/machines/apollo/hoods/bob-cli-s8/README.md) / bob-cli-s8.3.1.4
 
-**Global name:** `bbugyi200.apollo.bob-cli-s8.3.1.4` · **State:** waiting · **Source run:** `run-fb17eceda5c9d8ab8f8a3b82d111e2ca`
+**Global name:** `bbugyi200.apollo.bob-cli-s8.3.1.4` · **State:** active · **Source run:** `run-a940bbec007abf76c2145ea550e123f8`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-s8
 
 ## Summary
 
 - Bead: [bob-cli-s8.3.1.4](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/bob-cli-s8.3.1.4.md)
-- Epic: [bob-cli-s8.3.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/bob-cli-s8.3.1.md)
-- Model: gpt-6-luna
-- Provider: codex
-- Timing: 20261130064308
+- Model: opus
+- Provider: claude
+- Timing: 2026-11-30T18:39:42.658982+00:00
 - Commits: 0
 
 ## Files
@@ -26,7 +25,7 @@
 | [bob-cli-s8.3](../../sessions/bbugyi200.apollo.bob-cli-s8.3.md) (session · 3) | ancestor | active 1, completed 2 |
 | [bob-cli-s8.3.1.1](../bbugyi200.apollo.bob-cli-s8.3.1.1/README.md) | bob-cli-s8.3.1 hood | completed |
 | [bob-cli-s8.3.1.2](../bbugyi200.apollo.bob-cli-s8.3.1.2/README.md) | bob-cli-s8.3.1 hood | completed |
-| [bob-cli-s8.3.1.3](../bbugyi200.apollo.bob-cli-s8.3.1.3/README.md) | bob-cli-s8.3.1 hood | waiting |
+| [bob-cli-s8.3.1.3](../bbugyi200.apollo.bob-cli-s8.3.1.3/README.md) | bob-cli-s8.3.1 hood | completed |
 | [bob-cli-s8.3.1.land](../bbugyi200.apollo.bob-cli-s8.3.1.land/README.md) | bob-cli-s8.3.1 hood | waiting |
 | [bob-cli-s8.1](../../sessions/bbugyi200.apollo.bob-cli-s8.1.md) (session · 9) | bob-cli-s8 hood | completed 6, failed 3 |
 | [bob-cli-s8.10](../bbugyi200.apollo.bob-cli-s8.10/README.md) | bob-cli-s8 hood | waiting |
