@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-s9` · Members: 3 · Bead: [bob-cli-
 ```mermaid
 flowchart TD
   n0["bob-cli-s9.6--plan [completed]"]
-  n1["bob-cli-s9.6--1 [active]"]
+  n1["bob-cli-s9.6--1 [completed]"]
   n0 --> n1
   n2["bob-cli-s9.6--mon [failed]"]
   n0 --> n2
@@ -20,14 +20,20 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | bob-cli-s9.6--plan | completed | grok-4.6 / grok | 2026-11-30T15:34:27.345086+00:00 → 2026-11-30T16:16:25.650501+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.6--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.6--plan/chat.md) |
-| <a id="member-1"></a>1 | bob-cli-s9.6--1 | active | grok-4.6 / grok | 2026-11-30T16:21:58.683938+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.6--1/prompt.md) | — |
+| <a id="member-1"></a>1 | bob-cli-s9.6--1 | completed | grok-4.6 / grok | 2026-11-30T16:21:58.683938+00:00 → 2026-11-30T16:31:20.054237+00:00 | [1](../agents/bbugyi200.athena.bob-cli-s9.6--1/README.md#commits) | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.6--1/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.6--1/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-s9.6--mon | failed | grok-4.6 / grok | 2026-11-30T16:15:10.731130+00:00 → 2026-11-30T16:21:59.118799+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.6--mon/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| 1 | bob-cli | [`84f1793`](https://github.com/bobs-org/bob-cli/commit/84f1793ac31687fa8417a268647ca0813a28ec43) | feat(plugins): retire stamped leftover plugin folders on sync | 2026-11-30 11:29:47 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-s9.1](bbugyi200.athena.bob-cli-s9.1.md) (session · 4) | bob-cli-s9 hood | active 1, completed 2, failed 1 |
+| [bob-cli-s9.1](bbugyi200.athena.bob-cli-s9.1.md) (session · 5) | bob-cli-s9 hood | active 1, completed 2, failed 2 |
 | [bob-cli-s9.10](../agents/bbugyi200.athena.bob-cli-s9.10/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.11](bbugyi200.athena.bob-cli-s9.11.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
 | [bob-cli-s9.11.1.1](../agents/bbugyi200.athena.bob-cli-s9.11.1.1/README.md) | bob-cli-s9 hood | active |
@@ -37,7 +43,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s9.11.1.land](../agents/bbugyi200.athena.bob-cli-s9.11.1.land/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.12](../agents/bbugyi200.athena.bob-cli-s9.12/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.13](bbugyi200.athena.bob-cli-s9.13.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
-| [bob-cli-s9.13.1.1](../agents/bbugyi200.athena.bob-cli-s9.13.1.1/README.md) | bob-cli-s9 hood | waiting |
+| [bob-cli-s9.13.1.1](bbugyi200.athena.bob-cli-s9.13.1.1.md) (session · 3) | bob-cli-s9 hood | active 1, completed 1, failed 1 |
 | [bob-cli-s9.13.1.2](../agents/bbugyi200.athena.bob-cli-s9.13.1.2/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.13.1.3](../agents/bbugyi200.athena.bob-cli-s9.13.1.3/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.13.1.land](../agents/bbugyi200.athena.bob-cli-s9.13.1.land/README.md) | bob-cli-s9 hood | waiting |
