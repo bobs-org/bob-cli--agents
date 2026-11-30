@@ -8,8 +8,8 @@ Owner: `bbugyi200.apollo` · Hood: `bob-cli-s3` · Members: 3 · Bead: [bob-cli-
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-s3.3--plan [active]"]
-  n1["bob-cli-s3.3--code [active]"]
+  n0["bob-cli-s3.3--plan [completed]"]
+  n1["bob-cli-s3.3--code [completed]"]
   n0 --> n1
   n2["bob-cli-s3.3--gate [completed]"]
   n0 --> n2
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | bob-cli-s3.3--plan | active | gpt-6-astra / codex | 2026-11-30T00:23:05.314033+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-s3.3--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s3.3--plan/chat.md) |
-| <a id="member-code"></a>code | bob-cli-s3.3--code | active | muse-spark-1.3-contributor / muse | 2026-11-30T00:29:22.566415+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | bob-cli-s3.3--plan | completed | gpt-6-astra / codex | 2026-11-30T00:23:05.314033+00:00 → 2026-11-30T01:42:31.621757+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-s3.3--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s3.3--plan/chat.md) |
+| <a id="member-code"></a>code | bob-cli-s3.3--code | completed | muse-spark-1.3-contributor / muse | 2026-11-30T00:29:22.566415+00:00 → 2026-11-30T01:42:31.621757+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-s3.3--code/README.md#commits) | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s3.3--code/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-s3.3--gate | completed | gpt-6-astra / codex | 2026-11-30T00:28:40.204736+00:00 → 2026-11-30T00:28:48.422587+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s3.3--gate/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | bob-cli | [`4904aca`](https://github.com/bobs-org/bob-cli/commit/4904aca6219d8c09851515ff320d9c86f44649c6) | feat(capture): add %f/%f0 fresh task directives | 2026-11-29 20:41:35 EST |
 
 ## Neighbors
 

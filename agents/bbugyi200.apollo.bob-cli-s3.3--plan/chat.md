@@ -4,6 +4,11 @@
 - **MODEL:** codex/gpt-6-astra
 - **AGENT:** bob-cli-s3.3--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202611/gh_bobs_org__bob_cli-ace_run-bob_cli_s3_3__plan-261129_142746.md`
+- 2. --code — `~/.sase/chats/202611/gh_bobs_org__bob_cli-ace_run-bob_cli_s3_3__code-261129_142746.md`
+
 **Plan:** /home/bryan/.sase/plans/202611/capture_fresh_tasks.md
 
 

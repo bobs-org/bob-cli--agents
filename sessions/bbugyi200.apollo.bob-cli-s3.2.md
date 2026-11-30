@@ -46,7 +46,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-s3.1](../agents/bbugyi200.apollo.bob-cli-s3.1/README.md) | bob-cli-s3 hood | completed |
-| [bob-cli-s3.3](bbugyi200.apollo.bob-cli-s3.3.md) (session · 3) | bob-cli-s3 hood | active 2, completed 1 |
+| [bob-cli-s3.3](bbugyi200.apollo.bob-cli-s3.3.md) (session · 3) | bob-cli-s3 hood | completed 3 |
 | [bob-cli-s3.4](../agents/bbugyi200.apollo.bob-cli-s3.4/README.md) | bob-cli-s3 hood | waiting |
 | [bob-cli-s3.5](../agents/bbugyi200.apollo.bob-cli-s3.5/README.md) | bob-cli-s3 hood | waiting |
 | [bob-cli-s3.6](../agents/bbugyi200.apollo.bob-cli-s3.6/README.md) | bob-cli-s3 hood | waiting |
