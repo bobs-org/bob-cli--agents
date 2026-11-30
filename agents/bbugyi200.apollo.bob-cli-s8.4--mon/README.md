@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s8](../../users/bbugyi200/machines/apollo/hoods/bob-cli-s8/README.md) / [bob-cli-s8.4](../../sessions/bbugyi200.apollo.bob-cli-s8.4.md) / bob-cli-s8.4--mon
 
-**Global name:** `bbugyi200.apollo.bob-cli-s8.4--mon` · **State:** active · **Source run:** `run-664260370554729e8b3333dbfe032de6`
+**Global name:** `bbugyi200.apollo.bob-cli-s8.4--mon` · **State:** failed · **Source run:** `run-664260370554729e8b3333dbfe032de6`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-s8
 
@@ -12,15 +12,19 @@
 - Epic: [bob-cli-s8](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/README.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-11-30T23:03:27.620562+00:00
+- Timing: 2026-11-30T23:03:27.620562+00:00 → 2026-11-30T23:11:24.738339+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-s8.1](../../sessions/bbugyi200.apollo.bob-cli-s8.1.md) (session · 9) | bob-cli-s8 hood | completed 6, failed 3 |
-| [bob-cli-s8.10](../../sessions/bbugyi200.apollo.bob-cli-s8.10.md) (session · 7) | bob-cli-s8 hood | active 1, completed 5, failed 1 |
+| [bob-cli-s8.10](../../sessions/bbugyi200.apollo.bob-cli-s8.10.md) (session · 9) | bob-cli-s8 hood | active 1, completed 7, failed 1 |
 | [bob-cli-s8.11](../bbugyi200.apollo.bob-cli-s8.11/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.12](../bbugyi200.apollo.bob-cli-s8.12/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.2](../bbugyi200.apollo.bob-cli-s8.2/README.md) | bob-cli-s8 hood | completed |
