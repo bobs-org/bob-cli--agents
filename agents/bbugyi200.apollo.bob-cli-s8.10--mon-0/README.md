@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s8](../../users/bbugyi200/machines/apollo/hoods/bob-cli-s8/README.md) / [bob-cli-s8.10](../../sessions/bbugyi200.apollo.bob-cli-s8.10.md) / bob-cli-s8.10--mon-0
 
-**Global name:** `bbugyi200.apollo.bob-cli-s8.10--mon-0` · **State:** active · **Source run:** `run-c3db22f900cc8a673c9d4053c1b1cd82`
+**Global name:** `bbugyi200.apollo.bob-cli-s8.10--mon-0` · **State:** failed · **Source run:** `run-c3db22f900cc8a673c9d4053c1b1cd82`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-s8
 
@@ -11,8 +11,12 @@
 - Bead: [bob-cli-s8.10](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/bob-cli-s8.10.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-11-30T22:40:27.986589+00:00
+- Timing: 2026-11-30T22:40:27.986589+00:00 → 2026-11-30T22:49:57.164272+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -28,7 +32,7 @@
 | [bob-cli-s8.3.1.3](../bbugyi200.apollo.bob-cli-s8.3.1.3/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.3.1.4](../bbugyi200.apollo.bob-cli-s8.3.1.4/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.3.1.land](../../sessions/bbugyi200.apollo.bob-cli-s8.3.1.land.md) (session · 3) | bob-cli-s8 hood | completed 3 |
-| [bob-cli-s8.4](../../sessions/bbugyi200.apollo.bob-cli-s8.4.md) (session · 3) | bob-cli-s8 hood | active 2, completed 1 |
+| [bob-cli-s8.4](../../sessions/bbugyi200.apollo.bob-cli-s8.4.md) (session · 4) | bob-cli-s8 hood | active 1, completed 3 |
 | [bob-cli-s8.5](../../sessions/bbugyi200.apollo.bob-cli-s8.5.md) (session · 3) | bob-cli-s8 hood | completed 2, failed 1 |
 | [bob-cli-s8.6](../bbugyi200.apollo.bob-cli-s8.6/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.7](../bbugyi200.apollo.bob-cli-s8.7/README.md) | bob-cli-s8 hood | waiting |
