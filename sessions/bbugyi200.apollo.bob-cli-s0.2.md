@@ -52,4 +52,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-s0.1](bbugyi200.apollo.bob-cli-s0.1.md) (session · 5) | bob-cli-s0 hood | completed 4, failed 1 |
-| [bob-cli-s0.land](bbugyi200.apollo.bob-cli-s0.land.md) (session · 18) | bob-cli-s0 hood | active 1, completed 11, failed 6 |
+| [bob-cli-s0.land](bbugyi200.apollo.bob-cli-s0.land.md) (session · 19) | bob-cli-s0 hood | completed 12, failed 7 |

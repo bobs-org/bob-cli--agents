@@ -2,14 +2,14 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [apollo](../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s0](../users/bbugyi200/machines/apollo/hoods/bob-cli-s0/README.md) / bob-cli-s0.land
 
-Owner: `bbugyi200.apollo` · Hood: `bob-cli-s0` · Members: 18 · Bead: [bob-cli-s0](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s0/README.md)
+Owner: `bbugyi200.apollo` · Hood: `bob-cli-s0` · Members: 19 · Bead: [bob-cli-s0](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s0/README.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
   n0["bob-cli-s0.land--mon-2 [failed]"]
-  n1["bob-cli-s0.land--mon-6 [active]"]
+  n1["bob-cli-s0.land--mon-6 [failed]"]
   n0 --> n1
   n2["bob-cli-s0.land--mon-5 [failed]"]
   n0 --> n2
@@ -41,8 +41,10 @@ flowchart TD
   n0 --> n15
   n16["bob-cli-s0.land--plan [completed]"]
   n0 --> n16
-  n17["bob-cli-s0.land--7 [completed]"]
+  n17["bob-cli-s0.land--8 [completed]"]
   n0 --> n17
+  n18["bob-cli-s0.land--7 [completed]"]
+  n0 --> n18
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -50,7 +52,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-mon-2"></a>mon-2 | bob-cli-s0.land--mon-2 | failed | gpt-6-luna / codex | 2026-11-29T22:59:52.301234+00:00 → 2026-11-29T23:35:33.176780+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s0.land--mon-2/chat.md) |
-| <a id="member-mon-6"></a>mon-6 | bob-cli-s0.land--mon-6 | active | gpt-6-luna / codex | 2026-11-30T02:51:58.676193+00:00 | 0 | — | — |
+| <a id="member-mon-6"></a>mon-6 | bob-cli-s0.land--mon-6 | failed | gpt-6-luna / codex | 2026-11-30T02:51:58.676193+00:00 → 2026-11-30T03:42:06.954418+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s0.land--mon-6/chat.md) |
 | <a id="member-mon-5"></a>mon-5 | bob-cli-s0.land--mon-5 | failed | gpt-6-luna / codex | 2026-11-30T01:56:11.638941+00:00 → 2026-11-30T02:41:00.467198+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s0.land--mon-5/chat.md) |
 | <a id="member-1"></a>1 | bob-cli-s0.land--1 | completed | gpt-6-luna / codex | 2026-11-29T20:59:15.263674+00:00 → 2026-11-29T21:28:24.766260+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-s0.land--1/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s0.land--1/chat.md) |
 | <a id="member-code"></a>code | bob-cli-s0.land--code | completed | gpt-6-luna / codex | 2026-11-29T20:13:24.207017+00:00 → 2026-11-29T20:55:09.194281+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s0.land--code/chat.md) |
@@ -66,6 +68,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-gate"></a>gate | bob-cli-s0.land--gate | completed | gpt-6-astra / codex | 2026-11-29T20:12:12.367122+00:00 → 2026-11-29T20:12:20.103498+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s0.land--gate/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | bob-cli-s0.land--mon-0 | failed | gpt-6-luna / codex | 2026-11-29T21:26:12.367074+00:00 → 2026-11-29T21:52:30.022555+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s0.land--mon-0/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-s0.land--plan | completed | gpt-6-astra / codex | 2026-11-29T20:03:53.879828+00:00 → 2026-11-29T20:55:09.194281+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-s0.land--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s0.land--plan/chat.md) |
+| <a id="member-8"></a>8 | bob-cli-s0.land--8 | completed | gpt-6-luna / codex | 2026-11-30T03:42:06.702141+00:00 → 2026-11-30T03:50:15.350510+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-s0.land--8/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s0.land--8/chat.md) |
 | <a id="member-7"></a>7 | bob-cli-s0.land--7 | completed | gpt-6-luna / codex | 2026-11-30T02:41:00.147773+00:00 → 2026-11-30T02:54:11.349978+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-s0.land--7/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s0.land--7/chat.md) |
 
 ## Variables
