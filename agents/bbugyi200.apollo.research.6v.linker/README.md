@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.6v.linker
 
-**Global name:** `bbugyi200.apollo.research.6v.linker` · **State:** waiting · **Source run:** `run-c2d9daae608b38f8119adb4845c9b24e`
+**Global name:** `bbugyi200.apollo.research.6v.linker` · **State:** completed · **Source run:** `run-c2d9daae608b38f8119adb4845c9b24e`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261130074027
+- Timing: 2026-11-30T13:36:59.773511+00:00 → 2026-11-30T13:44:39.326028+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202611/bob\_obsidian\_mac\_latency/bob\_obsidian\_mac\_latency.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261130074027/bob\_obsidian\_mac\_latency-22… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202611/bob_obsidian_mac_latency/bob_obsidian_mac_latency.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261130074027/bob_obsidian_mac_latency-2227bd8f8dec.md
+  ref: file:explicit:de1a9ee69e4860edde2941de
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_12/sase/repos/research/202611/bob_obsidian_mac_latency/bob_obsidian_mac_latency.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
