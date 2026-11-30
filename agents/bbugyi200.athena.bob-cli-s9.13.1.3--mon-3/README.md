@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.13.1.3](../../sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md) / bob-cli-s9.13.1.3--mon-3
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.13.1.3--mon-3` · **State:** active · **Source run:** `run-9d03f7e3e6af38274e9fe351e56e6f25`
+**Global name:** `bbugyi200.athena.bob-cli-s9.13.1.3--mon-3` · **State:** failed · **Source run:** `run-9d03f7e3e6af38274e9fe351e56e6f25`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -11,8 +11,12 @@
 - Bead: [bob-cli-s9.13.1.3](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.13.1.3.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-11-30T19:32:38.637875+00:00
+- Timing: 2026-11-30T19:32:38.637875+00:00 → 2026-11-30T19:36:14.145937+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -43,5 +47,5 @@
 | [bob-cli-s9.6](../../sessions/bbugyi200.athena.bob-cli-s9.6.md) (session · 3) | bob-cli-s9 hood | completed 2, failed 1 |
 | [bob-cli-s9.7](../bbugyi200.athena.bob-cli-s9.7/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.8](../bbugyi200.athena.bob-cli-s9.8/README.md) | bob-cli-s9 hood | completed |
-| [bob-cli-s9.9](../../sessions/bbugyi200.athena.bob-cli-s9.9.md) (session · 5) | bob-cli-s9 hood | active 1, completed 3, failed 1 |
+| [bob-cli-s9.9](../../sessions/bbugyi200.athena.bob-cli-s9.9.md) (session · 6) | bob-cli-s9 hood | active 2, completed 3, failed 1 |
 | [bob-cli-s9.land](../bbugyi200.athena.bob-cli-s9.land/README.md) | bob-cli-s9 hood | waiting |
