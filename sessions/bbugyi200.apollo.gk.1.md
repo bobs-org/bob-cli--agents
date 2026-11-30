@@ -34,4 +34,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [gk.2](bbugyi200.apollo.gk.2.md) (session · 3) | gk hood | completed 3 |
-| [gk.2.f0](bbugyi200.apollo.gk.2.f0.md) (session · 8) | gk hood | active 1, completed 5, failed 2 |
+| [gk.2.f0](bbugyi200.apollo.gk.2.f0.md) (session · 9) | gk hood | completed 7, failed 2 |

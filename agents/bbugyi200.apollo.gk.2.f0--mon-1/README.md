@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [gk](../../users/bbugyi200/machines/apollo/hoods/gk/README.md) / [gk.2.f0](../../sessions/bbugyi200.apollo.gk.2.f0.md) / gk.2.f0--mon-1
 
-**Global name:** `bbugyi200.apollo.gk.2.f0--mon-1` · **State:** active · **Source run:** `run-9746f0d30e29bb3a86f3de3ff2ed4da2`
+**Global name:** `bbugyi200.apollo.gk.2.f0--mon-1` · **State:** completed · **Source run:** `run-9746f0d30e29bb3a86f3de3ff2ed4da2`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** gk
 
@@ -10,8 +10,12 @@
 
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-11-30T17:33:50.455219+00:00
+- Timing: 2026-11-30T17:33:50.455219+00:00 → 2026-11-30T18:18:55.474764+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
