@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.17](../../sessions/bbugyi200.athena.bob-cli-s9.17.md) / bob-cli-s9.17--plan
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.17--plan` · **State:** active · **Source run:** `run-a9815589b756789d7b3b3a37c7f13178`
+**Global name:** `bbugyi200.athena.bob-cli-s9.17--plan` · **State:** completed · **Source run:** `run-a9815589b756789d7b3b3a37c7f13178`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-s9](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-11-30T15:26:11.245645+00:00
-- Commits: 0
+- Timing: 2026-11-30T15:26:11.245645+00:00 → 2026-11-30T15:39:42.494905+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`580e9b9`](https://github.com/bobs-org/bob-cli/commit/580e9b9c43375a633f1eb07cb366130a869cb1ca) | feat(decisions): record lazy hidden-panel walk refresh on show | 2026-11-30 10:38:23 EST |
 
 ## Neighbors
 
@@ -38,7 +44,7 @@
 | [bob-cli-s9.18](../bbugyi200.athena.bob-cli-s9.18/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.2](../bbugyi200.athena.bob-cli-s9.2/README.md) | bob-cli-s9 hood | active |
 | [bob-cli-s9.3](../bbugyi200.athena.bob-cli-s9.3/README.md) | bob-cli-s9 hood | active |
-| [bob-cli-s9.4](../bbugyi200.athena.bob-cli-s9.4/README.md) | bob-cli-s9 hood | active |
+| [bob-cli-s9.4](../bbugyi200.athena.bob-cli-s9.4/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.5](../bbugyi200.athena.bob-cli-s9.5/README.md) | bob-cli-s9 hood | active |
 | [bob-cli-s9.6](../bbugyi200.athena.bob-cli-s9.6/README.md) | bob-cli-s9 hood | active |
 | [bob-cli-s9.7](../bbugyi200.athena.bob-cli-s9.7/README.md) | bob-cli-s9 hood | waiting |

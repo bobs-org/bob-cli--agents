@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-s9` · Members: 2 · Bead: [bob-cli-
 ```mermaid
 flowchart TD
   n0["bob-cli-s9.17--mon [active]"]
-  n1["bob-cli-s9.17--plan [active]"]
+  n1["bob-cli-s9.17--plan [completed]"]
   n0 --> n1
 ```
 
@@ -18,7 +18,13 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-mon"></a>mon | bob-cli-s9.17--mon | active | muse-spark-1.3-contributor / muse | 2026-11-30T15:37:13.715393+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | bob-cli-s9.17--plan | active | muse-spark-1.3-contributor / muse | 2026-11-30T15:26:11.245645+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.17--plan/prompt.md) | — |
+| <a id="member-plan"></a>plan | bob-cli-s9.17--plan | completed | muse-spark-1.3-contributor / muse | 2026-11-30T15:26:11.245645+00:00 → 2026-11-30T15:39:42.494905+00:00 | [1](../agents/bbugyi200.athena.bob-cli-s9.17--plan/README.md#commits) | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.17--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.17--plan/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| plan | bob-cli | [`580e9b9`](https://github.com/bobs-org/bob-cli/commit/580e9b9c43375a633f1eb07cb366130a869cb1ca) | feat(decisions): record lazy hidden-panel walk refresh on show | 2026-11-30 10:38:23 EST |
 
 ## Neighbors
 
@@ -39,7 +45,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s9.18](../agents/bbugyi200.athena.bob-cli-s9.18/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.2](../agents/bbugyi200.athena.bob-cli-s9.2/README.md) | bob-cli-s9 hood | active |
 | [bob-cli-s9.3](../agents/bbugyi200.athena.bob-cli-s9.3/README.md) | bob-cli-s9 hood | active |
-| [bob-cli-s9.4](../agents/bbugyi200.athena.bob-cli-s9.4/README.md) | bob-cli-s9 hood | active |
+| [bob-cli-s9.4](../agents/bbugyi200.athena.bob-cli-s9.4/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.5](../agents/bbugyi200.athena.bob-cli-s9.5/README.md) | bob-cli-s9 hood | active |
 | [bob-cli-s9.6](../agents/bbugyi200.athena.bob-cli-s9.6/README.md) | bob-cli-s9 hood | active |
 | [bob-cli-s9.7](../agents/bbugyi200.athena.bob-cli-s9.7/README.md) | bob-cli-s9 hood | waiting |
