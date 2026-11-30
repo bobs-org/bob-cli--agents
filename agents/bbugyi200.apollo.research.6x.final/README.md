@@ -24,7 +24,7 @@
 | [research.6x.cdx](../bbugyi200.apollo.research.6x.cdx/README.md) | research.6x hood | completed |
 | [research.6x.cld](../bbugyi200.apollo.research.6x.cld/README.md) | research.6x hood | completed |
 | [research.6x.gem](../bbugyi200.apollo.research.6x.gem/README.md) | research.6x hood | active |
-| [research.6x.grk](../bbugyi200.apollo.research.6x.grk/README.md) | research.6x hood | active |
+| [research.6x.grk](../bbugyi200.apollo.research.6x.grk/README.md) | research.6x hood | completed |
 | [research.6x.image](../bbugyi200.apollo.research.6x.image/README.md) | research.6x hood | waiting |
 | [research.6x.linker](../bbugyi200.apollo.research.6x.linker/README.md) | research.6x hood | waiting |
 | [research.6x.mus](../bbugyi200.apollo.research.6x.mus/README.md) | research.6x hood | completed |
