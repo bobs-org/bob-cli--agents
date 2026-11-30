@@ -1,0 +1,41 @@
+# Session: bob-cli-s8.3
+
+[Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [apollo](../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s8](../users/bbugyi200/machines/apollo/hoods/bob-cli-s8/README.md) / bob-cli-s8.3
+
+Owner: `bbugyi200.apollo` · Hood: `bob-cli-s8` · Members: 3 · Bead: [bob-cli-s8.3](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/bob-cli-s8.3.md)
+
+## Lineage
+
+```mermaid
+flowchart TD
+  n0["bob-cli-s8.3--mon [active]"]
+  n1["bob-cli-s8.3--plan [active]"]
+  n0 --> n1
+  n2["bob-cli-s8.3--gate [completed]"]
+  n0 --> n2
+```
+
+The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
+
+| Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
+|---|---|---|---|---|---:|---|---|
+| <a id="member-mon"></a>mon | bob-cli-s8.3--mon | active | gpt-6-astra / codex | 2026-11-30T11:41:56.568474+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | bob-cli-s8.3--plan | active | gpt-6-astra / codex | 2026-11-30T11:31:27.387407+00:00 → 2026-11-30T11:42:07.007383+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-s8.3--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.3--plan/chat.md) |
+| <a id="member-gate"></a>gate | bob-cli-s8.3--gate | completed | gpt-6-astra / codex | 2026-11-30T11:41:39.652066+00:00 → 2026-11-30T11:41:57.864191+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.3--gate/chat.md) |
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-s8.1](bbugyi200.apollo.bob-cli-s8.1.md) (session · 9) | bob-cli-s8 hood | completed 6, failed 3 |
+| [bob-cli-s8.10](../agents/bbugyi200.apollo.bob-cli-s8.10/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.11](../agents/bbugyi200.apollo.bob-cli-s8.11/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.12](../agents/bbugyi200.apollo.bob-cli-s8.12/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.2](../agents/bbugyi200.apollo.bob-cli-s8.2/README.md) | bob-cli-s8 hood | completed |
+| [bob-cli-s8.4](../agents/bbugyi200.apollo.bob-cli-s8.4/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.5](../agents/bbugyi200.apollo.bob-cli-s8.5/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.6](../agents/bbugyi200.apollo.bob-cli-s8.6/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.7](../agents/bbugyi200.apollo.bob-cli-s8.7/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.8](../agents/bbugyi200.apollo.bob-cli-s8.8/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.9](../agents/bbugyi200.apollo.bob-cli-s8.9/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.land](../agents/bbugyi200.apollo.bob-cli-s8.land/README.md) | bob-cli-s8 hood | waiting |
