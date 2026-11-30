@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / bob-cli-s9.11.1.2
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.11.1.2` · **State:** waiting · **Source run:** `run-b2d39c15d5c36fcbab59f1c0d4ff31a2`
+**Global name:** `bbugyi200.athena.bob-cli-s9.11.1.2` · **State:** completed · **Source run:** `run-b2d39c15d5c36fcbab59f1c0d4ff31a2`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-s9.11.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.11.1.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 20261130112207
-- Commits: 0
+- Timing: 2026-11-30T16:53:53.181452+00:00 → 2026-11-30T17:29:01.396798+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`ef21a37`](https://github.com/bobs-org/bob-cli/commit/ef21a372d8b259938da53bdfc59714b08067d38e) | feat(reconcile): consume complete captured read set for planning | 2026-11-30 12:28:09 EST |
 
 ## Neighbors
 
