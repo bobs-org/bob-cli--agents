@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-sd](../../users/bbugyi200/machines/athena/hoods/bob-cli-sd/README.md) / bob-cli-sd.2
 
-**Global name:** `bbugyi200.athena.bob-cli-sd.2` · **State:** waiting · **Source run:** `run-945192eb879e84d740cd561fe8f680a2`
+**Global name:** `bbugyi200.athena.bob-cli-sd.2` · **State:** completed · **Source run:** `run-945192eb879e84d740cd561fe8f680a2`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-sd
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-sd](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/README.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 20261130130547
-- Commits: 0
+- Timing: 2026-11-30T18:29:43.957465+00:00 → 2026-11-30T19:00:00.932585+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`aad4cf3`](https://github.com/bobs-org/bob-cli/commit/aad4cf3bf158e998fa13872ef286d51b4166f8fa) | feat(relations): support dependent-moving close labels | 2026-11-30 13:59:19 EST |
 
 ## Neighbors
 
@@ -25,7 +31,7 @@
 |---|---|---|
 | [bob-cli-sd.1](../bbugyi200.athena.bob-cli-sd.1/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.10](../bbugyi200.athena.bob-cli-sd.10/README.md) | bob-cli-sd hood | waiting |
-| [bob-cli-sd.3](../bbugyi200.athena.bob-cli-sd.3/README.md) | bob-cli-sd hood | active |
+| [bob-cli-sd.3](../bbugyi200.athena.bob-cli-sd.3/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.4](../bbugyi200.athena.bob-cli-sd.4/README.md) | bob-cli-sd hood | waiting |
 | [bob-cli-sd.5](../bbugyi200.athena.bob-cli-sd.5/README.md) | bob-cli-sd hood | waiting |
 | [bob-cli-sd.6](../bbugyi200.athena.bob-cli-sd.6/README.md) | bob-cli-sd hood | waiting |

@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-945192eb879e84d740cd561fe8f680a2"}
+{"commits":[{"committed_at":1796065159,"sha":"aad4cf3bf158e998fa13872ef286d51b4166f8fa","subject":"feat(relations): support dependent-moving close labels"}],"schema_version":2,"source_run_id":"run-945192eb879e84d740cd561fe8f680a2"}
