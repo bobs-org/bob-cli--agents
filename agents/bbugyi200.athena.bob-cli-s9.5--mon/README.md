@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.5](../../sessions/bbugyi200.athena.bob-cli-s9.5.md) / bob-cli-s9.5--mon
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.5--mon` · **State:** active · **Source run:** `run-a9b1e9cb254fc99d21ba8adaa9e4f813`
+**Global name:** `bbugyi200.athena.bob-cli-s9.5--mon` · **State:** failed · **Source run:** `run-a9b1e9cb254fc99d21ba8adaa9e4f813`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -12,8 +12,12 @@
 - Epic: [bob-cli-s9](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/README.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-11-30T15:48:16.803091+00:00
+- Timing: 2026-11-30T15:48:16.803091+00:00 → 2026-11-30T15:53:59.971078+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -33,8 +37,8 @@
 | [bob-cli-s9.16](../bbugyi200.athena.bob-cli-s9.16/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.17](../../sessions/bbugyi200.athena.bob-cli-s9.17.md) (session · 2) | bob-cli-s9 hood | active 1, completed 1 |
 | [bob-cli-s9.18](../bbugyi200.athena.bob-cli-s9.18/README.md) | bob-cli-s9 hood | waiting |
-| [bob-cli-s9.2](../bbugyi200.athena.bob-cli-s9.2/README.md) | bob-cli-s9 hood | active |
-| [bob-cli-s9.3](../bbugyi200.athena.bob-cli-s9.3/README.md) | bob-cli-s9 hood | completed |
+| [bob-cli-s9.2](../bbugyi200.athena.bob-cli-s9.2/README.md) | bob-cli-s9 hood | completed |
+| [bob-cli-s9.3](../bbugyi200.athena.bob-cli-s9.3/README.md) | bob-cli-s9 hood | active |
 | [bob-cli-s9.4](../bbugyi200.athena.bob-cli-s9.4/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.6](../bbugyi200.athena.bob-cli-s9.6/README.md) | bob-cli-s9 hood | active |
 | [bob-cli-s9.7](../bbugyi200.athena.bob-cli-s9.7/README.md) | bob-cli-s9 hood | waiting |
