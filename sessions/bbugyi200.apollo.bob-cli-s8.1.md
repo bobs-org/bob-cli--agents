@@ -56,7 +56,12 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s8.11](../agents/bbugyi200.apollo.bob-cli-s8.11/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.12](../agents/bbugyi200.apollo.bob-cli-s8.12/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.2](../agents/bbugyi200.apollo.bob-cli-s8.2/README.md) | bob-cli-s8 hood | completed |
-| [bob-cli-s8.3](bbugyi200.apollo.bob-cli-s8.3.md) (session · 3) | bob-cli-s8 hood | active 2, completed 1 |
+| [bob-cli-s8.3](bbugyi200.apollo.bob-cli-s8.3.md) (session · 3) | bob-cli-s8 hood | active 1, completed 2 |
+| [bob-cli-s8.3.1.1](../agents/bbugyi200.apollo.bob-cli-s8.3.1.1/README.md) | bob-cli-s8 hood | completed |
+| [bob-cli-s8.3.1.2](../agents/bbugyi200.apollo.bob-cli-s8.3.1.2/README.md) | bob-cli-s8 hood | active |
+| [bob-cli-s8.3.1.3](../agents/bbugyi200.apollo.bob-cli-s8.3.1.3/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.3.1.4](../agents/bbugyi200.apollo.bob-cli-s8.3.1.4/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.3.1.land](../agents/bbugyi200.apollo.bob-cli-s8.3.1.land/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.4](../agents/bbugyi200.apollo.bob-cli-s8.4/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.5](../agents/bbugyi200.apollo.bob-cli-s8.5/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.6](../agents/bbugyi200.apollo.bob-cli-s8.6/README.md) | bob-cli-s8 hood | waiting |
