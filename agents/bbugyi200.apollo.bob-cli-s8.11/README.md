@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s8](../../users/bbugyi200/machines/apollo/hoods/bob-cli-s8/README.md) / bob-cli-s8.11
 
-**Global name:** `bbugyi200.apollo.bob-cli-s8.11` · **State:** waiting · **Source run:** `run-4d84a860e9e4ec8b0220cd8b973f69d3`
+**Global name:** `bbugyi200.apollo.bob-cli-s8.11` · **State:** completed · **Source run:** `run-4d84a860e9e4ec8b0220cd8b973f69d3`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-s8
 
@@ -12,12 +12,12 @@
 - Epic: [bob-cli-s8](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/README.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 20261130040810
+- Timing: 2026-11-30T22:05:57.240359+00:00 → 2026-11-30T22:26:15.774180+00:00
 - Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Commits
 
