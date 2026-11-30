@@ -43,7 +43,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s9.11.1.1](../agents/bbugyi200.athena.bob-cli-s9.11.1.1/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.11.1.2](../agents/bbugyi200.athena.bob-cli-s9.11.1.2/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.11.1.3](bbugyi200.athena.bob-cli-s9.11.1.3.md) (session · 3) | bob-cli-s9 hood | completed 3 |
-| [bob-cli-s9.11.1.4](../agents/bbugyi200.athena.bob-cli-s9.11.1.4/README.md) | bob-cli-s9 hood | waiting |
+| [bob-cli-s9.11.1.4](../agents/bbugyi200.athena.bob-cli-s9.11.1.4/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.11.1.land](../agents/bbugyi200.athena.bob-cli-s9.11.1.land/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.12](../agents/bbugyi200.athena.bob-cli-s9.12/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.14](../agents/bbugyi200.athena.bob-cli-s9.14/README.md) | bob-cli-s9 hood | waiting |
