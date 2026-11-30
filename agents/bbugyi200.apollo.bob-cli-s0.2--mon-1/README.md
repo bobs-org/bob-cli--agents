@@ -23,4 +23,4 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-s0.1](../../sessions/bbugyi200.apollo.bob-cli-s0.1.md) (session · 5) | bob-cli-s0 hood | completed 4, failed 1 |
-| [bob-cli-s0.land](../../sessions/bbugyi200.apollo.bob-cli-s0.land.md) (session · 16) | bob-cli-s0 hood | active 1, completed 10, failed 5 |
+| [bob-cli-s0.land](../../sessions/bbugyi200.apollo.bob-cli-s0.land.md) (session · 18) | bob-cli-s0 hood | active 1, completed 11, failed 6 |
