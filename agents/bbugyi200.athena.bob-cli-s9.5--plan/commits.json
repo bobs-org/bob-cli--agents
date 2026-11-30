@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-16c4625664ed7764b25c8c5dd0b3e503"}
+{"commits":[{"committed_at":1796053760,"sha":"2bdc8265af18d1bbad6d96fefaf97be8409f5732","subject":"feat(vault-sync): avoid the maintenance lock when current"}],"schema_version":2,"source_run_id":"run-16c4625664ed7764b25c8c5dd0b3e503"}

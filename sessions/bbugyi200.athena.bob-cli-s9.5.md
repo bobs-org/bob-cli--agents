@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-s9` · Members: 2 · Bead: [bob-cli-
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-s9.5--plan [active]"]
+  n0["bob-cli-s9.5--plan [completed]"]
   n1["bob-cli-s9.5--mon [active]"]
   n0 --> n1
 ```
@@ -17,8 +17,14 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | bob-cli-s9.5--plan | active | gpt-6-luna / codex | 2026-11-30T15:26:33.496769+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.5--plan/prompt.md) | — |
+| <a id="member-plan"></a>plan | bob-cli-s9.5--plan | completed | gpt-6-luna / codex | 2026-11-30T15:26:33.496769+00:00 → 2026-11-30T15:50:08.236575+00:00 | [1](../agents/bbugyi200.athena.bob-cli-s9.5--plan/README.md#commits) | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.5--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.5--plan/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-s9.5--mon | active | gpt-6-luna / codex | 2026-11-30T15:48:16.803091+00:00 | 0 | — | — |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| plan | bob-cli | [`2bdc826`](https://github.com/bobs-org/bob-cli/commit/2bdc8265af18d1bbad6d96fefaf97be8409f5732) | feat(vault-sync): avoid the maintenance lock when current | 2026-11-30 10:49:20 EST |
 
 ## Neighbors
 
