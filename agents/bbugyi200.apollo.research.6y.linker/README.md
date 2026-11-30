@@ -21,11 +21,11 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.6y.cdx](../bbugyi200.apollo.research.6y.cdx/README.md) | research.6y hood | active |
-| [research.6y.cld](../bbugyi200.apollo.research.6y.cld/README.md) | research.6y hood | active |
+| [research.6y.cdx](../bbugyi200.apollo.research.6y.cdx/README.md) | research.6y hood | completed |
+| [research.6y.cld](../bbugyi200.apollo.research.6y.cld/README.md) | research.6y hood | completed |
 | [research.6y.final](../bbugyi200.apollo.research.6y.final/README.md) | research.6y hood | waiting |
 | [research.6y.gem](../bbugyi200.apollo.research.6y.gem/README.md) | research.6y hood | active |
-| [research.6y.grk](../bbugyi200.apollo.research.6y.grk/README.md) | research.6y hood | active |
+| [research.6y.grk](../bbugyi200.apollo.research.6y.grk/README.md) | research.6y hood | completed |
 | [research.6y.image](../bbugyi200.apollo.research.6y.image/README.md) | research.6y hood | waiting |
 | [research.6y.mus](../bbugyi200.apollo.research.6y.mus/README.md) | research.6y hood | completed |
 | [research.0.cdx](../bbugyi200.apollo.research.0.cdx/README.md) | research hood | completed |
@@ -78,4 +78,4 @@
 | [research.05.linker.w0](../../sessions/bbugyi200.apollo.research.05.linker.w0.md) (session · 3) | research hood | dismissed 1, failed 2 |
 | [research.06.audio](../bbugyi200.apollo.research.06.audio/README.md) | research hood | dismissed |
 | [research.06.cdx](../bbugyi200.apollo.research.06.cdx/README.md) | research hood | dismissed |
-| … and 1352 more in the [hood roster](../../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
+| … and 1353 more in the [hood roster](../../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |

@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.6y.cdx
 
-**Global name:** `bbugyi200.apollo.research.6y.cdx` · **State:** active · **Source run:** `run-04de76982a12e455752b1916db57e97a`
+**Global name:** `bbugyi200.apollo.research.6y.cdx` · **State:** completed · **Source run:** `run-04de76982a12e455752b1916db57e97a`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research
 
@@ -10,13 +10,13 @@
 
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-11-30T16:33:27.841067+00:00
+- Timing: 2026-11-30T16:33:27.841067+00:00 → 2026-11-30T16:47:09.844537+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -40,10 +40,10 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.6y.cld](../bbugyi200.apollo.research.6y.cld/README.md) | research.6y hood | active |
+| [research.6y.cld](../bbugyi200.apollo.research.6y.cld/README.md) | research.6y hood | completed |
 | [research.6y.final](../bbugyi200.apollo.research.6y.final/README.md) | research.6y hood | waiting |
 | [research.6y.gem](../bbugyi200.apollo.research.6y.gem/README.md) | research.6y hood | active |
-| [research.6y.grk](../bbugyi200.apollo.research.6y.grk/README.md) | research.6y hood | active |
+| [research.6y.grk](../bbugyi200.apollo.research.6y.grk/README.md) | research.6y hood | completed |
 | [research.6y.image](../bbugyi200.apollo.research.6y.image/README.md) | research.6y hood | waiting |
 | [research.6y.linker](../bbugyi200.apollo.research.6y.linker/README.md) | research.6y hood | waiting |
 | [research.6y.mus](../bbugyi200.apollo.research.6y.mus/README.md) | research.6y hood | completed |
@@ -97,4 +97,4 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.05.linker.w0](../../sessions/bbugyi200.apollo.research.05.linker.w0.md) (session · 3) | research hood | dismissed 1, failed 2 |
 | [research.06.audio](../bbugyi200.apollo.research.06.audio/README.md) | research hood | dismissed |
 | [research.06.cdx](../bbugyi200.apollo.research.06.cdx/README.md) | research hood | dismissed |
-| … and 1352 more in the [hood roster](../../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
+| … and 1353 more in the [hood roster](../../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |

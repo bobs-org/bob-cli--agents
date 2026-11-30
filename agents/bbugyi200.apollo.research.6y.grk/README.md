@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.6y.grk
 
-**Global name:** `bbugyi200.apollo.research.6y.grk` · **State:** active · **Source run:** `run-adf30a27cc4dd496b912299b4891744a`
+**Global name:** `bbugyi200.apollo.research.6y.grk` · **State:** completed · **Source run:** `run-adf30a27cc4dd496b912299b4891744a`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research
 
@@ -10,19 +10,38 @@
 
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-11-30T16:34:40.291291+00:00
+- Timing: 2026-11-30T16:34:40.291291+00:00 → 2026-11-30T16:53:25.171260+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202611/relation\_closing\_label\_dep\_handoff/relation\_closing\_label\_dep\_handoff\_\_grk.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261130113157/re… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202611/relation_closing_label_dep_handoff/relation_closing_label_dep_handoff__grk.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261130113157/relation_closing_label_dep_handoff__grk-761a1f31dd20.md
+  ref: file:explicit:0c4cc2eef75b0669f0b53330
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_19/sase/repos/research/202611/relation_closing_label_dep_handoff/relation_closing_label_dep_handoff__grk.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.6y.cdx](../bbugyi200.apollo.research.6y.cdx/README.md) | research.6y hood | active |
-| [research.6y.cld](../bbugyi200.apollo.research.6y.cld/README.md) | research.6y hood | active |
+| [research.6y.cdx](../bbugyi200.apollo.research.6y.cdx/README.md) | research.6y hood | completed |
+| [research.6y.cld](../bbugyi200.apollo.research.6y.cld/README.md) | research.6y hood | completed |
 | [research.6y.final](../bbugyi200.apollo.research.6y.final/README.md) | research.6y hood | waiting |
 | [research.6y.gem](../bbugyi200.apollo.research.6y.gem/README.md) | research.6y hood | active |
 | [research.6y.image](../bbugyi200.apollo.research.6y.image/README.md) | research.6y hood | waiting |
@@ -78,4 +97,4 @@
 | [research.05.linker.w0](../../sessions/bbugyi200.apollo.research.05.linker.w0.md) (session · 3) | research hood | dismissed 1, failed 2 |
 | [research.06.audio](../bbugyi200.apollo.research.06.audio/README.md) | research hood | dismissed |
 | [research.06.cdx](../bbugyi200.apollo.research.06.cdx/README.md) | research hood | dismissed |
-| … and 1352 more in the [hood roster](../../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
+| … and 1353 more in the [hood roster](../../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
