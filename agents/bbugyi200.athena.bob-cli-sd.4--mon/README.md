@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-sd](../../users/bbugyi200/machines/athena/hoods/bob-cli-sd/README.md) / [bob-cli-sd.4](../../sessions/bbugyi200.athena.bob-cli-sd.4.md) / bob-cli-sd.4--mon
 
-**Global name:** `bbugyi200.athena.bob-cli-sd.4--mon` · **State:** active · **Source run:** `run-53cbf89c7f3fb034ad4b5ddd5f7173ce`
+**Global name:** `bbugyi200.athena.bob-cli-sd.4--mon` · **State:** completed · **Source run:** `run-53cbf89c7f3fb034ad4b5ddd5f7173ce`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-sd
 
@@ -12,13 +12,21 @@
 - Epic: [bob-cli-sd](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/README.md)
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-11-30T19:09:21.210333+00:00
+- Timing: 2026-11-30T19:09:21.210333+00:00 → 2026-11-30T19:12:06.282739+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
+| [bob-cli-sd.4.1.1](../bbugyi200.athena.bob-cli-sd.4.1.1/README.md) | descendant | active |
+| [bob-cli-sd.4.1.2](../bbugyi200.athena.bob-cli-sd.4.1.2/README.md) | descendant | waiting |
+| [bob-cli-sd.4.1.3](../bbugyi200.athena.bob-cli-sd.4.1.3/README.md) | descendant | waiting |
+| [bob-cli-sd.4.1.land](../bbugyi200.athena.bob-cli-sd.4.1.land/README.md) | descendant | waiting |
 | [bob-cli-sd.1](../bbugyi200.athena.bob-cli-sd.1/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.10](../bbugyi200.athena.bob-cli-sd.10/README.md) | bob-cli-sd hood | waiting |
 | [bob-cli-sd.2](../bbugyi200.athena.bob-cli-sd.2/README.md) | bob-cli-sd hood | completed |
@@ -26,6 +34,6 @@
 | [bob-cli-sd.5](../bbugyi200.athena.bob-cli-sd.5/README.md) | bob-cli-sd hood | waiting |
 | [bob-cli-sd.6](../bbugyi200.athena.bob-cli-sd.6/README.md) | bob-cli-sd hood | waiting |
 | [bob-cli-sd.7](../bbugyi200.athena.bob-cli-sd.7/README.md) | bob-cli-sd hood | waiting |
-| [bob-cli-sd.8](../bbugyi200.athena.bob-cli-sd.8/README.md) | bob-cli-sd hood | waiting |
+| [bob-cli-sd.8](../bbugyi200.athena.bob-cli-sd.8/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.9](../bbugyi200.athena.bob-cli-sd.9/README.md) | bob-cli-sd hood | waiting |
 | [bob-cli-sd.land](../bbugyi200.athena.bob-cli-sd.land/README.md) | bob-cli-sd hood | waiting |
