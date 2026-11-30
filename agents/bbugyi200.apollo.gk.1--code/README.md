@@ -28,4 +28,4 @@
 | Agent | Relation | State |
 |---|---|---|
 | [gk.2](../../sessions/bbugyi200.apollo.gk.2.md) (session · 3) | gk hood | completed 3 |
-| [gk.2.f0](../bbugyi200.apollo.gk.2.f0/README.md) | gk hood | active |
+| [gk.2.f0](../../sessions/bbugyi200.apollo.gk.2.f0.md) (session · 5) | gk hood | active 1, completed 3, failed 1 |
