@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-sa](../../users/bbugyi200/machines/apollo/hoods/bob-cli-sa/README.md) / [bob-cli-sa.3](../../sessions/bbugyi200.apollo.bob-cli-sa.3.md) / bob-cli-sa.3--mon-0
 
-**Global name:** `bbugyi200.apollo.bob-cli-sa.3--mon-0` · **State:** active · **Source run:** `run-8dfc2a0ed83344c09526374d7fee2ffb`
+**Global name:** `bbugyi200.apollo.bob-cli-sa.3--mon-0` · **State:** failed · **Source run:** `run-8dfc2a0ed83344c09526374d7fee2ffb`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-sa
 
@@ -11,8 +11,12 @@
 - Bead: [bob-cli-sa.3](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sa/bob-cli-sa.3.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-11-30T20:02:17.198734+00:00
+- Timing: 2026-11-30T20:02:17.198734+00:00 → 2026-11-30T20:09:42.244972+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
