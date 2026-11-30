@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s8](../../users/bbugyi200/machines/apollo/hoods/bob-cli-s8/README.md) / bob-cli-s8.2
 
-**Global name:** `bbugyi200.apollo.bob-cli-s8.2` · **State:** active · **Source run:** `run-7de042fdcb0e239a4cc9e54e78747c46`
+**Global name:** `bbugyi200.apollo.bob-cli-s8.2` · **State:** completed · **Source run:** `run-7de042fdcb0e239a4cc9e54e78747c46`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-s8
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-s8](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-11-30T09:08:37.027088+00:00
-- Commits: 0
+- Timing: 2026-11-30T09:08:37.027088+00:00 → 2026-11-30T09:35:22.205038+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`b84f940`](https://github.com/bobs-org/bob-cli/commit/b84f9404ac709fa8074a0a5409e98c08ca123351) | feat(settle): settle events on buffered span via EventSpan::buffered | 2026-11-30 04:34:34 EST |
 
 ## Neighbors
 

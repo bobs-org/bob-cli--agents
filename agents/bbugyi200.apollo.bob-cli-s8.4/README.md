@@ -27,7 +27,7 @@
 | [bob-cli-s8.10](../bbugyi200.apollo.bob-cli-s8.10/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.11](../bbugyi200.apollo.bob-cli-s8.11/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.12](../bbugyi200.apollo.bob-cli-s8.12/README.md) | bob-cli-s8 hood | waiting |
-| [bob-cli-s8.2](../bbugyi200.apollo.bob-cli-s8.2/README.md) | bob-cli-s8 hood | active |
+| [bob-cli-s8.2](../bbugyi200.apollo.bob-cli-s8.2/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.3](../bbugyi200.apollo.bob-cli-s8.3/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.5](../bbugyi200.apollo.bob-cli-s8.5/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.6](../bbugyi200.apollo.bob-cli-s8.6/README.md) | bob-cli-s8 hood | waiting |
