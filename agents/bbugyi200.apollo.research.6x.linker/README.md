@@ -40,7 +40,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.6x.linker.w0](../bbugyi200.apollo.research.6x.linker.w0/README.md) | descendant | waiting |
+| [research.6x.linker.w0](../../sessions/bbugyi200.apollo.research.6x.linker.w0.md) (session · 2) | descendant | active 1, completed 1 |
 | [research.6x.cdx](../bbugyi200.apollo.research.6x.cdx/README.md) | research.6x hood | completed |
 | [research.6x.cld](../bbugyi200.apollo.research.6x.cld/README.md) | research.6x hood | completed |
 | [research.6x.final](../bbugyi200.apollo.research.6x.final/README.md) | research.6x hood | completed |

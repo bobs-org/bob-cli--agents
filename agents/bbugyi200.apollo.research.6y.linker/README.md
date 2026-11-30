@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.6y.linker
 
-**Global name:** `bbugyi200.apollo.research.6y.linker` · **State:** waiting · **Source run:** `run-30a5d8dd19352c55aeccf03cd57a4955`
+**Global name:** `bbugyi200.apollo.research.6y.linker` · **State:** completed · **Source run:** `run-30a5d8dd19352c55aeccf03cd57a4955`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261130113202
+- Timing: 2026-11-30T17:21:25.317154+00:00 → 2026-11-30T17:29:25.019379+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202611/closing\_label\_dependent\_handoff/closing\_label\_dependent\_handoff.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261130113202/closing\_label… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202611/closing_label_dependent_handoff/closing_label_dependent_handoff.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261130113202/closing_label_dependent_handoff-71a026107956.md
+  ref: file:explicit:91e653c631dcc83b7f6be242
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_13/sase/repos/research/202611/closing_label_dependent_handoff/closing_label_dependent_handoff.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
