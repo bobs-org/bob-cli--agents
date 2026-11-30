@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s8](../../users/bbugyi200/machines/apollo/hoods/bob-cli-s8/README.md) / bob-cli-s8.3.1.4
 
-**Global name:** `bbugyi200.apollo.bob-cli-s8.3.1.4` · **State:** active · **Source run:** `run-a940bbec007abf76c2145ea550e123f8`
+**Global name:** `bbugyi200.apollo.bob-cli-s8.3.1.4` · **State:** completed · **Source run:** `run-a940bbec007abf76c2145ea550e123f8`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-s8
 
@@ -11,12 +11,18 @@
 - Bead: [bob-cli-s8.3.1.4](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/bob-cli-s8.3.1.4.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-11-30T18:39:42.658982+00:00
-- Commits: 0
+- Timing: 2026-11-30T18:39:42.658982+00:00 → 2026-11-30T19:53:33.050738+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`392d62e`](https://github.com/bobs-org/bob-cli/commit/392d62ed67e2003a61b4be261891b1edfd2422a3) | feat(day-span): publish executable gap fill tokens | 2026-11-30 14:52:14 EST |
 
 ## Neighbors
 
