@@ -1,0 +1,36 @@
+# Agent: bob-cli-s8.land
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s8](../../users/bbugyi200/machines/apollo/hoods/bob-cli-s8/README.md) / bob-cli-s8.land
+
+**Global name:** `bbugyi200.apollo.bob-cli-s8.land` · **State:** waiting · **Source run:** `run-3236c45c97341511f9635a8a988df0d0`
+
+**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-s8
+
+## Summary
+
+- Bead: [bob-cli-s8](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/README.md)
+- Model: opus
+- Provider: claude
+- Timing: 20261130040816
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-s8.1](../../sessions/bbugyi200.apollo.bob-cli-s8.1.md) (session · 3) | bob-cli-s8 hood | active 2, completed 1 |
+| [bob-cli-s8.10](../bbugyi200.apollo.bob-cli-s8.10/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.11](../bbugyi200.apollo.bob-cli-s8.11/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.12](../bbugyi200.apollo.bob-cli-s8.12/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.2](../bbugyi200.apollo.bob-cli-s8.2/README.md) | bob-cli-s8 hood | active |
+| [bob-cli-s8.3](../bbugyi200.apollo.bob-cli-s8.3/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.4](../bbugyi200.apollo.bob-cli-s8.4/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.5](../bbugyi200.apollo.bob-cli-s8.5/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.6](../bbugyi200.apollo.bob-cli-s8.6/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.7](../bbugyi200.apollo.bob-cli-s8.7/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.8](../bbugyi200.apollo.bob-cli-s8.8/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.9](../bbugyi200.apollo.bob-cli-s8.9/README.md) | bob-cli-s8 hood | waiting |
