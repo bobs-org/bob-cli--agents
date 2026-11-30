@@ -40,4 +40,4 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [gm.f0](../bbugyi200.apollo.gm.f0/README.md) | descendant | active |
+| [gm.f0](../bbugyi200.apollo.gm.f0/README.md) | descendant | completed |
