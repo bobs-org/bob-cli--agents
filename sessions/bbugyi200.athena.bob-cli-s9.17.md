@@ -2,22 +2,25 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / bob-cli-s9.17
 
-Owner: `bbugyi200.athena` · Hood: `bob-cli-s9` · Members: 2 · Bead: [bob-cli-s9.17](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.17.md)
+Owner: `bbugyi200.athena` · Hood: `bob-cli-s9` · Members: 3 · Bead: [bob-cli-s9.17](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.17.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-s9.17--mon [active]"]
-  n1["bob-cli-s9.17--plan [completed]"]
+  n0["bob-cli-s9.17--1 [completed]"]
+  n1["bob-cli-s9.17--mon [completed]"]
   n0 --> n1
+  n2["bob-cli-s9.17--plan [completed]"]
+  n0 --> n2
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon"></a>mon | bob-cli-s9.17--mon | active | muse-spark-1.3-contributor / muse | 2026-11-30T15:37:13.715393+00:00 | 0 | — | — |
+| <a id="member-1"></a>1 | bob-cli-s9.17--1 | completed | muse-spark-1.3-contributor / muse | 2026-11-30T16:03:08.879729+00:00 → 2026-11-30T16:04:10.833211+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.17--1/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.17--1/chat.md) |
+| <a id="member-mon"></a>mon | bob-cli-s9.17--mon | completed | muse-spark-1.3-contributor / muse | 2026-11-30T15:37:13.715393+00:00 → 2026-11-30T16:03:09.138488+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.17--mon/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-s9.17--plan | completed | muse-spark-1.3-contributor / muse | 2026-11-30T15:26:11.245645+00:00 → 2026-11-30T15:39:42.494905+00:00 | [1](../agents/bbugyi200.athena.bob-cli-s9.17--plan/README.md#commits) | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.17--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.17--plan/chat.md) |
 
 ## Commits
@@ -30,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-s9.1](bbugyi200.athena.bob-cli-s9.1.md) (session · 2) | bob-cli-s9 hood | active 2 |
+| [bob-cli-s9.1](bbugyi200.athena.bob-cli-s9.1.md) (session · 2) | bob-cli-s9 hood | active 1, completed 1 |
 | [bob-cli-s9.10](../agents/bbugyi200.athena.bob-cli-s9.10/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.11](../agents/bbugyi200.athena.bob-cli-s9.11/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.12](../agents/bbugyi200.athena.bob-cli-s9.12/README.md) | bob-cli-s9 hood | waiting |

@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.17](../../sessions/bbugyi200.athena.bob-cli-s9.17.md) / bob-cli-s9.17--mon
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.17--mon` · **State:** active · **Source run:** `run-4858f4c8213c2212255693bef59e752e`
+**Global name:** `bbugyi200.athena.bob-cli-s9.17--mon` · **State:** completed · **Source run:** `run-4858f4c8213c2212255693bef59e752e`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -12,14 +12,18 @@
 - Epic: [bob-cli-s9](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-11-30T15:37:13.715393+00:00
+- Timing: 2026-11-30T15:37:13.715393+00:00 → 2026-11-30T16:03:09.138488+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-s9.1](../../sessions/bbugyi200.athena.bob-cli-s9.1.md) (session · 2) | bob-cli-s9 hood | active 2 |
+| [bob-cli-s9.1](../../sessions/bbugyi200.athena.bob-cli-s9.1.md) (session · 2) | bob-cli-s9 hood | active 1, completed 1 |
 | [bob-cli-s9.10](../bbugyi200.athena.bob-cli-s9.10/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.11](../bbugyi200.athena.bob-cli-s9.11/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.12](../bbugyi200.athena.bob-cli-s9.12/README.md) | bob-cli-s9 hood | waiting |
