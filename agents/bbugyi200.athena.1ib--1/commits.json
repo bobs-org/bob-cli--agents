@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1796059592,"sha":"dbe9d0c7f7b44483555995dba31dbfe3849248c2","subject":"fix(clippy): collapse nested conditionals flagged by check"}],"schema_version":2,"source_run_id":"run-f5a2d524f85c01a2fdf3125532af5cc6"}
