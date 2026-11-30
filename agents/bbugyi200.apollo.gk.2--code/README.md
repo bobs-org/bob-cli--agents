@@ -27,5 +27,5 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [gk.2.f0](../../sessions/bbugyi200.apollo.gk.2.f0.md) (session · 5) | descendant | active 1, completed 3, failed 1 |
+| [gk.2.f0](../../sessions/bbugyi200.apollo.gk.2.f0.md) (session · 8) | descendant | active 1, completed 5, failed 2 |
 | [gk.1](../../sessions/bbugyi200.apollo.gk.1.md) (session · 3) | gk hood | completed 3 |
