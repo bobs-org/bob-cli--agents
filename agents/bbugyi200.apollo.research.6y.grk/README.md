@@ -23,6 +23,11 @@
 |---|---|---|
 | [research.6y.cdx](../bbugyi200.apollo.research.6y.cdx/README.md) | research.6y hood | active |
 | [research.6y.cld](../bbugyi200.apollo.research.6y.cld/README.md) | research.6y hood | active |
+| [research.6y.final](../bbugyi200.apollo.research.6y.final/README.md) | research.6y hood | waiting |
+| [research.6y.gem](../bbugyi200.apollo.research.6y.gem/README.md) | research.6y hood | active |
+| [research.6y.image](../bbugyi200.apollo.research.6y.image/README.md) | research.6y hood | waiting |
+| [research.6y.linker](../bbugyi200.apollo.research.6y.linker/README.md) | research.6y hood | waiting |
+| [research.6y.mus](../bbugyi200.apollo.research.6y.mus/README.md) | research.6y hood | completed |
 | [research.0.cdx](../bbugyi200.apollo.research.0.cdx/README.md) | research hood | completed |
 | [research.0.cld](../bbugyi200.apollo.research.0.cld/README.md) | research hood | completed |
 | [research.0.final](../bbugyi200.apollo.research.0.final/README.md) | research hood | completed |
