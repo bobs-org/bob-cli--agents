@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1796038204,"sha":"308a71e9d9297b8dcd960425798b15a74a23dfca","subject":"fix(day-span): collapse let-chains for fmt and collapsible-if gates"}],"schema_version":2,"source_run_id":"run-0a1f6a5df5be2b2c78b5034ae238e01f"}

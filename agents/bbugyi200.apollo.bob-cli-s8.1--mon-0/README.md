@@ -1,0 +1,36 @@
+# Agent: bob-cli-s8.1--mon-0
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s8](../../users/bbugyi200/machines/apollo/hoods/bob-cli-s8/README.md) / [bob-cli-s8.1](../../sessions/bbugyi200.apollo.bob-cli-s8.1.md) / bob-cli-s8.1--mon-0
+
+**Global name:** `bbugyi200.apollo.bob-cli-s8.1--mon-0` · **State:** failed · **Source run:** `run-2b2075f6ef96534e578f27fca9ef86cb`
+
+**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-s8
+
+## Summary
+
+- Bead: [bob-cli-s8.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/bob-cli-s8.1.md)
+- Model: muse-spark-1.3-contributor
+- Provider: muse
+- Timing: 2026-11-30T10:51:45.015388+00:00 → 2026-11-30T10:54:34.926385+00:00
+- Commits: 0
+
+## Files
+
+[Chat](chat.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-s8.10](../bbugyi200.apollo.bob-cli-s8.10/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.11](../bbugyi200.apollo.bob-cli-s8.11/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.12](../bbugyi200.apollo.bob-cli-s8.12/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.2](../bbugyi200.apollo.bob-cli-s8.2/README.md) | bob-cli-s8 hood | completed |
+| [bob-cli-s8.3](../bbugyi200.apollo.bob-cli-s8.3/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.4](../bbugyi200.apollo.bob-cli-s8.4/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.5](../bbugyi200.apollo.bob-cli-s8.5/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.6](../bbugyi200.apollo.bob-cli-s8.6/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.7](../bbugyi200.apollo.bob-cli-s8.7/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.8](../bbugyi200.apollo.bob-cli-s8.8/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.9](../bbugyi200.apollo.bob-cli-s8.9/README.md) | bob-cli-s8 hood | waiting |
+| [bob-cli-s8.land](../bbugyi200.apollo.bob-cli-s8.land/README.md) | bob-cli-s8 hood | waiting |

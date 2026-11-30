@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s8](../../users/bbugyi200/machines/apollo/hoods/bob-cli-s8/README.md) / [bob-cli-s8.1](../../sessions/bbugyi200.apollo.bob-cli-s8.1.md) / bob-cli-s8.1--mon
 
-**Global name:** `bbugyi200.apollo.bob-cli-s8.1--mon` · **State:** active · **Source run:** `run-6ff00ca04a9dcab95cfba37a9d66716a`
+**Global name:** `bbugyi200.apollo.bob-cli-s8.1--mon` · **State:** failed · **Source run:** `run-6ff00ca04a9dcab95cfba37a9d66716a`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-s8
 
@@ -12,8 +12,12 @@
 - Epic: [bob-cli-s8](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-11-30T10:35:03.893580+00:00
+- Timing: 2026-11-30T10:35:03.893580+00:00 → 2026-11-30T10:42:32.634210+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
