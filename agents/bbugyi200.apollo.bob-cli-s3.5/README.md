@@ -33,5 +33,5 @@
 | [bob-cli-s3.2](../../sessions/bbugyi200.apollo.bob-cli-s3.2.md) (session · 7) | bob-cli-s3 hood | completed 6, failed 1 |
 | [bob-cli-s3.3](../../sessions/bbugyi200.apollo.bob-cli-s3.3.md) (session · 3) | bob-cli-s3 hood | completed 3 |
 | [bob-cli-s3.4](../../sessions/bbugyi200.apollo.bob-cli-s3.4.md) (session · 7) | bob-cli-s3 hood | completed 6, failed 1 |
-| [bob-cli-s3.6](../../sessions/bbugyi200.apollo.bob-cli-s3.6.md) (session · 2) | bob-cli-s3 hood | active 1, completed 1 |
+| [bob-cli-s3.6](../../sessions/bbugyi200.apollo.bob-cli-s3.6.md) (session · 5) | bob-cli-s3 hood | completed 4, failed 1 |
 | [bob-cli-s3.land](../bbugyi200.apollo.bob-cli-s3.land/README.md) | bob-cli-s3 hood | waiting |

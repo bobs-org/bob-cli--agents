@@ -49,5 +49,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s3.2](bbugyi200.apollo.bob-cli-s3.2.md) (session · 7) | bob-cli-s3 hood | completed 6, failed 1 |
 | [bob-cli-s3.3](bbugyi200.apollo.bob-cli-s3.3.md) (session · 3) | bob-cli-s3 hood | completed 3 |
 | [bob-cli-s3.5](../agents/bbugyi200.apollo.bob-cli-s3.5/README.md) | bob-cli-s3 hood | completed |
-| [bob-cli-s3.6](bbugyi200.apollo.bob-cli-s3.6.md) (session · 2) | bob-cli-s3 hood | active 1, completed 1 |
+| [bob-cli-s3.6](bbugyi200.apollo.bob-cli-s3.6.md) (session · 5) | bob-cli-s3 hood | completed 4, failed 1 |
 | [bob-cli-s3.land](../agents/bbugyi200.apollo.bob-cli-s3.land/README.md) | bob-cli-s3 hood | waiting |
