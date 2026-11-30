@@ -1,5 +1,5 @@
 - **PLAN:**
-  [202611/reconcile_lock_closeout.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/reconcile_lock_closeout.md)
+  [202611/reconcile_lock_closeout_1.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202611/reconcile_lock_closeout_1.md)
 - **AGENTS:**
   - [bbugyi200.athena.bob-cli-s9.11.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.11.1.land.md)
 

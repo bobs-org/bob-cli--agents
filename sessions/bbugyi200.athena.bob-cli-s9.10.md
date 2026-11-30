@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-s9` · Members: 3 · Bead: [bob-cli-
 ```mermaid
 flowchart TD
   n0["bob-cli-s9.10--plan [active]"]
-  n1["bob-cli-s9.10--mon [active]"]
+  n1["bob-cli-s9.10--mon [completed]"]
   n0 --> n1
   n2["bob-cli-s9.10--gate [completed]"]
   n0 --> n2
@@ -20,7 +20,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | bob-cli-s9.10--plan | active | gpt-6-astra / codex | 2026-11-30T23:19:50.841328+00:00 → 2026-11-30T23:29:57.984425+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.10--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10--plan/chat.md) |
-| <a id="member-mon"></a>mon | bob-cli-s9.10--mon | active | gpt-6-astra / codex | 2026-11-30T23:29:50.948092+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | bob-cli-s9.10--mon | completed | gpt-6-astra / codex | 2026-11-30T23:29:50.948092+00:00 → 2026-11-30T23:32:38.331949+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10--mon/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-s9.10--gate | completed | gpt-6-astra / codex | 2026-11-30T23:29:37.930873+00:00 → 2026-11-30T23:29:51.997277+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10--gate/chat.md) |
 
 ## Neighbors
@@ -30,7 +30,12 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s9.10.1.1](../agents/bbugyi200.athena.bob-cli-s9.10.1.1/README.md) | descendant | active |
 | [bob-cli-s9.10.1.2](../agents/bbugyi200.athena.bob-cli-s9.10.1.2/README.md) | descendant | waiting |
 | [bob-cli-s9.10.1.3](../agents/bbugyi200.athena.bob-cli-s9.10.1.3/README.md) | descendant | waiting |
+| [bob-cli-s9.10.1.4](../agents/bbugyi200.athena.bob-cli-s9.10.1.4/README.md) | descendant | waiting |
 | [bob-cli-s9.10.1.5](../agents/bbugyi200.athena.bob-cli-s9.10.1.5/README.md) | descendant | active |
+| [bob-cli-s9.10.1.6](../agents/bbugyi200.athena.bob-cli-s9.10.1.6/README.md) | descendant | waiting |
+| [bob-cli-s9.10.1.7](../agents/bbugyi200.athena.bob-cli-s9.10.1.7/README.md) | descendant | waiting |
+| [bob-cli-s9.10.1.8](../agents/bbugyi200.athena.bob-cli-s9.10.1.8/README.md) | descendant | waiting |
+| [bob-cli-s9.10.1.land](../agents/bbugyi200.athena.bob-cli-s9.10.1.land/README.md) | descendant | waiting |
 | [bob-cli-s9.1](bbugyi200.athena.bob-cli-s9.1.md) (session · 7) | bob-cli-s9 hood | completed 5, failed 2 |
 | [bob-cli-s9.11](bbugyi200.athena.bob-cli-s9.11.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
 | [bob-cli-s9.11.1.1](../agents/bbugyi200.athena.bob-cli-s9.11.1.1/README.md) | bob-cli-s9 hood | completed |
