@@ -1,0 +1,46 @@
+# Agent: bob-cli-s9.13.1.land
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / bob-cli-s9.13.1.land
+
+**Global name:** `bbugyi200.athena.bob-cli-s9.13.1.land` · **State:** waiting · **Source run:** `run-e3b87efb7505cd52e5f5e7734d5fcae7`
+
+**Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
+
+## Summary
+
+- Bead: [bob-cli-s9.13.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.13.1.md)
+- Model: gpt-6-astra
+- Provider: codex
+- Timing: 20261130103545
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-s9.13](../../sessions/bbugyi200.athena.bob-cli-s9.13.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-s9.13.1.1](../bbugyi200.athena.bob-cli-s9.13.1.1/README.md) | bob-cli-s9.13.1 hood | waiting |
+| [bob-cli-s9.13.1.2](../bbugyi200.athena.bob-cli-s9.13.1.2/README.md) | bob-cli-s9.13.1 hood | waiting |
+| [bob-cli-s9.13.1.3](../bbugyi200.athena.bob-cli-s9.13.1.3/README.md) | bob-cli-s9.13.1 hood | waiting |
+| [bob-cli-s9.1](../bbugyi200.athena.bob-cli-s9.1/README.md) | bob-cli-s9 hood | active |
+| [bob-cli-s9.10](../bbugyi200.athena.bob-cli-s9.10/README.md) | bob-cli-s9 hood | waiting |
+| [bob-cli-s9.11](../bbugyi200.athena.bob-cli-s9.11/README.md) | bob-cli-s9 hood | waiting |
+| [bob-cli-s9.12](../bbugyi200.athena.bob-cli-s9.12/README.md) | bob-cli-s9 hood | waiting |
+| [bob-cli-s9.14](../bbugyi200.athena.bob-cli-s9.14/README.md) | bob-cli-s9 hood | waiting |
+| [bob-cli-s9.15](../bbugyi200.athena.bob-cli-s9.15/README.md) | bob-cli-s9 hood | waiting |
+| [bob-cli-s9.16](../bbugyi200.athena.bob-cli-s9.16/README.md) | bob-cli-s9 hood | waiting |
+| [bob-cli-s9.17](../../sessions/bbugyi200.athena.bob-cli-s9.17.md) (session · 2) | bob-cli-s9 hood | active 2 |
+| [bob-cli-s9.18](../bbugyi200.athena.bob-cli-s9.18/README.md) | bob-cli-s9 hood | waiting |
+| [bob-cli-s9.2](../bbugyi200.athena.bob-cli-s9.2/README.md) | bob-cli-s9 hood | active |
+| [bob-cli-s9.3](../bbugyi200.athena.bob-cli-s9.3/README.md) | bob-cli-s9 hood | active |
+| [bob-cli-s9.4](../bbugyi200.athena.bob-cli-s9.4/README.md) | bob-cli-s9 hood | active |
+| [bob-cli-s9.5](../bbugyi200.athena.bob-cli-s9.5/README.md) | bob-cli-s9 hood | active |
+| [bob-cli-s9.6](../bbugyi200.athena.bob-cli-s9.6/README.md) | bob-cli-s9 hood | active |
+| [bob-cli-s9.7](../bbugyi200.athena.bob-cli-s9.7/README.md) | bob-cli-s9 hood | waiting |
+| [bob-cli-s9.8](../bbugyi200.athena.bob-cli-s9.8/README.md) | bob-cli-s9 hood | waiting |
+| [bob-cli-s9.9](../bbugyi200.athena.bob-cli-s9.9/README.md) | bob-cli-s9 hood | waiting |
+| [bob-cli-s9.land](../bbugyi200.athena.bob-cli-s9.land/README.md) | bob-cli-s9 hood | waiting |
