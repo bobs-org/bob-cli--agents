@@ -27,7 +27,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [chop.refresh\_docs.bob-cli.6\_507708.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.6_507708.2/README.md) | chop.refresh\_docs.bob-cli.6\_507708 hood | active |
+| [chop.refresh\_docs.bob-cli.6\_507708.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.6_507708.2/README.md) | chop.refresh\_docs.bob-cli.6\_507708 hood | completed |
 | [chop.refresh\_docs.bob-cli.0\_587608.1](../../sessions/bbugyi200.athena.chop.refresh_docs.bob-cli.0_587608.1.md) (session · 5) | chop.refresh\_docs.bob-cli hood | completed 2, dismissed 1, failed 2 |
 | [chop.refresh\_docs.bob-cli.0\_587608.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.0_587608.2/README.md) | chop.refresh\_docs.bob-cli hood | dismissed |
 | [chop.refresh\_docs.bob-cli.0\_713245.1](../../sessions/bbugyi200.athena.chop.refresh_docs.bob-cli.0_713245.1.md) (session · 3) | chop.refresh\_docs.bob-cli hood | completed 2, failed 1 |

@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / chop
 
-**Global hood:** `bbugyi200.athena.chop` · **Runs:** 99 · **Sessions:** 13 · **States:** active 4, completed 42, dismissed 41, failed 12
+**Global hood:** `bbugyi200.athena.chop` · **Runs:** 99 · **Sessions:** 13 · **States:** active 3, completed 43, dismissed 41, failed 12
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -103,5 +103,5 @@
 | [chop.refresh\_docs.bob-cli.5\_711563.1--0](../../../../../../sessions/bbugyi200.athena.chop.refresh_docs.bob-cli.5_711563.1.md#member-0) | completed | gpt-6-astra / codex | 2026-11-02T03:51:31.482238+00:00 → 2026-11-02T04:00:13.804611+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.bob-cli.5_711563.1--0/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.bob-cli.5_711563.1--0/chat.md) |
 | [chop.refresh\_docs.bob-cli.6\_608623.1](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.bob-cli.6_608623.1/README.md) | dismissed | gpt-6-astra / codex | 2026-11-01T08:33:19 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.bob-cli.6_608623.1/prompt.md) |
 | [chop.refresh\_docs.bob-cli.8\_406070.2](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.bob-cli.8_406070.2/README.md) | dismissed | gpt-6.1-sol / codex | 2026-10-13T08:11:09.582550 → 2026-10-13T08:28:17.989595 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.bob-cli.8_406070.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.bob-cli.8_406070.2/chat.md) |
-| [chop.refresh\_docs.bob-cli.6\_507708.2](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.bob-cli.6_507708.2/README.md) | active | gpt-6-astra / codex | 2026-11-30T20:44:16.308165+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.bob-cli.6_507708.2/prompt.md) |
+| [chop.refresh\_docs.bob-cli.6\_507708.2](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.bob-cli.6_507708.2/README.md) | completed | gpt-6-astra / codex | 2026-11-30T20:44:16.308165+00:00 → 2026-11-30T20:51:37.413317+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.bob-cli.6_507708.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.bob-cli.6_507708.2/chat.md) |
 | [chop.refresh\_docs.bob-cli.9\_058546.1](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.bob-cli.9_058546.1/README.md) | dismissed | gpt-6-astra / codex | 2026-11-13T17:14:31.054543 → 2026-11-13T17:14:56.643305 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.chop.refresh_docs.bob-cli.9_058546.1/prompt.md) |
