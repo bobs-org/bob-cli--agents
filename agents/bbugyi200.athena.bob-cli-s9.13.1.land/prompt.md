@@ -2,7 +2,7 @@
 %id(land, clan=bob-cli-s9.13.1, bead=bob-cli-s9.13.1)
 %model:@large
 %auto
-%w(bob-cli-s9.13.1.1,bob-cli-s9.13.1.2,bob-cli-s9.13.1.3, for_epic=false)
+%w(bob-cli-s9.13.1.3, for_epic=false)
 %w(bead=bob-cli-s9.13.1.1)
 %w(bead=bob-cli-s9.13.1.2)
 %w(bead=bob-cli-s9.13.1.3)

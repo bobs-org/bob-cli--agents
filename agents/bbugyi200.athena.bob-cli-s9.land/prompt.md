@@ -2,7 +2,7 @@
 %id(land, clan=bob-cli-s9, bead=bob-cli-s9)
 %model:@xlarge
 %auto
-%w(bob-cli-s9.1,bob-cli-s9.2,bob-cli-s9.3,bob-cli-s9.4,bob-cli-s9.13,bob-cli-s9.17,bob-cli-s9.5,bob-cli-s9.6,bob-cli-s9.11,bob-cli-s9.14,bob-cli-s9.15,bob-cli-s9.16,bob-cli-s9.7,bob-cli-s9.8,bob-cli-s9.9,bob-cli-s9.10,bob-cli-s9.12,bob-cli-s9.18, for_epic=false)
+%w(bob-cli-s9.10,bob-cli-s9.12,bob-cli-s9.14,bob-cli-s9.15,bob-cli-s9.16,bob-cli-s9.18, for_epic=false)
 %w(bead=bob-cli-s9.1)
 %w(bead=bob-cli-s9.2)
 %w(bead=bob-cli-s9.3)
