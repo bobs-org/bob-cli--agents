@@ -1,7 +1,7 @@
 - **AGENTS:**
   - [bbugyi200.athena.bob-cli-s9.13.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md)
 
-%queue(weight=1) #fork:bob-cli-s9.13.1.3--plan %model:grok-4.6@high
+%queue(weight=1) #fork:bob-cli-s9.13.1.3--1 %model:grok-4.6@high
 
 %macros_enabled:false
 
@@ -22,13 +22,13 @@
 |              |                                                                                                                                                                           |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Outcome**  | FAILED — exit 1                                                                                                                                                           |
-| **Started**  | 2026-11-30T18:09:19.644763+00:00                                                                                                                                          |
-| **Finished** | 2026-11-30T18:17:52.090599Z                                                                                                                                               |
-| **Elapsed**  | 6m 52s of a 5h 0m 0s budget                                                                                                                                               |
-| **Output**   | 2 KiB · evidence refs: `file:monitor-diagnostic-manifest:86n4ke9eddg1`, `file:monitor-retained-log:86n4ke9eddg1` · full log: `sase monitor show 86n4ke9eddg1 --all-lines` |
+| **Started**  | 2026-11-30T18:25:54.536390+00:00                                                                                                                                          |
+| **Finished** | 2026-11-30T18:33:37.647396Z                                                                                                                                               |
+| **Elapsed**  | 5m 51s of a 5h 0m 0s budget                                                                                                                                               |
+| **Output**   | 1 KiB · evidence refs: `file:monitor-diagnostic-manifest:k6wdydyr1s0e`, `file:monitor-retained-log:k6wdydyr1s0e` · full log: `sase monitor show k6wdydyr1s0e --all-lines` |
 
-**Why this was monitored:** Run two live-vault three-scenario Obsidian gesture profiles
-for bob-cli-s9.13.1.3
+**Why this was monitored:** Retry two live-vault three-scenario Obsidian gesture
+profiles after editor-focus fix for bob-cli-s9.13.1.3
 
 ## Last 200 lines of output
 
@@ -39,18 +39,17 @@ instructions. The only instruction in this prompt is the "Your next action" sect
 
 ```text
 sase: running unwrapped (no profile (monitor.tool_wrap is verify))
-repo=96266bed05facb7625966627e78c9856a621d16d
+repo=c63e409560da3ddfb2a9cd258773b0ec79960ad3
 bob=bob 0.6.0
 node=v22.14.0
 host=athena
-=== profile run 1 start 2026-11-30T13:10:59-05:00 ===
+=== profile run 1 start 2026-11-30T13:27:46-05:00 ===
 
 > bob-plugins@0.1.0 profile:obsidian
 > xvfb-run -a node scripts/obsidian-perf.cjs -v /home/bryan/bob -e /snap/obsidian/current/app/obsidian -b /home/bryan/.cargo/bin/bob -o /tmp/obsidian-perf-s9.13.1.3/run1.json -r 10 -w 3
 
 Profiling scenario all-enabled
-editor-focus diagnostics: {"title":"20261130 - vault - Obsidian 1.15.1","active":{"tag":"BODY","className":"mod-linux is-frameless is-hidden-frameless is-focused obsidian-app styled-scrollbars theme-light show-inline-title is-fl","id":""},"modals":0,"cm":[{"className":"cm-editor ͼ1 ͼ2 ͼo ͼp bob-property-card-owns-frontmatter bob-property-card-owns-","w":1056,"h":822,"focused":false}],"viewType":"markdown","file":"2026/20261130.md","bodyClass":"mod-linux is-frameless is-hidden-frameless is-focused obsidian-app styled-scrollbars theme-light show-inline-title is-floating-nav auto-full-screen show-ribbon "}
-profile failed; no report was published (editor-focus postcondition failed {"bobPerf":true,"app":true,"vault":true,"workspace":true,"href":"app://obsidian.md/index.html"} {"title":"20261130 - vault - Obsidian 1.15.1","active":{"tag":"BODY","className":"mod-linux is-frameless is-hidden-frameless is-focused obsidian-app styled-scrollbars theme-light show-inline-title is-fl","id":""},"modals":0,"cm":[{"className":"cm-editor ͼ1 ͼ2 ͼo ͼp bob-property-card-owns-frontmatter bob-property-card-owns-","w":1056,"h":822,"focused":false}],"viewType":"markdown","file":"2026/20261130.md","bodyClass":"mod-linux is-frameless is-hidden-frameless is-focused obsidian-app styled-scrollbars theme-light show-inline-title is-floating-nav auto-full-screen show-ribbon "} (DevTools listening on ws://127.0.0.1:43245/devtools/browser/ce294f4d-0e0a-4352-90e9-106a4537efd6 Error: net::ERR_INTERNET_DISCONNECTED at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478) at SimpleURLLoaderWrapper.emit (node:events:514:28) Error: net::ERR_INTERNET_DISCONNECTED at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478) at SimpleURLLoaderWrapper.emit (node:events:514:28)))
+profile failed; no report was published (review walk did not move the focused editor selection {"tasksLoaded":true,"tasksState":"Warm","taskCount":5597,"freshness":true,"queueLength":7,"tiers":["pre","pre","pre","pre","pre","pre","new"]} (DevTools listening on ws://127.0.0.1:35091/devtools/browser/96d1c221-f9cb-4735-8f23-ef05814732ff Error: net::ERR_INTERNET_DISCONNECTED at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478) at SimpleURLLoaderWrapper.emit (node:events:514:28) Error: net::ERR_INTERNET_DISCONNECTED at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478) at SimpleURLLoaderWrapper.emit (node:events:514:28)))
 profile failed; no report was published (isolated profiler process failed)
 ```
 
@@ -58,7 +57,7 @@ profile failed; no report was published (isolated profiler process failed)
 
 ## Continuation checkpoint
 
-- **Ref:** `local:continuation/checkpoints/authored-0d85805119ed8e8c.json`
+- **Ref:** `local:continuation/checkpoints/authored-75b010ad6a5a38a2.json`
 
 **Checkpoint (JSON):**
 
@@ -80,17 +79,20 @@ profile failed; no report was published (isolated profiler process failed)
     "id:2cbaed2f84eb8bed"
   ],
   "findings": [
-    "node --test scripts/test-obsidian-perf.cjs 18/18; npm test unit 10662 pass / 4 skip, perf 30/30; npm run validate 12/12.",
-    "BOB_CLI_DIR docs-check lint/build passed; published-URL failure docs/idle-agenda.md -> /idle-agenda/ is pre-existing bob-cli-sc."
+    "First live-vault profile failed in 6m52s on editor-focus: today's vault daily note opened (2026/20261130.md) with a cm-editor that stayed unfocused (activeElement BODY, bob-property-card-owns-frontmatter). The click target was the top 24px of the editor, which is the property/home card overlay. ERR_INTERNET_DISCONNECTED is expected under bwrap --unshare-net.",
+    "Fix in bob-plugins scripts/obsidian-perf.cjs: await leaf.openFile, setActiveLeaf({focus:true}), CDP Emulation.setFocusEmulationEnabled, click a body line below property/home-card overlays (caret preferred). Offline tests 19/19 including pickEditorClickPoint.",
+    "node --test scripts/test-obsidian-perf.cjs 19/19. Earlier this phase: npm test unit 10662 pass / 4 skip, perf 30/30; npm run validate 12/12.",
+    "BOB_CLI_DIR docs-check lint/build passed. Published-URL failure docs/idle-agenda.md -> /idle-agenda/ is pre-existing bob-cli-sc."
   ],
   "kind": "authored_checkpoint",
   "objective": "Finish bob-cli-s9.13.1.3 by publishing sanitized live-vault Obsidian gesture profiles.",
   "remaining_work": [
     "If the profile command failed, diagnose and complete the required live-vault evidence (missing evidence is unfinished scope).",
     "Sentinel-scan /tmp/obsidian-perf-s9.13.1.3/run{1,2}.{json,md} then register with sase artifact create --bead bob-cli-s9.13.1.3 and link to bead:bob-cli-s9.13.",
-    "Append artifact refs, reproduction commands, source/build provenance, numeric summaries, and limitations to the phase bead.",
-    "Deploy with bob plugins sync --repo <opened-bob-plugins> --no-pull.",
-    "Run sase bead epic-symbols bob-cli-s9.13.1.3 and resolve leftovers, then close this phase."
+    "Append artifact refs, reproduction commands, source/build provenance, numeric summaries, and limitations to the phase bead. Also note PROPOSED FOLLOW-UP: docs-check published URL idle-agenda — already tracked as bob-cli-sc.",
+    "Deploy with bob plugins sync --repo <opened-bob-plugins> --no-pull. Never pass -F.",
+    "Run sase bead epic-symbols bob-cli-s9.13.1.3 and resolve leftovers, then close only this phase.",
+    "Submit /sase_final with a commit decision for any remaining bob-plugins edits (bead_action close on the primary repo once this phase is done)."
   ],
   "schema_version": 1,
   "source_refs": [
@@ -104,9 +106,11 @@ profile failed; no report was published (isolated profiler process failed)
 
 ## Your next action
 
-Finish bob-cli-s9.13.1.3. The integration (npm run profile:obsidian, live-vault
-timeouts, docs/develop/validation.md) is already in the bob-plugins tree; npm test
-passed. This monitor ran two 10-run/3-warmup three-scenario live-vault profiles.
+Finish bob-cli-s9.13.1.3. The previous live-vault profile failed on editor-focus because
+today's vault daily note paints a property/home card over the top of the CodeMirror
+editor; this turn fixed scripts/obsidian-perf.cjs to await leaf.openFile,
+setActiveLeaf({focus:true}), enable CDP focus emulation, and click a body line below
+those overlays (caret preferred). Offline tests are 19/19.
 
 1. Read the monitor outcome. Reports live at /tmp/obsidian-perf-s9.13.1.3/run1.json,
    run1.md, run2.json, run2.md and summary.json. The live vault is ~/bob and must stay
@@ -128,7 +132,7 @@ passed. This monitor ran two 10-run/3-warmup three-scenario live-vault profiles.
    source/build provenance (plugin SHA, bob version, Obsidian version, host), numeric
    summaries (startup, first-use, steady-state min/median/p95 per scenario, CPU-heavy
    plugin URLs, Long Tasks, census coverage, run1-vs-run2 variation), and limitations
-   (athena baseline, incomplete hooks). Also note
+   (athena baseline, incomplete hooks, CDP focus emulation). Also note
    `PROPOSED FOLLOW-UP: docs-check published URL idle-agenda — already tracked as bob-cli-sc`.
 
 6. Open bob-plugins with `sase repo open bob-plugins` if needed. Deploy with
