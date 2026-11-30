@@ -13,11 +13,17 @@
 - Model: muse-spark-1.3-contributor
 - Provider: muse
 - Timing: 20261130112209
-- Commits: 0
+- Commits: [1](#commits)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`94dcc0d`](https://github.com/bobs-org/bob-cli/commit/94dcc0dc0f28f1ea54967da51d5451c36c2f18cc) | feat(task): add task status hooks with retry and sync coverage and docs | 2026-11-30 14:15:25 EST |
 
 ## Neighbors
 
@@ -34,7 +40,7 @@
 | [bob-cli-s9.13](../../sessions/bbugyi200.athena.bob-cli-s9.13.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
 | [bob-cli-s9.13.1.1](../../sessions/bbugyi200.athena.bob-cli-s9.13.1.1.md) (session · 5) | bob-cli-s9 hood | completed 3, failed 2 |
 | [bob-cli-s9.13.1.2](../bbugyi200.athena.bob-cli-s9.13.1.2/README.md) | bob-cli-s9 hood | completed |
-| [bob-cli-s9.13.1.3](../../sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md) (session · 6) | bob-cli-s9 hood | active 1, completed 3, failed 2 |
+| [bob-cli-s9.13.1.3](../../sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md) (session · 8) | bob-cli-s9 hood | active 1, completed 4, failed 3 |
 | [bob-cli-s9.13.1.land](../bbugyi200.athena.bob-cli-s9.13.1.land/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.14](../bbugyi200.athena.bob-cli-s9.14/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.15](../bbugyi200.athena.bob-cli-s9.15/README.md) | bob-cli-s9 hood | waiting |
