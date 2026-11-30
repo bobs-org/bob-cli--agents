@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-def96b25fb5a02cbc2b0967a8199f8b1"}
+{"commits":[{"committed_at":1796021313,"sha":"cdd2b8f601cac69be1bc96313192f087acaef99e","subject":"fix(capture): offer Task % directives on new-task drafts"}],"schema_version":2,"source_run_id":"run-def96b25fb5a02cbc2b0967a8199f8b1"}

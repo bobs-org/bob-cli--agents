@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / bob-cli-s3
 
-**Global hood:** `bbugyi200.apollo.bob-cli-s3` · **Runs:** 27 · **Sessions:** 5 · **States:** active 2, completed 22, failed 3
+**Global hood:** `bbugyi200.apollo.bob-cli-s3` · **Runs:** 27 · **Sessions:** 5 · **States:** completed 24, failed 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -22,7 +22,7 @@
 | [bob-cli-s3.6--mon](../../../../../../sessions/bbugyi200.apollo.bob-cli-s3.6.md#member-mon) | failed | grok-4.6 / grok | 2026-11-30T04:33:32.440616+00:00 → 2026-11-30T04:56:46.600197+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.6--mon/chat.md) |
 | [bob-cli-s3.1](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.1/README.md) | completed | gpt-6-luna / codex | 2026-11-29T19:28:54.165863+00:00 → 2026-11-29T20:36:11.723609+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.1/chat.md) |
 | [bob-cli-s3.land--gate](../../../../../../sessions/bbugyi200.apollo.bob-cli-s3.land.md#member-gate) | completed | opus / claude | 2026-11-30T06:04:10.133237+00:00 → 2026-11-30T06:04:18.806271+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.land--gate/chat.md) |
-| [bob-cli-s3.land--plan](../../../../../../sessions/bbugyi200.apollo.bob-cli-s3.land.md#member-plan) | active | opus / claude | 2026-11-30T05:34:05.005313+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.land--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.land--plan/chat.md) |
+| [bob-cli-s3.land--plan](../../../../../../sessions/bbugyi200.apollo.bob-cli-s3.land.md#member-plan) | completed | opus / claude | 2026-11-30T05:34:05.005313+00:00 → 2026-11-30T06:50:05.649958+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.land--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.land--plan/chat.md) |
 | [bob-cli-s3.2--plan](../../../../../../sessions/bbugyi200.apollo.bob-cli-s3.2.md#member-plan) | completed | gpt-6-astra / codex | 2026-11-29T20:36:58.847925+00:00 → 2026-11-29T23:36:43.870323+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.2--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.2--plan/chat.md) |
 | [bob-cli-s3.6--1](../../../../../../sessions/bbugyi200.apollo.bob-cli-s3.6.md#member-1) | completed | grok-4.6 / grok | 2026-11-30T04:56:46.391448+00:00 → 2026-11-30T05:03:31.305724+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.6--1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.6--1/chat.md) |
 | [bob-cli-s3.4--mon-0](../../../../../../sessions/bbugyi200.apollo.bob-cli-s3.4.md#member-mon-0) | completed | gpt-6-luna / codex | 2026-11-30T03:35:32.251845+00:00 → 2026-11-30T03:51:34.548108+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.4--mon-0/chat.md) |
@@ -31,5 +31,5 @@
 | [bob-cli-s3.3--gate](../../../../../../sessions/bbugyi200.apollo.bob-cli-s3.3.md#member-gate) | completed | gpt-6-astra / codex | 2026-11-30T00:28:40.204736+00:00 → 2026-11-30T00:28:48.422587+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.3--gate/chat.md) |
 | [bob-cli-s3.2--1](../../../../../../sessions/bbugyi200.apollo.bob-cli-s3.2.md#member-1) | completed | grok-4.6 / grok | 2026-11-29T23:47:42.654248+00:00 → 2026-11-30T00:06:32.409320+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.2--1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.2--1/chat.md) |
 | [bob-cli-s3.2--mon-0](../../../../../../sessions/bbugyi200.apollo.bob-cli-s3.2.md#member-mon-0) | completed | grok-4.6 / grok | 2026-11-30T00:05:17.459764+00:00 → 2026-11-30T00:16:54.127974+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.2--mon-0/chat.md) |
-| [bob-cli-s3.land--code](../../../../../../sessions/bbugyi200.apollo.bob-cli-s3.land.md#member-code) | active | grok-4.6 / grok | 2026-11-30T06:04:52.614554+00:00 | 0 | — |
+| [bob-cli-s3.land--code](../../../../../../sessions/bbugyi200.apollo.bob-cli-s3.land.md#member-code) | completed | grok-4.6 / grok | 2026-11-30T06:04:52.614554+00:00 → 2026-11-30T06:50:05.649958+00:00 | 1 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.land--code/chat.md) |
 | [bob-cli-s3.4--gate](../../../../../../sessions/bbugyi200.apollo.bob-cli-s3.4.md#member-gate) | completed | gpt-6-astra / codex | 2026-11-30T01:48:58.814965+00:00 → 2026-11-30T01:49:06.134543+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-s3.4--gate/chat.md) |
