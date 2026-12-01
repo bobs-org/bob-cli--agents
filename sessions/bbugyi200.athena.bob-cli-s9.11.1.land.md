@@ -9,9 +9,9 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-s9` · Members: 3 · Bead: [bob-cli-
 ```mermaid
 flowchart TD
   n0["bob-cli-s9.11.1.land--gate [completed]"]
-  n1["bob-cli-s9.11.1.land--code [active]"]
+  n1["bob-cli-s9.11.1.land--code [completed]"]
   n0 --> n1
-  n2["bob-cli-s9.11.1.land--plan [active]"]
+  n2["bob-cli-s9.11.1.land--plan [completed]"]
   n0 --> n2
 ```
 
@@ -20,8 +20,14 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-gate"></a>gate | bob-cli-s9.11.1.land--gate | completed | gpt-6-astra / codex | 2026-11-30T23:25:03.911458+00:00 → 2026-11-30T23:25:10.111344+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.11.1.land--gate/chat.md) |
-| <a id="member-code"></a>code | bob-cli-s9.11.1.land--code | active | grok-4.6 / grok | 2026-11-30T23:26:33.405273+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | bob-cli-s9.11.1.land--plan | active | gpt-6-astra / codex | 2026-11-30T23:17:16.635318+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.11.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.11.1.land--plan/chat.md) |
+| <a id="member-code"></a>code | bob-cli-s9.11.1.land--code | completed | grok-4.6 / grok | 2026-11-30T23:26:33.405273+00:00 → 2026-12-01T00:28:52.746304+00:00 | [1](../agents/bbugyi200.athena.bob-cli-s9.11.1.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.11.1.land--code/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-s9.11.1.land--plan | completed | gpt-6-astra / codex | 2026-11-30T23:17:16.635318+00:00 → 2026-12-01T00:28:52.746304+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.11.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.11.1.land--plan/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | bob-cli | [`883e4d5`](https://github.com/bobs-org/bob-cli/commit/883e4d53166273515ace48d4c75d625bf1a32a4d) | fix(reconcile): freeze snapshot membership and restore retry wait diagnostics | 2026-11-30 19:26:38 EST |
 
 ## Neighbors
 

@@ -31,7 +31,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s9.11.1.2](../agents/bbugyi200.athena.bob-cli-s9.11.1.2/README.md) | descendant | completed |
 | [bob-cli-s9.11.1.3](bbugyi200.athena.bob-cli-s9.11.1.3.md) (session · 3) | descendant | completed 3 |
 | [bob-cli-s9.11.1.4](../agents/bbugyi200.athena.bob-cli-s9.11.1.4/README.md) | descendant | completed |
-| [bob-cli-s9.11.1.land](bbugyi200.athena.bob-cli-s9.11.1.land.md) (session · 3) | descendant | active 2, completed 1 |
+| [bob-cli-s9.11.1.land](bbugyi200.athena.bob-cli-s9.11.1.land.md) (session · 3) | descendant | completed 3 |
 | [bob-cli-s9.1](bbugyi200.athena.bob-cli-s9.1.md) (session · 7) | bob-cli-s9 hood | completed 5, failed 2 |
 | [bob-cli-s9.10](bbugyi200.athena.bob-cli-s9.10.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
 | [bob-cli-s9.10](../agents/bbugyi200.athena.bob-cli-s9.10/README.md) | bob-cli-s9 hood | waiting |
