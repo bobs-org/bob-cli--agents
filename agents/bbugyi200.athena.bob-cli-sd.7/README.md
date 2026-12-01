@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-sd](../../users/bbugyi200/machines/athena/hoods/bob-cli-sd/README.md) / bob-cli-sd.7
 
-**Global name:** `bbugyi200.athena.bob-cli-sd.7` · **State:** waiting · **Source run:** `run-a0f85d19dad5c488dd6e795eb533849a`
+**Global name:** `bbugyi200.athena.bob-cli-sd.7` · **State:** waiting · **Source run:** `run-f865c8a06cc554b14eba5035aed143cf`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-sd
 
@@ -10,9 +10,9 @@
 
 - Bead: [bob-cli-sd.7](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/bob-cli-sd.7.md)
 - Epic: [bob-cli-sd](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/README.md)
-- Model: gpt-6-luna
-- Provider: codex
-- Timing: 20261130130553
+- Model: grok-4.6
+- Provider: grok
+- Timing: 20261130182533
 - Commits: 0
 
 ## Files
@@ -28,8 +28,9 @@
 | [bob-cli-sd.2](../bbugyi200.athena.bob-cli-sd.2/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.3](../bbugyi200.athena.bob-cli-sd.3/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.4](../../sessions/bbugyi200.athena.bob-cli-sd.4.md) (session · 3) | bob-cli-sd hood | active 1, completed 2 |
+| [bob-cli-sd.4.1.1](../../sessions/bbugyi200.athena.bob-cli-sd.4.1.1.md) (session · 5) | bob-cli-sd hood | completed 4, failed 1 |
 | [bob-cli-sd.4.1.1](../bbugyi200.athena.bob-cli-sd.4.1.1/README.md) | bob-cli-sd hood | active |
-| [bob-cli-sd.4.1.2](../bbugyi200.athena.bob-cli-sd.4.1.2/README.md) | bob-cli-sd hood | waiting |
+| [bob-cli-sd.4.1.2](../bbugyi200.athena.bob-cli-sd.4.1.2/README.md) | bob-cli-sd hood | active |
 | [bob-cli-sd.4.1.3](../bbugyi200.athena.bob-cli-sd.4.1.3/README.md) | bob-cli-sd hood | waiting |
 | [bob-cli-sd.4.1.land](../bbugyi200.athena.bob-cli-sd.4.1.land/README.md) | bob-cli-sd hood | waiting |
 | [bob-cli-sd.5](../bbugyi200.athena.bob-cli-sd.5/README.md) | bob-cli-sd hood | waiting |

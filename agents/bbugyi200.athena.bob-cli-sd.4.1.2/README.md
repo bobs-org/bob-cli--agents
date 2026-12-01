@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-sd](../../users/bbugyi200/machines/athena/hoods/bob-cli-sd/README.md) / bob-cli-sd.4.1.2
 
-**Global name:** `bbugyi200.athena.bob-cli-sd.4.1.2` · **State:** waiting · **Source run:** `run-788e89870946fcb18af47a73b266a6e1`
+**Global name:** `bbugyi200.athena.bob-cli-sd.4.1.2` · **State:** active · **Source run:** `run-124a0e603af26ed0f7e24577d63a8cc2`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-sd
 
@@ -10,9 +10,9 @@
 
 - Bead: [bob-cli-sd.4.1.2](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/bob-cli-sd.4.1.2.md)
 - Epic: [bob-cli-sd.4.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/bob-cli-sd.4.1.md)
-- Model: grok-4.6
-- Provider: grok
-- Timing: 20261130141101
+- Model: muse-spark-1.3-contributor
+- Provider: muse
+- Timing: 2026-12-01T00:39:24.334617+00:00
 - Commits: 0
 
 ## Files
@@ -24,6 +24,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-sd.4](../../sessions/bbugyi200.athena.bob-cli-sd.4.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-sd.4.1.1](../../sessions/bbugyi200.athena.bob-cli-sd.4.1.1.md) (session · 5) | bob-cli-sd.4.1 hood | completed 4, failed 1 |
 | [bob-cli-sd.4.1.1](../bbugyi200.athena.bob-cli-sd.4.1.1/README.md) | bob-cli-sd.4.1 hood | active |
 | [bob-cli-sd.4.1.3](../bbugyi200.athena.bob-cli-sd.4.1.3/README.md) | bob-cli-sd.4.1 hood | waiting |
 | [bob-cli-sd.4.1.land](../bbugyi200.athena.bob-cli-sd.4.1.land/README.md) | bob-cli-sd.4.1 hood | waiting |

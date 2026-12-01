@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-sd](../../users/bbugyi200/machines/athena/hoods/bob-cli-sd/README.md) / bob-cli-sd.10
 
-**Global name:** `bbugyi200.athena.bob-cli-sd.10` · **State:** waiting · **Source run:** `run-7cf66a07168ad371ca47c8706f9b8618`
+**Global name:** `bbugyi200.athena.bob-cli-sd.10` · **State:** waiting · **Source run:** `run-35b0d05a7d55263c7a7a626fdc6c3a34`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-sd
 
@@ -10,9 +10,9 @@
 
 - Bead: [bob-cli-sd.10](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/bob-cli-sd.10.md)
 - Epic: [bob-cli-sd](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/README.md)
-- Model: grok-4.6
-- Provider: grok
-- Timing: 20261130130555
+- Model: muse-spark-1.3-contributor
+- Provider: muse
+- Timing: 20261130182535
 - Commits: 0
 
 ## Files
@@ -27,8 +27,9 @@
 | [bob-cli-sd.2](../bbugyi200.athena.bob-cli-sd.2/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.3](../bbugyi200.athena.bob-cli-sd.3/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.4](../../sessions/bbugyi200.athena.bob-cli-sd.4.md) (session · 3) | bob-cli-sd hood | active 1, completed 2 |
+| [bob-cli-sd.4.1.1](../../sessions/bbugyi200.athena.bob-cli-sd.4.1.1.md) (session · 5) | bob-cli-sd hood | completed 4, failed 1 |
 | [bob-cli-sd.4.1.1](../bbugyi200.athena.bob-cli-sd.4.1.1/README.md) | bob-cli-sd hood | active |
-| [bob-cli-sd.4.1.2](../bbugyi200.athena.bob-cli-sd.4.1.2/README.md) | bob-cli-sd hood | waiting |
+| [bob-cli-sd.4.1.2](../bbugyi200.athena.bob-cli-sd.4.1.2/README.md) | bob-cli-sd hood | active |
 | [bob-cli-sd.4.1.3](../bbugyi200.athena.bob-cli-sd.4.1.3/README.md) | bob-cli-sd hood | waiting |
 | [bob-cli-sd.4.1.land](../bbugyi200.athena.bob-cli-sd.4.1.land/README.md) | bob-cli-sd hood | waiting |
 | [bob-cli-sd.5](../bbugyi200.athena.bob-cli-sd.5/README.md) | bob-cli-sd hood | waiting |
