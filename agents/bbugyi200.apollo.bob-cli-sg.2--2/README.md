@@ -23,4 +23,4 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-sg.1](../bbugyi200.apollo.bob-cli-sg.1/README.md) | bob-cli-sg hood | completed |
-| [bob-cli-sg.land](../bbugyi200.apollo.bob-cli-sg.land/README.md) | bob-cli-sg hood | waiting |
+| [bob-cli-sg.land](../bbugyi200.apollo.bob-cli-sg.land/README.md) | bob-cli-sg hood | completed |
