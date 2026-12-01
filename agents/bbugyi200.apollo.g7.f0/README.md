@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [g7](../../users/bbugyi200/machines/apollo/hoods/g7/README.md) / g7.f0
 
-**Global name:** `bbugyi200.apollo.g7.f0` · **State:** active · **Source run:** `run-62bd3f6bb9e353c835774f668d1d12ff`
+**Global name:** `bbugyi200.apollo.g7.f0` · **State:** dismissed · **Source run:** `run-62bd3f6bb9e353c835774f668d1d12ff`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** g7
 
@@ -10,7 +10,7 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-11-27T14:17:47.034239+00:00
+- Timing: 2026-11-27T09:17:47.034239
 - Commits: 0
 
 ## Files

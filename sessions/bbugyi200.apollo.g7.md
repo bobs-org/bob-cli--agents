@@ -27,5 +27,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Agent | Relation | State |
 |---|---|---|
-| [g7.f0](../agents/bbugyi200.apollo.g7.f0/README.md) | descendant | active |
+| [g7.f0](../agents/bbugyi200.apollo.g7.f0/README.md) | descendant | dismissed |
 | [g7.f1](bbugyi200.apollo.g7.f1.md) (session · 9) | descendant | completed 6, failed 3 |

@@ -22,4 +22,4 @@
 | Agent | Relation | State |
 |---|---|---|
 | [g7](../../sessions/bbugyi200.apollo.g7.md) (session · 3) | ancestor | completed 3 |
-| [g7.f0](../bbugyi200.apollo.g7.f0/README.md) | g7 hood | active |
+| [g7.f0](../bbugyi200.apollo.g7.f0/README.md) | g7 hood | dismissed |
