@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s8](../../users/bbugyi200/machines/apollo/hoods/bob-cli-s8/README.md) / [bob-cli-s8.7](../../sessions/bbugyi200.apollo.bob-cli-s8.7.md) / bob-cli-s8.7--plan
 
-**Global name:** `bbugyi200.apollo.bob-cli-s8.7--plan` · **State:** active · **Source run:** `run-dc7499e46a6593ac5ae74a00d3f47ad7`
+**Global name:** `bbugyi200.apollo.bob-cli-s8.7--plan` · **State:** completed · **Source run:** `run-dc7499e46a6593ac5ae74a00d3f47ad7`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-s8
 
@@ -12,7 +12,7 @@
 - Epic: [bob-cli-s8](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/README.md)
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-11-30T23:15:22.599004+00:00
+- Timing: 2026-11-30T23:15:22.599004+00:00 → 2026-12-01T01:00:06.316792+00:00
 - Commits: 0
 
 ## Files
@@ -36,7 +36,7 @@
 | [bob-cli-s8.3.1.land](../../sessions/bbugyi200.apollo.bob-cli-s8.3.1.land.md) (session · 3) | bob-cli-s8 hood | completed 3 |
 | [bob-cli-s8.4](../../sessions/bbugyi200.apollo.bob-cli-s8.4.md) (session · 5) | bob-cli-s8 hood | completed 4, failed 1 |
 | [bob-cli-s8.5](../../sessions/bbugyi200.apollo.bob-cli-s8.5.md) (session · 3) | bob-cli-s8 hood | completed 2, failed 1 |
-| [bob-cli-s8.6](../../sessions/bbugyi200.apollo.bob-cli-s8.6.md) (session · 8) | bob-cli-s8 hood | active 1, completed 5, failed 2 |
+| [bob-cli-s8.6](../../sessions/bbugyi200.apollo.bob-cli-s8.6.md) (session · 9) | bob-cli-s8 hood | active 1, completed 5, failed 3 |
 | [bob-cli-s8.8](../bbugyi200.apollo.bob-cli-s8.8/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.9](../bbugyi200.apollo.bob-cli-s8.9/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.land](../bbugyi200.apollo.bob-cli-s8.land/README.md) | bob-cli-s8 hood | waiting |
