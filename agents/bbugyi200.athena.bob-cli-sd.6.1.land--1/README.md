@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-sd](../../users/bbugyi200/machines/athena/hoods/bob-cli-sd/README.md) / [bob-cli-sd.6.1.land](../../sessions/bbugyi200.athena.bob-cli-sd.6.1.land.md) / bob-cli-sd.6.1.land--1
 
-**Global name:** `bbugyi200.athena.bob-cli-sd.6.1.land--1` · **State:** active · **Source run:** `run-cd0acaa0f88fcd1d90c2fb0898a6b921`
+**Global name:** `bbugyi200.athena.bob-cli-sd.6.1.land--1` · **State:** completed · **Source run:** `run-cd0acaa0f88fcd1d90c2fb0898a6b921`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-sd
 
@@ -11,12 +11,18 @@
 - Bead: [bob-cli-sd.6.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/bob-cli-sd.6.1.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-01T21:01:44.750402+00:00
-- Commits: 0
+- Timing: 2026-12-01T21:01:44.750402+00:00 → 2026-12-01T21:49:44.138809+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`7963364`](https://github.com/bobs-org/bob-cli/commit/79633645cceb0b8933811dfab8827f936bbe63af) | fix(tasks): repair task relate input, reporting, and landing tests | 2026-12-01 16:47:15 EST |
 
 ## Neighbors
 
@@ -45,5 +51,10 @@
 | [bob-cli-sd.5.1.land](../../sessions/bbugyi200.athena.bob-cli-sd.5.1.land.md) (session · 3) | bob-cli-sd hood | completed 3 |
 | [bob-cli-sd.7](../../sessions/bbugyi200.athena.bob-cli-sd.7.md) (session · 5) | bob-cli-sd hood | completed 5 |
 | [bob-cli-sd.8](../bbugyi200.athena.bob-cli-sd.8/README.md) | bob-cli-sd hood | completed |
-| [bob-cli-sd.9](../../sessions/bbugyi200.athena.bob-cli-sd.9.md) (session · 3) | bob-cli-sd hood | active 2, completed 1 |
+| [bob-cli-sd.9](../../sessions/bbugyi200.athena.bob-cli-sd.9.md) (session · 3) | bob-cli-sd hood | active 1, completed 2 |
+| [bob-cli-sd.9.1.1](../bbugyi200.athena.bob-cli-sd.9.1.1/README.md) | bob-cli-sd hood | active |
+| [bob-cli-sd.9.1.2](../bbugyi200.athena.bob-cli-sd.9.1.2/README.md) | bob-cli-sd hood | waiting |
+| [bob-cli-sd.9.1.3](../bbugyi200.athena.bob-cli-sd.9.1.3/README.md) | bob-cli-sd hood | waiting |
+| [bob-cli-sd.9.1.4](../bbugyi200.athena.bob-cli-sd.9.1.4/README.md) | bob-cli-sd hood | waiting |
+| [bob-cli-sd.9.1.land](../bbugyi200.athena.bob-cli-sd.9.1.land/README.md) | bob-cli-sd hood | waiting |
 | [bob-cli-sd.land](../bbugyi200.athena.bob-cli-sd.land/README.md) | bob-cli-sd hood | waiting |

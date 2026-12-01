@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-sd` · Members: 5 · Bead: [bob-cli-
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-sd.6.1.land--1 [active]"]
+  n0["bob-cli-sd.6.1.land--1 [completed]"]
   n1["bob-cli-sd.6.1.land--gate [completed]"]
   n0 --> n1
   n2["bob-cli-sd.6.1.land--plan [completed]"]
@@ -23,11 +23,17 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-1"></a>1 | bob-cli-sd.6.1.land--1 | active | grok-4.6 / grok | 2026-12-01T21:01:44.750402+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-sd.6.1.land--1/prompt.md) | — |
+| <a id="member-1"></a>1 | bob-cli-sd.6.1.land--1 | completed | grok-4.6 / grok | 2026-12-01T21:01:44.750402+00:00 → 2026-12-01T21:49:44.138809+00:00 | [1](../agents/bbugyi200.athena.bob-cli-sd.6.1.land--1/README.md#commits) | [Prompt](../agents/bbugyi200.athena.bob-cli-sd.6.1.land--1/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-sd.6.1.land--1/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-sd.6.1.land--gate | completed | gpt-6-astra / codex | 2026-12-01T20:04:51.856687+00:00 → 2026-12-01T20:04:59.295456+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-sd.6.1.land--gate/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-sd.6.1.land--plan | completed | gpt-6-astra / codex | 2026-12-01T19:55:32.078812+00:00 → 2026-12-01T20:56:50.914289+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-sd.6.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-sd.6.1.land--plan/chat.md) |
 | <a id="member-code"></a>code | bob-cli-sd.6.1.land--code | completed | grok-4.6 / grok | 2026-12-01T20:06:51.729393+00:00 → 2026-12-01T20:56:50.914289+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-sd.6.1.land--code/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-sd.6.1.land--mon | failed | grok-4.6 / grok | 2026-12-01T20:52:53.555219+00:00 → 2026-12-01T21:01:23.309819+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-sd.6.1.land--mon/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| 1 | bob-cli | [`7963364`](https://github.com/bobs-org/bob-cli/commit/79633645cceb0b8933811dfab8827f936bbe63af) | fix(tasks): repair task relate input, reporting, and landing tests | 2026-12-01 16:47:15 EST |
 
 ## Neighbors
 
@@ -56,5 +62,10 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-sd.5.1.land](bbugyi200.athena.bob-cli-sd.5.1.land.md) (session · 3) | bob-cli-sd hood | completed 3 |
 | [bob-cli-sd.7](bbugyi200.athena.bob-cli-sd.7.md) (session · 5) | bob-cli-sd hood | completed 5 |
 | [bob-cli-sd.8](../agents/bbugyi200.athena.bob-cli-sd.8/README.md) | bob-cli-sd hood | completed |
-| [bob-cli-sd.9](bbugyi200.athena.bob-cli-sd.9.md) (session · 3) | bob-cli-sd hood | active 2, completed 1 |
+| [bob-cli-sd.9](bbugyi200.athena.bob-cli-sd.9.md) (session · 3) | bob-cli-sd hood | active 1, completed 2 |
+| [bob-cli-sd.9.1.1](../agents/bbugyi200.athena.bob-cli-sd.9.1.1/README.md) | bob-cli-sd hood | active |
+| [bob-cli-sd.9.1.2](../agents/bbugyi200.athena.bob-cli-sd.9.1.2/README.md) | bob-cli-sd hood | waiting |
+| [bob-cli-sd.9.1.3](../agents/bbugyi200.athena.bob-cli-sd.9.1.3/README.md) | bob-cli-sd hood | waiting |
+| [bob-cli-sd.9.1.4](../agents/bbugyi200.athena.bob-cli-sd.9.1.4/README.md) | bob-cli-sd hood | waiting |
+| [bob-cli-sd.9.1.land](../agents/bbugyi200.athena.bob-cli-sd.9.1.land/README.md) | bob-cli-sd hood | waiting |
 | [bob-cli-sd.land](../agents/bbugyi200.athena.bob-cli-sd.land/README.md) | bob-cli-sd hood | waiting |
