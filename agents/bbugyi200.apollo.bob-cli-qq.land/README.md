@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-qq](../../users/bbugyi200/machines/apollo/hoods/bob-cli-qq/README.md) / bob-cli-qq.land
 
-**Global name:** `bbugyi200.apollo.bob-cli-qq.land` · **State:** waiting · **Source run:** `run-f4f8c9797c966cbdd676243e68d027de`
+**Global name:** `bbugyi200.apollo.bob-cli-qq.land` · **State:** dismissed · **Source run:** `run-f4f8c9797c966cbdd676243e68d027de`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-qq
 
@@ -11,7 +11,7 @@
 - Bead: [bob-cli-qq](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-qq/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261126161018
+- Timing: 2026-11-26T16:10:18
 - Commits: 0
 
 ## Files
@@ -39,4 +39,4 @@
 | [bob-cli-qq.7](../bbugyi200.apollo.bob-cli-qq.7/README.md) | bob-cli-qq hood | completed |
 | [bob-cli-qq.8](../../sessions/bbugyi200.apollo.bob-cli-qq.8.md) (session · 16) | bob-cli-qq hood | completed 8, failed 8 |
 | [bob-cli-qq.8](../bbugyi200.apollo.bob-cli-qq.8/README.md) | bob-cli-qq hood | completed |
-| [bob-cli-qq.9](../bbugyi200.apollo.bob-cli-qq.9/README.md) | bob-cli-qq hood | waiting |
+| [bob-cli-qq.9](../bbugyi200.apollo.bob-cli-qq.9/README.md) | bob-cli-qq hood | dismissed |
