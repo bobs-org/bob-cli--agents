@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`4f55514`](https://github.com/bobs-org/bob-cli/commit/4f55514f9eefe091d57a17ac6a86b13a58883c45) | feat(vault-rewrite): crash-safe rewrite with trash, journal, and recovery | 2026-11-27 09:13:08 EST |
+| — | `4f55514` | feat(vault-rewrite): crash-safe rewrite with trash, journal, and recovery | 2026-11-27 09:13:08 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-qj.5](../../sessions/bbugyi200.apollo.bob-cli-qj.5.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-qj.5](../../sessions/bbugyi200.apollo.bob-cli-qj.5.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [bob-cli-qj.5.1.2](../../sessions/bbugyi200.apollo.bob-cli-qj.5.1.2.md) (session · 3) | bob-cli-qj.5.1 hood | completed 3 |
 | [bob-cli-qj.5.1.3](../bbugyi200.apollo.bob-cli-qj.5.1.3/README.md) | bob-cli-qj.5.1 hood | completed |
 | [bob-cli-qj.5.1.4](../bbugyi200.apollo.bob-cli-qj.5.1.4/README.md) | bob-cli-qj.5.1 hood | completed |

@@ -24,8 +24,8 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`59037b2`](https://github.com/bobs-org/bob-cli/commit/59037b2343f0b15cf7d98c5acdaf7223028e3d1c) | fix(snooze): correct test paths and anonymize vault example | 2026-11-26 14:06:20 EST |
-| bob-cli | [`4168e20`](https://github.com/bobs-org/bob-cli/commit/4168e2013a35cf08e11858c2d66a61d60f5f8a8b) | feat(prose): make prose the canonical note type and CLI | 2026-11-26 14:48:41 EST |
+| — | `59037b2` | fix(snooze): correct test paths and anonymize vault example | 2026-11-26 14:06:20 EST |
+| — | `4168e20` | feat(prose): make prose the canonical note type and CLI | 2026-11-26 14:48:41 EST |
 
 ## Variables
 
@@ -53,7 +53,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [bob-cli-qj.3](../bbugyi200.apollo.bob-cli-qj.3/README.md) | bob-cli-qj hood | completed |
 | [bob-cli-qj.4](../../sessions/bbugyi200.apollo.bob-cli-qj.4.md) (session · 3) | bob-cli-qj hood | completed 3 |
 | [bob-cli-qj.4](../bbugyi200.apollo.bob-cli-qj.4/README.md) | bob-cli-qj hood | completed |
-| [bob-cli-qj.5](../../sessions/bbugyi200.apollo.bob-cli-qj.5.md) (session · 3) | bob-cli-qj hood | active 1, completed 2 |
+| [bob-cli-qj.5](../../sessions/bbugyi200.apollo.bob-cli-qj.5.md) (session · 3) | bob-cli-qj hood | completed 2, dismissed 1 |
 | [bob-cli-qj.5.1.1](../bbugyi200.apollo.bob-cli-qj.5.1.1/README.md) | bob-cli-qj hood | completed |
 | [bob-cli-qj.5.1.2](../../sessions/bbugyi200.apollo.bob-cli-qj.5.1.2.md) (session · 3) | bob-cli-qj hood | completed 3 |
 | [bob-cli-qj.5.1.3](../bbugyi200.apollo.bob-cli-qj.5.1.3/README.md) | bob-cli-qj hood | completed |

@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-qj](../../users/bbugyi200/machines/apollo/hoods/bob-cli-qj/README.md) / [bob-cli-qj.5](../../sessions/bbugyi200.apollo.bob-cli-qj.5.md) / bob-cli-qj.5--plan
 
-**Global name:** `bbugyi200.apollo.bob-cli-qj.5--plan` · **State:** active · **Source run:** `run-5a8643521d57a7d02fce05a9a871ae07`
+**Global name:** `bbugyi200.apollo.bob-cli-qj.5--plan` · **State:** dismissed · **Source run:** `run-5a8643521d57a7d02fce05a9a871ae07`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-qj
 
@@ -12,7 +12,7 @@
 - Epic: [bob-cli-qj](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-qj/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-11-27T11:45:25.760823+00:00 → 2026-11-27T12:18:29.303153+00:00
+- Timing: 2026-11-27T06:45:25.760823 → 2026-11-27T07:18:29.684985
 - Commits: 0
 
 ## Files

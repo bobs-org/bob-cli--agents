@@ -45,16 +45,16 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| plan | bob-cli | [`46885db`](https://github.com/bobs-org/bob-cli/commit/46885dbf65778dd67a4b4de84c1c7c8647e84374) | fix(prose): green the canonical gate for extract and inline | 2026-11-27 15:48:12 EST |
-| code | bob-cli | [`3deb0bd`](https://github.com/bobs-org/bob-cli/commit/3deb0bd3adab6014338682e56675733325ba1c24) | fix(prose): keep link form and shortest fragments across extract and inline | 2026-11-27 16:29:14 EST |
-| 1 | bob-cli | [`5b2c530`](https://github.com/bobs-org/bob-cli/commit/5b2c53068ad86a0d585593f9779044281242f387) | fix(prose): keep link form and shortest fragments across extract and inline | 2026-11-27 16:45:36 EST |
-| 2 | bob-cli | [`7d48b7b`](https://github.com/bobs-org/bob-cli/commit/7d48b7b2490b1cfd4aeb2ba826c66c037c9db4f0) | fix(prose): keep link form and shortest fragments across extract and inline | 2026-11-27 17:48:38 EST |
+| plan | — | `46885db` | fix(prose): green the canonical gate for extract and inline | 2026-11-27 15:48:12 EST |
+| code | — | `3deb0bd` | fix(prose): keep link form and shortest fragments across extract and inline | 2026-11-27 16:29:14 EST |
+| 1 | — | `5b2c530` | fix(prose): keep link form and shortest fragments across extract and inline | 2026-11-27 16:45:36 EST |
+| 2 | — | `7d48b7b` | fix(prose): keep link form and shortest fragments across extract and inline | 2026-11-27 17:48:38 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-qj.5](bbugyi200.apollo.bob-cli-qj.5.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-qj.5](bbugyi200.apollo.bob-cli-qj.5.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [bob-cli-qj.5.1.1](../agents/bbugyi200.apollo.bob-cli-qj.5.1.1/README.md) | bob-cli-qj.5.1 hood | completed |
 | [bob-cli-qj.5.1.2](bbugyi200.apollo.bob-cli-qj.5.1.2.md) (session · 3) | bob-cli-qj.5.1 hood | completed 3 |
 | [bob-cli-qj.5.1.3](../agents/bbugyi200.apollo.bob-cli-qj.5.1.3/README.md) | bob-cli-qj.5.1 hood | completed |

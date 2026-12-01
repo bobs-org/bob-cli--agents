@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`cf414ce`](https://github.com/bobs-org/bob-cli/commit/cf414ce15c5489203abf81d308d9359d30214510) | refactor(prose): rename the article engine module to prose | 2026-11-26 12:15:08 EST |
+| — | `cf414ce` | refactor(prose): rename the article engine module to prose | 2026-11-26 12:15:08 EST |
 
 ## Neighbors
 
@@ -33,7 +33,7 @@
 | [bob-cli-qj.3](../bbugyi200.apollo.bob-cli-qj.3/README.md) | bob-cli-qj hood | completed |
 | [bob-cli-qj.4](../../sessions/bbugyi200.apollo.bob-cli-qj.4.md) (session · 3) | bob-cli-qj hood | completed 3 |
 | [bob-cli-qj.4](../bbugyi200.apollo.bob-cli-qj.4/README.md) | bob-cli-qj hood | completed |
-| [bob-cli-qj.5](../../sessions/bbugyi200.apollo.bob-cli-qj.5.md) (session · 3) | bob-cli-qj hood | active 1, completed 2 |
+| [bob-cli-qj.5](../../sessions/bbugyi200.apollo.bob-cli-qj.5.md) (session · 3) | bob-cli-qj hood | completed 2, dismissed 1 |
 | [bob-cli-qj.5.1.1](../bbugyi200.apollo.bob-cli-qj.5.1.1/README.md) | bob-cli-qj hood | completed |
 | [bob-cli-qj.5.1.2](../../sessions/bbugyi200.apollo.bob-cli-qj.5.1.2.md) (session · 3) | bob-cli-qj hood | completed 3 |
 | [bob-cli-qj.5.1.3](../bbugyi200.apollo.bob-cli-qj.5.1.3/README.md) | bob-cli-qj hood | completed |

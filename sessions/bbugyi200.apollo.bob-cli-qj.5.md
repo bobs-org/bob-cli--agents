@@ -8,7 +8,7 @@ Owner: `bbugyi200.apollo` · Hood: `bob-cli-qj` · Members: 3 · Bead: [bob-cli-
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-qj.5--plan [active]"]
+  n0["bob-cli-qj.5--plan [dismissed]"]
   n1["bob-cli-qj.5--gate [completed]"]
   n0 --> n1
   n2["bob-cli-qj.5--mon [completed]"]
@@ -19,7 +19,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | bob-cli-qj.5--plan | active | opus / claude | 2026-11-27T11:45:25.760823+00:00 → 2026-11-27T12:18:29.303153+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-qj.5--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-qj.5--plan/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-qj.5--plan | dismissed | opus / claude | 2026-11-27T06:45:25.760823 → 2026-11-27T07:18:29.684985 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-qj.5--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-qj.5--plan/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-qj.5--gate | completed | opus / claude | 2026-11-27T12:17:58.793695+00:00 → 2026-11-27T12:18:17.976665+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-qj.5--gate/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-qj.5--mon | completed | opus / claude | 2026-11-27T12:18:16.355151+00:00 → 2026-11-27T12:23:55.250426+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-qj.5--mon/chat.md) |
 
