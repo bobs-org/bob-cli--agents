@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s8](../../users/bbugyi200/machines/apollo/hoods/bob-cli-s8/README.md) / bob-cli-s8.12
 
-**Global name:** `bbugyi200.apollo.bob-cli-s8.12` · **State:** waiting · **Source run:** `run-6101fa8483fa3dd2409dfe74baeb4788`
+**Global name:** `bbugyi200.apollo.bob-cli-s8.12` · **State:** completed · **Source run:** `run-6101fa8483fa3dd2409dfe74baeb4788`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-s8
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-s8](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/README.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 20261130040815
-- Commits: 0
+- Timing: 2026-12-01T08:33:14.998165+00:00 → 2026-12-01T08:42:40.754817+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`cf98214`](https://github.com/bobs-org/bob-cli/commit/cf98214778e235524e2a97bb9e59a316b4ab4dae) | feat(memory): add Gap Time glossary and decisions | 2026-12-01 03:41:48 EST |
 
 ## Neighbors
 
