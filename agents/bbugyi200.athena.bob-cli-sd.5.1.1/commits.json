@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-eb4a5668ed44c62f79927b8aafad6ab8"}
+{"commits":[{"committed_at":1796129030,"sha":"78c9265bb820589f281e2ed7f689340f1151edbd","subject":"feat(capture): compose label-policy dependent moves before close"}],"schema_version":2,"source_run_id":"run-eb4a5668ed44c62f79927b8aafad6ab8"}
