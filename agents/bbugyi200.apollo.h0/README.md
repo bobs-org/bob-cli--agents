@@ -21,4 +21,4 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [h0.f0](../../sessions/bbugyi200.apollo.h0.f0.md) (session · 6) | descendant | active 1, completed 4, failed 1 |
+| [h0.f0](../../sessions/bbugyi200.apollo.h0.f0.md) (session · 6) | descendant | completed 5, failed 1 |

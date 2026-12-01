@@ -33,11 +33,11 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | bob-cli | [`e5cffa4`](https://github.com/bobs-org/bob-cli/commit/e5cffa4048b1c1dc33a1f1c93dc511a7e018a790) | feat(capture): expand dot to Work Log star | 2026-11-30 12:55:44 EST |
+| code | — | `e5cffa4` | feat(capture): expand dot to Work Log star | 2026-11-30 12:55:44 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [gp.f0](bbugyi200.apollo.gp.f0.md) (session · 3) | descendant | completed 3 |
-| [gp.f0.f0](../agents/bbugyi200.apollo.gp.f0.f0/README.md) | descendant | active |
+| [gp.f0.f0](../agents/bbugyi200.apollo.gp.f0.f0/README.md) | descendant | dismissed |

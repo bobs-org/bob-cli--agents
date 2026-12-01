@@ -22,7 +22,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`d96ba06`](https://github.com/bobs-org/bob-cli/commit/d96ba06afab161874fa2a1d78699cc7e76ec9d59) | fix(refs): explain off-PATH xelatex | 2026-12-01 13:37:11 EST |
+| — | `d96ba06` | fix(refs): explain off-PATH xelatex | 2026-12-01 13:37:11 EST |
 
 ## Variables
 

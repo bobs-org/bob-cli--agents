@@ -22,4 +22,4 @@
 | Agent | Relation | State |
 |---|---|---|
 | [gp](../../sessions/bbugyi200.apollo.gp.md) (session · 5) | ancestor | completed 5 |
-| [gp.f0.f0](../bbugyi200.apollo.gp.f0.f0/README.md) | descendant | active |
+| [gp.f0.f0](../bbugyi200.apollo.gp.f0.f0/README.md) | descendant | dismissed |

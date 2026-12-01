@@ -21,11 +21,11 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`1f5a298`](https://github.com/bobs-org/bob-cli/commit/1f5a298e7f408f19a8d2acb368a91397cbe936d0) | feat(capture): take a Work Log star entry on the close line | 2026-11-30 14:49:56 EST |
+| — | `1f5a298` | feat(capture): take a Work Log star entry on the close line | 2026-11-30 14:49:56 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [gp](../../sessions/bbugyi200.apollo.gp.md) (session · 5) | ancestor | completed 5 |
-| [gp.f0.f0](../bbugyi200.apollo.gp.f0.f0/README.md) | descendant | active |
+| [gp.f0.f0](../bbugyi200.apollo.gp.f0.f0/README.md) | descendant | dismissed |

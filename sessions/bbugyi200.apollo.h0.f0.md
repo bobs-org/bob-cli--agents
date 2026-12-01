@@ -11,7 +11,7 @@ flowchart TD
   n0["h0.f0--1 [completed]"]
   n1["h0.f0--gate [completed]"]
   n0 --> n1
-  n2["h0.f0--mon-0 [active]"]
+  n2["h0.f0--mon-0 [completed]"]
   n0 --> n2
   n3["h0.f0--code [completed]"]
   n0 --> n3
@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-1"></a>1 | h0.f0--1 | completed | gpt-6-luna / codex | 2026-12-01T19:06:41.166794+00:00 → 2026-12-01T19:13:13.083300+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.h0.f0--1/prompt.md) | [Chat](../agents/bbugyi200.apollo.h0.f0--1/chat.md) |
 | <a id="member-gate"></a>gate | h0.f0--gate | completed | opus / claude | 2026-12-01T18:10:31.634334+00:00 → 2026-12-01T18:11:37.622754+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.h0.f0--gate/chat.md) |
-| <a id="member-mon-0"></a>mon-0 | h0.f0--mon-0 | active | gpt-6-luna / codex | 2026-12-01T19:11:22.510371+00:00 | 0 | — | — |
+| <a id="member-mon-0"></a>mon-0 | h0.f0--mon-0 | completed | gpt-6-luna / codex | 2026-12-01T19:11:22.510371+00:00 → 2026-12-01T19:42:26.587781+00:00 | 0 | — | — |
 | <a id="member-code"></a>code | h0.f0--code | completed | gpt-6-luna / codex | 2026-12-01T18:12:06.989330+00:00 → 2026-12-01T18:37:50.366158+00:00 | [1](../agents/bbugyi200.apollo.h0.f0--code/README.md#commits) | [Prompt](../agents/bbugyi200.apollo.h0.f0--code/prompt.md) | [Chat](../agents/bbugyi200.apollo.h0.f0--code/chat.md) |
 | <a id="member-plan"></a>plan | h0.f0--plan | completed | opus / claude | 2026-12-01T18:01:16.014076+00:00 → 2026-12-01T18:10:05.285342+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.h0.f0--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.h0.f0--plan/chat.md) |
 | <a id="member-mon"></a>mon | h0.f0--mon | failed | gpt-6-luna / codex | 2026-12-01T18:35:17.297666+00:00 → 2026-12-01T19:06:14.881127+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.h0.f0--mon/chat.md) |
@@ -36,7 +36,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | bob-cli | [`d96ba06`](https://github.com/bobs-org/bob-cli/commit/d96ba06afab161874fa2a1d78699cc7e76ec9d59) | fix(refs): explain off-PATH xelatex | 2026-12-01 13:37:11 EST |
+| code | — | `d96ba06` | fix(refs): explain off-PATH xelatex | 2026-12-01 13:37:11 EST |
 
 ## Variables
 
