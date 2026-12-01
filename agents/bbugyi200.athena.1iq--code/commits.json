@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1796159007,"sha":"14a3d33c03e4d430216915425890068ce01f33f3","subject":"fix(gcal): remove departed rows on forced sync -F"}],"schema_version":2,"source_run_id":"run-c17bfc31dc49576ca9c427410f7556ce"}
