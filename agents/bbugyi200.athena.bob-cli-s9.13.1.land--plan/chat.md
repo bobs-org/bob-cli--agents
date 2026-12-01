@@ -1,37 +1,38 @@
 # Chat History - ace-run (bob-cli-s9.13.1.land--plan)
 
-- **TIMESTAMP:** 2026-12-01 02:29:17 EST
-- **MODEL:** codex/gpt-6-astra
+- **TIMESTAMP:** 2026-12-01 09:06:38 EST
+- **MODEL:** claude/opus
 - **AGENT:** bob-cli-s9.13.1.land--plan
 
-**Plan:** /home/bryan/.sase/plans/202612/obsidian_perf_finish_landing.md
+# Monitor handoff
 
+This agent delegated the remaining work to a monitor turn.
+Monitor ID: fy9ey9yz07ke
+Inspect with: sase monitor show fy9ey9yz07ke
+Monitor turn: bob-cli-s9.13.1.land--mon
+Directory: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_16/sase/repos/linked/bob-plugins
 
-## Proposed Plan Preview
+Command:
 
-*Plan submitted for review.*
+```sh
+test -z "$(git status --porcelain)" && grep -q sourceVaultIntegrity scripts/obsidian-perf.cjs && git log -1 --format="plugin source %H %s" && node --version && node scripts/run-obsidian-perf-repeat.cjs --vault /home/bryan/bob --executable /snap/obsidian/current/app/obsidian --bob-binary /home/bryan/.cargo/bin/bob --output-dir /tmp/obsidian-perf-repeat-20261201-land-ro --fixture-date 2026-12-01
+```
 
-**Plan file:** `/home/bryan/.sase/plans/202612/obsidian_perf_finish_landing.md`
+Reason:
 
-> - **PARENT:**
->   [202611/obsidian_performance_harness.md](202611/obsidian_performance_harness.md)
-> - **BEAD:** bob-cli-s9.13.1
-> # Finish the Obsidian profiler and land its epic
-> Repair the measurement defects found while landing **bob-cli-s9.13.1**, then finish that
-> epic and its parent **phase bob-cli-s9.13**. This is remaining work for
-> `plan:202611/obsidian_performance_harness.md`, not a new performance feature. One coder
-> can finish the bounded tooling repairs, run the existing measurement matrix through SASE
-> monitors, and perform the closeout below. There is no separate land agent for this tale.
-> ## Existing work and audit evidence
+bob-cli-s9.13.1 landing: run two comparable full three-scenario live-vault profiler matrices (10 runs, 3 warmups, load-gated) from the committed read-only-source repair
 
-*See full plan file for details.*
+Next action:
+
+Finish the bob-cli-s9.13.1 landing from this repeat-driver result. IF THE DRIVER EXITED 0: (1) Inspect all six files in /tmp/obsidian-perf-repeat-20261201-land-ro (obsidian-perf-repeat-1/-2/-comparison .json and .md). Require pluginSourceDirty=false and pluginSourceSha equal to the bob-plugins commit containing sourceVaultIntegrity, non-null obsidianVersion, identical provenance across runs, 3 scenarios each with >=10 steady-state samples per supported operation, walk/close_task unsupported only in third-party-only, nonzero plugin:<id> CPU buckets, close_task medians without ~40 s fallback waits, and all privacy flags false. Grep all six for /home/bryan, bryanbugyi, /tmp/bob-obsidian-perf, PRIVATE_SYNTHETIC and the fixed probe sentence; any hit blocks publication. (2) Read reference memory sase_artifacts.md, then register the six files with sase artifact create linked to bob-cli-s9.13.1 and bob-cli-s9.13. (3) Append a bead note on bob-cli-s9.13.1: artifact refs, exact reproduction command, provenance, numeric summary (plugin CPU leaders and unknown fraction, actual ablation difference, startup/idle, first-use/min/median/p95 per scenario, Long Tasks, coverage including editorExtensions/viewPluginFactory explicitly incomplete, run1-vs-run2 median variation), and limitations (athena-only, CDP overhead, no product speedup claim, no Mac memory-pressure extrapolation). (4) bob plugins sync --repo <this opened bob-plugins checkout> --no-pull (expect no-op; never -F). (5) sase bead epic-symbols bob-cli-s9.13.1 (none expected), then close normally: sase bead close bob-cli-s9.13.1 --note covering the verified repairs (including the read-only source guard), both matrices and artifact refs, this session gates (npm build/test/validate/docs:gen/docs:check, synthetic smoke, isolated and deployed rollout smokes), governing decisions honored (decision-rules-are-read-at-planning-time, cabinets-absorb-catalogs-at-render-time, ctrl-enter-leaves-pre, bob-cli-releases-ride-a-daily-train; sync_interval s60, walk_marks_lazy, Dataview pills preserved), drift integration, and every follow-up outcome from epic notes #2 and the 2026-12-01 landing note. Never --force. (6) Record that just symvision has no recipe in bob-cli. (7) Open the plans sidecar via /sase_repo and set status: done in the frontmatter of 202611/obsidian_performance_harness.md (PLAN path from sase bead read). (8) sase bead read bob-cli-s9.13 -r "Verify child completed the parent phase"; confirm it is a phase, that the profiler, effective bundle/CPU gates, evidence, and Dataview-pills requirement fulfill it; run sase bead epic-symbols bob-cli-s9.13; close only that phase with a specific note. Leave bob-cli-s9 and its plan to their land agent. Finish via /sase_final with a commit decision for every changed repo. IF THE DRIVER FAILED OR TIMED OUT: no reports were published; diagnose from the retained output, fix gesture races or harness defects rather than raising deadlines, rerun focused offline tests, note the exact command/failure on bob-cli-s9.13.1, and restage the same repeat with a fresh output dir through /sase_monitor; close nothing.
+
 
 ## Prompt
 
+%id(land, clan=bob-cli-s9.13.1, bead=bob-cli-s9.13.1)
 %auto
 #gh:gh_bobs-org__bob-cli
-%id(land, clan=bob-cli-s9.13.1, bead=bob-cli-s9.13.1)
-%model:@large
+%m:@xlarge 
 %w(bob-cli-s9.13.1.3, for_epic=false)
 %w(bead=bob-cli-s9.13.1.1)
 %w(bead=bob-cli-s9.13.1.2)
@@ -106,32 +107,68 @@ and report it in your final response.
 
 ## Response
 
-I’ll audit the epic, child notes, source, and commits, then check later changes for integration gaps. I’ll use the SASE memory and finalization skills and follow the landing workflow if I find remaining work.
+I'm reviewing the epic's notes and children; next I'll check the bob-plugins history and the state of the current repair.
 
+Picking up where the last landing agent stopped: the focused profile failed because the live vault changed mid-run. Reading the vault conventions next, then the guard code.
 
-The notes show required work is still incomplete: the second baseline run failed, the close-task timing includes roughly 40 seconds of harness waits, and the new CPU gate fails intermittently on unchanged code. I’m checking the source and plan to separate epic work from unrelated follow-ups before proposing the remaining work.
+Now the code change: a testable `sourceVaultIntegrity` helper, a read-only assertion inside the sandbox, and truthful report fields.
 
+Read-only detection confirmed (`EROFS` inside bwrap, writable outside). Now export, tests, and docs.
 
-The code confirms the measurement gaps: note opens bypass the quick switcher, walk can fall back to an internal helper, and close-task can report success after directly rewriting the checkbox. Save also sends Ctrl+S after switching away from the edited note. These are epic defects; they need correction before the repeated baseline can support the parent phases.
+Offline tests pass 48/48. Now the focused all-enabled probe against the live vault (diagnostic only; dirty tree, so not publishable):
 
+The focused probe passed for the first time (5 min). Inspecting the report for fidelity:
 
-I found two more fidelity gaps: installing managed bundles deletes their copied settings, and the CPU fixture reports typing and cursor changes without changing document text or selection. The bundle ceilings still cover current plugins.
+All five gates pass (build, test, validate, docs:gen, docs:check). Checking that the two remaining `setValue` calls are untimed reset paths, and pulling the test summary:
 
-I’m using `sase_new_task` to triage the unrelated docs-link proposal and `sase_plan` for a bounded repair tale. That tale will include closing this epic and parent phase `bob-cli-s9.13`.
+Every bundle stays under its ceiling after the stats commit (`bob-mail` is closest at 99.2%), and no post-audit commit adds an editor extension or touches the harness. Deploying:
 
+Deploy is a no-op: 34 files unchanged, since this repair touches scripts only. Checking the documented post-sync deployment smoke:
 
-The published baseline has no `plugin:<id>` CPU buckets, so it does not yet deliver plugin attribution. Its fixtures also changed across midnight, and the dirty-state probe uses an invalid Git option.
+Running the documented rollout smoke: the isolated check, then the post-sync deployed-vault gate.
 
-All 25 offline/bundle tests and both CPU tests pass on the current tree, which shows those checks miss these gaps. I’ve triaged every child proposal: the profiler defects stay in scope, documentation and sync were completed, and the unrelated docs URL already has a source fix.
+The deployed-vault gate needs an X display too ("unrun" is not a pass). Rerunning under Xvfb:
 
+Already tracked: `bob-cli-sa`'s landing corroborated it into `bob-cli-cd`, so I won't file a duplicate. Loading the monitor skill to stage the repeat matrices:
 
-The repair tale validates with no warnings. It covers the measurement defects, current-plugin integration, two comparable baseline runs, and normal closeout of both `bob-cli-s9.13.1` and parent phase `bob-cli-s9.13`. I’m staging it now; both beads remain open.
+Before staging, I'll record this turn's progress and the triage outcomes on the epic. Then I'll check `/sase_final` for the commit-then-monitor ordering.
 
+Staging the repeat-matrix monitor. It starts only after this turn's finalizer commits the bob-plugins repair, so both matrices record clean committed provenance.
 
-The epic remains open. The audit found invalid gesture measurements, missing plugin CPU attribution, lost copied settings, incomplete CPU-workload coverage, and missing repeatability evidence.
+Staged as monitor `fy9ey9`. Now the final declaration with an explicit commit so the monitor sees clean committed source:
 
-I validated and staged a **medium repair tale** that includes closing this epic and parent phase `bob-cli-s9.13`. Every child follow-up was triaged and recorded.
+I cleared the blocker that stopped the last landing agent, but `bob-cli-s9.13.1` is still open. The two required comparison profiles of the full vault (all three plugin configurations each) haven't run yet. They're staged as monitor `fy9ey9` and start once this turn's commit lands.
 
-Current focused tests pass **27/27**, but miss these defects. No `just check-full` was run.
+**The blocker:** the profiler compared a fingerprint of `~/bob` before and after the run, and failed if it changed. The vault gets a sync commit about once a minute while the Mac is in use (about 25 between 08:05 and 08:41). The profiler can't write to the vault anyway, because its sandbox mounts it read-only. So the check only ever caught Mac sync edits, and any run of more than a few minutes against `~/bob` failed.
 
-The [planning skill](/home/bryan/.codex/skills/sase_plan/SKILL.md) requires “never wait for your own staged proposal,” so this turn ends with the repair workflow staged.
+**The fix (bob-plugins, `scripts/obsidian-perf.cjs`):**
+- Inside the sandbox, the profiler now confirms the source vault is not writable and refuses to start if it is. I tested that the read-only mount rejects writes under bwrap.
+- Concurrent vault changes are now recorded in the report (`input.sourceChangedDuringProfile`) instead of failing the run.
+- A change to the profiler's own frozen copy of the vault still fails the run.
+- Added offline tests and updated `docs/develop/validation.md`.
+
+**Verified this turn:**
+- **Offline tests:** 48/48 pass.
+- **Single-configuration probe:** this is the first time it has passed against the live vault (5 min, diagnostic only, run from uncommitted code). It recorded that the vault changed mid-run, which confirms the cause. It also fixes earlier report defects:
+  - the Obsidian version (1.15.1) is now recorded;
+  - CPU time is attributed to individual plugins, led by ledger-tools, block-id-prompt and dataview;
+  - closing a task takes about 2.4 s instead of the old ~40 s of fallback waiting.
+- **Package and docs checks:** `npm run build`, `npm test` (10,744 passed, 0 failed, 4 skipped; perf 30/30), `npm run validate`, `docs:gen` and `docs:check` all pass. The editor CPU check passed at host load 7: 8.27 ms typing and 10.36 ms cursor against a 14 ms budget.
+- **Real-Obsidian smoke on a synthetic vault:** passes for all three configurations.
+- **Deploy:** `bob plugins sync` copied nothing (34 files unchanged), as expected for a scripts-only change. The startup smoke passes both in isolation and against the live vault.
+
+**Other checks:**
+- Commits that landed after the previous audit don't affect the profiler: the bob-plugins stats work and the bob-cli capture/cache changes. All 12 plugin bundles are under their size limits; `bob-mail` is closest at 99.2%.
+- Neither bead has any epic-symbol entries, and bob-cli has no `symvision` recipe.
+- All proposed follow-ups from the child beads were already triaged; I rechecked them. The repairs they asked for are done apart from these two pending runs, and no new tasks were needed.
+- The sync warning about `bob-emoji` files committed in the vault's Git repo is already tracked as `bob-cli-cd`.
+- The two unavailable editor-extension hooks are reported as incomplete in each report. The approved repair plan allows that, so I didn't treat it as a blocker.
+
+I recorded all of this on the epic.
+
+**What happens next:** monitor `fy9ey9` waits for host load to stay below 5, then runs the two comparison profiles. That could take up to about 10 hours with load waits. Its follow-up agent will:
+1. Check the six reports for fidelity and private data, publish them as artifacts, and note the results on the epic.
+2. Close `bob-cli-s9.13.1` and mark its plan done.
+3. Close parent phase `bob-cli-s9.13`, leaving the top-level epic `bob-cli-s9` open.
+
+If either profile fails, the follow-up diagnoses it, restages the runs, and closes nothing.
