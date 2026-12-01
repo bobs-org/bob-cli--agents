@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1796098621,"sha":"c207dda5f5ada0225c9abc13722a2236d1634651","subject":"fix(completion): suppress vault-cache writes during completion providers"}],"schema_version":2,"source_run_id":"run-3edf9dd8376c32a19f873a227907dccf"}
