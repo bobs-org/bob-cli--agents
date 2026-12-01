@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-dfb52342843377bbe40b6ac77242d363"}
+{"commits":[{"committed_at":1796163889,"sha":"cb610dd733901afd0b4029a032a8e6bd0c5e173d","subject":"feat(capture): collect line-owned clip source anchors behind a grammar-40 adapter"}],"schema_version":2,"source_run_id":"run-dfb52342843377bbe40b6ac77242d363"}
