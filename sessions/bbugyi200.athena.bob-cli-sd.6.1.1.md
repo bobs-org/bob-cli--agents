@@ -11,7 +11,7 @@ flowchart TD
   n0["bob-cli-sd.6.1.1--plan [completed]"]
   n1["bob-cli-sd.6.1.1--mon [completed]"]
   n0 --> n1
-  n2["bob-cli-sd.6.1.1--1 [active]"]
+  n2["bob-cli-sd.6.1.1--1 [completed]"]
   n0 --> n2
 ```
 
@@ -21,7 +21,13 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | bob-cli-sd.6.1.1--plan | completed | grok-4.6 / grok | 2026-12-01T16:41:48.007825+00:00 → 2026-12-01T17:18:46.417832+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-sd.6.1.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-sd.6.1.1--plan/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-sd.6.1.1--mon | completed | grok-4.6 / grok | 2026-12-01T17:17:03.455667+00:00 → 2026-12-01T17:30:12.127500+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-sd.6.1.1--mon/chat.md) |
-| <a id="member-1"></a>1 | bob-cli-sd.6.1.1--1 | active | grok-4.6 / grok | 2026-12-01T17:30:12.034454+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-sd.6.1.1--1/prompt.md) | — |
+| <a id="member-1"></a>1 | bob-cli-sd.6.1.1--1 | completed | grok-4.6 / grok | 2026-12-01T17:30:12.034454+00:00 → 2026-12-01T17:45:58.483530+00:00 | [1](../agents/bbugyi200.athena.bob-cli-sd.6.1.1--1/README.md#commits) | [Prompt](../agents/bbugyi200.athena.bob-cli-sd.6.1.1--1/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-sd.6.1.1--1/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| 1 | bob-cli | [`39fb71c`](https://github.com/bobs-org/bob-cli/commit/39fb71cb902ad04d7ef960cb2df1cca19957cbd5) | feat(capture): expose crate-internal relate planner adapter | 2026-12-01 12:45:13 EST |
 
 ## Neighbors
 

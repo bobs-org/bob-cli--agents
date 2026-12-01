@@ -24,7 +24,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-sd.6](../../sessions/bbugyi200.athena.bob-cli-sd.6.md) (session · 3) | ancestor | active 1, completed 2 |
-| [bob-cli-sd.6.1.1](../../sessions/bbugyi200.athena.bob-cli-sd.6.1.1.md) (session · 3) | bob-cli-sd.6.1 hood | active 1, completed 2 |
+| [bob-cli-sd.6.1.1](../../sessions/bbugyi200.athena.bob-cli-sd.6.1.1.md) (session · 3) | bob-cli-sd.6.1 hood | completed 3 |
 | [bob-cli-sd.6.1.land](../bbugyi200.athena.bob-cli-sd.6.1.land/README.md) | bob-cli-sd.6.1 hood | waiting |
 | [bob-cli-sd.1](../bbugyi200.athena.bob-cli-sd.1/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.10](../bbugyi200.athena.bob-cli-sd.10/README.md) | bob-cli-sd hood | waiting |

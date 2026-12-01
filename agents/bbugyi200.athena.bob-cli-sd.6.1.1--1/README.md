@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-sd](../../users/bbugyi200/machines/athena/hoods/bob-cli-sd/README.md) / [bob-cli-sd.6.1.1](../../sessions/bbugyi200.athena.bob-cli-sd.6.1.1.md) / bob-cli-sd.6.1.1--1
 
-**Global name:** `bbugyi200.athena.bob-cli-sd.6.1.1--1` · **State:** active · **Source run:** `run-c207739b27f4dd25c516325f51b1c118`
+**Global name:** `bbugyi200.athena.bob-cli-sd.6.1.1--1` · **State:** completed · **Source run:** `run-c207739b27f4dd25c516325f51b1c118`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-sd
 
@@ -11,12 +11,18 @@
 - Bead: [bob-cli-sd.6.1.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/bob-cli-sd.6.1.1.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-01T17:30:12.034454+00:00
-- Commits: 0
+- Timing: 2026-12-01T17:30:12.034454+00:00 → 2026-12-01T17:45:58.483530+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`39fb71c`](https://github.com/bobs-org/bob-cli/commit/39fb71cb902ad04d7ef960cb2df1cca19957cbd5) | feat(capture): expose crate-internal relate planner adapter | 2026-12-01 12:45:13 EST |
 
 ## Neighbors
 
