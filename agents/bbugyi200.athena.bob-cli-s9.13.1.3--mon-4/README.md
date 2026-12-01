@@ -40,7 +40,7 @@
 | [bob-cli-s9.11.1.3](../../sessions/bbugyi200.athena.bob-cli-s9.11.1.3.md) (session · 3) | bob-cli-s9 hood | completed 3 |
 | [bob-cli-s9.11.1.4](../bbugyi200.athena.bob-cli-s9.11.1.4/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.11.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.11.1.land.md) (session · 3) | bob-cli-s9 hood | completed 3 |
-| [bob-cli-s9.12](../bbugyi200.athena.bob-cli-s9.12/README.md) | bob-cli-s9 hood | waiting |
+| [bob-cli-s9.12](../../sessions/bbugyi200.athena.bob-cli-s9.12.md) (session · 3) | bob-cli-s9 hood | completed 2, failed 1 |
 | [bob-cli-s9.14](../bbugyi200.athena.bob-cli-s9.14/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.15](../bbugyi200.athena.bob-cli-s9.15/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.16](../bbugyi200.athena.bob-cli-s9.16/README.md) | bob-cli-s9 hood | waiting |

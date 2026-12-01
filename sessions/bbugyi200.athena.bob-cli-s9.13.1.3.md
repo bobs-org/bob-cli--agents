@@ -17,19 +17,19 @@ flowchart TD
   n0 --> n3
   n4["bob-cli-s9.13.1.3--5 [completed]"]
   n0 --> n4
-  n5["bob-cli-s9.13.1.3--1 [completed]"]
+  n5["bob-cli-s9.13.1.3--plan [completed]"]
   n0 --> n5
-  n6["bob-cli-s9.13.1.3--mon-4 [active]"]
+  n6["bob-cli-s9.13.1.3--mon [active]"]
   n0 --> n6
-  n7["bob-cli-s9.13.1.3--mon-3 [failed]"]
+  n7["bob-cli-s9.13.1.3--1 [completed]"]
   n0 --> n7
-  n8["bob-cli-s9.13.1.3--mon-0 [failed]"]
+  n8["bob-cli-s9.13.1.3--mon-4 [active]"]
   n0 --> n8
-  n9["bob-cli-s9.13.1.3--4 [completed]"]
+  n9["bob-cli-s9.13.1.3--mon-3 [failed]"]
   n0 --> n9
-  n10["bob-cli-s9.13.1.3--mon [failed]"]
+  n10["bob-cli-s9.13.1.3--mon-0 [failed]"]
   n0 --> n10
-  n11["bob-cli-s9.13.1.3--plan [completed]"]
+  n11["bob-cli-s9.13.1.3--4 [completed]"]
   n0 --> n11
 ```
 
@@ -42,13 +42,13 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-mon-1"></a>mon-1 | bob-cli-s9.13.1.3--mon-1 | failed | grok-4.6 / grok | 2026-11-30T18:42:34.474112+00:00 → 2026-11-30T19:02:28.076726+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.3--mon-1/chat.md) |
 | <a id="member-mon-2"></a>mon-2 | bob-cli-s9.13.1.3--mon-2 | failed | grok-4.6 / grok | 2026-11-30T19:10:33.170337+00:00 → 2026-11-30T19:25:00.315012+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.3--mon-2/chat.md) |
 | <a id="member-5"></a>5 | bob-cli-s9.13.1.3--5 | completed | grok-4.6 / grok | 2026-11-30T19:36:13.842507+00:00 → 2026-11-30T19:45:55.600816+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.13.1.3--5/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.3--5/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-s9.13.1.3--plan | completed | muse-spark-1.3-contributor / muse | 2026-11-30T23:14:47.211388+00:00 → 2026-12-01T01:30:19.118995+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.13.1.3--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.3--plan/chat.md) |
+| <a id="member-mon"></a>mon | bob-cli-s9.13.1.3--mon | active | muse-spark-1.3-contributor / muse | 2026-12-01T01:28:00.683531+00:00 | 0 | — | — |
 | <a id="member-1"></a>1 | bob-cli-s9.13.1.3--1 | completed | grok-4.6 / grok | 2026-11-30T18:18:53.012351+00:00 → 2026-11-30T18:27:56.114510+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.13.1.3--1/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.3--1/chat.md) |
 | <a id="member-mon-4"></a>mon-4 | bob-cli-s9.13.1.3--mon-4 | active | grok-4.6 / grok | 2026-11-30T19:43:53.889242+00:00 | 0 | — | — |
 | <a id="member-mon-3"></a>mon-3 | bob-cli-s9.13.1.3--mon-3 | failed | grok-4.6 / grok | 2026-11-30T19:32:38.637875+00:00 → 2026-11-30T19:36:14.145937+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.3--mon-3/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | bob-cli-s9.13.1.3--mon-0 | failed | grok-4.6 / grok | 2026-11-30T18:25:54.536390+00:00 → 2026-11-30T18:34:42.466110+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.3--mon-0/chat.md) |
 | <a id="member-4"></a>4 | bob-cli-s9.13.1.3--4 | completed | grok-4.6 / grok | 2026-11-30T19:24:59.880271+00:00 → 2026-11-30T19:34:25.209982+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.13.1.3--4/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.3--4/chat.md) |
-| <a id="member-mon"></a>mon | bob-cli-s9.13.1.3--mon | failed | grok-4.6 / grok | 2026-11-30T18:09:19.644763+00:00 → 2026-11-30T18:18:53.295296+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.3--mon/chat.md) |
-| <a id="member-plan"></a>plan | bob-cli-s9.13.1.3--plan | completed | grok-4.6 / grok | 2026-11-30T17:58:28.851701+00:00 → 2026-11-30T18:11:04.355601+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.13.1.3--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.3--plan/chat.md) |
 
 ## Neighbors
 
@@ -76,7 +76,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s9.11.1.3](bbugyi200.athena.bob-cli-s9.11.1.3.md) (session · 3) | bob-cli-s9 hood | completed 3 |
 | [bob-cli-s9.11.1.4](../agents/bbugyi200.athena.bob-cli-s9.11.1.4/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.11.1.land](bbugyi200.athena.bob-cli-s9.11.1.land.md) (session · 3) | bob-cli-s9 hood | completed 3 |
-| [bob-cli-s9.12](../agents/bbugyi200.athena.bob-cli-s9.12/README.md) | bob-cli-s9 hood | waiting |
+| [bob-cli-s9.12](bbugyi200.athena.bob-cli-s9.12.md) (session · 3) | bob-cli-s9 hood | completed 2, failed 1 |
 | [bob-cli-s9.14](../agents/bbugyi200.athena.bob-cli-s9.14/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.15](../agents/bbugyi200.athena.bob-cli-s9.15/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.16](../agents/bbugyi200.athena.bob-cli-s9.16/README.md) | bob-cli-s9 hood | waiting |
