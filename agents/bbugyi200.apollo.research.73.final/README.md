@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.73.final
 
-**Global name:** `bbugyi200.apollo.research.73.final` · **State:** waiting · **Source run:** `run-b5ce929bcd68352f399512ac2b061548`
+**Global name:** `bbugyi200.apollo.research.73.final` · **State:** completed · **Source run:** `run-b5ce929bcd68352f399512ac2b061548`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: claude-fable-5
 - Provider: claude
-- Timing: 20261201133134
+- Timing: 2026-12-01T19:01:37.956002+00:00 → 2026-12-01T19:18:49.556215+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/capture\_type\_auto\_apply/capture\_type\_auto\_apply\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261201133134/capture\_type\_auto\_appl… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/capture_type_auto_apply/capture_type_auto_apply__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201133134/capture_type_auto_apply__final-327861a11ac0.md
+  ref: file:explicit:3a19a2c1bbb1f09398930133
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_13/sase/repos/research/202612/capture_type_auto_apply/capture_type_auto_apply__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 

@@ -23,7 +23,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-sq.2](../bbugyi200.apollo.bob-cli-sq.2/README.md) | bob-cli-sq hood | completed |
-| [bob-cli-sq.3](../bbugyi200.apollo.bob-cli-sq.3/README.md) | bob-cli-sq hood | waiting |
+| [bob-cli-sq.3](../../sessions/bbugyi200.apollo.bob-cli-sq.3.md) (session · 3) | bob-cli-sq hood | completed 3 |
 | [bob-cli-sq.4](../bbugyi200.apollo.bob-cli-sq.4/README.md) | bob-cli-sq hood | waiting |
 | [bob-cli-sq.5](../bbugyi200.apollo.bob-cli-sq.5/README.md) | bob-cli-sq hood | waiting |
 | [bob-cli-sq.6](../bbugyi200.apollo.bob-cli-sq.6/README.md) | bob-cli-sq hood | waiting |
