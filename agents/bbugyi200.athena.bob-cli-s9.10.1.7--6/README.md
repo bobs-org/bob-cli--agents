@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.10.1.7](../../sessions/bbugyi200.athena.bob-cli-s9.10.1.7.md) / bob-cli-s9.10.1.7--6
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.10.1.7--6` · **State:** active · **Source run:** `run-4a13dafcdc230c50044b91c5bbc7a1bc`
+**Global name:** `bbugyi200.athena.bob-cli-s9.10.1.7--6` · **State:** completed · **Source run:** `run-4a13dafcdc230c50044b91c5bbc7a1bc`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -11,12 +11,18 @@
 - Bead: [bob-cli-s9.10.1.7](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.10.1.7.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-01T06:46:58.785363+00:00
-- Commits: 0
+- Timing: 2026-12-01T06:46:58.785363+00:00 → 2026-12-01T07:42:52.941492+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`0594490`](https://github.com/bobs-org/bob-cli/commit/059449053911a6788875a5e9e5bd9657ff1fceab) | fix(capture): skip non-task routes in related calibration | 2026-12-01 02:41:54 EST |
 
 ## Neighbors
 
