@@ -17,7 +17,7 @@ flowchart TD
   n0 --> n3
   n4["1h1--plan [completed]"]
   n0 --> n4
-  n5["1h1--mon-0 [active]"]
+  n5["1h1--mon-0 [failed]"]
   n0 --> n5
 ```
 
@@ -30,4 +30,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-code"></a>code | 1h1--code | completed | gpt-6-luna / codex | 2026-11-27T14:13:15.364490+00:00 → 2026-11-27T14:30:29.617269+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.1h1--code/prompt.md) | [Chat](../agents/bbugyi200.athena.1h1--code/chat.md) |
 | <a id="member-mon"></a>mon | 1h1--mon | failed | gpt-6-luna / codex | 2026-11-27T14:29:21.484389+00:00 → 2026-11-27T14:33:28.437219+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.1h1--mon/chat.md) |
 | <a id="member-plan"></a>plan | 1h1--plan | completed | opus / claude | 2026-11-27T14:04:13.183203+00:00 → 2026-11-27T14:12:01.531063+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.1h1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.1h1--plan/chat.md) |
-| <a id="member-mon-0"></a>mon-0 | 1h1--mon-0 | active | gpt-6-luna / codex | 2026-11-27T14:45:07.820115+00:00 | 0 | — | — |
+| <a id="member-mon-0"></a>mon-0 | 1h1--mon-0 | failed | gpt-6-luna / codex | 2026-11-27T14:45:07.820115+00:00 → 2026-11-27T14:54:07.336656+00:00 | 0 | — | — |
