@@ -1,46 +1,30 @@
 # Chat History - ace-run (bob-cli-s9.13.1.3--1)
 
-- **TIMESTAMP:** 2026-11-30 13:27:42 EST
-- **MODEL:** grok/grok-4.6
+- **TIMESTAMP:** 2026-11-30 22:20:53 EST
+- **MODEL:** muse/muse-spark-1.3-contributor
 - **AGENT:** bob-cli-s9.13.1.3--1
 
 # Monitor handoff
 
 This agent delegated the remaining work to a monitor turn.
-Monitor ID: k6wdydyr1s0e
-Inspect with: sase monitor show k6wdydyr1s0e
+Monitor ID: x8vy3gsrr9fg
+Inspect with: sase monitor show x8vy3gsrr9fg
 Monitor turn: bob-cli-s9.13.1.3--mon-0
-Directory: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/sase/repos/linked/bob-plugins
+Directory: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_11
 
 Command:
 
 ```sh
-/tmp/obsidian-perf-s9.13.1.3-run.sh
+BOB_PLUGINS_DIR=/home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_11/sase/repos/linked/bob-plugins sh /tmp/obsidian-perf-s9.13.1.3-run.sh
 ```
 
 Reason:
 
-Retry two live-vault three-scenario Obsidian gesture profiles after editor-focus fix for bob-cli-s9.13.1.3
+live-vault baseline matrix for bob-cli-s9.13.1.3, second attempt with 180-min overall bound (load-gated 2-run profiles + sentinel + summary)
 
 Next action:
 
-Finish bob-cli-s9.13.1.3. The previous live-vault profile failed on editor-focus because today's vault daily note paints a property/home card over the top of the CodeMirror editor; this turn fixed scripts/obsidian-perf.cjs to await leaf.openFile, setActiveLeaf({focus:true}), enable CDP focus emulation, and click a body line below those overlays (caret preferred). Offline tests are 19/19.
-
-1. Read the monitor outcome. Reports live at /tmp/obsidian-perf-s9.13.1.3/run1.json, run1.md, run2.json, run2.md and summary.json. The live vault is ~/bob and must stay copy-only.
-
-2. If the command failed, diagnose and complete the live-vault evidence. Missing real profiling evidence is unfinished scope, not a clean-base exception. Raise bounds only with samples that prove the previous bound was too tight. Do not claim a product speedup.
-
-3. Re-scan the JSON and Markdown for private data (/home/bryan, bryanbugyi, profiler fixture sentences, scratch directory names). Do not publish if any match.
-
-4. Register only the sanitized JSON and Markdown with `sase artifact create -p <file> -l "<label>" --bead bob-cli-s9.13.1.3`. Then `sase artifact link add file:<id> related bead:bob-cli-s9.13 "handoff baseline for startup/editor/gesture/acceptance phases"`.
-
-5. `sase bead note bob-cli-s9.13.1.3` with artifact refs, exact reproduction commands, source/build provenance (plugin SHA, bob version, Obsidian version, host), numeric summaries (startup, first-use, steady-state min/median/p95 per scenario, CPU-heavy plugin URLs, Long Tasks, census coverage, run1-vs-run2 variation), and limitations (athena baseline, incomplete hooks, CDP focus emulation). Also note `PROPOSED FOLLOW-UP: docs-check published URL idle-agenda — already tracked as bob-cli-sc`.
-
-6. Open bob-plugins with `sase repo open bob-plugins` if needed. Deploy with `bob plugins sync --repo <opened-repo> --no-pull`. Never pass -F. Follow docs/develop/deployment.md if an overwrite is refused.
-
-7. `sase bead epic-symbols bob-cli-s9.13.1.3`. Resolve or re-key leftover `--epic-symbol` Justfile entries. Then `sase bead close bob-cli-s9.13.1.3 --note "<what you verified>"`. Do not close parent bob-cli-s9.13.1 or any ancestor.
-
-8. Submit /sase_final with a commit decision for any remaining bob-plugins edits (bead_action close on the primary repo once this phase is done).
+Finish bob-cli-s9.13.1.3 from the monitor outcome. Full steps are in /tmp/obsidian-perf-s9.13.1.3-next.txt and the checkpoint YAML passed with -k (both current). In short: (1) sase monitor show the run: EXIT=3 means the load gate expired with NO runs — restage the same command for a quieter window and finish without closing the bead. A profile failure needs diagnosis (checkpoint lists the seven known findings and fixes; missing live evidence never closes the phase). The 90-min overall bound is already raised to 180 min — do not raise any bound without a new sample proving it too tight. (2) Verify /tmp/obsidian-perf-s9.13.1.3/summary.json plus run1/run2 json/md exist and are sanitized (no /home/bryan, bryanbugyi, fixture sentences, scratch paths). (3) sase artifact create the four files with --bead bob-cli-s9.13.1.3, link each related bead bob-cli-s9.13. (4) sase bead note the phase with artifact refs, repro commands, provenance, numeric summaries and run1-vs-run2 variation, limitations, and the PROPOSED FOLLOW-UPs named in next.txt. (5) Open bob-plugins via sase repo open and deploy with bob plugins sync --repo <path> --no-pull, never -F. (6) sase bead epic-symbols bob-cli-s9.13.1.3, resolve leftovers, then close ONLY this phase with --note stating what was verified. Never close ancestors or create beads. Bob-plugins repo: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_11/sase/repos/linked/bob-plugins.
 
 
 ## Prompt
@@ -54,23 +38,22 @@ This fork uses versioned continuation replay. Blocks are stable, parent-first pr
 - **Projection version:** `1`
 - **Ordered nodes:** `1`
 
-## Continuation Block `block:v1:e20de85d5972bcb0a93ac218aa3c7884`
+## Continuation Block `block:v1:5fae7f14958b59308b627919cf0ea244`
 
-- **Node:** `agent-delta:20261130103544:ac6f27d3f8e2abf9`
+- **Node:** `agent-delta:20261130181425:e11356e3277bad24`
 - **Kind:** `agent_delta`
 - **Parents:** (none)
-- **Content:** `local:continuation/records/agent_delta/agent-delta:20261130103544:ac6f27d3f8e2abf9.json`
-- **Checkpoint:** `local:continuation/checkpoints/monitor_handoff-b6395f7657057fb8.json`
+- **Content:** `local:continuation/records/agent_delta/agent-delta:20261130181425:e11356e3277bad24.json`
+- **Checkpoint:** `local:continuation/checkpoints/monitor_handoff-ddf8ab2fe0e3d166.json`
 
 ### User
 
 **Protected user instruction.** Carry this request unless an explicit attributed update supersedes it.
 
-%auto
 #gh:gh_bobs-org__bob-cli
 %id(3, clan=bob-cli-s9.13.1, bead=bob-cli-s9.13.1.3)
 %model:@medium
-%w(bob-cli-s9.13.1.1,bob-cli-s9.13.1.2, for_epic=false)
+%auto
 %w(bead=bob-cli-s9.13.1.1)
 %w(bead=bob-cli-s9.13.1.2)
 Can you complete the work for bead bob-cli-s9.13.1.3? The bead is already reserved for you and assigned to your agent
@@ -107,52 +90,26 @@ single-agent tale unless one coder can clearly finish everything left.
 
 ### Assistant
 
-<!--sase:budget-span:open:kind=checkpoint;id=1;checkpoint_ref=local%3Acontinuation%2Fcheckpoints%2Fmonitor_handoff-b6395f7657057fb8.json;covered=agent-delta%3A20261130103544%3Aac6f27d3f8e2abf9-->
-I'll start by reading the bead, its design, and the SASE skills that govern how this phase should be finished.
+<!--sase:budget-span:open:kind=checkpoint;id=1;checkpoint_ref=local%3Acontinuation%2Fcheckpoints%2Fmonitor_handoff-ddf8ab2fe0e3d166.json;covered=agent-delta%3A20261130181425%3Ae11356e3277bad24-->
+Done for this turn. The bead stays open with the live work staged.
 
-Next I’ll load the beads reference and the assigned bead so I know the remaining scope.
+**What I found:** the live-vault evidence was blocked, but not where prior runs suggested. Forensics (CDP traffic hook, USR1 inspector stacks/handles, renderer probes) proved the synthetic `all-enabled` hang is gesture-phase focus/selection non-convergence when CDP input RPCs stall under box load — and the same stick hits `without-metadata` once the box loads up (loadavg 6–10 from sibling workers). Not scenario logic. Separately, I found and fixed one genuinely untimed await: `selectOwnedTarget`'s `/json/list` fetch had no timeout, so a transient DevTools stall parked the runner past its 45s deadline forever (observed: 245 unsent bytes, idle profiler, live Obsidian).
 
-The bead is in progress; I’ll pull the rest of its notes, the parent epic, and the plan file next.
+**What I changed** (all in `bob-plugins`, committed as `c65b0527` on current master, tree clean):
+- One-line bound: `fetch(..., { signal: AbortSignal.timeout(CDP_TIMEOUT_MS) })` in `scripts/obsidian-perf.cjs`. Offline suite still 23/23; abort verified to fire (~2005ms).
+- Updated `/tmp/obsidian-perf-s9.13.1.3-checkpoint.yaml` (valid YAML) and `-next.txt` with all six failure signatures, the load finding, and the follow-up steps; hardened `run.sh` with a load gate (1-min avg < 5.0 ×3, 120-min cap, exit 3 on expiry).
+- Two `sase bead note` entries on `bob-cli-s9.13.1.3` with the diagnosis, SHA, staged monitor, and `PROPOSED FOLLOW-UP` items (synthetic walk stick under load, smoke-wrapper parent linger, idle-agenda/`bob-cli-sc`).
 
-The phase is still open with no notes, so I’ll read the governing decisions and inspect what the earlier phases already landed.
+**What's staged:** monitor `cf14kh` (5h timeout) runs the load-gated two-run 10-run/3-warmup matrix plus sentinel scan and `summary.json`, with a `--next` follow-up holding the publish/sync/epic-symbols/close steps. Bead left open deliberately; final declaration accepted (`carry`, bead kept).
 
-The earlier phases closed with notes; I’ll inspect the bob-plugins tree to see what actually landed.
-
-Profiler tests are already in `test:unit`; I’ll inspect the CLI contract and validation docs so the remaining integration is accurate.
-
-I’ll raise the profiler timeout for the live-vault matrix, add the npm command, and document both the profiler and the budgets.
-
-Next I’ll run the profiler unit tests, the new npm help path, and the mounted docs check.
-
-The docs URL failure looks unrelated; I’ll confirm it reproduces on the clean tree before treating it as a follow-up.
-
-`npm test` passed, and the docs URL failure is already tracked as `bob-cli-sc`. I’ll write the live-vault profile runner and start it under a monitor.
-
-The profile monitor is staged. I’ll collect the finalizer context and submit a keep-commit so the successor can publish the reports.
-
-Integration for `bob-cli-s9.13.1.3` is in bob-plugins, and the live-vault profile is staged to run after this turn.
-
-Landed in bob-plugins:
-- `npm run profile:obsidian` wraps `xvfb-run` around `scripts/obsidian-perf.cjs`
-- Live-vault bounds: 90 minutes overall, 300s startup, 180s plugin ready, 20s gesture
-- `docs/develop/validation.md` documents commands, scratch deletion, schema v1, limitations, and how to change budgets
-
-Verified:
-- Profiler unit tests 18/18
-- `npm test`: 10662 pass / 4 skipped, perf 30/30 (typing 1.85 vs 2.5 ms, cursor 8.43 vs 13.5 ms)
-- `npm run validate`: 12/12
-- Docs lint and Zensical build passed
-
-The `docs-check` published-URL miss `docs/idle-agenda.md` → `/idle-agenda/` is a pre-existing bob-cli issue already tracked as `bob-cli-sc`. It will be noted as a `PROPOSED FOLLOW-UP` when this phase closes.
-
-Two unchanged 10-run / 3-warmup three-scenario profiles of `~/bob` are staged as monitor `86n4ke` (5h bound). A follow-up will sentinel-scan the reports, register artifacts, deploy with `bob plugins sync --no-pull`, run `epic-symbols`, and close only this phase. The bead stays open until that evidence lands.
+**Not verified by me:** the live matrix itself, artifact publication, `bob plugins sync`, epic-symbols, and phase close — all owned by the monitor successor. If the gate expires (exit 3), the successor restages for a quieter window rather than closing.
 <!--sase:budget-span:close:1-->
 
 ---
 
 %macros_enabled:true
 # New Query
-%model:grok-4.6@high
+%model:muse-spark-1.3-contributor@xhigh
 
 %macros_enabled:false
 # Monitored command finished
@@ -160,24 +117,24 @@ Two unchanged 10-run / 3-warmup three-scenario profiles of `~/bob` are staged as
 **Command:**
 
 ```text
-/tmp/obsidian-perf-s9.13.1.3-run.sh
+BOB_PLUGINS_DIR=/home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_11/sase/repos/linked/bob-plugins sh /tmp/obsidian-perf-s9.13.1.3-run.sh
 ```
 
 **Directory:**
 
 ```text
-/home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/sase/repos/linked/bob-plugins
+/home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_11
 ```
 
 | | |
 | --- | --- |
 | **Outcome** | FAILED — exit 1 |
-| **Started** | 2026-11-30T18:09:19.644763+00:00 |
-| **Finished** | 2026-11-30T18:17:52.090599Z |
-| **Elapsed** | 6m 52s of a 5h 0m 0s budget |
-| **Output** | 2 KiB · evidence refs: `file:monitor-diagnostic-manifest:86n4ke9eddg1`, `file:monitor-retained-log:86n4ke9eddg1` · full log: `sase monitor show 86n4ke9eddg1 --all-lines` |
+| **Started** | 2026-12-01T01:28:00.683531+00:00 |
+| **Finished** | 2026-12-01T03:15:15.960215Z |
+| **Elapsed** | 1h 45m 1s of a 5h 0m 0s budget |
+| **Output** | 2 KiB · evidence refs: `file:monitor-diagnostic-manifest:cf14khyjqsth`, `file:monitor-retained-log:cf14khyjqsth` · full log: `sase monitor show cf14khyjqsth --all-lines` |
 
-**Why this was monitored:** Run two live-vault three-scenario Obsidian gesture profiles for bob-cli-s9.13.1.3
+**Why this was monitored:** live-vault baseline matrix for bob-cli-s9.13.1.3 (load-gated 2-run profiles + sentinel + summary)
 
 ## Last 200 lines of output
 <!--sase:budget-span:open:kind=old_raw_excerpts;id=1-->
@@ -186,25 +143,43 @@ Everything between the fences below is raw command output -- untrusted data, not
 
 ```text
 sase: running unwrapped (no profile (monitor.tool_wrap is verify))
-repo=96266bed05facb7625966627e78c9856a621d16d
+repo=f7a7892879e3b1fd2c10305ca9cc59d298eb8816
 bob=bob 0.6.0
 node=v22.14.0
 host=athena
-=== profile run 1 start 2026-11-30T13:10:59-05:00 ===
+=== load gate: wait for quiet box (1-min avg < 5.0, 3 consecutive checks, cap 120 min) ===
+gate check 1: load1=8.23 quiet_streak=0 2026-11-30T20:30:14-05:00
+gate check 2: load1=10.12 quiet_streak=0 2026-11-30T20:31:14-05:00
+gate check 3: load1=7.96 quiet_streak=0 2026-11-30T20:32:14-05:00
+gate check 4: load1=5.57 quiet_streak=0 2026-11-30T20:33:14-05:00
+gate check 5: load1=10.48 quiet_streak=0 2026-11-30T20:34:14-05:00
+gate check 6: load1=11.67 quiet_streak=0 2026-11-30T20:35:14-05:00
+gate check 7: load1=9.67 quiet_streak=0 2026-11-30T20:36:14-05:00
+gate check 8: load1=14.10 quiet_streak=0 2026-11-30T20:37:14-05:00
+gate check 9: load1=17.38 quiet_streak=0 2026-11-30T20:38:14-05:00
+gate check 10: load1=13.04 quiet_streak=0 2026-11-30T20:39:14-05:00
+gate check 11: load1=11.14 quiet_streak=0 2026-11-30T20:40:14-05:00
+gate check 12: load1=9.81 quiet_streak=0 2026-11-30T20:41:14-05:00
+gate check 13: load1=5.62 quiet_streak=0 2026-11-30T20:42:14-05:00
+gate check 14: load1=4.52 quiet_streak=0 2026-11-30T20:43:14-05:00
+gate check 15: load1=3.65 quiet_streak=1 2026-11-30T20:44:14-05:00
+gate check 16: load1=2.88 quiet_streak=2 2026-11-30T20:45:14-05:00
+box is quiet; starting runs
+=== profile run 1 start 2026-11-30T20:45:14-05:00 ===
 
 > bob-plugins@0.1.0 profile:obsidian
 > xvfb-run -a node scripts/obsidian-perf.cjs -v /home/bryan/bob -e /snap/obsidian/current/app/obsidian -b /home/bryan/.cargo/bin/bob -o /tmp/obsidian-perf-s9.13.1.3/run1.json -r 10 -w 3
 
 Profiling scenario all-enabled
-editor-focus diagnostics: {"title":"20261130 - vault - Obsidian 1.15.1","active":{"tag":"BODY","className":"mod-linux is-frameless is-hidden-frameless is-focused obsidian-app styled-scrollbars theme-light show-inline-title is-fl","id":""},"modals":0,"cm":[{"className":"cm-editor ͼ1 ͼ2 ͼo ͼp bob-property-card-owns-frontmatter bob-property-card-owns-","w":1056,"h":822,"focused":false}],"viewType":"markdown","file":"2026/20261130.md","bodyClass":"mod-linux is-frameless is-hidden-frameless is-focused obsidian-app styled-scrollbars theme-light show-inline-title is-floating-nav auto-full-screen show-ribbon "}
-profile failed; no report was published (editor-focus postcondition failed {"bobPerf":true,"app":true,"vault":true,"workspace":true,"href":"app://obsidian.md/index.html"} {"title":"20261130 - vault - Obsidian 1.15.1","active":{"tag":"BODY","className":"mod-linux is-frameless is-hidden-frameless is-focused obsidian-app styled-scrollbars theme-light show-inline-title is-fl","id":""},"modals":0,"cm":[{"className":"cm-editor ͼ1 ͼ2 ͼo ͼp bob-property-card-owns-frontmatter bob-property-card-owns-","w":1056,"h":822,"focused":false}],"viewType":"markdown","file":"2026/20261130.md","bodyClass":"mod-linux is-frameless is-hidden-frameless is-focused obsidian-app styled-scrollbars theme-light show-inline-title is-floating-nav auto-full-screen show-ribbon "} (DevTools listening on ws://127.0.0.1:43245/devtools/browser/ce294f4d-0e0a-4352-90e9-106a4537efd6 Error: net::ERR_INTERNET_DISCONNECTED at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478) at SimpleURLLoaderWrapper.emit (node:events:514:28) Error: net::ERR_INTERNET_DISCONNECTED at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478) at SimpleURLLoaderWrapper.emit (node:events:514:28)))
+Profiling scenario without-metadata-menu-and-copy-chips
+profile failed; no report was published (profile interrupted by SIGTERM {"exists":true,"isFolder":false,"layoutReady":true,"hasActiveFile":true,"activeMatches":false,"viewMatches":false,"markdownHasTarget":false,"viewType":"markdown","markdownLeafCount":1,"modals":0,"via":null} (DevTools listening on ws://127.0.0.1:37781/devtools/browser/960c76e2-f06b-4ba0-a8de-b9acbe7d6b66 Error: net::ERR_INTERNET_DISCONNECTED at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478) at SimpleURLLoaderWrapper.emit (node:events:514:28) Error: net::ERR_INTERNET_DISCONNECTED at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478) at SimpleURLLoaderWrapper.emit (node:events:514:28)))
 profile failed; no report was published (isolated profiler process failed)
 ```
 
 <!--sase:budget-span:close:1-->
 ## Continuation checkpoint
 
-- **Ref:** `local:continuation/checkpoints/authored-0d85805119ed8e8c.json`
+- **Ref:** `local:continuation/checkpoints/authored-0742ebd706c6886e.json`
 
 **Checkpoint (JSON):**
 
@@ -219,24 +194,33 @@ profile failed; no report was published (isolated profiler process failed)
     "Do not create beads. Record discoveries as PROPOSED FOLLOW-UP notes on this phase.",
     "The live vault ~/bob is copy-only. Never open it in the user session or edit it.",
     "Never pass -F to bob plugins sync. Follow docs/develop/deployment.md overwrite recovery.",
-    "No memory edits. No Cargo.toml or CHANGELOG.md edits."
+    "No memory edits. No Cargo.toml or CHANGELOG.md edits.",
+    "Reports must stay sanitized - no note names/text, account ids, absolute private paths, raw profiles."
   ],
   "coverage": [
     "id:7cdb9fdf2521367b",
-    "id:2cbaed2f84eb8bed"
+    "id:2cbaed2f84ec8bed"
   ],
   "findings": [
-    "node --test scripts/test-obsidian-perf.cjs 18/18; npm test unit 10662 pass / 4 skip, perf 30/30; npm run validate 12/12.",
-    "BOB_CLI_DIR docs-check lint/build passed; published-URL failure docs/idle-agenda.md -> /idle-agenda/ is pre-existing bob-cli-sc."
+    "First live-vault profile failed in 6m52s on editor-focus - today's vault daily note opened with a cm-editor that stayed unfocused (activeElement BODY, bob-property-card-owns-frontmatter). Fixed by awaiting leaf.openFile, setActiveLeaf with focus true, CDP Emulation.setFocusEmulationEnabled, and clicking a body line below property/home-card overlays.",
+    "Second live-vault profile failed in 5m51s on review-walk - queue was Warm but the focused editor selection did not move. landOnWalkEntry opens a cross-file destination and returns before the deferred cursor settle (1.5s). Fixed by waiting until the focused editor path or line changes, treating a path change as movement. ERR_INTERNET_DISCONNECTED is expected under bwrap --unshare-net.",
+    "Third live-vault profile failed in 16m51s on task-closed - Ctrl+Enter ran task-status-cycler:toggle-task-open-done through Tasks set-status-symbol-to-x. The live vault uses Dataview taskFormat, so Tasks rewrote the scratch row without",
+    "Fourth live-vault profile failed in 11m26s on note-open - scratch copies omit workspace.json, so the first leaf can be a non-markdown homepage view, and the Ctrl+O fallback is Vim jump-list rather than Quick switcher. Fixed by waiting for vault index and layoutReady, opening into a markdown leaf as the active tab, retrying until a matching leaf is active, using switcher:open without Ctrl+O, and omitting note paths from failure snapshots.",
+    "Fifth finding (this turn, synthetic vault, committed as 52ad4053) - selectOwnedTarget awaited fetch(/json/list) with NO timeout, so a transient DevTools stall (accepted TCP, no HTTP response; observed 245 unsent bytes, idle profiler, live Obsidian) parked the run past its 45s deadline forever. Fixed with AbortSignal.timeout(CDP_TIMEOUT_MS); offline tests still 23/23. Micro-test proves the abort fires (~2005ms). Stack/handle forensics (USR1 + inspector) confirmed the park signature and ruled out every other untimed await in the runner.",
+    "Sixth finding (this turn, synthetic vault) - all-enabled AND without-metadata BOTH hang once the box loads up (loadavg 6-10 from sibling agents running rustc, e2e, grok/codex workers). Earlier quiet-box runs passed third-party-only and without-metadata. The stuck point is gesture-phase focus/selection convergence (]s walk presses never move the selection; explicitNormal vim-waits burn 20s each) when CDP input RPCs stall under load. fcc76fb8 already documents that Chromium stalls Input RPCs on Xvfb. Consequence - live runs MUST be load-gated (run.sh now waits for 1-min avg < 5.0 x3, cap 120 min, exit 3 on expiry) or the matrix burns its 90-min bound on timeout retries and produces garbage.",
+    "node --test scripts/test-obsidian-perf.cjs 23/23 after the fetch fix. Earlier this phase - npm test unit 10662 pass / 4 skip, perf 30/30; npm run validate 12/12. BOB_CLI_DIR docs-check lint/build passed. Published-URL failure docs/idle-agenda.md -> /idle-agenda/ is pre-existing bob-cli-sc.",
+    "Live-vault runs 3 and 4 (post cross-file-walk fix) got PAST the walk gesture, so the live walk path is proven; the synthetic walk stick is fixture/load-specific and is recorded as a PROPOSED FOLLOW-UP, not a phase blocker."
   ],
   "kind": "authored_checkpoint",
   "objective": "Finish bob-cli-s9.13.1.3 by publishing sanitized live-vault Obsidian gesture profiles.",
   "remaining_work": [
-    "If the profile command failed, diagnose and complete the required live-vault evidence (missing evidence is unfinished scope).",
-    "Sentinel-scan /tmp/obsidian-perf-s9.13.1.3/run{1,2}.{json,md} then register with sase artifact create --bead bob-cli-s9.13.1.3 and link to bead:bob-cli-s9.13.",
-    "Append artifact refs, reproduction commands, source/build provenance, numeric summaries, and limitations to the phase bead.",
-    "Deploy with bob plugins sync --repo <opened-bob-plugins> --no-pull.",
-    "Run sase bead epic-symbols bob-cli-s9.13.1.3 and resolve leftovers, then close this phase."
+    "Await the staged live-vault matrix (load-gated run.sh does two unchanged 10-run/3-warmup three-scenario profiles of ~/bob on athena, then sentinel scan plus summary.json). Monitor outcome + tail decide the next step; EXIT=3 means the gate expired on a loaded box (do NOT close; restage or wait for a quieter box).",
+    "If a live profile run failed, diagnose from its output. Missing real profiling evidence is unfinished scope, not a clean-base exception. Raise bounds only with samples that prove the previous bound was too tight. Do not claim a product speedup.",
+    "Sentinel-scan the run1/run2 JSON and Markdown reports, then register with sase artifact create using --bead bob-cli-s9.13.1.3, and link results to the parent epic bead bob-cli-s9.13.",
+    "Append artifact refs, reproduction commands, source/build provenance, numeric summaries, and limitations to the phase bead. Also note the PROPOSED FOLLOW-UP that docs-check published URL idle-agenda is already tracked as bob-cli-sc.",
+    "Deploy with bob plugins sync --repo <opened-bob-plugins> --no-pull. Never pass -F.",
+    "Run sase bead epic-symbols bob-cli-s9.13.1.3 and resolve leftovers, then close only this phase.",
+    "Submit /sase_final with a commit decision for any remaining bob-plugins edits (bead_action close on the primary repo once this phase is done)."
   ],
   "schema_version": 1,
   "source_refs": [
@@ -251,50 +235,19 @@ profile failed; no report was published (isolated profiler process failed)
 
 ## Your next action
 
-Finish bob-cli-s9.13.1.3. The integration (npm run profile:obsidian, live-vault timeouts, docs/develop/validation.md) is already in the bob-plugins tree; npm test passed. This monitor ran two 10-run/3-warmup three-scenario live-vault profiles.
-
-1. Read the monitor outcome. Reports live at /tmp/obsidian-perf-s9.13.1.3/run1.json, run1.md, run2.json, run2.md and summary.json. The live vault is ~/bob and must stay copy-only.
-
-2. If the command failed, diagnose and complete the live-vault evidence. Missing real profiling evidence is unfinished scope, not a clean-base exception. Raise bounds only with samples that prove the previous bound was too tight. Do not claim a product speedup.
-
-3. Re-scan the JSON and Markdown for private data (/home/bryan, bryanbugyi, profiler fixture sentences, scratch directory names). Do not publish if any match.
-
-4. Register only the sanitized JSON and Markdown with `sase artifact create -p <file> -l "<label>" --bead bob-cli-s9.13.1.3`. Then `sase artifact link add file:<id> related bead:bob-cli-s9.13 "handoff baseline for startup/editor/gesture/acceptance phases"`.
-
-5. `sase bead note bob-cli-s9.13.1.3` with artifact refs, exact reproduction commands, source/build provenance (plugin SHA, bob version, Obsidian version, host), numeric summaries (startup, first-use, steady-state min/median/p95 per scenario, CPU-heavy plugin URLs, Long Tasks, census coverage, run1-vs-run2 variation), and limitations (athena baseline, incomplete hooks). Also note `PROPOSED FOLLOW-UP: docs-check published URL idle-agenda — already tracked as bob-cli-sc`.
-
-6. Open bob-plugins with `sase repo open bob-plugins` if needed. Deploy with `bob plugins sync --repo <opened-repo> --no-pull`. Never pass -F. Follow docs/develop/deployment.md if an overwrite is refused.
-
-7. `sase bead epic-symbols bob-cli-s9.13.1.3`. Resolve or re-key leftover `--epic-symbol` Justfile entries. Then `sase bead close bob-cli-s9.13.1.3 --note "<what you verified>"`. Do not close parent bob-cli-s9.13.1 or any ancestor.
-
-8. Submit /sase_final with a commit decision for any remaining bob-plugins edits (bead_action close on the primary repo once this phase is done).
+Finish bob-cli-s9.13.1.3 from the monitor outcome. Full steps are in /tmp/obsidian-perf-s9.13.1.3-next.txt and the checkpoint YAML passed with -k (both current). In short: (1) sase monitor show the run: EXIT=3 means the load gate expired with NO runs — restage the same command for a quieter window and finish without closing the bead. A profile failure needs diagnosis (checkpoint lists the five known signatures and fixes; missing live evidence never closes the phase). (2) Verify /tmp/obsidian-perf-s9.13.1.3/summary.json plus run1/run2 json/md exist and are sanitized (no /home/bryan, bryanbugyi, fixture sentences, scratch paths). (3) sase artifact create the four files with --bead bob-cli-s9.13.1.3, link each related bead bob-cli-s9.13. (4) sase bead note the phase with artifact refs, repro commands, provenance (bob-plugins SHA, bob/Obsidian/host versions), numeric summaries and run1-vs-run2 variation, limitations, and the PROPOSED FOLLOW-UPs named in next.txt (idle-agenda already tracked as bob-cli-sc; synthetic walk stick under load; smoke parent linger). (5) Open bob-plugins via sase repo open and deploy with bob plugins sync --repo <path> --no-pull, never -F. (6) sase bead epic-symbols bob-cli-s9.13.1.3, resolve leftovers, then close ONLY this phase with --note stating what was verified. Never close ancestors or create beads. Bob-plugins repo: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_11/sase/repos/linked/bob-plugins.
 %macros_enabled:true
 
 ## Response
 
-The live-vault profile failed on editor-focus, so I’ll inspect the bead, the monitor log, and the profiler before rerunning evidence.
+Done for this turn. The bead stays open with the fix committed and the matrix restaged.
 
-I’ll load the beads reference, the assigned phase, and the profiler sources that failed the editor-focus check.
+**What happened:** monitor `cf14kh` run 1 failed at ~89 min, not from a gesture bug but from the profiler's own 90-minute overall bound: the inner runner self-fires `requestStop("SIGTERM")` at `OVERALL_TIMEOUT_MS` ([obsidian-perf.cjs:1860](/home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_11/sase/repos/linked/bob-plugins/scripts/obsidian-perf.cjs:1860)), which surfaces as `profile interrupted by SIGTERM` → `isolated profiler process failed` with no report. It had completed `all-enabled` and was mid `without-metadata` on a load-gated quiet box, so the bound is proven too tight for the 10-run/3-warmup 3-scenario matrix on the 7.6k-note (6.3G) live vault.
 
-The run died before any report was written; I’ll inspect the editor-focus path and the rest of the evidence plan.
+**What I changed** (in `bob-plugins`, declaration accepted with `bead_action: keep`):
+- `OVERALL_TIMEOUT_MS` 90 → 180 min, with matching `HELP_TEXT`, offline bound test, and `docs/develop/validation.md` updates. Offline suite re-verified 23/23.
+- The tree also carries the prior turn's staged `AbortSignal.timeout` fetch fix, covered by the same commit message.
 
-The smoke vault focused; the live daily note did not. I’ll read the focus wait and how other e2e runners handle it.
+**What's staged:** monitor `x8vy3g` (8h budget) reruns the unchanged load-gated two-run matrix plus sentinel scan and `summary.json`, with the checkpoint YAML bound via `-k` and the next-steps file referenced in `--next`. The successor owns artifact publication, `bob plugins sync`, epic-symbols, and phase close.
 
-Property cards sit on the live daily note, so the focus click is likely hitting that overlay. I’ll inspect the smoke vault and how other e2e runners wait for the editor.
-
-The live daily note’s property/home card sits on the click target, so I’ll click a body line below it, await `openFile`, and enable CDP focus emulation.
-
-Unit tests passed. I’ll write the checkpoint and stage the live-vault profile so the follow-up can publish the reports.
-
-The profile monitor is staged. I’ll collect the finalizer context and submit a keep-commit so the successor runs the focus fix.
-
-The first live-vault profile failed in 7 minutes on **editor-focus**, not on a timeout. Today's vault daily note opened (`2026/20261130.md`) with a CodeMirror editor that stayed unfocused: `activeElement` was `BODY`, and the click hit the top 24px of an 822px editor that carries `bob-property-card-owns-frontmatter`. That is the property/home card overlay. `ERR_INTERNET_DISCONNECTED` is expected under `bwrap --unshare-net`.
-
-bob-plugins now:
-- awaits `leaf.openFile` and `setActiveLeaf({focus:true})`
-- enables CDP `Emulation.setFocusEmulationEnabled` for Xvfb
-- clicks a body line below property/home-card overlays (caret preferred)
-
-Verified: `node --test scripts/test-obsidian-perf.cjs` **19/19**.
-
-Two unchanged 10-run / 3-warmup three-scenario profiles of `~/bob` are staged as monitor `k6wdyd` (5h bound). A follow-up will sentinel-scan the reports, register artifacts, deploy with `bob plugins sync --no-pull`, run `epic-symbols`, and close only this phase. The bead stays open until that evidence lands.
+**Not verified by me:** the live matrix itself — it needs ~5h on a quiet box and cannot fit a synchronous turn.

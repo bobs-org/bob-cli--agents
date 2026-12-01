@@ -2,16 +2,16 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.13.1.3](../../sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md) / bob-cli-s9.13.1.3--1
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.13.1.3--1` · **State:** completed · **Source run:** `run-60d3e87970e9691dd5ae3c2dda311d58`
+**Global name:** `bbugyi200.athena.bob-cli-s9.13.1.3--1` · **State:** completed · **Source run:** `run-f0d10e41c468e9890401c359546cf19f`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
 ## Summary
 
 - Bead: [bob-cli-s9.13.1.3](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.13.1.3.md)
-- Model: grok-4.6
-- Provider: grok
-- Timing: 2026-11-30T18:18:53.012351+00:00 → 2026-11-30T18:27:56.114510+00:00
+- Model: muse-spark-1.3-contributor
+- Provider: muse
+- Timing: 2026-12-01T03:16:16.350835+00:00 → 2026-12-01T03:21:02.525717+00:00
 - Commits: 0
 
 ## Files
