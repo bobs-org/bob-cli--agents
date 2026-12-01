@@ -2,7 +2,7 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / bob-cli-s9.10.1.7
 
-Owner: `bbugyi200.athena` · Hood: `bob-cli-s9` · Members: 14 · Bead: [bob-cli-s9.10.1.7](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.10.1.7.md)
+Owner: `bbugyi200.athena` · Hood: `bob-cli-s9` · Members: 15 · Bead: [bob-cli-s9.10.1.7](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.10.1.7.md)
 
 ## Lineage
 
@@ -17,24 +17,26 @@ flowchart TD
   n0 --> n3
   n4["bob-cli-s9.10.1.7--mon [failed]"]
   n0 --> n4
-  n5["bob-cli-s9.10.1.7--mon-4 [failed]"]
+  n5["bob-cli-s9.10.1.7--7 [completed]"]
   n0 --> n5
-  n6["bob-cli-s9.10.1.7--3 [completed]"]
+  n6["bob-cli-s9.10.1.7--mon-4 [failed]"]
   n0 --> n6
-  n7["bob-cli-s9.10.1.7--2 [completed]"]
+  n7["bob-cli-s9.10.1.7--3 [completed]"]
   n0 --> n7
-  n8["bob-cli-s9.10.1.7--mon-5 [active]"]
+  n8["bob-cli-s9.10.1.7--2 [completed]"]
   n0 --> n8
-  n9["bob-cli-s9.10.1.7--mon-0 [failed]"]
+  n9["bob-cli-s9.10.1.7--mon-5 [completed]"]
   n0 --> n9
-  n10["bob-cli-s9.10.1.7--4 [completed]"]
+  n10["bob-cli-s9.10.1.7--mon-0 [failed]"]
   n0 --> n10
-  n11["bob-cli-s9.10.1.7--mon-2 [failed]"]
+  n11["bob-cli-s9.10.1.7--4 [completed]"]
   n0 --> n11
-  n12["bob-cli-s9.10.1.7--mon-1 [completed]"]
+  n12["bob-cli-s9.10.1.7--mon-2 [failed]"]
   n0 --> n12
-  n13["bob-cli-s9.10.1.7--1 [completed]"]
+  n13["bob-cli-s9.10.1.7--mon-1 [completed]"]
   n0 --> n13
+  n14["bob-cli-s9.10.1.7--1 [completed]"]
+  n0 --> n14
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -46,10 +48,11 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-5"></a>5 | bob-cli-s9.10.1.7--5 | completed | gpt-6-luna / codex | 2026-12-01T06:43:57.792084+00:00 → 2026-12-01T06:45:36.560088+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--5/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--5/chat.md) |
 | <a id="member-6"></a>6 | bob-cli-s9.10.1.7--6 | completed | gpt-6-luna / codex | 2026-12-01T06:46:58.785363+00:00 → 2026-12-01T07:42:52.941492+00:00 | [1](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--6/README.md#commits) | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--6/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--6/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-s9.10.1.7--mon | failed | gpt-6-luna / codex | 2026-12-01T05:51:16.352545+00:00 → 2026-12-01T05:56:53.835920+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--mon/chat.md) |
+| <a id="member-7"></a>7 | bob-cli-s9.10.1.7--7 | completed | gpt-6-luna / codex | 2026-12-01T07:53:45.313870+00:00 → 2026-12-01T07:54:54.549353+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--7/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--7/chat.md) |
 | <a id="member-mon-4"></a>mon-4 | bob-cli-s9.10.1.7--mon-4 | failed | gpt-6-luna / codex | 2026-12-01T06:45:06.746581+00:00 → 2026-12-01T06:46:59.057295+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--mon-4/chat.md) |
 | <a id="member-3"></a>3 | bob-cli-s9.10.1.7--3 | completed | gpt-6-luna / codex | 2026-12-01T06:27:12.533719+00:00 → 2026-12-01T06:29:55.110367+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--3/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--3/chat.md) |
 | <a id="member-2"></a>2 | bob-cli-s9.10.1.7--2 | completed | gpt-6-luna / codex | 2026-12-01T06:08:58.709082+00:00 → 2026-12-01T06:16:03.504220+00:00 | [1](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--2/README.md#commits) | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--2/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--2/chat.md) |
-| <a id="member-mon-5"></a>mon-5 | bob-cli-s9.10.1.7--mon-5 | active | gpt-6-luna / codex | 2026-12-01T07:40:55.399918+00:00 | 0 | — | — |
+| <a id="member-mon-5"></a>mon-5 | bob-cli-s9.10.1.7--mon-5 | completed | gpt-6-luna / codex | 2026-12-01T07:40:55.399918+00:00 → 2026-12-01T07:53:45.674512+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--mon-5/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | bob-cli-s9.10.1.7--mon-0 | failed | gpt-6-luna / codex | 2026-12-01T06:04:18.746082+00:00 → 2026-12-01T06:08:58.937854+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--mon-0/chat.md) |
 | <a id="member-4"></a>4 | bob-cli-s9.10.1.7--4 | completed | gpt-6-luna / codex | 2026-12-01T06:34:45.778476+00:00 → 2026-12-01T06:39:14.187397+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--4/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--4/chat.md) |
 | <a id="member-mon-2"></a>mon-2 | bob-cli-s9.10.1.7--mon-2 | failed | gpt-6-luna / codex | 2026-12-01T06:29:11.686041+00:00 → 2026-12-01T06:34:45.823571+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.7--mon-2/chat.md) |
@@ -89,7 +92,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s9.13.1.1](bbugyi200.athena.bob-cli-s9.13.1.1.md) (session · 5) | bob-cli-s9 hood | completed 3, failed 2 |
 | [bob-cli-s9.13.1.2](../agents/bbugyi200.athena.bob-cli-s9.13.1.2/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.13.1.3](bbugyi200.athena.bob-cli-s9.13.1.3.md) (session · 12) | bob-cli-s9 hood | active 1, completed 6, failed 5 |
-| [bob-cli-s9.13.1.land](bbugyi200.athena.bob-cli-s9.13.1.land.md) (session · 3) | bob-cli-s9 hood | active 2, completed 1 |
+| [bob-cli-s9.13.1.land](bbugyi200.athena.bob-cli-s9.13.1.land.md) (session · 4) | bob-cli-s9 hood | active 1, completed 3 |
 | [bob-cli-s9.14](../agents/bbugyi200.athena.bob-cli-s9.14/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.15](../agents/bbugyi200.athena.bob-cli-s9.15/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.16](../agents/bbugyi200.athena.bob-cli-s9.16/README.md) | bob-cli-s9 hood | waiting |
