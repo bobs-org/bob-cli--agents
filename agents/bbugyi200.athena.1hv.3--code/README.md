@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`976fa79`](https://github.com/bobs-org/bob-cli/commit/976fa79fb80ad436fe21592943b225e49ab72091) | docs(projects): route inbox tasks by identity after regrouping writes | 2026-11-29 11:11:45 EST |
+| — | `976fa79` | docs(projects): route inbox tasks by identity after regrouping writes | 2026-11-29 11:11:45 EST |
 
 ## Neighbors
 
@@ -29,4 +29,4 @@
 |---|---|---|
 | [1hv.1](../../sessions/bbugyi200.athena.1hv.1.md) (session · 3) | 1hv hood | completed 3 |
 | [1hv.2](../../sessions/bbugyi200.athena.1hv.2.md) (session · 3) | 1hv hood | completed 3 |
-| [1hv.4](../../sessions/bbugyi200.athena.1hv.4.md) (session · 28) | 1hv hood | active 1, completed 15, failed 12 |
+| [1hv.4](../../sessions/bbugyi200.athena.1hv.4.md) (session · 28) | 1hv hood | completed 15, failed 13 |

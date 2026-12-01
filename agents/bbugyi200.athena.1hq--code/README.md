@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`0aa33a4`](https://github.com/bobs-org/bob-cli/commit/0aa33a49d171db0aa49263b2d06c41e098a920fe) | feat(merge): create task requirements when merging sources into tasks | 2026-11-28 09:14:36 EST |
+| — | `0aa33a4` | feat(merge): create task requirements when merging sources into tasks | 2026-11-28 09:14:36 EST |

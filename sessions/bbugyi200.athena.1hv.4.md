@@ -29,7 +29,7 @@ flowchart TD
   n0 --> n9
   n10["1hv.4--a [completed]"]
   n0 --> n10
-  n11["1hv.4--mon-b [active]"]
+  n11["1hv.4--mon-b [failed]"]
   n0 --> n11
   n12["1hv.4--7 [completed]"]
   n0 --> n12
@@ -80,7 +80,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-mon-6"></a>mon-6 | 1hv.4--mon-6 | failed | gpt-6-luna / codex | 2026-11-29T18:52:24.355230+00:00 → 2026-11-29T19:01:33.059507+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.1hv.4--mon-6/chat.md) |
 | <a id="member-2"></a>2 | 1hv.4--2 | completed | gpt-6-luna / codex | 2026-11-29T17:15:45.050806+00:00 → 2026-11-29T17:23:00.302678+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.1hv.4--2/prompt.md) | [Chat](../agents/bbugyi200.athena.1hv.4--2/chat.md) |
 | <a id="member-a"></a>a | 1hv.4--a | completed | gpt-6-luna / codex | 2026-11-29T19:42:00.305332+00:00 → 2026-11-29T19:47:47.088444+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.1hv.4--a/prompt.md) | [Chat](../agents/bbugyi200.athena.1hv.4--a/chat.md) |
-| <a id="member-mon-b"></a>mon-b | 1hv.4--mon-b | active | gpt-6-luna / codex | 2026-11-29T21:04:20.296898+00:00 | 0 | — | — |
+| <a id="member-mon-b"></a>mon-b | 1hv.4--mon-b | failed | gpt-6-luna / codex | 2026-11-29T21:04:20.296898+00:00 → 2026-11-29T21:17:12.811658+00:00 | 0 | — | — |
 | <a id="member-7"></a>7 | 1hv.4--7 | completed | gpt-6-luna / codex | 2026-11-29T18:29:01.599571+00:00 → 2026-11-29T18:53:53.882597+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.1hv.4--7/prompt.md) | [Chat](../agents/bbugyi200.athena.1hv.4--7/chat.md) |
 | <a id="member-mon-3"></a>mon-3 | 1hv.4--mon-3 | failed | gpt-6-luna / codex | 2026-11-29T17:49:36.225157+00:00 → 2026-11-29T17:59:51.739379+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.1hv.4--mon-3/chat.md) |
 | <a id="member-3"></a>3 | 1hv.4--3 | completed | gpt-6-luna / codex | 2026-11-29T17:33:17.774267+00:00 → 2026-11-29T17:37:46.166414+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.1hv.4--3/prompt.md) | [Chat](../agents/bbugyi200.athena.1hv.4--3/chat.md) |
