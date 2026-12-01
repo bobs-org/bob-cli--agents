@@ -1,0 +1,39 @@
+# Agent: bob-cli-sr.5
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-sr](../../users/bbugyi200/machines/apollo/hoods/bob-cli-sr/README.md) / bob-cli-sr.5
+
+**Global name:** `bbugyi200.apollo.bob-cli-sr.5` · **State:** waiting · **Source run:** `run-351a431a2df6dd8a09c47e750b11fe9c`
+
+**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-sr
+
+## Summary
+
+- Bead: [bob-cli-sr.5](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sr/bob-cli-sr.5.md)
+- Epic: [bob-cli-sr](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sr/README.md)
+- Model: gpt-6-astra
+- Provider: codex
+- Timing: 20261201121353
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-sr.1](../bbugyi200.apollo.bob-cli-sr.1/README.md) | bob-cli-sr hood | active |
+| [bob-cli-sr.10](../bbugyi200.apollo.bob-cli-sr.10/README.md) | bob-cli-sr hood | waiting |
+| [bob-cli-sr.11](../bbugyi200.apollo.bob-cli-sr.11/README.md) | bob-cli-sr hood | waiting |
+| [bob-cli-sr.12](../bbugyi200.apollo.bob-cli-sr.12/README.md) | bob-cli-sr hood | waiting |
+| [bob-cli-sr.13](../bbugyi200.apollo.bob-cli-sr.13/README.md) | bob-cli-sr hood | waiting |
+| [bob-cli-sr.14](../bbugyi200.apollo.bob-cli-sr.14/README.md) | bob-cli-sr hood | waiting |
+| [bob-cli-sr.2](../bbugyi200.apollo.bob-cli-sr.2/README.md) | bob-cli-sr hood | completed |
+| [bob-cli-sr.3](../bbugyi200.apollo.bob-cli-sr.3/README.md) | bob-cli-sr hood | waiting |
+| [bob-cli-sr.4](../bbugyi200.apollo.bob-cli-sr.4/README.md) | bob-cli-sr hood | waiting |
+| [bob-cli-sr.6](../bbugyi200.apollo.bob-cli-sr.6/README.md) | bob-cli-sr hood | waiting |
+| [bob-cli-sr.7](../bbugyi200.apollo.bob-cli-sr.7/README.md) | bob-cli-sr hood | waiting |
+| [bob-cli-sr.8](../bbugyi200.apollo.bob-cli-sr.8/README.md) | bob-cli-sr hood | waiting |
+| [bob-cli-sr.9](../bbugyi200.apollo.bob-cli-sr.9/README.md) | bob-cli-sr hood | waiting |
+| [bob-cli-sr.land](../bbugyi200.apollo.bob-cli-sr.land/README.md) | bob-cli-sr hood | waiting |
