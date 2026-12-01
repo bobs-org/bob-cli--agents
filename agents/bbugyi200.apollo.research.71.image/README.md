@@ -23,10 +23,11 @@
 |---|---|---|
 | [research.71.cdx](../bbugyi200.apollo.research.71.cdx/README.md) | research.71 hood | completed |
 | [research.71.cld](../bbugyi200.apollo.research.71.cld/README.md) | research.71 hood | completed |
-| [research.71.final](../bbugyi200.apollo.research.71.final/README.md) | research.71 hood | waiting |
+| [research.71.final](../bbugyi200.apollo.research.71.final/README.md) | research.71 hood | completed |
 | [research.71.gem](../bbugyi200.apollo.research.71.gem/README.md) | research.71 hood | completed |
 | [research.71.grk](../bbugyi200.apollo.research.71.grk/README.md) | research.71 hood | completed |
 | [research.71.linker](../bbugyi200.apollo.research.71.linker/README.md) | research.71 hood | waiting |
+| [research.71.linker.w0](../bbugyi200.apollo.research.71.linker.w0/README.md) | research.71 hood | waiting |
 | [research.71.mus](../bbugyi200.apollo.research.71.mus/README.md) | research.71 hood | completed |
 | [research.0.cdx](../bbugyi200.apollo.research.0.cdx/README.md) | research hood | completed |
 | [research.0.cld](../bbugyi200.apollo.research.0.cld/README.md) | research hood | completed |
