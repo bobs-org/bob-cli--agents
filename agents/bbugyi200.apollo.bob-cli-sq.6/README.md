@@ -110,4 +110,4 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [bob-cli-sq.4](../bbugyi200.apollo.bob-cli-sq.4/README.md) | bob-cli-sq hood | completed |
 | [bob-cli-sq.5](../../sessions/bbugyi200.apollo.bob-cli-sq.5.md) (session · 3) | bob-cli-sq hood | completed 2, failed 1 |
 | [bob-cli-sq.7](../../sessions/bbugyi200.apollo.bob-cli-sq.7.md) (session · 3) | bob-cli-sq hood | completed 2, failed 1 |
-| [bob-cli-sq.land](../bbugyi200.apollo.bob-cli-sq.land/README.md) | bob-cli-sq hood | waiting |
+| [bob-cli-sq.land](../../sessions/bbugyi200.apollo.bob-cli-sq.land.md) (session · 3) | bob-cli-sq hood | active 2, completed 1 |
