@@ -22,7 +22,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `308a71e` | fix(day-span): collapse let-chains for fmt and collapsible-if gates | 2026-11-30 06:30:04 EST |
+| bob-cli | [`308a71e`](https://github.com/bobs-org/bob-cli/commit/308a71e9d9297b8dcd960425798b15a74a23dfca) | fix(day-span): collapse let-chains for fmt and collapsible-if gates | 2026-11-30 06:30:04 EST |
 
 ## Neighbors
 
@@ -42,6 +42,6 @@
 | [bob-cli-s8.5](../../sessions/bbugyi200.apollo.bob-cli-s8.5.md) (session · 3) | bob-cli-s8 hood | completed 2, failed 1 |
 | [bob-cli-s8.6](../../sessions/bbugyi200.apollo.bob-cli-s8.6.md) (session · 17) | bob-cli-s8 hood | completed 12, failed 5 |
 | [bob-cli-s8.7](../../sessions/bbugyi200.apollo.bob-cli-s8.7.md) (session · 3) | bob-cli-s8 hood | completed 3 |
-| [bob-cli-s8.8](../../sessions/bbugyi200.apollo.bob-cli-s8.8.md) (session · 4) | bob-cli-s8 hood | completed 3, failed 1 |
+| [bob-cli-s8.8](../../sessions/bbugyi200.apollo.bob-cli-s8.8.md) (session · 17) | bob-cli-s8 hood | completed 10, failed 7 |
 | [bob-cli-s8.9](../bbugyi200.apollo.bob-cli-s8.9/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.land](../bbugyi200.apollo.bob-cli-s8.land/README.md) | bob-cli-s8 hood | waiting |

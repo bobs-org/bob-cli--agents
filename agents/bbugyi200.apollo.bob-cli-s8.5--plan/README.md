@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `8f14d09` | feat(gap-time): add day-span capture and idle gaps | 2026-11-30 16:58:51 EST |
+| bob-cli | [`8f14d09`](https://github.com/bobs-org/bob-cli/commit/8f14d096b49fca654109c4c89509cae74b12d6b9) | feat(gap-time): add day-span capture and idle gaps | 2026-11-30 16:58:51 EST |
 
 ## Neighbors
 
@@ -43,6 +43,6 @@
 | [bob-cli-s8.4](../../sessions/bbugyi200.apollo.bob-cli-s8.4.md) (session · 5) | bob-cli-s8 hood | completed 4, failed 1 |
 | [bob-cli-s8.6](../../sessions/bbugyi200.apollo.bob-cli-s8.6.md) (session · 17) | bob-cli-s8 hood | completed 12, failed 5 |
 | [bob-cli-s8.7](../../sessions/bbugyi200.apollo.bob-cli-s8.7.md) (session · 3) | bob-cli-s8 hood | completed 3 |
-| [bob-cli-s8.8](../../sessions/bbugyi200.apollo.bob-cli-s8.8.md) (session · 4) | bob-cli-s8 hood | completed 3, failed 1 |
+| [bob-cli-s8.8](../../sessions/bbugyi200.apollo.bob-cli-s8.8.md) (session · 17) | bob-cli-s8 hood | completed 10, failed 7 |
 | [bob-cli-s8.9](../bbugyi200.apollo.bob-cli-s8.9/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.land](../bbugyi200.apollo.bob-cli-s8.land/README.md) | bob-cli-s8 hood | waiting |

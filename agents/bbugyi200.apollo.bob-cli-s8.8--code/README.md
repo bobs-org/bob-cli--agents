@@ -24,7 +24,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `eee521e` | docs(periods): describe When chart rendering | 2026-11-30 23:05:11 EST |
+| bob-cli | [`eee521e`](https://github.com/bobs-org/bob-cli/commit/eee521e100369dd52541ef30a546b9b716b02736) | docs(periods): describe When chart rendering | 2026-11-30 23:05:11 EST |
 
 ## Variables
 
