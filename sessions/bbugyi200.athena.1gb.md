@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `1gb` · Members: 12
 
 ```mermaid
 flowchart TD
-  n0["1gb--mon-3 [active]"]
+  n0["1gb--mon-3 [failed]"]
   n1["1gb--1 [completed]"]
   n0 --> n1
   n2["1gb--3 [completed]"]
@@ -37,7 +37,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon-3"></a>mon-3 | 1gb--mon-3 | active | gpt-6-luna / codex | 2026-11-26T11:32:01.060232+00:00 | 0 | — | — |
+| <a id="member-mon-3"></a>mon-3 | 1gb--mon-3 | failed | gpt-6-luna / codex | 2026-11-26T11:32:01.060232+00:00 → 2026-11-26T11:47:44.534270+00:00 | 0 | — | — |
 | <a id="member-1"></a>1 | 1gb--1 | completed | gpt-6-luna / codex | 2026-11-26T10:30:14.485632+00:00 → 2026-11-26T10:35:52.767676+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.1gb--1/prompt.md) | [Chat](../agents/bbugyi200.athena.1gb--1/chat.md) |
 | <a id="member-3"></a>3 | 1gb--3 | completed | gpt-6-luna / codex | 2026-11-26T11:08:02.678603+00:00 → 2026-11-26T11:13:41.079552+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.1gb--3/prompt.md) | [Chat](../agents/bbugyi200.athena.1gb--3/chat.md) |
 | <a id="member-mon-2"></a>mon-2 | 1gb--mon-2 | failed | gpt-6-luna / codex | 2026-11-26T11:12:57.632572+00:00 → 2026-11-26T11:26:27.885609+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.1gb--mon-2/chat.md) |
