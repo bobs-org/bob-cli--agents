@@ -2,15 +2,17 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [apollo](../users/bbugyi200/machines/apollo/README.md) / [bob-cli-sr](../users/bbugyi200/machines/apollo/hoods/bob-cli-sr/README.md) / bob-cli-sr.4
 
-Owner: `bbugyi200.apollo` · Hood: `bob-cli-sr` · Members: 2 · Bead: [bob-cli-sr.4](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sr/bob-cli-sr.4.md)
+Owner: `bbugyi200.apollo` · Hood: `bob-cli-sr` · Members: 3 · Bead: [bob-cli-sr.4](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sr/bob-cli-sr.4.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
   n0["bob-cli-sr.4--plan [completed]"]
-  n1["bob-cli-sr.4--mon [active]"]
+  n1["bob-cli-sr.4--1 [completed]"]
   n0 --> n1
+  n2["bob-cli-sr.4--mon [completed]"]
+  n0 --> n2
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -18,7 +20,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | bob-cli-sr.4--plan | completed | muse-spark-1.3-contributor / muse | 2026-12-01T19:28:12.691514+00:00 → 2026-12-01T20:07:38.749223+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-sr.4--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-sr.4--plan/chat.md) |
-| <a id="member-mon"></a>mon | bob-cli-sr.4--mon | active | muse-spark-1.3-contributor / muse | 2026-12-01T20:06:28.911266+00:00 | 0 | — | — |
+| <a id="member-1"></a>1 | bob-cli-sr.4--1 | completed | muse-spark-1.3-contributor / muse | 2026-12-01T20:39:13.618497+00:00 → 2026-12-01T20:48:21.862393+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-sr.4--1/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-sr.4--1/chat.md) |
+| <a id="member-mon"></a>mon | bob-cli-sr.4--mon | completed | muse-spark-1.3-contributor / muse | 2026-12-01T20:06:28.911266+00:00 → 2026-12-01T20:39:13.974932+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-sr.4--mon/chat.md) |
 
 ## Neighbors
 
