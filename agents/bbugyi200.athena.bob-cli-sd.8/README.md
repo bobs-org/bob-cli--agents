@@ -50,7 +50,7 @@
 | [bob-cli-sd.6](../../sessions/bbugyi200.athena.bob-cli-sd.6.md) (session · 3) | bob-cli-sd hood | active 1, completed 2 |
 | [bob-cli-sd.6.1.1](../../sessions/bbugyi200.athena.bob-cli-sd.6.1.1.md) (session · 3) | bob-cli-sd hood | completed 3 |
 | [bob-cli-sd.6.1.2](../../sessions/bbugyi200.athena.bob-cli-sd.6.1.2.md) (session · 7) | bob-cli-sd hood | completed 5, failed 2 |
-| [bob-cli-sd.6.1.land](../../sessions/bbugyi200.athena.bob-cli-sd.6.1.land.md) (session · 3) | bob-cli-sd hood | active 2, completed 1 |
+| [bob-cli-sd.6.1.land](../../sessions/bbugyi200.athena.bob-cli-sd.6.1.land.md) (session · 5) | bob-cli-sd hood | active 1, completed 3, failed 1 |
 | [bob-cli-sd.7](../../sessions/bbugyi200.athena.bob-cli-sd.7.md) (session · 5) | bob-cli-sd hood | completed 5 |
-| [bob-cli-sd.9](../bbugyi200.athena.bob-cli-sd.9/README.md) | bob-cli-sd hood | waiting |
+| [bob-cli-sd.9](../../sessions/bbugyi200.athena.bob-cli-sd.9.md) (session · 3) | bob-cli-sd hood | active 2, completed 1 |
 | [bob-cli-sd.land](../bbugyi200.athena.bob-cli-sd.land/README.md) | bob-cli-sd hood | waiting |

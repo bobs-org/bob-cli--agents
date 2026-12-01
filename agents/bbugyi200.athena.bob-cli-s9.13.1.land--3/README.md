@@ -2,21 +2,71 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.13.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) / bob-cli-s9.13.1.land--3
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.13.1.land--3` · **State:** completed · **Source run:** `run-731ee0f2a5bd2b723db3b24dcc4da14f`
+**Global name:** `bbugyi200.athena.bob-cli-s9.13.1.land--3` · **State:** completed · **Source run:** `run-df09019de3b2d45d476d5be81e141621`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
 ## Summary
 
 - Bead: [bob-cli-s9.13.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.13.1.md)
-- Model: gpt-6-luna
-- Provider: codex
-- Timing: 2026-12-01T09:30:03.616882+00:00 → 2026-12-01T09:46:05.576308+00:00
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-01T21:08:45.603089+00:00 → 2026-12-01T21:39:26.791586+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{bead: bob-cli-s9.13.1, kind: file, label: Live-vault Obsidian profiler repeat matrix 1 (JSON, plugin source 4518975a), path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261201160753/o… |
+
+#### artifacts
+
+```yaml
+- bead: bob-cli-s9.13.1
+  kind: file
+  label: Live-vault Obsidian profiler repeat matrix 1 (JSON, plugin source 4518975a)
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201160753/obsidian-perf-repeat-1-df75a6f684b8.json
+  ref: file:explicit:1823c1552158e1ea8cc7ed9a
+  source_path: /tmp/obsidian-perf-repeat-20261201-land-src/obsidian-perf-repeat-1.json
+- bead: bob-cli-s9.13.1
+  kind: markdown
+  label: Live-vault Obsidian profiler repeat matrix 1 (Markdown, plugin source 4518975a)
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201160753/obsidian-perf-repeat-1-db786aa76876.md
+  ref: file:explicit:9a6ac033e191a03a2f5104b2
+  source_path: /tmp/obsidian-perf-repeat-20261201-land-src/obsidian-perf-repeat-1.md
+- bead: bob-cli-s9.13.1
+  kind: file
+  label: Live-vault Obsidian profiler repeat matrix 2 (JSON, plugin source 4518975a)
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201160753/obsidian-perf-repeat-2-17724ce461aa.json
+  ref: file:explicit:9a2ab6b9f8a32f962f8cfb76
+  source_path: /tmp/obsidian-perf-repeat-20261201-land-src/obsidian-perf-repeat-2.json
+- bead: bob-cli-s9.13.1
+  kind: markdown
+  label: Live-vault Obsidian profiler repeat matrix 2 (Markdown, plugin source 4518975a)
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201160753/obsidian-perf-repeat-2-d1f0aa7ed92a.md
+  ref: file:explicit:f2b220c2d8558229a94a5ed2
+  source_path: /tmp/obsidian-perf-repeat-20261201-land-src/obsidian-perf-repeat-2.md
+- bead: bob-cli-s9.13.1
+  kind: file
+  label: Live-vault Obsidian profiler run1-vs-run2 comparison (JSON, plugin source 4518975a)
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201160753/obsidian-perf-repeat-comparison-d2f603113d01.json
+  ref: file:explicit:53915efb9f2df6b038cbd37b
+  source_path: /tmp/obsidian-perf-repeat-20261201-land-src/obsidian-perf-repeat-comparison.json
+- bead: bob-cli-s9.13.1
+  kind: markdown
+  label: Live-vault Obsidian profiler run1-vs-run2 comparison (Markdown, plugin source 4518975a)
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201160753/obsidian-perf-repeat-comparison-0ff780fb7f87.md
+  ref: file:explicit:b4247d85a1102092eee5f0f2
+  source_path: /tmp/obsidian-perf-repeat-20261201-land-src/obsidian-perf-repeat-comparison.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 

@@ -39,39 +39,39 @@ flowchart TD
   n0 --> n14
   n15["bob-cli-s9.13.1.land--mon-e [failed]"]
   n0 --> n15
-  n16["bob-cli-s9.13.1.land--3 [completed]"]
+  n16["bob-cli-s9.13.1.land--mon-7 [failed]"]
   n0 --> n16
-  n17["bob-cli-s9.13.1.land--mon-7 [failed]"]
+  n17["bob-cli-s9.13.1.land--mon-9 [failed]"]
   n0 --> n17
-  n18["bob-cli-s9.13.1.land--mon-9 [failed]"]
+  n18["bob-cli-s9.13.1.land--code [completed]"]
   n0 --> n18
-  n19["bob-cli-s9.13.1.land--code [completed]"]
+  n19["bob-cli-s9.13.1.land--mon-2 [failed]"]
   n0 --> n19
-  n20["bob-cli-s9.13.1.land--mon-2 [failed]"]
+  n20["bob-cli-s9.13.1.land--mon-8 [failed]"]
   n0 --> n20
-  n21["bob-cli-s9.13.1.land--mon-8 [failed]"]
+  n21["bob-cli-s9.13.1.land--7 [completed]"]
   n0 --> n21
-  n22["bob-cli-s9.13.1.land--7 [completed]"]
+  n22["bob-cli-s9.13.1.land--c [completed]"]
   n0 --> n22
-  n23["bob-cli-s9.13.1.land--c [completed]"]
+  n23["bob-cli-s9.13.1.land--mon [failed]"]
   n0 --> n23
-  n24["bob-cli-s9.13.1.land--mon [failed]"]
+  n24["bob-cli-s9.13.1.land--d [completed]"]
   n0 --> n24
-  n25["bob-cli-s9.13.1.land--d [completed]"]
+  n25["bob-cli-s9.13.1.land--mon-c [failed]"]
   n0 --> n25
-  n26["bob-cli-s9.13.1.land--mon-c [failed]"]
+  n26["bob-cli-s9.13.1.land--mon-4 [completed]"]
   n0 --> n26
-  n27["bob-cli-s9.13.1.land--mon-4 [completed]"]
+  n27["bob-cli-s9.13.1.land--plan [completed]"]
   n0 --> n27
-  n28["bob-cli-s9.13.1.land--plan [completed]"]
+  n28["bob-cli-s9.13.1.land--6 [completed]"]
   n0 --> n28
-  n29["bob-cli-s9.13.1.land--6 [completed]"]
+  n29["bob-cli-s9.13.1.land--mon-d [failed]"]
   n0 --> n29
-  n30["bob-cli-s9.13.1.land--mon-d [failed]"]
+  n30["bob-cli-s9.13.1.land--mon-1 [completed]"]
   n0 --> n30
-  n31["bob-cli-s9.13.1.land--mon-1 [active]"]
+  n31["bob-cli-s9.13.1.land--a [completed]"]
   n0 --> n31
-  n32["bob-cli-s9.13.1.land--a [completed]"]
+  n32["bob-cli-s9.13.1.land--3 [completed]"]
   n0 --> n32
   n33["bob-cli-s9.13.1.land--2 [completed]"]
   n0 --> n33
@@ -101,7 +101,6 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-b"></a>b | bob-cli-s9.13.1.land--b | completed | gpt-6-luna / codex | 2026-12-01T11:59:31.947768+00:00 → 2026-12-01T12:03:13.765237+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--b/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--b/chat.md) |
 | <a id="member-mon-f"></a>mon-f | bob-cli-s9.13.1.land--mon-f | active | gpt-6-luna / codex | 2026-12-01T13:02:19.718532+00:00 | 0 | — | — |
 | <a id="member-mon-e"></a>mon-e | bob-cli-s9.13.1.land--mon-e | failed | gpt-6-luna / codex | 2026-12-01T12:46:29.529285+00:00 → 2026-12-01T12:51:08.572957+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--mon-e/chat.md) |
-| <a id="member-3"></a>3 | bob-cli-s9.13.1.land--3 | completed | gpt-6-luna / codex | 2026-12-01T09:30:03.616882+00:00 → 2026-12-01T09:46:05.576308+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--3/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--3/chat.md) |
 | <a id="member-mon-7"></a>mon-7 | bob-cli-s9.13.1.land--mon-7 | failed | gpt-6-luna / codex | 2026-12-01T10:54:26.165571+00:00 → 2026-12-01T10:59:19.003367+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--mon-7/chat.md) |
 | <a id="member-mon-9"></a>mon-9 | bob-cli-s9.13.1.land--mon-9 | failed | gpt-6-luna / codex | 2026-12-01T11:56:33.540751+00:00 → 2026-12-01T11:59:32.462080+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--mon-9/chat.md) |
 | <a id="member-code"></a>code | bob-cli-s9.13.1.land--code | completed | gpt-6-luna / codex | 2026-12-01T07:29:57.577375+00:00 → 2026-12-01T09:05:09.818035+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--code/chat.md) |
@@ -116,8 +115,9 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-plan"></a>plan | bob-cli-s9.13.1.land--plan | completed | opus / claude | 2026-12-01T13:39:21.093250+00:00 → 2026-12-01T14:06:49.277832+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--plan/chat.md) |
 | <a id="member-6"></a>6 | bob-cli-s9.13.1.land--6 | completed | gpt-6-luna / codex | 2026-12-01T10:13:13.065083+00:00 → 2026-12-01T10:32:46.421811+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--6/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--6/chat.md) |
 | <a id="member-mon-d"></a>mon-d | bob-cli-s9.13.1.land--mon-d | failed | gpt-6-luna / codex | 2026-12-01T12:31:26.514118+00:00 → 2026-12-01T12:37:03.433863+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--mon-d/chat.md) |
-| <a id="member-mon-1"></a>mon-1 | bob-cli-s9.13.1.land--mon-1 | active | opus / claude | 2026-12-01T18:34:42.781435+00:00 | 0 | — | — |
+| <a id="member-mon-1"></a>mon-1 | bob-cli-s9.13.1.land--mon-1 | completed | opus / claude | 2026-12-01T18:34:42.781435+00:00 → 2026-12-01T21:08:45.973454+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--mon-1/chat.md) |
 | <a id="member-a"></a>a | bob-cli-s9.13.1.land--a | completed | gpt-6-luna / codex | 2026-12-01T11:47:56.997735+00:00 → 2026-12-01T11:58:31.493693+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--a/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--a/chat.md) |
+| <a id="member-3"></a>3 | bob-cli-s9.13.1.land--3 | completed | opus / claude | 2026-12-01T21:08:45.603089+00:00 → 2026-12-01T21:39:26.791586+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--3/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--3/chat.md) |
 | <a id="member-2"></a>2 | bob-cli-s9.13.1.land--2 | completed | opus / claude | 2026-12-01T18:10:29.846482+00:00 → 2026-12-01T18:36:49.235224+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--2/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--2/chat.md) |
 | <a id="member-mon-6"></a>mon-6 | bob-cli-s9.13.1.land--mon-6 | completed | gpt-6-luna / codex | 2026-12-01T10:42:09.548022+00:00 → 2026-12-01T10:49:38.183357+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--mon-6/chat.md) |
 | <a id="member-mon-b"></a>mon-b | bob-cli-s9.13.1.land--mon-b | failed | gpt-6-luna / codex | 2026-12-01T12:11:18.313815+00:00 → 2026-12-01T12:14:40.149295+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.13.1.land--mon-b/chat.md) |
@@ -126,7 +126,51 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Variable | Value |
 |---|---|---|
+| 3 | `artifacts` | \[{bead: bob-cli-s9.13.1, kind: file, label: Live-vault Obsidian profiler repeat matrix 1 (JSON, plugin source 4518975a), path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261201160753/o… |
 | 6 | `artifacts` | \[{bead: bob-cli-sk, kind: markdown, label: Minute-boundary alias-parity flake reproduction (2026-12-01), path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261201051235/bob-cli-sk-minute… |
+
+#### artifacts
+
+**Role:** `3`
+
+```yaml
+- bead: bob-cli-s9.13.1
+  kind: file
+  label: Live-vault Obsidian profiler repeat matrix 1 (JSON, plugin source 4518975a)
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201160753/obsidian-perf-repeat-1-df75a6f684b8.json
+  ref: file:explicit:1823c1552158e1ea8cc7ed9a
+  source_path: /tmp/obsidian-perf-repeat-20261201-land-src/obsidian-perf-repeat-1.json
+- bead: bob-cli-s9.13.1
+  kind: markdown
+  label: Live-vault Obsidian profiler repeat matrix 1 (Markdown, plugin source 4518975a)
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201160753/obsidian-perf-repeat-1-db786aa76876.md
+  ref: file:explicit:9a6ac033e191a03a2f5104b2
+  source_path: /tmp/obsidian-perf-repeat-20261201-land-src/obsidian-perf-repeat-1.md
+- bead: bob-cli-s9.13.1
+  kind: file
+  label: Live-vault Obsidian profiler repeat matrix 2 (JSON, plugin source 4518975a)
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201160753/obsidian-perf-repeat-2-17724ce461aa.json
+  ref: file:explicit:9a2ab6b9f8a32f962f8cfb76
+  source_path: /tmp/obsidian-perf-repeat-20261201-land-src/obsidian-perf-repeat-2.json
+- bead: bob-cli-s9.13.1
+  kind: markdown
+  label: Live-vault Obsidian profiler repeat matrix 2 (Markdown, plugin source 4518975a)
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201160753/obsidian-perf-repeat-2-d1f0aa7ed92a.md
+  ref: file:explicit:f2b220c2d8558229a94a5ed2
+  source_path: /tmp/obsidian-perf-repeat-20261201-land-src/obsidian-perf-repeat-2.md
+- bead: bob-cli-s9.13.1
+  kind: file
+  label: Live-vault Obsidian profiler run1-vs-run2 comparison (JSON, plugin source 4518975a)
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201160753/obsidian-perf-repeat-comparison-d2f603113d01.json
+  ref: file:explicit:53915efb9f2df6b038cbd37b
+  source_path: /tmp/obsidian-perf-repeat-20261201-land-src/obsidian-perf-repeat-comparison.json
+- bead: bob-cli-s9.13.1
+  kind: markdown
+  label: Live-vault Obsidian profiler run1-vs-run2 comparison (Markdown, plugin source 4518975a)
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201160753/obsidian-perf-repeat-comparison-0ff780fb7f87.md
+  ref: file:explicit:b4247d85a1102092eee5f0f2
+  source_path: /tmp/obsidian-perf-repeat-20261201-land-src/obsidian-perf-repeat-comparison.md
+```
 
 #### artifacts
 
