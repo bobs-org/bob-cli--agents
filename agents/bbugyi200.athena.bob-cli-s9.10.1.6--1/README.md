@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.10.1.6](../../sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md) / bob-cli-s9.10.1.6--1
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.10.1.6--1` · **State:** active · **Source run:** `run-2d16f84ca4e9d5ac277da6632ecf4036`
+**Global name:** `bbugyi200.athena.bob-cli-s9.10.1.6--1` · **State:** completed · **Source run:** `run-2d16f84ca4e9d5ac277da6632ecf4036`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -11,12 +11,18 @@
 - Bead: [bob-cli-s9.10.1.6](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.10.1.6.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 20261130223416
-- Commits: 0
+- Timing: 2026-12-01T03:34:58.771540+00:00 → 2026-12-01T03:44:10.908420+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`a506f06`](https://github.com/bobs-org/bob-cli/commit/a506f0689dd2beaa69d3697c3a6bddd074361096) | test(stats): fix stats cache parity harness | 2026-11-30 22:43:12 EST |
 
 ## Neighbors
 
