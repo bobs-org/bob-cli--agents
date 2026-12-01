@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-1b0dc3ddce21ee56b4bf7fd568fcc956"}
+{"commits":[{"committed_at":1796156732,"sha":"729ae779e158b1c0faea96efd8b9403ec422acd4","subject":"feat(capture): support plural clip plans with shared save and rollback"}],"schema_version":2,"source_run_id":"run-1b0dc3ddce21ee56b4bf7fd568fcc956"}
