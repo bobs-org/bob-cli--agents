@@ -28,7 +28,7 @@
 | [bob-cli-s9.10.1.3](../bbugyi200.athena.bob-cli-s9.10.1.3/README.md) | descendant | completed |
 | [bob-cli-s9.10.1.4](../bbugyi200.athena.bob-cli-s9.10.1.4/README.md) | descendant | waiting |
 | [bob-cli-s9.10.1.5](../bbugyi200.athena.bob-cli-s9.10.1.5/README.md) | descendant | completed |
-| [bob-cli-s9.10.1.6](../../sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md) (session · 8) | descendant | active 1, completed 4, failed 3 |
+| [bob-cli-s9.10.1.6](../../sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md) (session · 10) | descendant | active 1, completed 5, failed 4 |
 | [bob-cli-s9.10.1.7](../bbugyi200.athena.bob-cli-s9.10.1.7/README.md) | descendant | waiting |
 | [bob-cli-s9.10.1.8](../bbugyi200.athena.bob-cli-s9.10.1.8/README.md) | descendant | waiting |
 | [bob-cli-s9.10.1.land](../bbugyi200.athena.bob-cli-s9.10.1.land/README.md) | descendant | waiting |
