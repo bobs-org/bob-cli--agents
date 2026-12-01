@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-e494473d711e92f345f2538e283d6056"}
+{"commits":[{"committed_at":1796142787,"sha":"8df1f580f67ffee3fc359f01a972de6d76cc2e78","subject":"fix(capture): repair moving-close cross-note ordering and final report lines"}],"schema_version":2,"source_run_id":"run-e494473d711e92f345f2538e283d6056"}
