@@ -2,7 +2,7 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / bob-cli-s9.10.1.4
 
-Owner: `bbugyi200.athena` · Hood: `bob-cli-s9` · Members: 4 · Bead: [bob-cli-s9.10.1.4](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.10.1.4.md)
+Owner: `bbugyi200.athena` · Hood: `bob-cli-s9` · Members: 5 · Bead: [bob-cli-s9.10.1.4](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.10.1.4.md)
 
 ## Lineage
 
@@ -11,10 +11,12 @@ flowchart TD
   n0["bob-cli-s9.10.1.4--1 [completed]"]
   n1["bob-cli-s9.10.1.4--mon [failed]"]
   n0 --> n1
-  n2["bob-cli-s9.10.1.4--mon-0 [active]"]
+  n2["bob-cli-s9.10.1.4--mon-0 [completed]"]
   n0 --> n2
   n3["bob-cli-s9.10.1.4--plan [completed]"]
   n0 --> n3
+  n4["bob-cli-s9.10.1.4--2 [completed]"]
+  n0 --> n4
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -23,8 +25,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-1"></a>1 | bob-cli-s9.10.1.4--1 | completed | grok-4.6 / grok | 2026-12-01T04:36:38.976202+00:00 → 2026-12-01T04:56:57.426611+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.10.1.4--1/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.4--1/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-s9.10.1.4--mon | failed | grok-4.6 / grok | 2026-12-01T04:26:28.039962+00:00 → 2026-12-01T04:36:39.343786+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.4--mon/chat.md) |
-| <a id="member-mon-0"></a>mon-0 | bob-cli-s9.10.1.4--mon-0 | active | grok-4.6 / grok | 2026-12-01T04:55:44.502004+00:00 | 0 | — | — |
+| <a id="member-mon-0"></a>mon-0 | bob-cli-s9.10.1.4--mon-0 | completed | grok-4.6 / grok | 2026-12-01T04:55:44.502004+00:00 → 2026-12-01T05:05:26.850365+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.4--mon-0/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-s9.10.1.4--plan | completed | grok-4.6 / grok | 2026-12-01T03:49:26.744859+00:00 → 2026-12-01T04:28:09.393038+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.10.1.4--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.4--plan/chat.md) |
+| <a id="member-2"></a>2 | bob-cli-s9.10.1.4--2 | completed | grok-4.6 / grok | 2026-12-01T05:05:26.738252+00:00 → 2026-12-01T05:34:40.103216+00:00 | [1](../agents/bbugyi200.athena.bob-cli-s9.10.1.4--2/README.md#commits) | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.10.1.4--2/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.4--2/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| 2 | bob-cli | [`d15e0a6`](https://github.com/bobs-org/bob-cli/commit/d15e0a6d9d605d429d793f2dee055673fa5c216f) | feat(refs): cache note-local reference and reading-task facts | 2026-12-01 00:32:49 EST |
 
 ## Neighbors
 
