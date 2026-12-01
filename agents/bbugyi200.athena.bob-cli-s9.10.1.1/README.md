@@ -13,7 +13,7 @@
 - Model: gpt-6-luna
 - Provider: codex
 - Timing: 2026-11-30T23:31:50.868719+00:00 → 2026-12-01T02:34:47.150032+00:00
-- Commits: [1](#commits)
+- Commits: [2](#commits)
 - Variables: [1](#variables)
 
 ## Files
@@ -25,6 +25,7 @@
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
 | bob-cli | [`4fe01f6`](https://github.com/bobs-org/bob-cli/commit/4fe01f61a0736de5a1472926f0ccd44fd897ef9f) | docs(capture): index relation label spelling for search | 2026-11-30 21:20:30 EST |
+| bob-cli | [`4585fac`](https://github.com/bobs-org/bob-cli/commit/4585fac7ccce54354ef23841d1256aac6ad3d91f) | feat(cache): add shared vault fact cache core | 2026-11-30 21:32:51 EST |
 
 ## Variables
 
@@ -71,7 +72,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [bob-cli-s9.13.1.1](../../sessions/bbugyi200.athena.bob-cli-s9.13.1.1.md) (session · 5) | bob-cli-s9 hood | completed 3, failed 2 |
 | [bob-cli-s9.13.1.2](../bbugyi200.athena.bob-cli-s9.13.1.2/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.13.1.3](../../sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md) (session · 12) | bob-cli-s9 hood | active 1, completed 6, failed 5 |
-| [bob-cli-s9.13.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) (session · 36) | bob-cli-s9 hood | active 2, completed 22, failed 12 |
+| [bob-cli-s9.13.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) (session · 36) | bob-cli-s9 hood | active 2, completed 23, failed 11 |
 | [bob-cli-s9.14](../bbugyi200.athena.bob-cli-s9.14/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.15](../bbugyi200.athena.bob-cli-s9.15/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.16](../bbugyi200.athena.bob-cli-s9.16/README.md) | bob-cli-s9 hood | waiting |
