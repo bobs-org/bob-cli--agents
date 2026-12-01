@@ -35,7 +35,7 @@
 | [bob-cli-s8.3.1.4](../bbugyi200.apollo.bob-cli-s8.3.1.4/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.3.1.land](../../sessions/bbugyi200.apollo.bob-cli-s8.3.1.land.md) (session · 3) | bob-cli-s8 hood | completed 3 |
 | [bob-cli-s8.4](../../sessions/bbugyi200.apollo.bob-cli-s8.4.md) (session · 5) | bob-cli-s8 hood | completed 4, failed 1 |
-| [bob-cli-s8.6](../../sessions/bbugyi200.apollo.bob-cli-s8.6.md) (session · 6) | bob-cli-s8 hood | active 1, completed 4, failed 1 |
+| [bob-cli-s8.6](../../sessions/bbugyi200.apollo.bob-cli-s8.6.md) (session · 8) | bob-cli-s8 hood | active 1, completed 5, failed 2 |
 | [bob-cli-s8.7](../../sessions/bbugyi200.apollo.bob-cli-s8.7.md) (session · 3) | bob-cli-s8 hood | active 2, completed 1 |
 | [bob-cli-s8.8](../bbugyi200.apollo.bob-cli-s8.8/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.9](../bbugyi200.apollo.bob-cli-s8.9/README.md) | bob-cli-s8 hood | waiting |
