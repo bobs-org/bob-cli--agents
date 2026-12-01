@@ -79,5 +79,5 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [bob-cli-sa.1](../agents/bbugyi200.apollo.bob-cli-sa.1/README.md) | bob-cli-sa hood | completed |
 | [bob-cli-sa.2](../agents/bbugyi200.apollo.bob-cli-sa.2/README.md) | bob-cli-sa hood | completed |
 | [bob-cli-sa.4](../agents/bbugyi200.apollo.bob-cli-sa.4/README.md) | bob-cli-sa hood | completed |
-| [bob-cli-sa.5](../agents/bbugyi200.apollo.bob-cli-sa.5/README.md) | bob-cli-sa hood | waiting |
+| [bob-cli-sa.5](../agents/bbugyi200.apollo.bob-cli-sa.5/README.md) | bob-cli-sa hood | completed |
 | [bob-cli-sa.land](../agents/bbugyi200.apollo.bob-cli-sa.land/README.md) | bob-cli-sa hood | waiting |
