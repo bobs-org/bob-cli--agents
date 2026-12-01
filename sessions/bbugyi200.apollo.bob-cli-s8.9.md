@@ -8,8 +8,8 @@ Owner: `bbugyi200.apollo` · Hood: `bob-cli-s8` · Members: 3 · Bead: [bob-cli-
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-s8.9--code [active]"]
-  n1["bob-cli-s8.9--plan [active]"]
+  n0["bob-cli-s8.9--code [completed]"]
+  n1["bob-cli-s8.9--plan [completed]"]
   n0 --> n1
   n2["bob-cli-s8.9--gate [completed]"]
   n0 --> n2
@@ -19,9 +19,35 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | bob-cli-s8.9--code | active | grok-4.6 / grok | 2026-12-01T07:29:09.985306+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | bob-cli-s8.9--plan | active | gpt-6-astra / codex | 2026-12-01T07:20:14.161782+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-s8.9--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.9--plan/chat.md) |
+| <a id="member-code"></a>code | bob-cli-s8.9--code | completed | grok-4.6 / grok | 2026-12-01T07:29:09.985306+00:00 → 2026-12-01T08:32:59.910890+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-s8.9--code/README.md#commits) | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.9--code/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-s8.9--plan | completed | gpt-6-astra / codex | 2026-12-01T07:20:14.161782+00:00 → 2026-12-01T08:32:59.910890+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-s8.9--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.9--plan/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-s8.9--gate | completed | gpt-6-astra / codex | 2026-12-01T07:28:19.379015+00:00 → 2026-12-01T07:28:27.463673+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.9--gate/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | bob-cli | [`010db0c`](https://github.com/bobs-org/bob-cli/commit/010db0c797d9615428c95537cf3fa50104d51ceb) | docs(stats): document Gap Time span family in Obsidian Stats | 2026-12-01 03:29:40 EST |
+
+## Variables
+
+| Role | Variable | Value |
+|---|---|---|
+| code | `artifacts` | \[{kind: image, label: Stats Gap Time span-bar preview, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261201022834/stats-span-coverage-a7c1c0860d3b.png, ref: file:explicit:765b1b14dd… |
+
+#### artifacts
+
+**Role:** `code`
+
+```yaml
+- kind: image
+  label: Stats Gap Time span-bar preview
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201022834/stats-span-coverage-a7c1c0860d3b.png
+  ref: file:explicit:765b1b14dd6f6a5a4b0d5ee6
+  source_path: /tmp/bob-stats-preview/stats-span-coverage.png
+```
+
+Values are truncated for display; see each member's agent meta.json for the full values.
 
 ## Neighbors
 

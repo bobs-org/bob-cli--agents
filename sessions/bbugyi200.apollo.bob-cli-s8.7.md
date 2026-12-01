@@ -81,5 +81,5 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [bob-cli-s8.5](bbugyi200.apollo.bob-cli-s8.5.md) (session · 3) | bob-cli-s8 hood | completed 2, failed 1 |
 | [bob-cli-s8.6](bbugyi200.apollo.bob-cli-s8.6.md) (session · 17) | bob-cli-s8 hood | completed 12, failed 5 |
 | [bob-cli-s8.8](bbugyi200.apollo.bob-cli-s8.8.md) (session · 17) | bob-cli-s8 hood | completed 10, failed 7 |
-| [bob-cli-s8.9](bbugyi200.apollo.bob-cli-s8.9.md) (session · 3) | bob-cli-s8 hood | active 2, completed 1 |
+| [bob-cli-s8.9](bbugyi200.apollo.bob-cli-s8.9.md) (session · 3) | bob-cli-s8 hood | completed 3 |
 | [bob-cli-s8.land](../agents/bbugyi200.apollo.bob-cli-s8.land/README.md) | bob-cli-s8 hood | waiting |
