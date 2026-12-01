@@ -40,7 +40,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.6x.linker.w0](../../sessions/bbugyi200.apollo.research.6x.linker.w0.md) (session · 2) | descendant | active 1, completed 1 |
+| [research.6x.linker.w0](../../sessions/bbugyi200.apollo.research.6x.linker.w0.md) (session · 3) | descendant | completed 3 |
 | [research.6x.cdx](../bbugyi200.apollo.research.6x.cdx/README.md) | research.6x hood | completed |
 | [research.6x.cld](../bbugyi200.apollo.research.6x.cld/README.md) | research.6x hood | completed |
 | [research.6x.final](../bbugyi200.apollo.research.6x.final/README.md) | research.6x hood | completed |
@@ -98,4 +98,4 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.05.linker.w0](../../sessions/bbugyi200.apollo.research.05.linker.w0.md) (session · 3) | research hood | dismissed 1, failed 2 |
 | [research.06.audio](../bbugyi200.apollo.research.06.audio/README.md) | research hood | dismissed |
 | [research.06.cdx](../bbugyi200.apollo.research.06.cdx/README.md) | research hood | dismissed |
-| … and 1352 more in the [hood roster](../../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
+| … and 1360 more in the [hood roster](../../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |

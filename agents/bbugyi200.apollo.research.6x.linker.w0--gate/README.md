@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / [research.6x.linker.w0](../../sessions/bbugyi200.apollo.research.6x.linker.w0.md) / research.6x.linker.w0--gate
 
-**Global name:** `bbugyi200.apollo.research.6x.linker.w0--gate` · **State:** active · **Source run:** `run-6e3ba76b92edb9c2d253e5507c810820`
+**Global name:** `bbugyi200.apollo.research.6x.linker.w0--gate` · **State:** completed · **Source run:** `run-6e3ba76b92edb9c2d253e5507c810820`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research
 
@@ -10,8 +10,12 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-11-30T17:29:44.477806+00:00
+- Timing: 2026-11-30T17:35:56.991628+00:00 → 2026-11-30T17:36:31.633605+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -75,4 +79,4 @@
 | [research.05.linker.w0](../../sessions/bbugyi200.apollo.research.05.linker.w0.md) (session · 3) | research hood | dismissed 1, failed 2 |
 | [research.06.audio](../bbugyi200.apollo.research.06.audio/README.md) | research hood | dismissed |
 | [research.06.cdx](../bbugyi200.apollo.research.06.cdx/README.md) | research hood | dismissed |
-| … and 1352 more in the [hood roster](../../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
+| … and 1360 more in the [hood roster](../../users/bbugyi200/machines/apollo/hoods/research/README.md) | research hood | — |
