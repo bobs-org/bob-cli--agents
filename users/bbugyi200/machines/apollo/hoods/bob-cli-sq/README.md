@@ -2,12 +2,12 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / bob-cli-sq
 
-**Global hood:** `bbugyi200.apollo.bob-cli-sq` · **Runs:** 12 · **Sessions:** 2 · **States:** completed 6, failed 1, waiting 5
+**Global hood:** `bbugyi200.apollo.bob-cli-sq` · **Runs:** 12 · **Sessions:** 2 · **States:** completed 7, failed 1, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [bob-cli-sq.1--mon](../../../../../../sessions/bbugyi200.apollo.bob-cli-sq.1.md#member-mon) | failed | gpt-6-luna / codex | 2026-12-01T17:35:27.003198+00:00 → 2026-12-01T17:39:17.328596+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-sq.1--mon/chat.md) |
-| [bob-cli-sq.4](../../../../../../agents/bbugyi200.apollo.bob-cli-sq.4/README.md) | waiting | muse-spark-1.3-contributor / muse | 20261201115232 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-sq.4/prompt.md) |
+| [bob-cli-sq.4](../../../../../../agents/bbugyi200.apollo.bob-cli-sq.4/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-12-01T19:19:43.031515+00:00 → 2026-12-01T19:45:18.679324+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-sq.4/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-sq.4/chat.md) |
 | [bob-cli-sq.1--1](../../../../../../sessions/bbugyi200.apollo.bob-cli-sq.1.md#member-1) | completed | gpt-6-luna / codex | 2026-12-01T17:39:17.043084+00:00 → 2026-12-01T17:48:47.853548+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-sq.1--1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-sq.1--1/chat.md) |
 | [bob-cli-sq.3--plan](../../../../../../sessions/bbugyi200.apollo.bob-cli-sq.3.md#member-plan) | completed | grok-4.6 / grok | 2026-12-01T17:49:04.846680+00:00 → 2026-12-01T18:37:24.786507+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-sq.3--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-sq.3--plan/chat.md) |
 | [bob-cli-sq.3--1](../../../../../../sessions/bbugyi200.apollo.bob-cli-sq.3.md#member-1) | completed | grok-4.6 / grok | 2026-12-01T18:52:36.728953+00:00 → 2026-12-01T19:19:06.829493+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-sq.3--1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-sq.3--1/chat.md) |
