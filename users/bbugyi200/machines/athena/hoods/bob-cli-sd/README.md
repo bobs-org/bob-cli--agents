@@ -2,12 +2,12 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / bob-cli-sd
 
-**Global hood:** `bbugyi200.athena.bob-cli-sd` · **Runs:** 22 · **Sessions:** 2 · **States:** active 3, completed 10, failed 1, waiting 8
+**Global hood:** `bbugyi200.athena.bob-cli-sd` · **Runs:** 22 · **Sessions:** 2 · **States:** active 2, completed 11, failed 1, waiting 8
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [bob-cli-sd.8](../../../../../../agents/bbugyi200.athena.bob-cli-sd.8/README.md) | completed | gpt-6-luna / codex | 2026-11-30T18:29:48.081183+00:00 → 2026-11-30T19:34:27.514090+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-sd.8/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-sd.8/chat.md) |
-| [bob-cli-sd.4.1.2](../../../../../../agents/bbugyi200.athena.bob-cli-sd.4.1.2/README.md) | active | muse-spark-1.3-contributor / muse | 2026-12-01T00:39:24.334617+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-sd.4.1.2/prompt.md) |
+| [bob-cli-sd.4.1.2](../../../../../../agents/bbugyi200.athena.bob-cli-sd.4.1.2/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-12-01T00:39:24.334617+00:00 → 2026-12-01T01:43:16.769434+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-sd.4.1.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-sd.4.1.2/chat.md) |
 | [bob-cli-sd.4--gate](../../../../../../sessions/bbugyi200.athena.bob-cli-sd.4.md#member-gate) | completed | gpt-6-astra / codex | 2026-11-30T19:09:09.183967+00:00 → 2026-11-30T19:09:22.259775+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-sd.4--gate/chat.md) |
 | [bob-cli-sd.10](../../../../../../agents/bbugyi200.athena.bob-cli-sd.10/README.md) | waiting | muse-spark-1.3-contributor / muse | 20261130182535 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-sd.10/prompt.md) |
 | [bob-cli-sd.3](../../../../../../agents/bbugyi200.athena.bob-cli-sd.3/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-11-30T18:29:35.262170+00:00 → 2026-11-30T19:00:22.721584+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-sd.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-sd.3/chat.md) |

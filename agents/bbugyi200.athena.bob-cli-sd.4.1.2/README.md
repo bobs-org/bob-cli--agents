@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-sd](../../users/bbugyi200/machines/athena/hoods/bob-cli-sd/README.md) / bob-cli-sd.4.1.2
 
-**Global name:** `bbugyi200.athena.bob-cli-sd.4.1.2` · **State:** active · **Source run:** `run-124a0e603af26ed0f7e24577d63a8cc2`
+**Global name:** `bbugyi200.athena.bob-cli-sd.4.1.2` · **State:** completed · **Source run:** `run-124a0e603af26ed0f7e24577d63a8cc2`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-sd
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-sd.4.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/bob-cli-sd.4.1.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-12-01T00:39:24.334617+00:00
-- Commits: 0
+- Timing: 2026-12-01T00:39:24.334617+00:00 → 2026-12-01T01:43:16.769434+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`a831177`](https://github.com/bobs-org/bob-cli/commit/a831177ce432fc75949afa3d814f3c12e70556ed) | feat(dependent-moves): implement moving-label planning and frozen MOVED records | 2026-11-30 20:42:38 EST |
 
 ## Neighbors
 
