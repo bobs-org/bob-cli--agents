@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-5d1a7b5f30441b8dbcb485f12c4ca818"}
+{"commits":[{"committed_at":1796130968,"sha":"733c22766b792f3f2126cc5b7bbb6e5bf2223f5d","subject":"feat(capture): render moved dependents and final task blocks"}],"schema_version":2,"source_run_id":"run-5d1a7b5f30441b8dbcb485f12c4ca818"}

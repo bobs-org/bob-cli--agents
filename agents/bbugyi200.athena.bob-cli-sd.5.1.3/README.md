@@ -2,17 +2,16 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-sd](../../users/bbugyi200/machines/athena/hoods/bob-cli-sd/README.md) / bob-cli-sd.5.1.3
 
-**Global name:** `bbugyi200.athena.bob-cli-sd.5.1.3` · **State:** active · **Source run:** `run-cbff9e60ab523d1dd4f829586082a4e3`
+**Global name:** `bbugyi200.athena.bob-cli-sd.5.1.3` · **State:** active · **Source run:** `run-637fdb0a8e1f1f800dfb5b330d0c9ed4`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-sd
 
 ## Summary
 
 - Bead: [bob-cli-sd.5.1.3](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/bob-cli-sd.5.1.3.md)
-- Epic: [bob-cli-sd.5.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/bob-cli-sd.5.1.md)
-- Model: grok-4.6
-- Provider: grok
-- Timing: 2026-12-01T12:10:37.938319+00:00
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-01T12:55:39.376503+00:00
 - Commits: 0
 
 ## Files
@@ -24,8 +23,8 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-sd.5](../../sessions/bbugyi200.athena.bob-cli-sd.5.md) (session · 3) | ancestor | active 1, completed 2 |
-| [bob-cli-sd.5.1.1](../bbugyi200.athena.bob-cli-sd.5.1.1/README.md) | bob-cli-sd.5.1 hood | active |
-| [bob-cli-sd.5.1.2](../bbugyi200.athena.bob-cli-sd.5.1.2/README.md) | bob-cli-sd.5.1 hood | waiting |
+| [bob-cli-sd.5.1.1](../bbugyi200.athena.bob-cli-sd.5.1.1/README.md) | bob-cli-sd.5.1 hood | completed |
+| [bob-cli-sd.5.1.2](../bbugyi200.athena.bob-cli-sd.5.1.2/README.md) | bob-cli-sd.5.1 hood | completed |
 | [bob-cli-sd.5.1.4](../bbugyi200.athena.bob-cli-sd.5.1.4/README.md) | bob-cli-sd.5.1 hood | waiting |
 | [bob-cli-sd.5.1.land](../bbugyi200.athena.bob-cli-sd.5.1.land/README.md) | bob-cli-sd.5.1 hood | waiting |
 | [bob-cli-sd.1](../bbugyi200.athena.bob-cli-sd.1/README.md) | bob-cli-sd hood | completed |
