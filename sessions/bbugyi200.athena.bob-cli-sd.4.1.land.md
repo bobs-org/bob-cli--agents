@@ -35,6 +35,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|
 | code | bob-cli | [`713503d`](https://github.com/bobs-org/bob-cli/commit/713503d335a3a17f161231276220ab8f67e288e9) | fix(dependent-moves): repair stayed reports, inverse mirrors, and canonical indent | 2026-11-30 22:59:40 EST |
 | 1 | bob-cli | [`c207dda`](https://github.com/bobs-org/bob-cli/commit/c207dda5f5ada0225c9abc13722a2236d1634651) | fix(completion): suppress vault-cache writes during completion providers | 2026-11-30 23:17:01 EST |
+| — | bob-cli | [`1d05649`](https://github.com/bobs-org/bob-cli/commit/1d05649ca98d75a6a2c6e753824dc59ef2b952a5) | test(dependent-moves): cover mirror and stayed-identity landing gaps | 2026-12-01 06:58:49 EST |
 
 ## Neighbors
 
@@ -58,9 +59,9 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-sd.5.1.land](bbugyi200.athena.bob-cli-sd.5.1.land.md) (session · 3) | bob-cli-sd hood | completed 3 |
 | [bob-cli-sd.6](bbugyi200.athena.bob-cli-sd.6.md) (session · 3) | bob-cli-sd hood | active 1, completed 2 |
 | [bob-cli-sd.6.1.1](bbugyi200.athena.bob-cli-sd.6.1.1.md) (session · 3) | bob-cli-sd hood | completed 3 |
-| [bob-cli-sd.6.1.2](../agents/bbugyi200.athena.bob-cli-sd.6.1.2/README.md) | bob-cli-sd hood | waiting |
+| [bob-cli-sd.6.1.2](bbugyi200.athena.bob-cli-sd.6.1.2.md) (session · 7) | bob-cli-sd hood | completed 5, failed 2 |
 | [bob-cli-sd.6.1.land](../agents/bbugyi200.athena.bob-cli-sd.6.1.land/README.md) | bob-cli-sd hood | waiting |
-| [bob-cli-sd.7](bbugyi200.athena.bob-cli-sd.7.md) (session · 4) | bob-cli-sd hood | active 1, completed 3 |
+| [bob-cli-sd.7](bbugyi200.athena.bob-cli-sd.7.md) (session · 5) | bob-cli-sd hood | completed 5 |
 | [bob-cli-sd.8](../agents/bbugyi200.athena.bob-cli-sd.8/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.9](../agents/bbugyi200.athena.bob-cli-sd.9/README.md) | bob-cli-sd hood | waiting |
 | [bob-cli-sd.land](../agents/bbugyi200.athena.bob-cli-sd.land/README.md) | bob-cli-sd hood | waiting |
