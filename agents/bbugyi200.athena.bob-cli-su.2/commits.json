@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-edc1d2fcdf7f6129727eb904b92296bb"}
+{"commits":[{"committed_at":1796163201,"sha":"e440758ab82158d9a9e68ef5bb5146b3bb583376","subject":"feat(capture): add guarded configured-type auto-apply"}],"schema_version":2,"source_run_id":"run-edc1d2fcdf7f6129727eb904b92296bb"}

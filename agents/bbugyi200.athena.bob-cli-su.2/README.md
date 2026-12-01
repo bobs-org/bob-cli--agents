@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-su](../../users/bbugyi200/machines/athena/hoods/bob-cli-su/README.md) / bob-cli-su.2
 
-**Global name:** `bbugyi200.athena.bob-cli-su.2` · **State:** active · **Source run:** `run-edc1d2fcdf7f6129727eb904b92296bb`
+**Global name:** `bbugyi200.athena.bob-cli-su.2` · **State:** completed · **Source run:** `run-edc1d2fcdf7f6129727eb904b92296bb`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-su
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-su](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-su/README.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-01T20:58:20.713044+00:00
-- Commits: 0
+- Timing: 2026-12-01T20:58:20.713044+00:00 → 2026-12-01T22:13:52.294231+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`e440758`](https://github.com/bobs-org/bob-cli/commit/e440758ab82158d9a9e68ef5bb5146b3bb583376) | feat(capture): add guarded configured-type auto-apply | 2026-12-01 17:13:21 EST |
 
 ## Neighbors
 

@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / bob-cli-su
 
-**Global hood:** `bbugyi200.athena.bob-cli-su` · **Runs:** 6 · **Sessions:** 0 · **States:** active 1, completed 2, waiting 3
+**Global hood:** `bbugyi200.athena.bob-cli-su` · **Runs:** 6 · **Sessions:** 0 · **States:** completed 3, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -10,5 +10,5 @@
 | [bob-cli-su.land](../../../../../../agents/bbugyi200.athena.bob-cli-su.land/README.md) | waiting | opus / claude | 20261201145935 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-su.land/prompt.md) |
 | [bob-cli-su.4](../../../../../../agents/bbugyi200.athena.bob-cli-su.4/README.md) | waiting | gpt-6-luna / codex | 20261201145933 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-su.4/prompt.md) |
 | [bob-cli-su.3](../../../../../../agents/bbugyi200.athena.bob-cli-su.3/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-12-01T20:58:13.515184+00:00 → 2026-12-01T21:22:26.657461+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-su.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-su.3/chat.md) |
-| [bob-cli-su.2](../../../../../../agents/bbugyi200.athena.bob-cli-su.2/README.md) | active | gpt-6-luna / codex | 2026-12-01T20:58:20.713044+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-su.2/prompt.md) |
+| [bob-cli-su.2](../../../../../../agents/bbugyi200.athena.bob-cli-su.2/README.md) | completed | gpt-6-luna / codex | 2026-12-01T20:58:20.713044+00:00 → 2026-12-01T22:13:52.294231+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-su.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-su.2/chat.md) |
 | [bob-cli-su.5](../../../../../../agents/bbugyi200.athena.bob-cli-su.5/README.md) | waiting | grok-4.6 / grok | 20261201145934 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-su.5/prompt.md) |
