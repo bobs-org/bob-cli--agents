@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.13.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) / bob-cli-s9.13.1.land--b
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.13.1.land--b` · **State:** active · **Source run:** `run-625b0c44be51f81f6c919d39e35f6dfa`
+**Global name:** `bbugyi200.athena.bob-cli-s9.13.1.land--b` · **State:** completed · **Source run:** `run-625b0c44be51f81f6c919d39e35f6dfa`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -11,12 +11,12 @@
 - Bead: [bob-cli-s9.13.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.13.1.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-01T11:59:31.947768+00:00
+- Timing: 2026-12-01T11:59:31.947768+00:00 → 2026-12-01T12:03:13.765237+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
@@ -36,7 +36,7 @@
 | [bob-cli-s9.10.1.5](../bbugyi200.athena.bob-cli-s9.10.1.5/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.10.1.6](../../sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md) (session · 13) | bob-cli-s9 hood | completed 8, failed 5 |
 | [bob-cli-s9.10.1.7](../../sessions/bbugyi200.athena.bob-cli-s9.10.1.7.md) (session · 15) | bob-cli-s9 hood | completed 10, failed 5 |
-| [bob-cli-s9.10.1.7](../bbugyi200.athena.bob-cli-s9.10.1.7/README.md) | bob-cli-s9 hood | active |
+| [bob-cli-s9.10.1.7](../bbugyi200.athena.bob-cli-s9.10.1.7/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.10.1.8](../bbugyi200.athena.bob-cli-s9.10.1.8/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.10.1.land](../bbugyi200.athena.bob-cli-s9.10.1.land/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.11](../../sessions/bbugyi200.athena.bob-cli-s9.11.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
