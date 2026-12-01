@@ -1,7 +1,7 @@
+%id(7, clan=bob-cli-s9.10.1, bead=bob-cli-s9.10.1.7)
 %auto
 #gh:gh_bobs-org__bob-cli
-%id(7, clan=bob-cli-s9.10.1, bead=bob-cli-s9.10.1.7)
-%model:@medium
+%m:@xlarge 
 %w(bob-cli-s9.10.1.3,bob-cli-s9.10.1.4, for_epic=false)
 %w(bead=bob-cli-s9.10.1.3)
 %w(bead=bob-cli-s9.10.1.4)
