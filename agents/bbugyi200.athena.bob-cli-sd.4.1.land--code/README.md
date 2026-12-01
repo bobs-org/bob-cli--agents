@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-sd](../../users/bbugyi200/machines/athena/hoods/bob-cli-sd/README.md) / [bob-cli-sd.4.1.land](../../sessions/bbugyi200.athena.bob-cli-sd.4.1.land.md) / bob-cli-sd.4.1.land--code
 
-**Global name:** `bbugyi200.athena.bob-cli-sd.4.1.land--code` · **State:** active · **Source run:** `run-1cd80a2a896c60667d5064415cb85ed8`
+**Global name:** `bbugyi200.athena.bob-cli-sd.4.1.land--code` · **State:** completed · **Source run:** `run-1cd80a2a896c60667d5064415cb85ed8`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-sd
 
@@ -11,8 +11,18 @@
 - Bead: [bob-cli-sd.4.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/bob-cli-sd.4.1.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-12-01T03:13:13.363568+00:00
-- Commits: 0
+- Timing: 2026-12-01T03:13:13.363568+00:00 → 2026-12-01T04:00:34.744327+00:00
+- Commits: [1](#commits)
+
+## Files
+
+[Chat](chat.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`713503d`](https://github.com/bobs-org/bob-cli/commit/713503d335a3a17f161231276220ab8f67e288e9) | fix(dependent-moves): repair stayed reports, inverse mirrors, and canonical indent | 2026-11-30 22:59:40 EST |
 
 ## Neighbors
 

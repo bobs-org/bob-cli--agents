@@ -32,7 +32,7 @@
 | [bob-cli-sd.4.1.1](../bbugyi200.athena.bob-cli-sd.4.1.1/README.md) | bob-cli-sd hood | active |
 | [bob-cli-sd.4.1.2](../bbugyi200.athena.bob-cli-sd.4.1.2/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.4.1.3](../../sessions/bbugyi200.athena.bob-cli-sd.4.1.3.md) (session · 3) | bob-cli-sd hood | completed 3 |
-| [bob-cli-sd.4.1.land](../../sessions/bbugyi200.athena.bob-cli-sd.4.1.land.md) (session · 3) | bob-cli-sd hood | active 2, completed 1 |
+| [bob-cli-sd.4.1.land](../../sessions/bbugyi200.athena.bob-cli-sd.4.1.land.md) (session · 4) | bob-cli-sd hood | active 1, completed 3 |
 | [bob-cli-sd.5](../bbugyi200.athena.bob-cli-sd.5/README.md) | bob-cli-sd hood | waiting |
 | [bob-cli-sd.6](../bbugyi200.athena.bob-cli-sd.6/README.md) | bob-cli-sd hood | waiting |
 | [bob-cli-sd.7](../bbugyi200.athena.bob-cli-sd.7/README.md) | bob-cli-sd hood | waiting |

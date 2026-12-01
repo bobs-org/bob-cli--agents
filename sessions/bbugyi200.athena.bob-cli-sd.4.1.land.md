@@ -2,26 +2,35 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [bob-cli-sd](../users/bbugyi200/machines/athena/hoods/bob-cli-sd/README.md) / bob-cli-sd.4.1.land
 
-Owner: `bbugyi200.athena` · Hood: `bob-cli-sd` · Members: 3 · Bead: [bob-cli-sd.4.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/bob-cli-sd.4.1.md)
+Owner: `bbugyi200.athena` · Hood: `bob-cli-sd` · Members: 4 · Bead: [bob-cli-sd.4.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/bob-cli-sd.4.1.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-sd.4.1.land--code [active]"]
+  n0["bob-cli-sd.4.1.land--code [completed]"]
   n1["bob-cli-sd.4.1.land--gate [completed]"]
   n0 --> n1
-  n2["bob-cli-sd.4.1.land--plan [active]"]
+  n2["bob-cli-sd.4.1.land--mon [active]"]
   n0 --> n2
+  n3["bob-cli-sd.4.1.land--plan [completed]"]
+  n0 --> n3
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | bob-cli-sd.4.1.land--code | active | muse-spark-1.3-contributor / muse | 2026-12-01T03:13:13.363568+00:00 | 0 | — | — |
+| <a id="member-code"></a>code | bob-cli-sd.4.1.land--code | completed | muse-spark-1.3-contributor / muse | 2026-12-01T03:13:13.363568+00:00 → 2026-12-01T04:00:34.744327+00:00 | [1](../agents/bbugyi200.athena.bob-cli-sd.4.1.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.bob-cli-sd.4.1.land--code/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-sd.4.1.land--gate | completed | gpt-6-astra / codex | 2026-12-01T03:12:29.782473+00:00 → 2026-12-01T03:12:36.029614+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-sd.4.1.land--gate/chat.md) |
-| <a id="member-plan"></a>plan | bob-cli-sd.4.1.land--plan | active | gpt-6-astra / codex | 2026-12-01T03:01:19.519402+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-sd.4.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-sd.4.1.land--plan/chat.md) |
+| <a id="member-mon"></a>mon | bob-cli-sd.4.1.land--mon | active | muse-spark-1.3-contributor / muse | 2026-12-01T03:58:43.207632+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | bob-cli-sd.4.1.land--plan | completed | gpt-6-astra / codex | 2026-12-01T03:01:19.519402+00:00 → 2026-12-01T04:00:34.744327+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-sd.4.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-sd.4.1.land--plan/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | bob-cli | [`713503d`](https://github.com/bobs-org/bob-cli/commit/713503d335a3a17f161231276220ab8f67e288e9) | fix(dependent-moves): repair stayed reports, inverse mirrors, and canonical indent | 2026-11-30 22:59:40 EST |
 
 ## Neighbors
 
