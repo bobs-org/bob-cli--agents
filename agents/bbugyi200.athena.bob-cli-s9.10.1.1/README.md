@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / bob-cli-s9.10.1.1
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.10.1.1` · **State:** active · **Source run:** `run-a9ed3875b0a846f6203995b6e1f4506e`
+**Global name:** `bbugyi200.athena.bob-cli-s9.10.1.1` · **State:** completed · **Source run:** `run-a9ed3875b0a846f6203995b6e1f4506e`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -12,12 +12,38 @@
 - Epic: [bob-cli-s9.10.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.10.1.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-11-30T23:31:50.868719+00:00
-- Commits: 0
+- Timing: 2026-11-30T23:31:50.868719+00:00 → 2026-12-01T02:34:47.150032+00:00
+- Commits: [1](#commits)
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`4fe01f6`](https://github.com/bobs-org/bob-cli/commit/4fe01f61a0736de5a1472926f0ccd44fd897ef9f) | docs(capture): index relation label spelling for search | 2026-11-30 21:20:30 EST |
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{bead: bob-cli-s9.10.1.1, kind: markdown, label: Tasks cache core-ready measurements, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261130183106/core-ready-measurements-2b6477c3927… |
+
+#### artifacts
+
+```yaml
+- bead: bob-cli-s9.10.1.1
+  kind: markdown
+  label: Tasks cache core-ready measurements
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261130183106/core-ready-measurements-2b6477c39276.md
+  ref: file:explicit:b3f9d617aa497d6ed39d5a7c
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_16/target/bench/core-ready-measurements.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
