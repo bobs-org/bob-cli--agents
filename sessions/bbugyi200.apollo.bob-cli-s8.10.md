@@ -51,7 +51,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 1 | bob-cli | [`a0fa146`](https://github.com/bobs-org/bob-cli/commit/a0fa1463985757616576cdcc8c54cb8de647a8c0) | docs(gap-time): describe Capture panel day ribbon | 2026-11-30 17:41:29 EST |
+| 1 | — | `a0fa146` | docs(gap-time): describe Capture panel day ribbon | 2026-11-30 17:41:29 EST |
 
 ## Variables
 
@@ -104,6 +104,6 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [bob-cli-s8.5](bbugyi200.apollo.bob-cli-s8.5.md) (session · 3) | bob-cli-s8 hood | completed 2, failed 1 |
 | [bob-cli-s8.6](bbugyi200.apollo.bob-cli-s8.6.md) (session · 17) | bob-cli-s8 hood | completed 12, failed 5 |
 | [bob-cli-s8.7](bbugyi200.apollo.bob-cli-s8.7.md) (session · 3) | bob-cli-s8 hood | completed 3 |
-| [bob-cli-s8.8](bbugyi200.apollo.bob-cli-s8.8.md) (session · 4) | bob-cli-s8 hood | active 1, completed 3 |
+| [bob-cli-s8.8](bbugyi200.apollo.bob-cli-s8.8.md) (session · 4) | bob-cli-s8 hood | completed 3, failed 1 |
 | [bob-cli-s8.9](../agents/bbugyi200.apollo.bob-cli-s8.9/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.land](../agents/bbugyi200.apollo.bob-cli-s8.land/README.md) | bob-cli-s8 hood | waiting |

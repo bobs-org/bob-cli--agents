@@ -33,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | bob-cli | [`0eef605`](https://github.com/bobs-org/bob-cli/commit/0eef6055f3509e2c5e01e0e105d5db8681e06df8) | feat(stats): report Gap Time, day spans, and open-past health | 2026-11-30 18:04:58 EST |
+| code | — | `0eef605` | feat(stats): report Gap Time, day spans, and open-past health | 2026-11-30 18:04:58 EST |
 
 ## Neighbors
 
@@ -53,6 +53,6 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s8.5](bbugyi200.apollo.bob-cli-s8.5.md) (session · 3) | bob-cli-s8 hood | completed 2, failed 1 |
 | [bob-cli-s8.6](bbugyi200.apollo.bob-cli-s8.6.md) (session · 17) | bob-cli-s8 hood | completed 12, failed 5 |
 | [bob-cli-s8.7](bbugyi200.apollo.bob-cli-s8.7.md) (session · 3) | bob-cli-s8 hood | completed 3 |
-| [bob-cli-s8.8](bbugyi200.apollo.bob-cli-s8.8.md) (session · 4) | bob-cli-s8 hood | active 1, completed 3 |
+| [bob-cli-s8.8](bbugyi200.apollo.bob-cli-s8.8.md) (session · 4) | bob-cli-s8 hood | completed 3, failed 1 |
 | [bob-cli-s8.9](../agents/bbugyi200.apollo.bob-cli-s8.9/README.md) | bob-cli-s8 hood | waiting |
 | [bob-cli-s8.land](../agents/bbugyi200.apollo.bob-cli-s8.land/README.md) | bob-cli-s8 hood | waiting |

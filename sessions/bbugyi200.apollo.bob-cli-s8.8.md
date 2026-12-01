@@ -8,7 +8,7 @@ Owner: `bbugyi200.apollo` · Hood: `bob-cli-s8` · Members: 4 · Bead: [bob-cli-
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-s8.8--mon [active]"]
+  n0["bob-cli-s8.8--mon [failed]"]
   n1["bob-cli-s8.8--code [completed]"]
   n0 --> n1
   n2["bob-cli-s8.8--gate [completed]"]
@@ -21,7 +21,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon"></a>mon | bob-cli-s8.8--mon | active | gpt-6-luna / codex | 2026-12-01T04:03:13.100615+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | bob-cli-s8.8--mon | failed | gpt-6-luna / codex | 2026-12-01T04:03:13.100615+00:00 → 2026-12-01T04:15:29.903339+00:00 | 0 | — | — |
 | <a id="member-code"></a>code | bob-cli-s8.8--code | completed | gpt-6-luna / codex | 2026-12-01T02:59:52.226395+00:00 → 2026-12-01T04:07:21.475455+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-s8.8--code/README.md#commits) | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.8--code/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-s8.8--gate | completed | gpt-6-astra / codex | 2026-12-01T02:59:08.416702+00:00 → 2026-12-01T02:59:15.627447+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.8--gate/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-s8.8--plan | completed | gpt-6-astra / codex | 2026-12-01T02:53:04.375125+00:00 → 2026-12-01T04:07:21.475455+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-s8.8--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.8--plan/chat.md) |
@@ -30,7 +30,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | bob-cli | [`eee521e`](https://github.com/bobs-org/bob-cli/commit/eee521e100369dd52541ef30a546b9b716b02736) | docs(periods): describe When chart rendering | 2026-11-30 23:05:11 EST |
+| code | — | `eee521e` | docs(periods): describe When chart rendering | 2026-11-30 23:05:11 EST |
 
 ## Variables
 
