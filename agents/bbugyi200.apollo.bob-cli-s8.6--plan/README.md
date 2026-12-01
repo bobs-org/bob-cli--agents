@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s8](../../users/bbugyi200/machines/apollo/hoods/bob-cli-s8/README.md) / [bob-cli-s8.6](../../sessions/bbugyi200.apollo.bob-cli-s8.6.md) / bob-cli-s8.6--plan
 
-**Global name:** `bbugyi200.apollo.bob-cli-s8.6--plan` · **State:** active · **Source run:** `run-91a779bc9ea69f2234cc28ae9bfddee3`
+**Global name:** `bbugyi200.apollo.bob-cli-s8.6--plan` · **State:** completed · **Source run:** `run-91a779bc9ea69f2234cc28ae9bfddee3`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-s8
 
@@ -12,7 +12,7 @@
 - Epic: [bob-cli-s8](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/README.md)
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-11-30T23:15:26.806360+00:00
+- Timing: 2026-11-30T23:15:26.806360+00:00 → 2026-11-30T23:55:48.757651+00:00
 - Commits: 0
 
 ## Files
