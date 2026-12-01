@@ -11,7 +11,7 @@ flowchart TD
   n0["bob-cli-s9.10.1.6--1 [active]"]
   n1["bob-cli-s9.10.1.6--plan [completed]"]
   n0 --> n1
-  n2["bob-cli-s9.10.1.6--mon [active]"]
+  n2["bob-cli-s9.10.1.6--mon [failed]"]
   n0 --> n2
 ```
 
@@ -21,7 +21,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-1"></a>1 | bob-cli-s9.10.1.6--1 | active | gpt-6-luna / codex | 20261130223416 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.10.1.6--1/prompt.md) | — |
 | <a id="member-plan"></a>plan | bob-cli-s9.10.1.6--plan | completed | gpt-6-luna / codex | 2026-12-01T03:09:21.167029+00:00 → 2026-12-01T03:30:33.491985+00:00 | [1](../agents/bbugyi200.athena.bob-cli-s9.10.1.6--plan/README.md#commits) | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.10.1.6--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.6--plan/chat.md) |
-| <a id="member-mon"></a>mon | bob-cli-s9.10.1.6--mon | active | gpt-6-luna / codex | 2026-12-01T03:28:32.900586+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | bob-cli-s9.10.1.6--mon | failed | gpt-6-luna / codex | 2026-12-01T03:28:32.900586+00:00 → 2026-12-01T03:34:59.069820+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.6--mon/chat.md) |
 
 ## Commits
 
@@ -38,7 +38,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s9.10.1.2](../agents/bbugyi200.athena.bob-cli-s9.10.1.2/README.md) | bob-cli-s9.10.1 hood | completed |
 | [bob-cli-s9.10.1.3](../agents/bbugyi200.athena.bob-cli-s9.10.1.3/README.md) | bob-cli-s9.10.1 hood | waiting |
 | [bob-cli-s9.10.1.4](../agents/bbugyi200.athena.bob-cli-s9.10.1.4/README.md) | bob-cli-s9.10.1 hood | waiting |
-| [bob-cli-s9.10.1.5](../agents/bbugyi200.athena.bob-cli-s9.10.1.5/README.md) | bob-cli-s9.10.1 hood | active |
+| [bob-cli-s9.10.1.5](../agents/bbugyi200.athena.bob-cli-s9.10.1.5/README.md) | bob-cli-s9.10.1 hood | completed |
 | [bob-cli-s9.10.1.7](../agents/bbugyi200.athena.bob-cli-s9.10.1.7/README.md) | bob-cli-s9.10.1 hood | waiting |
 | [bob-cli-s9.10.1.8](../agents/bbugyi200.athena.bob-cli-s9.10.1.8/README.md) | bob-cli-s9.10.1 hood | waiting |
 | [bob-cli-s9.10.1.land](../agents/bbugyi200.athena.bob-cli-s9.10.1.land/README.md) | bob-cli-s9.10.1 hood | waiting |

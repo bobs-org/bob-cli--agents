@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / bob-cli-s9.10.1.5
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.10.1.5` · **State:** active · **Source run:** `run-0b61a9b01ae97e7d07d4c2599bf5e78c`
+**Global name:** `bbugyi200.athena.bob-cli-s9.10.1.5` · **State:** completed · **Source run:** `run-0b61a9b01ae97e7d07d4c2599bf5e78c`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-s9.10.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.10.1.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 20261130183109
-- Commits: 0
+- Timing: 2026-12-01T03:09:27.650355+00:00 → 2026-12-01T03:39:03.617249+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`fe35c8d`](https://github.com/bobs-org/bob-cli/commit/fe35c8d7ce525e383728e9cbab76e5ba810b9d79) | feat(gmail): cache gmail list inputs with live receipt journals | 2026-11-30 22:38:04 EST |
 
 ## Neighbors
 
@@ -28,7 +34,7 @@
 | [bob-cli-s9.10.1.2](../bbugyi200.athena.bob-cli-s9.10.1.2/README.md) | bob-cli-s9.10.1 hood | completed |
 | [bob-cli-s9.10.1.3](../bbugyi200.athena.bob-cli-s9.10.1.3/README.md) | bob-cli-s9.10.1 hood | waiting |
 | [bob-cli-s9.10.1.4](../bbugyi200.athena.bob-cli-s9.10.1.4/README.md) | bob-cli-s9.10.1 hood | waiting |
-| [bob-cli-s9.10.1.6](../../sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md) (session · 3) | bob-cli-s9.10.1 hood | active 2, completed 1 |
+| [bob-cli-s9.10.1.6](../../sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md) (session · 3) | bob-cli-s9.10.1 hood | active 1, completed 1, failed 1 |
 | [bob-cli-s9.10.1.7](../bbugyi200.athena.bob-cli-s9.10.1.7/README.md) | bob-cli-s9.10.1 hood | waiting |
 | [bob-cli-s9.10.1.8](../bbugyi200.athena.bob-cli-s9.10.1.8/README.md) | bob-cli-s9.10.1 hood | waiting |
 | [bob-cli-s9.10.1.land](../bbugyi200.athena.bob-cli-s9.10.1.land/README.md) | bob-cli-s9.10.1 hood | waiting |

@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / bob-cli-s9
 
-**Global hood:** `bbugyi200.athena.bob-cli-s9` · **Runs:** 86 · **Sessions:** 14 · **States:** active 10, completed 52, failed 12, waiting 12
+**Global hood:** `bbugyi200.athena.bob-cli-s9` · **Runs:** 86 · **Sessions:** 14 · **States:** active 8, completed 53, failed 13, waiting 12
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -10,7 +10,7 @@
 | [bob-cli-s9.18](../../../../../../agents/bbugyi200.athena.bob-cli-s9.18/README.md) | waiting | gpt-6-luna / codex | 20261130181932 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-s9.18/prompt.md) |
 | [bob-cli-s9.13.1.3--2](../../../../../../sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md#member-2) | completed | grok-4.6 / grok | 2026-11-30T18:34:42.459868+00:00 → 2026-11-30T18:44:43.392554+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-s9.13.1.3--2/chat.md), [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-s9.13.1.3--2/prompt.md) |
 | [bob-cli-s9.1--1](../../../../../../sessions/bbugyi200.athena.bob-cli-s9.1.md#member-1) | completed | gpt-6-luna / codex | 2026-11-30T16:14:11.207180+00:00 → 2026-11-30T16:20:45.403458+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-s9.1--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-s9.1--1/chat.md) |
-| [bob-cli-s9.10.1.5](../../../../../../agents/bbugyi200.athena.bob-cli-s9.10.1.5/README.md) | active | muse-spark-1.3-contributor / muse | 20261130183109 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-s9.10.1.5/prompt.md) |
+| [bob-cli-s9.10.1.5](../../../../../../agents/bbugyi200.athena.bob-cli-s9.10.1.5/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-12-01T03:09:27.650355+00:00 → 2026-12-01T03:39:03.617249+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-s9.10.1.5/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-s9.10.1.5/chat.md) |
 | [bob-cli-s9.17--1](../../../../../../sessions/bbugyi200.athena.bob-cli-s9.17.md#member-1) | completed | muse-spark-1.3-contributor / muse | 2026-11-30T16:03:08.879729+00:00 → 2026-11-30T16:04:10.833211+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-s9.17--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-s9.17--1/chat.md) |
 | [bob-cli-s9.6--plan](../../../../../../sessions/bbugyi200.athena.bob-cli-s9.6.md#member-plan) | completed | grok-4.6 / grok | 2026-11-30T15:34:27.345086+00:00 → 2026-11-30T16:16:25.650501+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-s9.6--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-s9.6--plan/chat.md) |
 | [bob-cli-s9.13.1.1--mon](../../../../../../sessions/bbugyi200.athena.bob-cli-s9.13.1.1.md#member-mon) | failed | gpt-6-luna / codex | 2026-11-30T16:27:38.423029+00:00 → 2026-11-30T16:30:10.604977+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-s9.13.1.1--mon/chat.md) |
@@ -52,7 +52,7 @@
 | [bob-cli-s9.11.1.land--code](../../../../../../sessions/bbugyi200.athena.bob-cli-s9.11.1.land.md#member-code) | completed | grok-4.6 / grok | 2026-11-30T23:26:33.405273+00:00 → 2026-12-01T00:28:52.746304+00:00 | 1 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-s9.11.1.land--code/chat.md) |
 | [bob-cli-s9.6--1](../../../../../../sessions/bbugyi200.athena.bob-cli-s9.6.md#member-1) | completed | grok-4.6 / grok | 2026-11-30T16:21:58.683938+00:00 → 2026-11-30T16:31:20.054237+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-s9.6--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-s9.6--1/chat.md) |
 | [bob-cli-s9.10--gate](../../../../../../sessions/bbugyi200.athena.bob-cli-s9.10.md#member-gate) | completed | gpt-6-astra / codex | 2026-11-30T23:29:37.930873+00:00 → 2026-11-30T23:29:51.997277+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-s9.10--gate/chat.md) |
-| [bob-cli-s9.10.1.6--mon](../../../../../../sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md#member-mon) | active | gpt-6-luna / codex | 2026-12-01T03:28:32.900586+00:00 | 0 | — |
+| [bob-cli-s9.10.1.6--mon](../../../../../../sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md#member-mon) | failed | gpt-6-luna / codex | 2026-12-01T03:28:32.900586+00:00 → 2026-12-01T03:34:59.069820+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-s9.10.1.6--mon/chat.md) |
 | [bob-cli-s9.15](../../../../../../agents/bbugyi200.athena.bob-cli-s9.15/README.md) | waiting | gpt-6-astra / codex | 20261130181930 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-s9.15/prompt.md) |
 | [bob-cli-s9.9--1](../../../../../../sessions/bbugyi200.athena.bob-cli-s9.9.md#member-1) | active | muse-spark-1.3-contributor / muse | 2026-11-30T19:29:48.823846+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-s9.9--1/prompt.md) |
 | [bob-cli-s9.9--mon](../../../../../../sessions/bbugyi200.athena.bob-cli-s9.9.md#member-mon) | failed | muse-spark-1.3-contributor / muse | 2026-11-30T19:23:38.859674+00:00 → 2026-11-30T19:29:48.897305+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-s9.9--mon/chat.md) |
