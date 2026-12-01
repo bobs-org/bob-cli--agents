@@ -8,8 +8,8 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-s9` · Members: 3 · Bead: [bob-cli-
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-s9.10.1.land--code [active]"]
-  n1["bob-cli-s9.10.1.land--plan [active]"]
+  n0["bob-cli-s9.10.1.land--code [completed]"]
+  n1["bob-cli-s9.10.1.land--plan [completed]"]
   n0 --> n1
   n2["bob-cli-s9.10.1.land--gate [completed]"]
   n0 --> n2
@@ -19,9 +19,36 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | bob-cli-s9.10.1.land--code | active | grok-4.6 / grok | 2026-12-01T12:40:37.573962+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | bob-cli-s9.10.1.land--plan | active | opus / claude | 2026-12-01T12:12:59.868580+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.10.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.land--plan/chat.md) |
+| <a id="member-code"></a>code | bob-cli-s9.10.1.land--code | completed | grok-4.6 / grok | 2026-12-01T12:40:37.573962+00:00 → 2026-12-01T13:47:00.336280+00:00 | [1](../agents/bbugyi200.athena.bob-cli-s9.10.1.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.land--code/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-s9.10.1.land--plan | completed | opus / claude | 2026-12-01T12:12:59.868580+00:00 → 2026-12-01T13:47:00.336280+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.10.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.land--plan/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-s9.10.1.land--gate | completed | opus / claude | 2026-12-01T12:39:46.667737+00:00 → 2026-12-01T12:39:54.050591+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.10.1.land--gate/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | bob-cli | [`35522a4`](https://github.com/bobs-org/bob-cli/commit/35522a4ebaf9b26a72bcba5222b04bbbf5c90b01) | perf(cache): skip unchanged envelope rewrites and finish stats coverage | 2026-12-01 08:44:53 EST |
+
+## Variables
+
+| Role | Variable | Value |
+|---|---|---|
+| code | `artifacts` | \[{bead: bob-cli-s9.10.1, kind: markdown, label: bob-cli-s9.10.1 landing scan measurements, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261201074000/s9.10.1-note-cache-landing-69ad… |
+
+#### artifacts
+
+**Role:** `code`
+
+```yaml
+- bead: bob-cli-s9.10.1
+  kind: markdown
+  label: bob-cli-s9.10.1 landing scan measurements
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201074000/s9.10.1-note-cache-landing-69add42fedfa.md
+  ref: file:explicit:51c1e2e629f6eb3c9fd1b192
+  source_path: /tmp/s9.10.1-note-cache-landing.md
+```
+
+Values are truncated for display; see each member's agent meta.json for the full values.
 
 ## Neighbors
 
@@ -50,6 +77,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s9.13.1.2](../agents/bbugyi200.athena.bob-cli-s9.13.1.2/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.13.1.3](bbugyi200.athena.bob-cli-s9.13.1.3.md) (session · 12) | bob-cli-s9 hood | active 1, completed 6, failed 5 |
 | [bob-cli-s9.13.1.land](bbugyi200.athena.bob-cli-s9.13.1.land.md) (session · 36) | bob-cli-s9 hood | active 1, completed 22, failed 13 |
+| [bob-cli-s9.13.1.land](../agents/bbugyi200.athena.bob-cli-s9.13.1.land/README.md) | bob-cli-s9 hood | active |
 | [bob-cli-s9.14](../agents/bbugyi200.athena.bob-cli-s9.14/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.15](../agents/bbugyi200.athena.bob-cli-s9.15/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.16](../agents/bbugyi200.athena.bob-cli-s9.16/README.md) | bob-cli-s9 hood | waiting |
