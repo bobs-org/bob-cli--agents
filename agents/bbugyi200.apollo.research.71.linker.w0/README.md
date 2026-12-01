@@ -21,7 +21,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.71.linker](../bbugyi200.apollo.research.71.linker/README.md) | ancestor | waiting |
+| [research.71.linker](../bbugyi200.apollo.research.71.linker/README.md) | ancestor | completed |
 | [research.71.cdx](../bbugyi200.apollo.research.71.cdx/README.md) | research.71 hood | completed |
 | [research.71.cld](../bbugyi200.apollo.research.71.cld/README.md) | research.71 hood | completed |
 | [research.71.final](../bbugyi200.apollo.research.71.final/README.md) | research.71 hood | completed |

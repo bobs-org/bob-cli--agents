@@ -12,10 +12,45 @@
 - Provider: codex
 - Timing: 20261201103527
 - Commits: 0
+- Variables: [2](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: image, label: image:202612/capture\_clip\_line\_owned/capture\_clip\_line\_owned\_infographic.png, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261201103527/capture\_clip\_line\_owne… |
+| `diagrams` | {considered: 18, count: 1, manifest: 202612/capture\_clip\_line\_owned/capture\_clip\_line\_owned.diagrams.md, source\_ref: file:explicit:19c35da9d0a893a8dc7db1d4, status: ready} |
+
+#### artifacts
+
+```yaml
+- kind: image
+  label: image:202612/capture_clip_line_owned/capture_clip_line_owned_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201103527/capture_clip_line_owned_infographic-12c8ace069d3.png
+  ref: file:explicit:af7aedbff127d0dc1ebf8bdb
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_10/sase/repos/research/202612/capture_clip_line_owned/capture_clip_line_owned_infographic.png
+- kind: markdown
+  label: diagrams:202612/capture_clip_line_owned/capture_clip_line_owned.diagrams.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201103527/capture_clip_line_owned.diagrams-4b4ba388812f.md
+  ref: file:explicit:4e2648cff9f5c893b1b4b7c6
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_10/sase/repos/research/202612/capture_clip_line_owned/capture_clip_line_owned.diagrams.md
+```
+
+#### diagrams
+
+```yaml
+considered: 18
+count: 1
+manifest: 202612/capture_clip_line_owned/capture_clip_line_owned.diagrams.md
+source_ref: file:explicit:19c35da9d0a893a8dc7db1d4
+status: ready
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
