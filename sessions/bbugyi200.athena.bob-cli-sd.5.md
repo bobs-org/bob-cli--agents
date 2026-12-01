@@ -1,0 +1,50 @@
+# Session: bob-cli-sd.5
+
+[Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [bob-cli-sd](../users/bbugyi200/machines/athena/hoods/bob-cli-sd/README.md) / bob-cli-sd.5
+
+Owner: `bbugyi200.athena` · Hood: `bob-cli-sd` · Members: 3 · Bead: [bob-cli-sd.5](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/bob-cli-sd.5.md)
+
+## Lineage
+
+```mermaid
+flowchart TD
+  n0["bob-cli-sd.5--plan [active]"]
+  n1["bob-cli-sd.5--mon [completed]"]
+  n0 --> n1
+  n2["bob-cli-sd.5--gate [completed]"]
+  n0 --> n2
+```
+
+The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
+
+| Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
+|---|---|---|---|---|---:|---|---|
+| <a id="member-plan"></a>plan | bob-cli-sd.5--plan | active | gpt-6-astra / codex | 2026-12-01T11:58:05.335174+00:00 → 2026-12-01T12:08:52.821598+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-sd.5--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-sd.5--plan/chat.md) |
+| <a id="member-mon"></a>mon | bob-cli-sd.5--mon | completed | gpt-6-astra / codex | 2026-12-01T12:08:45.447918+00:00 → 2026-12-01T12:11:05.175145+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-sd.5--mon/chat.md) |
+| <a id="member-gate"></a>gate | bob-cli-sd.5--gate | completed | gpt-6-astra / codex | 2026-12-01T12:08:33.197507+00:00 → 2026-12-01T12:08:46.513656+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-sd.5--gate/chat.md) |
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-sd.5.1.1](../agents/bbugyi200.athena.bob-cli-sd.5.1.1/README.md) | descendant | active |
+| [bob-cli-sd.5.1.2](../agents/bbugyi200.athena.bob-cli-sd.5.1.2/README.md) | descendant | waiting |
+| [bob-cli-sd.5.1.3](../agents/bbugyi200.athena.bob-cli-sd.5.1.3/README.md) | descendant | active |
+| [bob-cli-sd.5.1.4](../agents/bbugyi200.athena.bob-cli-sd.5.1.4/README.md) | descendant | waiting |
+| [bob-cli-sd.5.1.land](../agents/bbugyi200.athena.bob-cli-sd.5.1.land/README.md) | descendant | waiting |
+| [bob-cli-sd.1](../agents/bbugyi200.athena.bob-cli-sd.1/README.md) | bob-cli-sd hood | completed |
+| [bob-cli-sd.10](../agents/bbugyi200.athena.bob-cli-sd.10/README.md) | bob-cli-sd hood | waiting |
+| [bob-cli-sd.2](../agents/bbugyi200.athena.bob-cli-sd.2/README.md) | bob-cli-sd hood | completed |
+| [bob-cli-sd.3](../agents/bbugyi200.athena.bob-cli-sd.3/README.md) | bob-cli-sd hood | completed |
+| [bob-cli-sd.4](bbugyi200.athena.bob-cli-sd.4.md) (session · 3) | bob-cli-sd hood | active 1, completed 2 |
+| [bob-cli-sd.4.1.1](bbugyi200.athena.bob-cli-sd.4.1.1.md) (session · 5) | bob-cli-sd hood | completed 4, failed 1 |
+| [bob-cli-sd.4.1.1](../agents/bbugyi200.athena.bob-cli-sd.4.1.1/README.md) | bob-cli-sd hood | active |
+| [bob-cli-sd.4.1.2](../agents/bbugyi200.athena.bob-cli-sd.4.1.2/README.md) | bob-cli-sd hood | completed |
+| [bob-cli-sd.4.1.3](bbugyi200.athena.bob-cli-sd.4.1.3.md) (session · 3) | bob-cli-sd hood | completed 3 |
+| [bob-cli-sd.4.1.land](bbugyi200.athena.bob-cli-sd.4.1.land.md) (session · 5) | bob-cli-sd hood | completed 4, failed 1 |
+| [bob-cli-sd.4.1.land](../agents/bbugyi200.athena.bob-cli-sd.4.1.land/README.md) | bob-cli-sd hood | completed |
+| [bob-cli-sd.6](../agents/bbugyi200.athena.bob-cli-sd.6/README.md) | bob-cli-sd hood | waiting |
+| [bob-cli-sd.7](../agents/bbugyi200.athena.bob-cli-sd.7/README.md) | bob-cli-sd hood | waiting |
+| [bob-cli-sd.8](../agents/bbugyi200.athena.bob-cli-sd.8/README.md) | bob-cli-sd hood | completed |
+| [bob-cli-sd.9](../agents/bbugyi200.athena.bob-cli-sd.9/README.md) | bob-cli-sd hood | waiting |
+| [bob-cli-sd.land](../agents/bbugyi200.athena.bob-cli-sd.land/README.md) | bob-cli-sd hood | waiting |
