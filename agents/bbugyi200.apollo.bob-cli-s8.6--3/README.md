@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s8](../../users/bbugyi200/machines/apollo/hoods/bob-cli-s8/README.md) / [bob-cli-s8.6](../../sessions/bbugyi200.apollo.bob-cli-s8.6.md) / bob-cli-s8.6--3
 
-**Global name:** `bbugyi200.apollo.bob-cli-s8.6--3` · **State:** active · **Source run:** `run-3968c56301c29ba3597f3ba348e1cddd`
+**Global name:** `bbugyi200.apollo.bob-cli-s8.6--3` · **State:** completed · **Source run:** `run-3968c56301c29ba3597f3ba348e1cddd`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-s8
 
@@ -11,12 +11,18 @@
 - Bead: [bob-cli-s8.6](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/bob-cli-s8.6.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-01T00:51:03.639809+00:00
-- Commits: 0
+- Timing: 2026-12-01T00:51:03.639809+00:00 → 2026-12-01T01:11:28.525257+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`93784f4`](https://github.com/bobs-org/bob-cli/commit/93784f454737ded6735f58fe664c2841dbd4b5b7) | docs(reference): trim pages to meet word budgets | 2026-11-30 20:09:28 EST |
 
 ## Neighbors
 

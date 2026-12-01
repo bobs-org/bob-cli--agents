@@ -2,14 +2,14 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [apollo](../users/bbugyi200/machines/apollo/README.md) / [bob-cli-s8](../users/bbugyi200/machines/apollo/hoods/bob-cli-s8/README.md) / bob-cli-s8.6
 
-Owner: `bbugyi200.apollo` · Hood: `bob-cli-s8` · Members: 9 · Bead: [bob-cli-s8.6](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/bob-cli-s8.6.md)
+Owner: `bbugyi200.apollo` · Hood: `bob-cli-s8` · Members: 10 · Bead: [bob-cli-s8.6](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s8/bob-cli-s8.6.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
   n0["bob-cli-s8.6--2 [completed]"]
-  n1["bob-cli-s8.6--3 [active]"]
+  n1["bob-cli-s8.6--3 [completed]"]
   n0 --> n1
   n2["bob-cli-s8.6--gate [completed]"]
   n0 --> n2
@@ -19,12 +19,14 @@ flowchart TD
   n0 --> n4
   n5["bob-cli-s8.6--1 [completed]"]
   n0 --> n5
-  n6["bob-cli-s8.6--plan [completed]"]
+  n6["bob-cli-s8.6--mon-2 [active]"]
   n0 --> n6
-  n7["bob-cli-s8.6--mon [failed]"]
+  n7["bob-cli-s8.6--plan [completed]"]
   n0 --> n7
-  n8["bob-cli-s8.6--code [completed]"]
+  n8["bob-cli-s8.6--mon [failed]"]
   n0 --> n8
+  n9["bob-cli-s8.6--code [completed]"]
+  n0 --> n9
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -32,11 +34,12 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-2"></a>2 | bob-cli-s8.6--2 | completed | gpt-6-luna / codex | 2026-12-01T00:25:41.769440+00:00 → 2026-12-01T00:31:23.327330+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-s8.6--2/README.md#commits) | [Prompt](../agents/bbugyi200.apollo.bob-cli-s8.6--2/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.6--2/chat.md) |
-| <a id="member-3"></a>3 | bob-cli-s8.6--3 | active | gpt-6-luna / codex | 2026-12-01T00:51:03.639809+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-s8.6--3/prompt.md) | — |
+| <a id="member-3"></a>3 | bob-cli-s8.6--3 | completed | gpt-6-luna / codex | 2026-12-01T00:51:03.639809+00:00 → 2026-12-01T01:11:28.525257+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-s8.6--3/README.md#commits) | [Prompt](../agents/bbugyi200.apollo.bob-cli-s8.6--3/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.6--3/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-s8.6--gate | completed | gpt-6-astra / codex | 2026-11-30T23:23:07.793231+00:00 → 2026-11-30T23:23:17.301760+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.6--gate/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | bob-cli-s8.6--mon-0 | failed | gpt-6-luna / codex | 2026-12-01T00:17:37.507546+00:00 → 2026-12-01T00:25:41.836223+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.6--mon-0/chat.md) |
 | <a id="member-mon-1"></a>mon-1 | bob-cli-s8.6--mon-1 | failed | gpt-6-luna / codex | 2026-12-01T00:29:10.413341+00:00 → 2026-12-01T00:51:03.833726+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.6--mon-1/chat.md) |
 | <a id="member-1"></a>1 | bob-cli-s8.6--1 | completed | gpt-6-luna / codex | 2026-12-01T00:05:38.248334+00:00 → 2026-12-01T00:19:30.727292+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-s8.6--1/README.md#commits) | [Prompt](../agents/bbugyi200.apollo.bob-cli-s8.6--1/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.6--1/chat.md) |
+| <a id="member-mon-2"></a>mon-2 | bob-cli-s8.6--mon-2 | active | gpt-6-luna / codex | 2026-12-01T01:08:17.323420+00:00 | 0 | — | — |
 | <a id="member-plan"></a>plan | bob-cli-s8.6--plan | completed | gpt-6-astra / codex | 2026-11-30T23:15:26.806360+00:00 → 2026-11-30T23:55:48.757651+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-s8.6--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.6--plan/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-s8.6--mon | failed | gpt-6-luna / codex | 2026-11-30T23:53:04.997332+00:00 → 2026-12-01T00:05:38.483031+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.6--mon/chat.md) |
 | <a id="member-code"></a>code | bob-cli-s8.6--code | completed | gpt-6-luna / codex | 2026-11-30T23:25:04.448017+00:00 → 2026-11-30T23:55:48.757651+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-s8.6--code/README.md#commits) | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.6--code/chat.md) |
@@ -48,6 +51,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | code | bob-cli | [`16c16f6`](https://github.com/bobs-org/bob-cli/commit/16c16f6985ba33f55a48e083924edbc8d6456b69) | feat(periods): add Gap Time reports and briefs | 2026-11-30 18:54:13 EST |
 | 1 | bob-cli | [`ced61d5`](https://github.com/bobs-org/bob-cli/commit/ced61d55176a6aaaec052efd9b272d6d5badab48) | test(periods): fix Gap Time integration fixtures | 2026-11-30 19:18:29 EST |
 | 2 | bob-cli | [`883e4d5`](https://github.com/bobs-org/bob-cli/commit/883e4d53166273515ace48d4c75d625bf1a32a4d) | fix(reconcile): freeze snapshot membership and restore retry wait diagnostics | 2026-11-30 19:26:38 EST |
+| 3 | bob-cli | [`93784f4`](https://github.com/bobs-org/bob-cli/commit/93784f454737ded6735f58fe664c2841dbd4b5b7) | docs(reference): trim pages to meet word budgets | 2026-11-30 20:09:28 EST |
 
 ## Neighbors
 
