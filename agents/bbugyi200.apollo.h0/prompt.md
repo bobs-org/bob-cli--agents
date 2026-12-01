@@ -1,0 +1,1 @@
+#gh:gh_bobs-org__bob-cli Isn't there a way to activate some kind of mode in the capture panel that allows me to create a meeting note ref like the `bob ref meet` command does? If so, how do I trigger this mode? %m:claude-haiku-5-5
