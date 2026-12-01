@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`f8538fe`](https://github.com/bobs-org/bob-cli/commit/f8538fee273fb877885ca029de41f57d1209834c) | fix(tick): cover --settle completion and refresh tick snapshots | 2026-11-29 17:50:08 EST |
+| — | `f8538fe` | fix(tick): cover --settle completion and refresh tick snapshots | 2026-11-29 17:50:08 EST |

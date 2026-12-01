@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`af3ba67`](https://github.com/bobs-org/bob-cli/commit/af3ba67a4ed88e2b09273e7f780b9c0804eb056a) | feat(tick): add settled task tidy step | 2026-11-29 16:52:44 EST |
+| — | `af3ba67` | feat(tick): add settled task tidy step | 2026-11-29 16:52:44 EST |

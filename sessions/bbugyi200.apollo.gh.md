@@ -19,7 +19,7 @@ flowchart TD
   n0 --> n4
   n5["gh--mon [failed]"]
   n0 --> n5
-  n6["gh--mon-1 [active]"]
+  n6["gh--mon-1 [completed]"]
   n0 --> n6
   n7["gh--1 [completed]"]
   n0 --> n7
@@ -35,12 +35,12 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-2"></a>2 | gh--2 | completed | grok-4.6 / grok | 2026-11-29T22:44:16.826149+00:00 → 2026-11-29T22:50:27.541062+00:00 | [1](../agents/bbugyi200.apollo.gh--2/README.md#commits) | [Prompt](../agents/bbugyi200.apollo.gh--2/prompt.md) | [Chat](../agents/bbugyi200.apollo.gh--2/chat.md) |
 | <a id="member-gate"></a>gate | gh--gate | completed | opus / claude | 2026-11-29T21:23:00.719306+00:00 → 2026-11-29T21:26:37.906038+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.gh--gate/chat.md) |
 | <a id="member-mon"></a>mon | gh--mon | failed | gpt-6-luna / codex | 2026-11-29T21:51:44.057202+00:00 → 2026-11-29T22:10:43.938937+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.gh--mon/chat.md) |
-| <a id="member-mon-1"></a>mon-1 | gh--mon-1 | active | grok-4.6 / grok | 2026-11-29T22:48:46.764576+00:00 | 0 | — | — |
+| <a id="member-mon-1"></a>mon-1 | gh--mon-1 | completed | grok-4.6 / grok | 2026-11-29T22:48:46.764576+00:00 → 2026-11-29T23:09:19.844064+00:00 | 0 | — | — |
 | <a id="member-1"></a>1 | gh--1 | completed | gpt-6-luna / codex | 2026-11-29T22:18:43.399243+00:00 → 2026-11-29T22:28:02.800374+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.gh--1/prompt.md) | [Chat](../agents/bbugyi200.apollo.gh--1/chat.md) |
 
 ## Commits
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | bob-cli | [`af3ba67`](https://github.com/bobs-org/bob-cli/commit/af3ba67a4ed88e2b09273e7f780b9c0804eb056a) | feat(tick): add settled task tidy step | 2026-11-29 16:52:44 EST |
-| 2 | bob-cli | [`f8538fe`](https://github.com/bobs-org/bob-cli/commit/f8538fee273fb877885ca029de41f57d1209834c) | fix(tick): cover --settle completion and refresh tick snapshots | 2026-11-29 17:50:08 EST |
+| code | — | `af3ba67` | feat(tick): add settled task tidy step | 2026-11-29 16:52:44 EST |
+| 2 | — | `f8538fe` | fix(tick): cover --settle completion and refresh tick snapshots | 2026-11-29 17:50:08 EST |
