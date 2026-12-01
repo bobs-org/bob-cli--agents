@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-sd](../../users/bbugyi200/machines/athena/hoods/bob-cli-sd/README.md) / bob-cli-sd.9.1.2
 
-**Global name:** `bbugyi200.athena.bob-cli-sd.9.1.2` · **State:** waiting · **Source run:** `run-3eb66fd2365477c0b607fdd4499dab84`
+**Global name:** `bbugyi200.athena.bob-cli-sd.9.1.2` · **State:** completed · **Source run:** `run-3eb66fd2365477c0b607fdd4499dab84`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-sd
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-sd.9.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/bob-cli-sd.9.1.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 20261201164302
-- Commits: 0
+- Timing: 2026-12-01T22:03:43.214571+00:00 → 2026-12-01T22:50:56.528919+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`7a8834c`](https://github.com/bobs-org/bob-cli/commit/7a8834c7df0e347bb2c41b50d1618ca9fc5b1065) | feat(tasks): emit planned\_paths and write\_images on task relate JSON | 2026-12-01 17:48:58 EST |
 
 ## Neighbors
 
