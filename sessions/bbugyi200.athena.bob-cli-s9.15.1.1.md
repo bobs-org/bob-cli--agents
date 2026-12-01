@@ -2,23 +2,26 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / bob-cli-s9.15.1.1
 
-Owner: `bbugyi200.athena` · Hood: `bob-cli-s9` · Members: 2 · Bead: [bob-cli-s9.15.1.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.15.1.1.md)
+Owner: `bbugyi200.athena` · Hood: `bob-cli-s9` · Members: 3 · Bead: [bob-cli-s9.15.1.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.15.1.1.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-s9.15.1.1--plan [completed]"]
-  n1["bob-cli-s9.15.1.1--mon [active]"]
+  n0["bob-cli-s9.15.1.1--1 [completed]"]
+  n1["bob-cli-s9.15.1.1--plan [completed]"]
   n0 --> n1
+  n2["bob-cli-s9.15.1.1--mon [failed]"]
+  n0 --> n2
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
+| <a id="member-1"></a>1 | bob-cli-s9.15.1.1--1 | completed | gpt-6-luna / codex | 2026-12-01T23:07:28.581127+00:00 → 2026-12-01T23:23:38.554508+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.15.1.1--1/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.15.1.1--1/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-s9.15.1.1--plan | completed | gpt-6-luna / codex | 2026-12-01T21:53:48.959213+00:00 → 2026-12-01T23:01:19.773181+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.15.1.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.15.1.1--plan/chat.md) |
-| <a id="member-mon"></a>mon | bob-cli-s9.15.1.1--mon | active | gpt-6-luna / codex | 2026-12-01T22:28:24.391544+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | bob-cli-s9.15.1.1--mon | failed | gpt-6-luna / codex | 2026-12-01T22:28:24.391544+00:00 → 2026-12-01T23:07:28.603189+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.15.1.1--mon/chat.md) |
 
 ## Neighbors
 
@@ -27,7 +30,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s9.15](bbugyi200.athena.bob-cli-s9.15.md) (session · 3) | ancestor | active 1, completed 2 |
 | [bob-cli-s9.15.1.2](../agents/bbugyi200.athena.bob-cli-s9.15.1.2/README.md) | bob-cli-s9.15.1 hood | waiting |
 | [bob-cli-s9.15.1.3](../agents/bbugyi200.athena.bob-cli-s9.15.1.3/README.md) | bob-cli-s9.15.1 hood | waiting |
-| [bob-cli-s9.15.1.4](../agents/bbugyi200.athena.bob-cli-s9.15.1.4/README.md) | bob-cli-s9.15.1 hood | waiting |
+| [bob-cli-s9.15.1.4](../agents/bbugyi200.athena.bob-cli-s9.15.1.4/README.md) | bob-cli-s9.15.1 hood | completed |
 | [bob-cli-s9.15.1.5](../agents/bbugyi200.athena.bob-cli-s9.15.1.5/README.md) | bob-cli-s9.15.1 hood | waiting |
 | [bob-cli-s9.15.1.6](../agents/bbugyi200.athena.bob-cli-s9.15.1.6/README.md) | bob-cli-s9.15.1 hood | waiting |
 | [bob-cli-s9.15.1.7](../agents/bbugyi200.athena.bob-cli-s9.15.1.7/README.md) | bob-cli-s9.15.1 hood | waiting |
@@ -59,7 +62,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s9.13.1.3](bbugyi200.athena.bob-cli-s9.13.1.3.md) (session · 12) | bob-cli-s9 hood | active 1, completed 6, failed 5 |
 | [bob-cli-s9.13.1.land](bbugyi200.athena.bob-cli-s9.13.1.land.md) (session · 36) | bob-cli-s9 hood | active 1, completed 24, failed 11 |
 | [bob-cli-s9.14](bbugyi200.athena.bob-cli-s9.14.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
-| [bob-cli-s9.14.1.1](bbugyi200.athena.bob-cli-s9.14.1.1.md) (session · 9) | bob-cli-s9 hood | active 1, completed 5, failed 3 |
+| [bob-cli-s9.14.1.1](bbugyi200.athena.bob-cli-s9.14.1.1.md) (session · 16) | bob-cli-s9 hood | active 1, completed 9, failed 6 |
 | [bob-cli-s9.14.1.2](../agents/bbugyi200.athena.bob-cli-s9.14.1.2/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.14.1.3](../agents/bbugyi200.athena.bob-cli-s9.14.1.3/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.14.1.4](../agents/bbugyi200.athena.bob-cli-s9.14.1.4/README.md) | bob-cli-s9 hood | waiting |
