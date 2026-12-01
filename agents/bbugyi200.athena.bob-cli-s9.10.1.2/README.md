@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / bob-cli-s9.10.1.2
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.10.1.2` · **State:** waiting · **Source run:** `run-37460e9365d999041d649c23fbb3c2fd`
+**Global name:** `bbugyi200.athena.bob-cli-s9.10.1.2` · **State:** completed · **Source run:** `run-37460e9365d999041d649c23fbb3c2fd`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-s9.10.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.10.1.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 20261130183107
-- Commits: 0
+- Timing: 2026-12-01T02:35:04.636957+00:00 → 2026-12-01T03:08:57.973413+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`3a7d4ab`](https://github.com/bobs-org/bob-cli/commit/3a7d4ab3bd187c2518bcf634ad022c29dd9ee651) | feat(notebooks): lenient vault cache with snapshot facts and parity tests | 2026-11-30 22:08:00 EST |
 
 ## Neighbors
 
