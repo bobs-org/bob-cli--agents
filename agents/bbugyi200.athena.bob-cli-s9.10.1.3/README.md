@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / bob-cli-s9.10.1.3
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.10.1.3` · **State:** waiting · **Source run:** `run-d83dee1b3fefc02ca29e514b3ea82112`
+**Global name:** `bbugyi200.athena.bob-cli-s9.10.1.3` · **State:** completed · **Source run:** `run-d83dee1b3fefc02ca29e514b3ea82112`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-s9.10.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.10.1.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 20261130183108
-- Commits: 0
+- Timing: 2026-12-01T03:09:13.484220+00:00 → 2026-12-01T03:49:11.788448+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`4454c23`](https://github.com/bobs-org/bob-cli/commit/4454c239178d62552b855afd8dd3dff8ceebdead) | feat(projects): cache per-file project facts without freezing dash or parents | 2026-11-30 22:48:09 EST |
 
 ## Neighbors
 

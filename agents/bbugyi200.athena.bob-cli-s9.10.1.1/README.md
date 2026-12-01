@@ -51,7 +51,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [bob-cli-s9.10](../bbugyi200.athena.bob-cli-s9.10/README.md) | ancestor | waiting |
 | [bob-cli-s9.10.1.2](../bbugyi200.athena.bob-cli-s9.10.1.2/README.md) | bob-cli-s9.10.1 hood | completed |
-| [bob-cli-s9.10.1.3](../bbugyi200.athena.bob-cli-s9.10.1.3/README.md) | bob-cli-s9.10.1 hood | waiting |
+| [bob-cli-s9.10.1.3](../bbugyi200.athena.bob-cli-s9.10.1.3/README.md) | bob-cli-s9.10.1 hood | completed |
 | [bob-cli-s9.10.1.4](../bbugyi200.athena.bob-cli-s9.10.1.4/README.md) | bob-cli-s9.10.1 hood | waiting |
 | [bob-cli-s9.10.1.5](../bbugyi200.athena.bob-cli-s9.10.1.5/README.md) | bob-cli-s9.10.1 hood | completed |
 | [bob-cli-s9.10.1.6](../../sessions/bbugyi200.athena.bob-cli-s9.10.1.6.md) (session · 4) | bob-cli-s9.10.1 hood | active 1, completed 2, failed 1 |

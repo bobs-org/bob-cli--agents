@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-d83dee1b3fefc02ca29e514b3ea82112"}
+{"commits":[{"committed_at":1796096889,"sha":"4454c239178d62552b855afd8dd3dff8ceebdead","subject":"feat(projects): cache per-file project facts without freezing dash or parents"}],"schema_version":2,"source_run_id":"run-d83dee1b3fefc02ca29e514b3ea82112"}
