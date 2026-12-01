@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / bob-cli-sm
 
-**Global hood:** `bbugyi200.athena.bob-cli-sm` · **Runs:** 16 · **Sessions:** 2 · **States:** active 2, completed 10, failed 4
+**Global hood:** `bbugyi200.athena.bob-cli-sm` · **Runs:** 16 · **Sessions:** 2 · **States:** completed 12, failed 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -10,9 +10,9 @@
 | [bob-cli-sm.2--5](../../../../../../sessions/bbugyi200.athena.bob-cli-sm.2.md#member-5) | completed | muse-spark-1.3-contributor / muse | 2026-12-01T18:34:53.231360+00:00 → 2026-12-01T18:40:41.276742+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-sm.2--5/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-sm.2--5/chat.md) |
 | [bob-cli-sm.2--3](../../../../../../sessions/bbugyi200.athena.bob-cli-sm.2.md#member-3) | completed | muse-spark-1.3-contributor / muse | 2026-12-01T17:30:49.208969+00:00 → 2026-12-01T17:33:31.494099+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-sm.2--3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-sm.2--3/chat.md) |
 | [bob-cli-sm.1](../../../../../../agents/bbugyi200.athena.bob-cli-sm.1/README.md) | completed | gpt-6-luna / codex | 2026-12-01T14:58:43.851595+00:00 → 2026-12-01T15:48:06.257263+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-sm.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-sm.1/chat.md) |
-| [bob-cli-sm.land--plan](../../../../../../sessions/bbugyi200.athena.bob-cli-sm.land.md#member-plan) | active | gpt-6-astra / codex | 2026-12-01T18:40:57.068071+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-sm.land--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-sm.land--plan/chat.md) |
+| [bob-cli-sm.land--plan](../../../../../../sessions/bbugyi200.athena.bob-cli-sm.land.md#member-plan) | completed | gpt-6-astra / codex | 2026-12-01T18:40:57.068071+00:00 → 2026-12-01T19:08:00.844051+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-sm.land--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-sm.land--plan/chat.md) |
 | [bob-cli-sm.3](../../../../../../agents/bbugyi200.athena.bob-cli-sm.3/README.md) | completed | grok-4.6 / grok | 2026-12-01T15:48:27.762856+00:00 → 2026-12-01T16:10:46.149344+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-sm.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-sm.3/chat.md) |
-| [bob-cli-sm.land--code](../../../../../../sessions/bbugyi200.athena.bob-cli-sm.land.md#member-code) | active | gpt-6-luna / codex | 2026-12-01T18:50:55.238498+00:00 | 0 | — |
+| [bob-cli-sm.land--code](../../../../../../sessions/bbugyi200.athena.bob-cli-sm.land.md#member-code) | completed | gpt-6-luna / codex | 2026-12-01T18:50:55.238498+00:00 → 2026-12-01T19:08:00.844051+00:00 | 1 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-sm.land--code/chat.md) |
 | [bob-cli-sm.2--2](../../../../../../sessions/bbugyi200.athena.bob-cli-sm.2.md#member-2) | completed | muse-spark-1.3-contributor / muse | 2026-12-01T17:08:13.853185+00:00 → 2026-12-01T17:12:10.677493+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-sm.2--2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-sm.2--2/chat.md) |
 | [bob-cli-sm.land--gate](../../../../../../sessions/bbugyi200.athena.bob-cli-sm.land.md#member-gate) | completed | gpt-6-astra / codex | 2026-12-01T18:50:12.514002+00:00 → 2026-12-01T18:50:19.344527+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-sm.land--gate/chat.md) |
 | [bob-cli-sm.2--plan](../../../../../../sessions/bbugyi200.athena.bob-cli-sm.2.md#member-plan) | completed | muse-spark-1.3-contributor / muse | 2026-12-01T15:48:22.053789+00:00 → 2026-12-01T16:12:54.377479+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-sm.2--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-sm.2--plan/chat.md) |

@@ -4,6 +4,11 @@
 - **MODEL:** codex/gpt-6-astra
 - **AGENT:** bob-cli-sm.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_bobs_org__bob_cli-ace_run-bob_cli_sm_land__plan-261201_095801.md`
+- 2. --code — `~/.sase/chats/202612/gh_bobs_org__bob_cli-ace_run-bob_cli_sm_land__code-261201_095801.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/default_fit_contract_closeout.md
 
 

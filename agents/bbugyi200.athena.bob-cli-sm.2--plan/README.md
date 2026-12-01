@@ -25,4 +25,4 @@
 |---|---|---|
 | [bob-cli-sm.1](../bbugyi200.athena.bob-cli-sm.1/README.md) | bob-cli-sm hood | completed |
 | [bob-cli-sm.3](../bbugyi200.athena.bob-cli-sm.3/README.md) | bob-cli-sm hood | completed |
-| [bob-cli-sm.land](../../sessions/bbugyi200.athena.bob-cli-sm.land.md) (session · 3) | bob-cli-sm hood | active 2, completed 1 |
+| [bob-cli-sm.land](../../sessions/bbugyi200.athena.bob-cli-sm.land.md) (session · 3) | bob-cli-sm hood | completed 3 |

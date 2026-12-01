@@ -714,7 +714,7 @@
 | [bob-cli-rz](hoods/bob-cli-rz/README.md) | 24 | 3 | completed 18, failed 6 |
 | [bob-cli-s9](hoods/bob-cli-s9/README.md) | 152 | 18 | active 8, completed 103, failed 35, waiting 6 |
 | [bob-cli-sd](hoods/bob-cli-sd/README.md) | 56 | 11 | active 6, completed 40, failed 5, waiting 5 |
-| [bob-cli-sm](hoods/bob-cli-sm/README.md) | 16 | 2 | active 2, completed 10, failed 4 |
+| [bob-cli-sm](hoods/bob-cli-sm/README.md) | 16 | 2 | completed 12, failed 4 |
 | [bob-cli-t](hoods/bob-cli-t/README.md) | 16 | 3 | active 1, completed 1, dismissed 12, failed 2 |
 | [bob-cli-u](hoods/bob-cli-u/README.md) | 6 | 1 | completed 2, dismissed 3, failed 1 |
 | [bob-cli-w](hoods/bob-cli-w/README.md) | 1 | 0 | dismissed 1 |

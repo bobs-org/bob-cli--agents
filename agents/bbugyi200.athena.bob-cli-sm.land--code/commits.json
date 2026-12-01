@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-4e16d2c80008e26b76912c44b223e650"}
+{"commits":[{"committed_at":1796152008,"sha":"b3967e9d3b62ad71302839c56c379c2530a3b1fb","subject":"fix(capture): keep default-fit reports consistent"}],"schema_version":2,"source_run_id":"run-4e16d2c80008e26b76912c44b223e650"}
