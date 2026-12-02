@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-7f6dd654d7dde7c50dc5aed66c123df1"}
+{"commits":[{"committed_at":1796233478,"sha":"c45aaa5fe34de84b31478c3730e01fe123da1b63","subject":"feat(capture): name every clip's destination and stamp clip provenance on block rows"}],"schema_version":2,"source_run_id":"run-7f6dd654d7dde7c50dc5aed66c123df1"}
