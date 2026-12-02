@@ -29,10 +29,10 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [bob-cli-s9.15.1.1](bbugyi200.athena.bob-cli-s9.15.1.1.md) (session · 3) | descendant | completed 2, failed 1 |
 | [bob-cli-s9.15.1.2](../agents/bbugyi200.athena.bob-cli-s9.15.1.2/README.md) | descendant | completed |
-| [bob-cli-s9.15.1.3](../agents/bbugyi200.athena.bob-cli-s9.15.1.3/README.md) | descendant | waiting |
+| [bob-cli-s9.15.1.3](../agents/bbugyi200.athena.bob-cli-s9.15.1.3/README.md) | descendant | completed |
 | [bob-cli-s9.15.1.4](../agents/bbugyi200.athena.bob-cli-s9.15.1.4/README.md) | descendant | completed |
 | [bob-cli-s9.15.1.5](../agents/bbugyi200.athena.bob-cli-s9.15.1.5/README.md) | descendant | waiting |
-| [bob-cli-s9.15.1.6](../agents/bbugyi200.athena.bob-cli-s9.15.1.6/README.md) | descendant | waiting |
+| [bob-cli-s9.15.1.6](../agents/bbugyi200.athena.bob-cli-s9.15.1.6/README.md) | descendant | completed |
 | [bob-cli-s9.15.1.7](../agents/bbugyi200.athena.bob-cli-s9.15.1.7/README.md) | descendant | waiting |
 | [bob-cli-s9.15.1.8](../agents/bbugyi200.athena.bob-cli-s9.15.1.8/README.md) | descendant | waiting |
 | [bob-cli-s9.15.1.land](../agents/bbugyi200.athena.bob-cli-s9.15.1.land/README.md) | descendant | waiting |
