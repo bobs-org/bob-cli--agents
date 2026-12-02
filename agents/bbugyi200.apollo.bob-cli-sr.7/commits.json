@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-c70c9e5534a1a51ab662506c8218b54c"}
+{"commits":[{"committed_at":1796206318,"sha":"6683569938701fab3f2c6bba76a1562dc05ef9dd","subject":"feat(capture): land line-owned %c clips throughout notebooks"},{"committed_at":1796206464,"sha":"78fea3fa9ac2613977bce9b70892b2dd1881068b","subject":"fix(capture): register clip digest flag and keep record %c"}],"schema_version":2,"source_run_id":"run-c70c9e5534a1a51ab662506c8218b54c"}
