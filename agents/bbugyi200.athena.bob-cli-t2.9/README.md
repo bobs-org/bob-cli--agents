@@ -28,8 +28,8 @@
 | [bob-cli-t2.11](../bbugyi200.athena.bob-cli-t2.11/README.md) | bob-cli-t2 hood | waiting |
 | [bob-cli-t2.12](../bbugyi200.athena.bob-cli-t2.12/README.md) | bob-cli-t2 hood | waiting |
 | [bob-cli-t2.13](../bbugyi200.athena.bob-cli-t2.13/README.md) | bob-cli-t2 hood | waiting |
-| [bob-cli-t2.2](../bbugyi200.athena.bob-cli-t2.2/README.md) | bob-cli-t2 hood | active |
-| [bob-cli-t2.3](../bbugyi200.athena.bob-cli-t2.3/README.md) | bob-cli-t2 hood | active |
+| [bob-cli-t2.2](../bbugyi200.athena.bob-cli-t2.2/README.md) | bob-cli-t2 hood | completed |
+| [bob-cli-t2.3](../bbugyi200.athena.bob-cli-t2.3/README.md) | bob-cli-t2 hood | completed |
 | [bob-cli-t2.4](../bbugyi200.athena.bob-cli-t2.4/README.md) | bob-cli-t2 hood | waiting |
 | [bob-cli-t2.5](../bbugyi200.athena.bob-cli-t2.5/README.md) | bob-cli-t2 hood | waiting |
 | [bob-cli-t2.6](../bbugyi200.athena.bob-cli-t2.6/README.md) | bob-cli-t2 hood | waiting |
