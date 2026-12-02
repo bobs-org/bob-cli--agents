@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-1e80717f96548f38d7993a19a83e7396"}
+{"commits":[{"committed_at":1796169695,"sha":"c02481d9f4101fed1881e294bf1870f578ff940e","subject":"feat(capture): place line-owned clip sites in task and note blocks"}],"schema_version":2,"source_run_id":"run-96d8a41011f7cead3622e92368f6e7d6"}
