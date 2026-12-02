@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-3d0e8f01cea3a93da00e3542b6a5ed14"}
+{"commits":[{"committed_at":1796224677,"sha":"cbf6980a4a92ff5d7feb9fc8f78dc1c556b4779c","subject":"perf(capture): retain touched cache facts across writes"}],"schema_version":2,"source_run_id":"run-3d0e8f01cea3a93da00e3542b6a5ed14"}

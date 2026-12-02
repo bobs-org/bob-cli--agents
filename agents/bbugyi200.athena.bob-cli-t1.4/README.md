@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t1](../../users/bbugyi200/machines/athena/hoods/bob-cli-t1/README.md) / bob-cli-t1.4
 
-**Global name:** `bbugyi200.athena.bob-cli-t1.4` · **State:** waiting · **Source run:** `run-3d0e8f01cea3a93da00e3542b6a5ed14`
+**Global name:** `bbugyi200.athena.bob-cli-t1.4` · **State:** completed · **Source run:** `run-3d0e8f01cea3a93da00e3542b6a5ed14`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t1
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-t1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t1/README.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 20261202091440
-- Commits: 0
+- Timing: 2026-12-02T14:45:25.291678+00:00 → 2026-12-02T15:18:45.291524+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`cbf6980`](https://github.com/bobs-org/bob-cli/commit/cbf6980a4a92ff5d7feb9fc8f78dc1c556b4779c) | perf(capture): retain touched cache facts across writes | 2026-12-02 10:17:57 EST |
 
 ## Neighbors
 
