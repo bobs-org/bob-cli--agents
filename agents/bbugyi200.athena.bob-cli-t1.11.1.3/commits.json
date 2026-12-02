@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-d72e2423f62bba13887bd2131e782ccb"}
+{"commits":[{"committed_at":1796247098,"sha":"88a66f5a8ac5d62ab4fe2884ec6a17180920263c","subject":"docs(capture): record completion_state isolation runbook row"}],"schema_version":2,"source_run_id":"run-d72e2423f62bba13887bd2131e782ccb"}
