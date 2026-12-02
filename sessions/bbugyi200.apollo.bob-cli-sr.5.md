@@ -36,13 +36,13 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-sr.1](../agents/bbugyi200.apollo.bob-cli-sr.1/README.md) | bob-cli-sr hood | completed |
 | [bob-cli-sr.10](../agents/bbugyi200.apollo.bob-cli-sr.10/README.md) | bob-cli-sr hood | completed |
 | [bob-cli-sr.11](../agents/bbugyi200.apollo.bob-cli-sr.11/README.md) | bob-cli-sr hood | completed |
-| [bob-cli-sr.12](../agents/bbugyi200.apollo.bob-cli-sr.12/README.md) | bob-cli-sr hood | waiting |
+| [bob-cli-sr.12](../agents/bbugyi200.apollo.bob-cli-sr.12/README.md) | bob-cli-sr hood | active |
 | [bob-cli-sr.13](../agents/bbugyi200.apollo.bob-cli-sr.13/README.md) | bob-cli-sr hood | waiting |
-| [bob-cli-sr.14](../agents/bbugyi200.apollo.bob-cli-sr.14/README.md) | bob-cli-sr hood | waiting |
+| [bob-cli-sr.14](../agents/bbugyi200.apollo.bob-cli-sr.14/README.md) | bob-cli-sr hood | completed |
 | [bob-cli-sr.2](../agents/bbugyi200.apollo.bob-cli-sr.2/README.md) | bob-cli-sr hood | completed |
 | [bob-cli-sr.3](../agents/bbugyi200.apollo.bob-cli-sr.3/README.md) | bob-cli-sr hood | completed |
 | [bob-cli-sr.4](bbugyi200.apollo.bob-cli-sr.4.md) (session · 3) | bob-cli-sr hood | completed 3 |
-| [bob-cli-sr.6](../agents/bbugyi200.apollo.bob-cli-sr.6/README.md) | bob-cli-sr hood | active |
+| [bob-cli-sr.6](../agents/bbugyi200.apollo.bob-cli-sr.6/README.md) | bob-cli-sr hood | completed |
 | [bob-cli-sr.7](../agents/bbugyi200.apollo.bob-cli-sr.7/README.md) | bob-cli-sr hood | completed |
 | [bob-cli-sr.8](../agents/bbugyi200.apollo.bob-cli-sr.8/README.md) | bob-cli-sr hood | completed |
 | [bob-cli-sr.9](../agents/bbugyi200.apollo.bob-cli-sr.9/README.md) | bob-cli-sr hood | completed |
