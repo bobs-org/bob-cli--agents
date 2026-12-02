@@ -1,0 +1,39 @@
+# Agent: bob-cli-t1.13
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t1](../../users/bbugyi200/machines/athena/hoods/bob-cli-t1/README.md) / bob-cli-t1.13
+
+**Global name:** `bbugyi200.athena.bob-cli-t1.13` · **State:** waiting · **Source run:** `run-1a82ff27fce0cd2f98fbc89b85f00cc0`
+
+**Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t1
+
+## Summary
+
+- Bead: [bob-cli-t1.13](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t1/bob-cli-t1.13.md)
+- Epic: [bob-cli-t1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t1/README.md)
+- Model: gpt-6-luna
+- Provider: codex
+- Timing: 20261202091448
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-t1.1](../bbugyi200.athena.bob-cli-t1.1/README.md) | bob-cli-t1 hood | completed |
+| [bob-cli-t1.10](../bbugyi200.athena.bob-cli-t1.10/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.11](../bbugyi200.athena.bob-cli-t1.11/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.12](../bbugyi200.athena.bob-cli-t1.12/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.14](../bbugyi200.athena.bob-cli-t1.14/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.2](../bbugyi200.athena.bob-cli-t1.2/README.md) | bob-cli-t1 hood | completed |
+| [bob-cli-t1.3](../bbugyi200.athena.bob-cli-t1.3/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.4](../bbugyi200.athena.bob-cli-t1.4/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.5](../bbugyi200.athena.bob-cli-t1.5/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.6](../bbugyi200.athena.bob-cli-t1.6/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.7](../bbugyi200.athena.bob-cli-t1.7/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.8](../bbugyi200.athena.bob-cli-t1.8/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.9](../bbugyi200.athena.bob-cli-t1.9/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.land](../bbugyi200.athena.bob-cli-t1.land/README.md) | bob-cli-t1 hood | waiting |
