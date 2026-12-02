@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-sd](../../users/bbugyi200/machines/athena/hoods/bob-cli-sd/README.md) / bob-cli-sd.10
 
-**Global name:** `bbugyi200.athena.bob-cli-sd.10` · **State:** waiting · **Source run:** `run-35b0d05a7d55263c7a7a626fdc6c3a34`
+**Global name:** `bbugyi200.athena.bob-cli-sd.10` · **State:** completed · **Source run:** `run-35b0d05a7d55263c7a7a626fdc6c3a34`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-sd
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-sd](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 20261130182535
-- Commits: 0
+- Timing: 2026-12-02T02:28:54.610441+00:00 → 2026-12-02T02:39:43.625377+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`e834914`](https://github.com/bobs-org/bob-cli/commit/e83491481cfb38bdb31e4080821525305f86b6d0) | docs(glossary): reconcile dependents-move paragraphs into one statement | 2026-12-01 21:38:50 EST |
 
 ## Neighbors
 
