@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-33e147d35c61452cd0bb19c1307e7f02"}
+{"commits":[{"committed_at":1796198181,"sha":"a218a17710f44e4de1ee033f091e81f144e55fcd","subject":"feat(capture): guard clipboard captures against stale previews"}],"schema_version":2,"source_run_id":"run-33e147d35c61452cd0bb19c1307e7f02"}
