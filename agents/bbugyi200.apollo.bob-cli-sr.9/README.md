@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-sr](../../users/bbugyi200/machines/apollo/hoods/bob-cli-sr/README.md) / bob-cli-sr.9
 
-**Global name:** `bbugyi200.apollo.bob-cli-sr.9` · **State:** waiting · **Source run:** `run-82306ef4f9148cf0a88d8f3493063a80`
+**Global name:** `bbugyi200.apollo.bob-cli-sr.9` · **State:** completed · **Source run:** `run-82306ef4f9148cf0a88d8f3493063a80`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-sr
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-sr](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sr/README.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 20261201121359
-- Commits: 0
+- Timing: 2026-12-02T07:34:01.244939+00:00 → 2026-12-02T09:44:26.992789+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`cdb50ff`](https://github.com/bobs-org/bob-cli/commit/cdb50ff82854de68b37e6831390d7aa9b5d307b5) | feat(capture): nest %c under Pomodoro-close Work Log entries | 2026-12-02 04:36:51 EST |
 
 ## Neighbors
 

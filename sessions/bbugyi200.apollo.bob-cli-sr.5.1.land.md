@@ -52,5 +52,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-sr.6](../agents/bbugyi200.apollo.bob-cli-sr.6/README.md) | bob-cli-sr hood | waiting |
 | [bob-cli-sr.7](../agents/bbugyi200.apollo.bob-cli-sr.7/README.md) | bob-cli-sr hood | waiting |
 | [bob-cli-sr.8](../agents/bbugyi200.apollo.bob-cli-sr.8/README.md) | bob-cli-sr hood | waiting |
-| [bob-cli-sr.9](../agents/bbugyi200.apollo.bob-cli-sr.9/README.md) | bob-cli-sr hood | waiting |
+| [bob-cli-sr.9](../agents/bbugyi200.apollo.bob-cli-sr.9/README.md) | bob-cli-sr hood | completed |
 | [bob-cli-sr.land](../agents/bbugyi200.apollo.bob-cli-sr.land/README.md) | bob-cli-sr hood | waiting |
