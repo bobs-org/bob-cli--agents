@@ -33,7 +33,7 @@
 | [bob-cli-sr.5.1.1](../bbugyi200.apollo.bob-cli-sr.5.1.1/README.md) | bob-cli-sr.5.1 hood | completed |
 | [bob-cli-sr.5.1.2](../bbugyi200.apollo.bob-cli-sr.5.1.2/README.md) | bob-cli-sr.5.1 hood | completed |
 | [bob-cli-sr.5.1.3](../bbugyi200.apollo.bob-cli-sr.5.1.3/README.md) | bob-cli-sr.5.1 hood | completed |
-| [bob-cli-sr.5.1.5](../bbugyi200.apollo.bob-cli-sr.5.1.5/README.md) | bob-cli-sr.5.1 hood | waiting |
+| [bob-cli-sr.5.1.5](../bbugyi200.apollo.bob-cli-sr.5.1.5/README.md) | bob-cli-sr.5.1 hood | completed |
 | [bob-cli-sr.5.1.land](../bbugyi200.apollo.bob-cli-sr.5.1.land/README.md) | bob-cli-sr.5.1 hood | waiting |
 | [bob-cli-sr.1](../bbugyi200.apollo.bob-cli-sr.1/README.md) | bob-cli-sr hood | completed |
 | [bob-cli-sr.10](../bbugyi200.apollo.bob-cli-sr.10/README.md) | bob-cli-sr hood | waiting |
