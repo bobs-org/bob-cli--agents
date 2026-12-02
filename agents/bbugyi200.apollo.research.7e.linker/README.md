@@ -22,9 +22,9 @@
 | Agent | Relation | State |
 |---|---|---|
 | [research.7e.cdx](../bbugyi200.apollo.research.7e.cdx/README.md) | research.7e hood | completed |
-| [research.7e.cld](../bbugyi200.apollo.research.7e.cld/README.md) | research.7e hood | active |
+| [research.7e.cld](../bbugyi200.apollo.research.7e.cld/README.md) | research.7e hood | completed |
 | [research.7e.final](../bbugyi200.apollo.research.7e.final/README.md) | research.7e hood | waiting |
-| [research.7e.gem](../bbugyi200.apollo.research.7e.gem/README.md) | research.7e hood | active |
+| [research.7e.gem](../bbugyi200.apollo.research.7e.gem/README.md) | research.7e hood | completed |
 | [research.7e.grk](../bbugyi200.apollo.research.7e.grk/README.md) | research.7e hood | completed |
 | [research.7e.image](../bbugyi200.apollo.research.7e.image/README.md) | research.7e hood | waiting |
 | [research.7e.mus](../bbugyi200.apollo.research.7e.mus/README.md) | research.7e hood | completed |
