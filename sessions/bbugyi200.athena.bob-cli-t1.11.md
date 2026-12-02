@@ -28,7 +28,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-t1.11.1.1](bbugyi200.athena.bob-cli-t1.11.1.1.md) (session · 7) | descendant | completed 4, failed 3 |
-| [bob-cli-t1.11.1.2](../agents/bbugyi200.athena.bob-cli-t1.11.1.2/README.md) | descendant | waiting |
+| [bob-cli-t1.11.1.2](bbugyi200.athena.bob-cli-t1.11.1.2.md) (session · 3) | descendant | completed 3 |
 | [bob-cli-t1.11.1.3](../agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md) | descendant | waiting |
 | [bob-cli-t1.11.1.4](../agents/bbugyi200.athena.bob-cli-t1.11.1.4/README.md) | descendant | waiting |
 | [bob-cli-t1.11.1.land](../agents/bbugyi200.athena.bob-cli-t1.11.1.land/README.md) | descendant | waiting |

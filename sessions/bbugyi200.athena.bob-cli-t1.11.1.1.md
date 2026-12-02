@@ -66,7 +66,7 @@ Values are truncated for display; see each member's agent meta.json for the full
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-t1.11](bbugyi200.athena.bob-cli-t1.11.md) (session · 3) | ancestor | active 1, completed 2 |
-| [bob-cli-t1.11.1.2](../agents/bbugyi200.athena.bob-cli-t1.11.1.2/README.md) | bob-cli-t1.11.1 hood | waiting |
+| [bob-cli-t1.11.1.2](bbugyi200.athena.bob-cli-t1.11.1.2.md) (session · 3) | bob-cli-t1.11.1 hood | completed 3 |
 | [bob-cli-t1.11.1.3](../agents/bbugyi200.athena.bob-cli-t1.11.1.3/README.md) | bob-cli-t1.11.1 hood | waiting |
 | [bob-cli-t1.11.1.4](../agents/bbugyi200.athena.bob-cli-t1.11.1.4/README.md) | bob-cli-t1.11.1 hood | waiting |
 | [bob-cli-t1.11.1.land](../agents/bbugyi200.athena.bob-cli-t1.11.1.land/README.md) | bob-cli-t1.11.1 hood | waiting |
