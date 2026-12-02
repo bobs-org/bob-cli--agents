@@ -8,8 +8,8 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-sd` · Members: 3 · Bead: [bob-cli-
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-sd.land--code [active]"]
-  n1["bob-cli-sd.land--plan [active]"]
+  n0["bob-cli-sd.land--code [completed]"]
+  n1["bob-cli-sd.land--plan [completed]"]
   n0 --> n1
   n2["bob-cli-sd.land--gate [completed]"]
   n0 --> n2
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | bob-cli-sd.land--code | active | grok-4.6 / grok | 2026-12-02T11:40:58.081680+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | bob-cli-sd.land--plan | active | opus / claude | 2026-12-02T11:33:06.038409+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-sd.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-sd.land--plan/chat.md) |
+| <a id="member-code"></a>code | bob-cli-sd.land--code | completed | grok-4.6 / grok | 2026-12-02T11:40:58.081680+00:00 → 2026-12-02T12:18:44.762216+00:00 | [1](../agents/bbugyi200.athena.bob-cli-sd.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.bob-cli-sd.land--code/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-sd.land--plan | completed | opus / claude | 2026-12-02T11:33:06.038409+00:00 → 2026-12-02T12:18:44.762216+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-sd.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-sd.land--plan/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-sd.land--gate | completed | opus / claude | 2026-12-02T11:40:15.913651+00:00 → 2026-12-02T11:40:22.704795+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-sd.land--gate/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | bob-cli | [`e847538`](https://github.com/bobs-org/bob-cli/commit/e84753803a4083bbef69e4078ee5ad6f5a6e1f35) | fix(task-relations): rebuild moved dependents' dependsOn as reconcile R1/R4 | 2026-12-02 07:12:18 EST |
 
 ## Neighbors
 

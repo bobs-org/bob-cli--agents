@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-sd](../../users/bbugyi200/machines/athena/hoods/bob-cli-sd/README.md) / [bob-cli-sd.land](../../sessions/bbugyi200.athena.bob-cli-sd.land.md) / bob-cli-sd.land--code
 
-**Global name:** `bbugyi200.athena.bob-cli-sd.land--code` · **State:** active · **Source run:** `run-055a8f0e9c3fea9a55724641316ae773`
+**Global name:** `bbugyi200.athena.bob-cli-sd.land--code` · **State:** completed · **Source run:** `run-055a8f0e9c3fea9a55724641316ae773`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-sd
 
@@ -11,8 +11,18 @@
 - Bead: [bob-cli-sd](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/README.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-02T11:40:58.081680+00:00
-- Commits: 0
+- Timing: 2026-12-02T11:40:58.081680+00:00 → 2026-12-02T12:18:44.762216+00:00
+- Commits: [1](#commits)
+
+## Files
+
+[Chat](chat.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`e847538`](https://github.com/bobs-org/bob-cli/commit/e84753803a4083bbef69e4078ee5ad6f5a6e1f35) | fix(task-relations): rebuild moved dependents' dependsOn as reconcile R1/R4 | 2026-12-02 07:12:18 EST |
 
 ## Neighbors
 
