@@ -2,22 +2,17 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-sd](../../users/bbugyi200/machines/athena/hoods/bob-cli-sd/README.md) / bob-cli-sd.10
 
-**Global name:** `bbugyi200.athena.bob-cli-sd.10` · **State:** completed · **Source run:** `run-35b0d05a7d55263c7a7a626fdc6c3a34`
+**Global name:** `bbugyi200.athena.bob-cli-sd.10` · **State:** completed · **Source run:** `run-6d3f5829268a0f621da19cb1c3beb6a6`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-sd
 
 ## Summary
 
 - Bead: [bob-cli-sd.10](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/bob-cli-sd.10.md)
-- Epic: [bob-cli-sd](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/README.md)
-- Model: muse-spark-1.3-contributor
-- Provider: muse
-- Timing: 2026-12-02T02:28:54.610441+00:00 → 2026-12-02T02:39:43.625377+00:00
+- Model: —
+- Provider: —
+- Timing: 2026-12-02T02:38:50+00:00 → 2026-12-02T02:38:50+00:00
 - Commits: [1](#commits)
-
-## Files
-
-[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Commits
 
