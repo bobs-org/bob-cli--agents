@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-sr](../../users/bbugyi200/machines/apollo/hoods/bob-cli-sr/README.md) / bob-cli-sr.5.1.4
 
-**Global name:** `bbugyi200.apollo.bob-cli-sr.5.1.4` · **State:** waiting · **Source run:** `run-6e18a4d3db9dd873da9c7019ecbca083`
+**Global name:** `bbugyi200.apollo.bob-cli-sr.5.1.4` · **State:** completed · **Source run:** `run-6e18a4d3db9dd873da9c7019ecbca083`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-sr
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-sr.5.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sr/bob-cli-sr.5.1.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 20261201143816
-- Commits: 0
+- Timing: 2026-12-02T00:08:45.644177+00:00 → 2026-12-02T01:40:28.739830+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`716b617`](https://github.com/bobs-org/bob-cli/commit/716b617a8894c2324ebb0c3b3f112b61858cc727) | feat(capture): adapt remaining clip writers to shared site machinery | 2026-12-01 20:33:28 EST |
 
 ## Neighbors
 

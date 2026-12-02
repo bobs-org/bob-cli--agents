@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-6e18a4d3db9dd873da9c7019ecbca083"}
+{"commits":[{"committed_at":1796175208,"sha":"716b617a8894c2324ebb0c3b3f112b61858cc727","subject":"feat(capture): adapt remaining clip writers to shared site machinery"}],"schema_version":2,"source_run_id":"run-6e18a4d3db9dd873da9c7019ecbca083"}
