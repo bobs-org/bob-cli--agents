@@ -26,8 +26,8 @@
 | [bob-cli-t6.1](../bbugyi200.athena.bob-cli-t6.1/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.2](../bbugyi200.athena.bob-cli-t6.2/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.3](../bbugyi200.athena.bob-cli-t6.3/README.md) | bob-cli-t6 hood | completed |
-| [bob-cli-t6.4](../bbugyi200.athena.bob-cli-t6.4/README.md) | bob-cli-t6 hood | waiting |
-| [bob-cli-t6.5](../bbugyi200.athena.bob-cli-t6.5/README.md) | bob-cli-t6 hood | waiting |
+| [bob-cli-t6.4](../../sessions/bbugyi200.athena.bob-cli-t6.4.md) (session · 5) | bob-cli-t6 hood | completed 4, failed 1 |
+| [bob-cli-t6.5](../bbugyi200.athena.bob-cli-t6.5/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.7](../bbugyi200.athena.bob-cli-t6.7/README.md) | bob-cli-t6 hood | waiting |
 | [bob-cli-t6.8](../bbugyi200.athena.bob-cli-t6.8/README.md) | bob-cli-t6 hood | waiting |
 | [bob-cli-t6.land](../bbugyi200.athena.bob-cli-t6.land/README.md) | bob-cli-t6 hood | waiting |
