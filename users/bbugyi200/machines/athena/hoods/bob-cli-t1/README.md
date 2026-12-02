@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / bob-cli-t1
 
-**Global hood:** `bbugyi200.athena.bob-cli-t1` · **Runs:** 19 · **Sessions:** 2 · **States:** active 2, completed 6, failed 1, waiting 10
+**Global hood:** `bbugyi200.athena.bob-cli-t1` · **Runs:** 19 · **Sessions:** 2 · **States:** active 2, completed 7, failed 1, waiting 9
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -22,6 +22,6 @@
 | [bob-cli-t1.12--mon](../../../../../../sessions/bbugyi200.athena.bob-cli-t1.12.md#member-mon) | failed | gpt-6-luna / codex | 2026-12-02T15:09:28.252628+00:00 → 2026-12-02T15:28:10.909259+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-t1.12--mon/chat.md) |
 | [bob-cli-t1.10](../../../../../../agents/bbugyi200.athena.bob-cli-t1.10/README.md) | waiting | grok-4.6 / grok | 20261202091445 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-t1.10/prompt.md) |
 | [bob-cli-t1.9--mon](../../../../../../sessions/bbugyi200.athena.bob-cli-t1.9.md#member-mon) | active | grok-4.6 / grok | 2026-12-02T15:37:52.820546+00:00 | 0 | — |
-| [bob-cli-t1.3](../../../../../../agents/bbugyi200.athena.bob-cli-t1.3/README.md) | waiting | muse-spark-1.3-contributor / muse | 20261202091439 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-t1.3/prompt.md) |
+| [bob-cli-t1.3](../../../../../../agents/bbugyi200.athena.bob-cli-t1.3/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-12-02T14:45:32.686268+00:00 → 2026-12-02T15:41:29.599016+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-t1.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-t1.3/chat.md) |
 | [bob-cli-t1.12--1](../../../../../../sessions/bbugyi200.athena.bob-cli-t1.12.md#member-1) | completed | gpt-6-luna / codex | 2026-12-02T15:28:10.430218+00:00 → 2026-12-02T15:31:01.906151+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-t1.12--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-t1.12--1/chat.md) |
 | [bob-cli-t1.5](../../../../../../agents/bbugyi200.athena.bob-cli-t1.5/README.md) | waiting | muse-spark-1.3-contributor / muse | 20261202091443 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-t1.5/prompt.md) |

@@ -49,7 +49,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [bob-cli-t1.12](../../sessions/bbugyi200.athena.bob-cli-t1.12.md) (session · 4) | bob-cli-t1 hood | active 1, completed 2, failed 1 |
 | [bob-cli-t1.13](../bbugyi200.athena.bob-cli-t1.13/README.md) | bob-cli-t1 hood | waiting |
 | [bob-cli-t1.14](../bbugyi200.athena.bob-cli-t1.14/README.md) | bob-cli-t1 hood | waiting |
-| [bob-cli-t1.3](../bbugyi200.athena.bob-cli-t1.3/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.3](../bbugyi200.athena.bob-cli-t1.3/README.md) | bob-cli-t1 hood | completed |
 | [bob-cli-t1.4](../bbugyi200.athena.bob-cli-t1.4/README.md) | bob-cli-t1 hood | completed |
 | [bob-cli-t1.5](../bbugyi200.athena.bob-cli-t1.5/README.md) | bob-cli-t1 hood | waiting |
 | [bob-cli-t1.6](../bbugyi200.athena.bob-cli-t1.6/README.md) | bob-cli-t1 hood | waiting |
