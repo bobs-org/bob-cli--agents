@@ -85,7 +85,7 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [bob-cli-s9.14.1.5](../agents/bbugyi200.athena.bob-cli-s9.14.1.5/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.14.1.6](bbugyi200.athena.bob-cli-s9.14.1.6.md) (session · 13) | bob-cli-s9 hood | completed 8, failed 5 |
 | [bob-cli-s9.14.1.7](bbugyi200.athena.bob-cli-s9.14.1.7.md) (session · 3) | bob-cli-s9 hood | completed 3 |
-| [bob-cli-s9.14.1.land](bbugyi200.athena.bob-cli-s9.14.1.land.md) (session · 3) | bob-cli-s9 hood | active 2, completed 1 |
+| [bob-cli-s9.14.1.land](bbugyi200.athena.bob-cli-s9.14.1.land.md) (session · 3) | bob-cli-s9 hood | completed 3 |
 | [bob-cli-s9.15](bbugyi200.athena.bob-cli-s9.15.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
 | [bob-cli-s9.15.1.1](bbugyi200.athena.bob-cli-s9.15.1.1.md) (session · 3) | bob-cli-s9 hood | completed 2, failed 1 |
 | [bob-cli-s9.15.1.2](../agents/bbugyi200.athena.bob-cli-s9.15.1.2/README.md) | bob-cli-s9 hood | completed |

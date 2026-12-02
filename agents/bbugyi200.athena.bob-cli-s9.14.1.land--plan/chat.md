@@ -4,6 +4,11 @@
 - **MODEL:** claude/opus
 - **AGENT:** bob-cli-s9.14.1.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_bobs_org__bob_cli-ace_run-bob_cli_s9_14_1_land__plan-261201_165023.md`
+- 2. --code — `~/.sase/chats/202612/gh_bobs_org__bob_cli-ace_run-bob_cli_s9_14_1_land__code-261201_165023.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/s9_14_1_landing_background_fixes.md
 
 
