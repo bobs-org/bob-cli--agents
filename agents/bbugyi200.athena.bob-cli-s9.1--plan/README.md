@@ -76,7 +76,7 @@
 | [bob-cli-s9.16.1.1](../../sessions/bbugyi200.athena.bob-cli-s9.16.1.1.md) (session · 4) | bob-cli-s9 hood | completed 3, failed 1 |
 | [bob-cli-s9.16.1.2](../bbugyi200.athena.bob-cli-s9.16.1.2/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.16.1.3](../bbugyi200.athena.bob-cli-s9.16.1.3/README.md) | bob-cli-s9 hood | completed |
-| [bob-cli-s9.16.1.4](../../sessions/bbugyi200.athena.bob-cli-s9.16.1.4.md) (session · 13) | bob-cli-s9 hood | active 1, completed 8, failed 4 |
+| [bob-cli-s9.16.1.4](../../sessions/bbugyi200.athena.bob-cli-s9.16.1.4.md) (session · 13) | bob-cli-s9 hood | completed 9, failed 4 |
 | [bob-cli-s9.16.1.5](../bbugyi200.athena.bob-cli-s9.16.1.5/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.16.1.6](../bbugyi200.athena.bob-cli-s9.16.1.6/README.md) | bob-cli-s9 hood | waiting |
 | … and 12 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) | bob-cli-s9 hood | — |

@@ -31,7 +31,7 @@ flowchart TD
   n0 --> n10
   n11["bob-cli-s9.16.1.4--mon [failed]"]
   n0 --> n11
-  n12["bob-cli-s9.16.1.4--6 [active]"]
+  n12["bob-cli-s9.16.1.4--6 [completed]"]
   n0 --> n12
 ```
 
@@ -51,7 +51,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-5"></a>5 | bob-cli-s9.16.1.4--5 | completed | gpt-6-luna / codex | 2026-12-02T02:47:23.630156+00:00 → 2026-12-02T02:49:32.409584+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.16.1.4--5/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.16.1.4--5/chat.md) |
 | <a id="member-3"></a>3 | bob-cli-s9.16.1.4--3 | completed | gpt-6-luna / codex | 2026-12-02T02:25:32.443261+00:00 → 2026-12-02T02:38:14.500803+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.16.1.4--3/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.16.1.4--3/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-s9.16.1.4--mon | failed | gpt-6-luna / codex | 2026-12-02T02:05:15.403484+00:00 → 2026-12-02T02:10:31.361879+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.16.1.4--mon/chat.md) |
-| <a id="member-6"></a>6 | bob-cli-s9.16.1.4--6 | active | gpt-6-luna / codex | 2026-12-02T02:53:38.760549+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.16.1.4--6/prompt.md) | — |
+| <a id="member-6"></a>6 | bob-cli-s9.16.1.4--6 | completed | gpt-6-luna / codex | 2026-12-02T02:53:38.760549+00:00 → 2026-12-02T03:02:49.463606+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.16.1.4--6/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.16.1.4--6/chat.md) |
 
 ## Neighbors
 
