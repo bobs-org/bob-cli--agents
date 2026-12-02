@@ -35,5 +35,5 @@
 | [bob-cli-t1.6](../bbugyi200.athena.bob-cli-t1.6/README.md) | bob-cli-t1 hood | waiting |
 | [bob-cli-t1.7](../bbugyi200.athena.bob-cli-t1.7/README.md) | bob-cli-t1 hood | waiting |
 | [bob-cli-t1.8](../bbugyi200.athena.bob-cli-t1.8/README.md) | bob-cli-t1 hood | waiting |
-| [bob-cli-t1.9](../bbugyi200.athena.bob-cli-t1.9/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.9](../../sessions/bbugyi200.athena.bob-cli-t1.9.md) (session · 2) | bob-cli-t1 hood | active 1, completed 1 |
 | [bob-cli-t1.land](../bbugyi200.athena.bob-cli-t1.land/README.md) | bob-cli-t1 hood | waiting |

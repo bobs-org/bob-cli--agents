@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-e2ae5b1bb0b3a197c79d1f62409d637d"}
+{"commits":[{"committed_at":1796226046,"sha":"4c25ad6d1821ea47e5b4a1a1004fdafcb769a572","subject":"perf(capture): scale mention scan and dependency graph linearly"}],"schema_version":2,"source_run_id":"run-e2ae5b1bb0b3a197c79d1f62409d637d"}

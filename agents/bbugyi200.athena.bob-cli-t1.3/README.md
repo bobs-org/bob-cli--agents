@@ -13,11 +13,17 @@
 - Model: muse-spark-1.3-contributor
 - Provider: muse
 - Timing: 20261202091439
-- Commits: 0
+- Commits: [1](#commits)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`4c25ad6`](https://github.com/bobs-org/bob-cli/commit/4c25ad6d1821ea47e5b4a1a1004fdafcb769a572) | perf(capture): scale mention scan and dependency graph linearly | 2026-12-02 10:40:46 EST |
 
 ## Neighbors
 
@@ -26,7 +32,7 @@
 | [bob-cli-t1.1](../bbugyi200.athena.bob-cli-t1.1/README.md) | bob-cli-t1 hood | completed |
 | [bob-cli-t1.10](../bbugyi200.athena.bob-cli-t1.10/README.md) | bob-cli-t1 hood | waiting |
 | [bob-cli-t1.11](../bbugyi200.athena.bob-cli-t1.11/README.md) | bob-cli-t1 hood | waiting |
-| [bob-cli-t1.12](../../sessions/bbugyi200.athena.bob-cli-t1.12.md) (session · 2) | bob-cli-t1 hood | active 1, completed 1 |
+| [bob-cli-t1.12](../../sessions/bbugyi200.athena.bob-cli-t1.12.md) (session · 4) | bob-cli-t1 hood | active 1, completed 2, failed 1 |
 | [bob-cli-t1.13](../bbugyi200.athena.bob-cli-t1.13/README.md) | bob-cli-t1 hood | waiting |
 | [bob-cli-t1.14](../bbugyi200.athena.bob-cli-t1.14/README.md) | bob-cli-t1 hood | waiting |
 | [bob-cli-t1.2](../bbugyi200.athena.bob-cli-t1.2/README.md) | bob-cli-t1 hood | completed |
@@ -35,5 +41,5 @@
 | [bob-cli-t1.6](../bbugyi200.athena.bob-cli-t1.6/README.md) | bob-cli-t1 hood | waiting |
 | [bob-cli-t1.7](../bbugyi200.athena.bob-cli-t1.7/README.md) | bob-cli-t1 hood | waiting |
 | [bob-cli-t1.8](../bbugyi200.athena.bob-cli-t1.8/README.md) | bob-cli-t1 hood | waiting |
-| [bob-cli-t1.9](../bbugyi200.athena.bob-cli-t1.9/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.9](../../sessions/bbugyi200.athena.bob-cli-t1.9.md) (session · 2) | bob-cli-t1 hood | active 1, completed 1 |
 | [bob-cli-t1.land](../bbugyi200.athena.bob-cli-t1.land/README.md) | bob-cli-t1 hood | waiting |
