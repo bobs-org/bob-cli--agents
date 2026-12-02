@@ -34,4 +34,4 @@
 | [bob-cli-sq.5](../../sessions/bbugyi200.apollo.bob-cli-sq.5.md) (session · 3) | bob-cli-sq hood | completed 2, failed 1 |
 | [bob-cli-sq.6](../bbugyi200.apollo.bob-cli-sq.6/README.md) | bob-cli-sq hood | completed |
 | [bob-cli-sq.7](../../sessions/bbugyi200.apollo.bob-cli-sq.7.md) (session · 3) | bob-cli-sq hood | completed 2, failed 1 |
-| [bob-cli-sq.land](../../sessions/bbugyi200.apollo.bob-cli-sq.land.md) (session · 3) | bob-cli-sq hood | active 2, completed 1 |
+| [bob-cli-sq.land](../../sessions/bbugyi200.apollo.bob-cli-sq.land.md) (session · 3) | bob-cli-sq hood | completed 3 |

@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-e806dc54c618186c6b088502fb8e4b10"}
+{"commits":[{"committed_at":1796172762,"sha":"663dd4d82b31e2facbe4ffe435cc4c093a681f59","subject":"fix(capture): write pull-forward entries only under a Schedule Log"}],"schema_version":2,"source_run_id":"run-e806dc54c618186c6b088502fb8e4b10"}

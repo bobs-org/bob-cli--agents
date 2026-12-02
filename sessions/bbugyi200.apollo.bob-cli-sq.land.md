@@ -9,9 +9,9 @@ Owner: `bbugyi200.apollo` · Hood: `bob-cli-sq` · Members: 3 · Bead: [bob-cli-
 ```mermaid
 flowchart TD
   n0["bob-cli-sq.land--gate [completed]"]
-  n1["bob-cli-sq.land--plan [active]"]
+  n1["bob-cli-sq.land--plan [completed]"]
   n0 --> n1
-  n2["bob-cli-sq.land--code [active]"]
+  n2["bob-cli-sq.land--code [completed]"]
   n0 --> n2
 ```
 
@@ -20,8 +20,14 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-gate"></a>gate | bob-cli-sq.land--gate | completed | opus / claude | 2026-12-01T23:42:37.354842+00:00 → 2026-12-01T23:42:47.007749+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-sq.land--gate/chat.md) |
-| <a id="member-plan"></a>plan | bob-cli-sq.land--plan | active | opus / claude | 2026-12-01T23:15:22.291798+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-sq.land--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-sq.land--plan/chat.md) |
-| <a id="member-code"></a>code | bob-cli-sq.land--code | active | grok-4.6 / grok | 2026-12-01T23:44:36.762038+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | bob-cli-sq.land--plan | completed | opus / claude | 2026-12-01T23:15:22.291798+00:00 → 2026-12-02T00:54:55.451021+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-sq.land--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-sq.land--plan/chat.md) |
+| <a id="member-code"></a>code | bob-cli-sq.land--code | completed | grok-4.6 / grok | 2026-12-01T23:44:36.762038+00:00 → 2026-12-02T00:54:55.451021+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-sq.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.apollo.bob-cli-sq.land--code/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | bob-cli | [`663dd4d`](https://github.com/bobs-org/bob-cli/commit/663dd4d82b31e2facbe4ffe435cc4c093a681f59) | fix(capture): write pull-forward entries only under a Schedule Log | 2026-12-01 19:52:42 EST |
 
 ## Neighbors
 

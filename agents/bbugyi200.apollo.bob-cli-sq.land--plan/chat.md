@@ -4,6 +4,11 @@
 - **MODEL:** claude/opus
 - **AGENT:** bob-cli-sq.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_bobs_org__bob_cli-ace_run-bob_cli_sq_land__plan-261201_115236.md`
+- 2. --code — `~/.sase/chats/202612/gh_bobs_org__bob_cli-ace_run-bob_cli_sq_land__code-261201_115236.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/task_anatomy_landing.md
 
 
