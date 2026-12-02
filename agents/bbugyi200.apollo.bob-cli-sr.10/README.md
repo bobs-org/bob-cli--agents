@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-sr](../../users/bbugyi200/machines/apollo/hoods/bob-cli-sr/README.md) / bob-cli-sr.10
 
-**Global name:** `bbugyi200.apollo.bob-cli-sr.10` · **State:** waiting · **Source run:** `run-96f3d72c0650ae9d88da806f6f1c33ee`
+**Global name:** `bbugyi200.apollo.bob-cli-sr.10` · **State:** completed · **Source run:** `run-96f3d72c0650ae9d88da806f6f1c33ee`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-sr
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-sr](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sr/README.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 20261201121356
-- Commits: 0
+- Timing: 2026-12-02T07:35:36.882221+00:00 → 2026-12-02T08:54:09.354575+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`8bfc5d2`](https://github.com/bobs-org/bob-cli/commit/8bfc5d2106fdc3e0df6fe6ab00c3af39b526b83a) | feat(capture): support clips in record notes | 2026-12-02 03:46:41 EST |
 
 ## Neighbors
 
