@@ -1,0 +1,33 @@
+# Agent: bob-cli-t6.1
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t6](../../users/bbugyi200/machines/athena/hoods/bob-cli-t6/README.md) / bob-cli-t6.1
+
+**Global name:** `bbugyi200.athena.bob-cli-t6.1` · **State:** active · **Source run:** `run-214be00f66be9c22f34eefd9bcfb5f5e`
+
+**Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t6
+
+## Summary
+
+- Bead: [bob-cli-t6.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t6/bob-cli-t6.1.md)
+- Epic: [bob-cli-t6](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t6/README.md)
+- Model: muse-spark-1.3-contributor
+- Provider: muse
+- Timing: 2026-12-02T22:10:03.999280+00:00
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-t6.2](../bbugyi200.athena.bob-cli-t6.2/README.md) | bob-cli-t6 hood | active |
+| [bob-cli-t6.3](../bbugyi200.athena.bob-cli-t6.3/README.md) | bob-cli-t6 hood | completed |
+| [bob-cli-t6.4](../bbugyi200.athena.bob-cli-t6.4/README.md) | bob-cli-t6 hood | waiting |
+| [bob-cli-t6.5](../bbugyi200.athena.bob-cli-t6.5/README.md) | bob-cli-t6 hood | waiting |
+| [bob-cli-t6.6](../bbugyi200.athena.bob-cli-t6.6/README.md) | bob-cli-t6 hood | waiting |
+| [bob-cli-t6.7](../bbugyi200.athena.bob-cli-t6.7/README.md) | bob-cli-t6 hood | waiting |
+| [bob-cli-t6.8](../bbugyi200.athena.bob-cli-t6.8/README.md) | bob-cli-t6 hood | waiting |
+| [bob-cli-t6.land](../bbugyi200.athena.bob-cli-t6.land/README.md) | bob-cli-t6 hood | waiting |
