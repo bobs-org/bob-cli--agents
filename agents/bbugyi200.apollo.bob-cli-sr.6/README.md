@@ -2,17 +2,16 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-sr](../../users/bbugyi200/machines/apollo/hoods/bob-cli-sr/README.md) / bob-cli-sr.6
 
-**Global name:** `bbugyi200.apollo.bob-cli-sr.6` · **State:** waiting · **Source run:** `run-8ddf40ed69cc28ccb663219b5de82541`
+**Global name:** `bbugyi200.apollo.bob-cli-sr.6` · **State:** active · **Source run:** `run-723e352f44f9c89df26f27be20db714b`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-sr
 
 ## Summary
 
 - Bead: [bob-cli-sr.6](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sr/bob-cli-sr.6.md)
-- Epic: [bob-cli-sr](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sr/README.md)
-- Model: muse-spark-1.3-contributor
-- Provider: muse
-- Timing: 20261201121354
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-02T10:57:58.208252+00:00
 - Commits: 0
 
 ## Files
@@ -40,6 +39,6 @@
 | [bob-cli-sr.5.1.5](../bbugyi200.apollo.bob-cli-sr.5.1.5/README.md) | bob-cli-sr hood | completed |
 | [bob-cli-sr.5.1.land](../../sessions/bbugyi200.apollo.bob-cli-sr.5.1.land.md) (session · 3) | bob-cli-sr hood | completed 3 |
 | [bob-cli-sr.7](../bbugyi200.apollo.bob-cli-sr.7/README.md) | bob-cli-sr hood | completed |
-| [bob-cli-sr.8](../bbugyi200.apollo.bob-cli-sr.8/README.md) | bob-cli-sr hood | waiting |
+| [bob-cli-sr.8](../bbugyi200.apollo.bob-cli-sr.8/README.md) | bob-cli-sr hood | completed |
 | [bob-cli-sr.9](../bbugyi200.apollo.bob-cli-sr.9/README.md) | bob-cli-sr hood | completed |
 | [bob-cli-sr.land](../bbugyi200.apollo.bob-cli-sr.land/README.md) | bob-cli-sr hood | waiting |
