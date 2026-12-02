@@ -21,7 +21,7 @@ flowchart TD
   n0 --> n5
   n6["bob-cli-s9.14.1.6--5 [completed]"]
   n0 --> n6
-  n7["bob-cli-s9.14.1.6--6 [active]"]
+  n7["bob-cli-s9.14.1.6--6 [completed]"]
   n0 --> n7
   n8["bob-cli-s9.14.1.6--mon-3 [failed]"]
   n0 --> n8
@@ -46,7 +46,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-3"></a>3 | bob-cli-s9.14.1.6--3 | completed | gpt-6-luna / codex | 2026-12-02T06:48:34.182744+00:00 → 2026-12-02T06:53:38.663199+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.14.1.6--3/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.14.1.6--3/chat.md) |
 | <a id="member-mon-4"></a>mon-4 | bob-cli-s9.14.1.6--mon-4 | completed | gpt-6-luna / codex | 2026-12-02T07:15:39.180423+00:00 → 2026-12-02T07:20:57.732148+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.14.1.6--mon-4/chat.md) |
 | <a id="member-5"></a>5 | bob-cli-s9.14.1.6--5 | completed | gpt-6-luna / codex | 2026-12-02T06:59:55.391373+00:00 → 2026-12-02T07:17:49.768800+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.14.1.6--5/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.14.1.6--5/chat.md) |
-| <a id="member-6"></a>6 | bob-cli-s9.14.1.6--6 | active | gpt-6-luna / codex | 2026-12-02T07:20:57.302927+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.14.1.6--6/prompt.md) | — |
+| <a id="member-6"></a>6 | bob-cli-s9.14.1.6--6 | completed | gpt-6-luna / codex | 2026-12-02T07:20:57.302927+00:00 → 2026-12-02T07:26:40.470590+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.14.1.6--6/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.14.1.6--6/chat.md) |
 | <a id="member-mon-3"></a>mon-3 | bob-cli-s9.14.1.6--mon-3 | failed | gpt-6-luna / codex | 2026-12-02T06:56:07.377023+00:00 → 2026-12-02T06:59:55.462240+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.14.1.6--mon-3/chat.md) |
 | <a id="member-1"></a>1 | bob-cli-s9.14.1.6--1 | completed | gpt-6-luna / codex | 2026-12-02T06:31:50.423116+00:00 → 2026-12-02T06:37:44.762350+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.14.1.6--1/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.14.1.6--1/chat.md) |
 | <a id="member-4"></a>4 | bob-cli-s9.14.1.6--4 | completed | gpt-6-luna / codex | 2026-12-02T06:54:36.380866+00:00 → 2026-12-02T06:56:54.648224+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.14.1.6--4/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.14.1.6--4/chat.md) |
@@ -63,7 +63,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s9.14.1.3](../agents/bbugyi200.athena.bob-cli-s9.14.1.3/README.md) | bob-cli-s9.14.1 hood | completed |
 | [bob-cli-s9.14.1.4](../agents/bbugyi200.athena.bob-cli-s9.14.1.4/README.md) | bob-cli-s9.14.1 hood | completed |
 | [bob-cli-s9.14.1.5](../agents/bbugyi200.athena.bob-cli-s9.14.1.5/README.md) | bob-cli-s9.14.1 hood | completed |
-| [bob-cli-s9.14.1.7](../agents/bbugyi200.athena.bob-cli-s9.14.1.7/README.md) | bob-cli-s9.14.1 hood | waiting |
+| [bob-cli-s9.14.1.7](bbugyi200.athena.bob-cli-s9.14.1.7.md) (session · 2) | bob-cli-s9.14.1 hood | active 1, completed 1 |
 | [bob-cli-s9.14.1.land](../agents/bbugyi200.athena.bob-cli-s9.14.1.land/README.md) | bob-cli-s9.14.1 hood | waiting |
 | [bob-cli-s9.1](bbugyi200.athena.bob-cli-s9.1.md) (session · 7) | bob-cli-s9 hood | completed 5, failed 2 |
 | [bob-cli-s9.10](bbugyi200.athena.bob-cli-s9.10.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
