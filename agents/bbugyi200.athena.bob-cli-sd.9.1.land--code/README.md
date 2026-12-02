@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-sd](../../users/bbugyi200/machines/athena/hoods/bob-cli-sd/README.md) / [bob-cli-sd.9.1.land](../../sessions/bbugyi200.athena.bob-cli-sd.9.1.land.md) / bob-cli-sd.9.1.land--code
 
-**Global name:** `bbugyi200.athena.bob-cli-sd.9.1.land--code` · **State:** active · **Source run:** `run-d922ad9b5d2b54543694ae8157e8b121`
+**Global name:** `bbugyi200.athena.bob-cli-sd.9.1.land--code` · **State:** completed · **Source run:** `run-d922ad9b5d2b54543694ae8157e8b121`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-sd
 
@@ -11,8 +11,18 @@
 - Bead: [bob-cli-sd.9.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/bob-cli-sd.9.1.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-02T01:29:50.303731+00:00
-- Commits: 0
+- Timing: 2026-12-02T01:29:50.303731+00:00 → 2026-12-02T02:32:51.471387+00:00
+- Commits: [1](#commits)
+
+## Files
+
+[Chat](chat.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`d641186`](https://github.com/bobs-org/bob-cli/commit/d641186526a095207556ef695a94c5bf729ec2f8) | docs(capture): complete unique-prefix expansion Mac apply decision | 2026-12-01 21:28:01 EST |
 
 ## Neighbors
 

@@ -27,7 +27,7 @@
 | [bob-cli-sd.9.1.2](../bbugyi200.athena.bob-cli-sd.9.1.2/README.md) | bob-cli-sd.9.1 hood | completed |
 | [bob-cli-sd.9.1.3](../../sessions/bbugyi200.athena.bob-cli-sd.9.1.3.md) (session · 13) | bob-cli-sd.9.1 hood | completed 8, failed 5 |
 | [bob-cli-sd.9.1.4](../bbugyi200.athena.bob-cli-sd.9.1.4/README.md) | bob-cli-sd.9.1 hood | completed |
-| [bob-cli-sd.9.1.land](../../sessions/bbugyi200.athena.bob-cli-sd.9.1.land.md) (session · 3) | bob-cli-sd.9.1 hood | active 2, completed 1 |
+| [bob-cli-sd.9.1.land](../../sessions/bbugyi200.athena.bob-cli-sd.9.1.land.md) (session · 3) | bob-cli-sd.9.1 hood | completed 3 |
 | [bob-cli-sd.1](../bbugyi200.athena.bob-cli-sd.1/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.10](../bbugyi200.athena.bob-cli-sd.10/README.md) | bob-cli-sd hood | waiting |
 | [bob-cli-sd.2](../bbugyi200.athena.bob-cli-sd.2/README.md) | bob-cli-sd hood | completed |
