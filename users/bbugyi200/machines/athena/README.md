@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / athena
 
-**Project:** bob-cli · **Hoods:** 759 · **Runs:** 7769
+**Project:** bob-cli · **Hoods:** 759 · **Runs:** 7773
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
@@ -715,7 +715,7 @@
 | [bob-cli-re](hoods/bob-cli-re/README.md) | 7 | 1 | completed 7 |
 | [bob-cli-rv](hoods/bob-cli-rv/README.md) | 24 | 5 | completed 21, failed 3 |
 | [bob-cli-rz](hoods/bob-cli-rz/README.md) | 24 | 3 | completed 18, failed 6 |
-| [bob-cli-s9](hoods/bob-cli-s9/README.md) | 264 | 33 | active 13, completed 185, failed 59, waiting 7 |
+| [bob-cli-s9](hoods/bob-cli-s9/README.md) | 268 | 33 | active 13, completed 188, failed 60, waiting 7 |
 | [bob-cli-sd](hoods/bob-cli-sd/README.md) | 92 | 18 | active 6, completed 72, failed 14 |
 | [bob-cli-sm](hoods/bob-cli-sm/README.md) | 16 | 2 | completed 12, failed 4 |
 | [bob-cli-su](hoods/bob-cli-su/README.md) | 17 | 3 | completed 14, failed 2, waiting 1 |
