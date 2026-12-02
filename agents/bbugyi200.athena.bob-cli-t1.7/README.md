@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t1](../../users/bbugyi200/machines/athena/hoods/bob-cli-t1/README.md) / bob-cli-t1.7
 
-**Global name:** `bbugyi200.athena.bob-cli-t1.7` · **State:** waiting · **Source run:** `run-70f66ef913af3f46db584ff533b449a5`
+**Global name:** `bbugyi200.athena.bob-cli-t1.7` · **State:** completed · **Source run:** `run-70f66ef913af3f46db584ff533b449a5`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t1
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-t1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t1/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 20261202091446
-- Commits: 0
+- Timing: 2026-12-02T17:40:01.345586+00:00 → 2026-12-02T18:36:28.762186+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`d6bbf9b`](https://github.com/bobs-org/bob-cli/commit/d6bbf9bdbda99702ba4ca46a8a8fd067be12f1f9) | feat(capture): add link-lanes scan with cached wikilink index | 2026-12-02 13:35:46 EST |
 
 ## Neighbors
 
@@ -35,5 +41,5 @@
 | [bob-cli-t1.5](../bbugyi200.athena.bob-cli-t1.5/README.md) | bob-cli-t1 hood | completed |
 | [bob-cli-t1.6](../../sessions/bbugyi200.athena.bob-cli-t1.6.md) (session · 9) | bob-cli-t1 hood | completed 6, failed 3 |
 | [bob-cli-t1.8](../bbugyi200.athena.bob-cli-t1.8/README.md) | bob-cli-t1 hood | waiting |
-| [bob-cli-t1.9](../../sessions/bbugyi200.athena.bob-cli-t1.9.md) (session · 8) | bob-cli-t1 hood | active 1, completed 4, failed 3 |
+| [bob-cli-t1.9](../../sessions/bbugyi200.athena.bob-cli-t1.9.md) (session · 9) | bob-cli-t1 hood | completed 6, failed 3 |
 | [bob-cli-t1.land](../bbugyi200.athena.bob-cli-t1.land/README.md) | bob-cli-t1 hood | waiting |

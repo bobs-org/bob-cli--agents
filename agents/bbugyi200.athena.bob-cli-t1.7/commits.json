@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-70f66ef913af3f46db584ff533b449a5"}
+{"commits":[{"committed_at":1796236546,"sha":"d6bbf9bdbda99702ba4ca46a8a8fd067be12f1f9","subject":"feat(capture): add link-lanes scan with cached wikilink index"}],"schema_version":2,"source_run_id":"run-70f66ef913af3f46db584ff533b449a5"}
