@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.15.1.8.1.2](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.2.md) / bob-cli-s9.15.1.8.1.2--mon-0
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.15.1.8.1.2--mon-0` · **State:** active · **Source run:** `run-c4e28ffe01df916410a6ae5c8d454b1e`
+**Global name:** `bbugyi200.athena.bob-cli-s9.15.1.8.1.2--mon-0` · **State:** completed · **Source run:** `run-c4e28ffe01df916410a6ae5c8d454b1e`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -11,8 +11,12 @@
 - Bead: [bob-cli-s9.15.1.8.1.2](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.15.1.8.1.2.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-12-02T12:34:57.739557+00:00
+- Timing: 2026-12-02T12:34:57.739557+00:00 → 2026-12-02T13:17:45.087880+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -20,7 +24,7 @@
 |---|---|---|
 | [bob-cli-s9.15.1.8](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md) (session · 15) | ancestor | active 1, completed 10, failed 4 |
 | [bob-cli-s9.15](../../sessions/bbugyi200.athena.bob-cli-s9.15.md) (session · 3) | ancestor | active 1, completed 2 |
-| [bob-cli-s9.15.1.8.1.1](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.1.md) (session · 4) | bob-cli-s9.15.1.8.1 hood | active 1, completed 2, failed 1 |
+| [bob-cli-s9.15.1.8.1.1](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.1.md) (session · 11) | bob-cli-s9.15.1.8.1 hood | completed 8, failed 3 |
 | [bob-cli-s9.15.1.8.1.3](../bbugyi200.athena.bob-cli-s9.15.1.8.1.3/README.md) | bob-cli-s9.15.1.8.1 hood | waiting |
 | [bob-cli-s9.15.1.8.1.4](../bbugyi200.athena.bob-cli-s9.15.1.8.1.4/README.md) | bob-cli-s9.15.1.8.1 hood | waiting |
 | [bob-cli-s9.15.1.8.1.land](../bbugyi200.athena.bob-cli-s9.15.1.8.1.land/README.md) | bob-cli-s9.15.1.8.1 hood | waiting |
