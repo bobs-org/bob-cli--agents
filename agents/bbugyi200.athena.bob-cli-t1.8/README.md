@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t1](../../users/bbugyi200/machines/athena/hoods/bob-cli-t1/README.md) / bob-cli-t1.8
 
-**Global name:** `bbugyi200.athena.bob-cli-t1.8` · **State:** waiting · **Source run:** `run-7c649b37aab415e14e33d9dc88b15f8b`
+**Global name:** `bbugyi200.athena.bob-cli-t1.8` · **State:** completed · **Source run:** `run-7c649b37aab415e14e33d9dc88b15f8b`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t1
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-t1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t1/README.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 20261202091449
-- Commits: 0
+- Timing: 2026-12-02T18:36:51.289415+00:00 → 2026-12-02T19:21:36.031804+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`f895e94`](https://github.com/bobs-org/bob-cli/commit/f895e94e00d0de993d08dacccf356b44bbc1d59d) | perf(capture): cache archive pairs and drop related wall-clock gates | 2026-12-02 14:20:51 EST |
 
 ## Neighbors
 

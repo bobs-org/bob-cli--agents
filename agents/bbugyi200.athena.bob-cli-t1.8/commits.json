@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-7c649b37aab415e14e33d9dc88b15f8b"}
+{"commits":[{"committed_at":1796239251,"sha":"f895e94e00d0de993d08dacccf356b44bbc1d59d","subject":"perf(capture): cache archive pairs and drop related wall-clock gates"}],"schema_version":2,"source_run_id":"run-7c649b37aab415e14e33d9dc88b15f8b"}
