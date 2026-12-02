@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / bob-cli-sr
 
-**Global hood:** `bbugyi200.apollo.bob-cli-sr` · **Runs:** 27 · **Sessions:** 3 · **States:** active 3, completed 14, waiting 10
+**Global hood:** `bbugyi200.apollo.bob-cli-sr` · **Runs:** 27 · **Sessions:** 3 · **States:** active 1, completed 16, waiting 10
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -24,12 +24,12 @@
 | [bob-cli-sr.4--1](../../../../../../sessions/bbugyi200.apollo.bob-cli-sr.4.md#member-1) | completed | muse-spark-1.3-contributor / muse | 2026-12-01T20:39:13.618497+00:00 → 2026-12-01T20:48:21.862393+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.4--1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.4--1/chat.md) |
 | [bob-cli-sr.5.1.3](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.5.1.3/README.md) | completed | opus / claude | 2026-12-01T22:40:31.495278+00:00 → 2026-12-02T00:08:29.208478+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.5.1.3/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.5.1.3/chat.md) |
 | [bob-cli-sr.10](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.10/README.md) | waiting | gpt-6-luna / codex | 20261201121356 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.10/prompt.md) |
-| [bob-cli-sr.5.1.land--code](../../../../../../sessions/bbugyi200.apollo.bob-cli-sr.5.1.land.md#member-code) | active | muse-spark-1.3-contributor / muse | 2026-12-02T06:24:17.838014+00:00 | 0 | — |
+| [bob-cli-sr.5.1.land--code](../../../../../../sessions/bbugyi200.apollo.bob-cli-sr.5.1.land.md#member-code) | completed | muse-spark-1.3-contributor / muse | 2026-12-02T06:24:17.838014+00:00 → 2026-12-02T07:35:36.598315+00:00 | 2 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.5.1.land--code/chat.md) |
 | [bob-cli-sr.4--mon](../../../../../../sessions/bbugyi200.apollo.bob-cli-sr.4.md#member-mon) | completed | muse-spark-1.3-contributor / muse | 2026-12-01T20:06:28.911266+00:00 → 2026-12-01T20:39:13.974932+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.4--mon/chat.md) |
 | [bob-cli-sr.land](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.land/README.md) | waiting | opus / claude | 20261201121403 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.land/prompt.md) |
 | [bob-cli-sr.13](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.13/README.md) | waiting | gpt-6-luna / codex | 20261201121402 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.13/prompt.md) |
 | [bob-cli-sr.7](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.7/README.md) | waiting | grok-4.6 / grok | 20261201121355 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.7/prompt.md) |
 | [bob-cli-sr.5.1.2](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.5.1.2/README.md) | completed | grok-4.6 / grok | 2026-12-01T20:33:33.521556+00:00 → 2026-12-01T22:33:23.634927+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.5.1.2/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.5.1.2/chat.md) |
-| [bob-cli-sr.5.1.land--plan](../../../../../../sessions/bbugyi200.apollo.bob-cli-sr.5.1.land.md#member-plan) | active | opus / claude | 2026-12-02T05:56:34.104712+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.5.1.land--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.5.1.land--plan/chat.md) |
+| [bob-cli-sr.5.1.land--plan](../../../../../../sessions/bbugyi200.apollo.bob-cli-sr.5.1.land.md#member-plan) | completed | opus / claude | 2026-12-02T05:56:34.104712+00:00 → 2026-12-02T07:35:36.598315+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.5.1.land--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.5.1.land--plan/chat.md) |
 | [bob-cli-sr.1](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.1/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-12-01T17:15:10.236253+00:00 → 2026-12-01T18:00:54.404989+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.1/chat.md) |
 | [bob-cli-sr.5--gate](../../../../../../sessions/bbugyi200.apollo.bob-cli-sr.5.md#member-gate) | completed | gpt-6-astra / codex | 2026-12-01T19:35:48.976244+00:00 → 2026-12-01T19:36:10.390608+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-sr.5--gate/chat.md) |

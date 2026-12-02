@@ -4,6 +4,11 @@
 - **MODEL:** claude/opus
 - **AGENT:** bob-cli-sr.5.1.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_bobs_org__bob_cli-ace_run-bob_cli_sr_5_1_land__plan-261201_143818.md`
+- 2. --code — `~/.sase/chats/202612/gh_bobs_org__bob_cli-ace_run-bob_cli_sr_5_1_land__code-261201_143818.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/land_capture_clip_grammar_41.md
 
 
