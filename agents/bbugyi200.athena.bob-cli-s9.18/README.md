@@ -2,17 +2,16 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / bob-cli-s9.18
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.18` · **State:** waiting · **Source run:** `run-05a87548427c15dfd0d9388390897b5c`
+**Global name:** `bbugyi200.athena.bob-cli-s9.18` · **State:** waiting · **Source run:** `run-bd159fcddf548e82c3e66b4c94027fe9`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
 ## Summary
 
 - Bead: [bob-cli-s9.18](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.18.md)
-- Epic: [bob-cli-s9](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/README.md)
-- Model: gpt-6-luna
-- Provider: codex
-- Timing: 20261130181932
+- Model: opus
+- Provider: claude
+- Timing: 20261202062832
 - Commits: 0
 
 ## Files
@@ -65,7 +64,7 @@
 | [bob-cli-s9.15.1.5](../bbugyi200.athena.bob-cli-s9.15.1.5/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.6](../bbugyi200.athena.bob-cli-s9.15.1.6/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.7](../bbugyi200.athena.bob-cli-s9.15.1.7/README.md) | bob-cli-s9 hood | completed |
-| [bob-cli-s9.15.1.8](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md) (session · 14) | bob-cli-s9 hood | completed 9, failed 5 |
+| [bob-cli-s9.15.1.8](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md) (session · 15) | bob-cli-s9 hood | active 2, completed 9, failed 4 |
 | [bob-cli-s9.15.1.land](../bbugyi200.athena.bob-cli-s9.15.1.land/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.16](../../sessions/bbugyi200.athena.bob-cli-s9.16.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
 | [bob-cli-s9.16.1.1](../../sessions/bbugyi200.athena.bob-cli-s9.16.1.1.md) (session · 4) | bob-cli-s9 hood | completed 3, failed 1 |

@@ -1,38 +1,37 @@
 # Chat History - ace-run (bob-cli-s9.15.1.8--plan)
 
-- **TIMESTAMP:** 2026-12-01 21:33:49 EST
-- **MODEL:** codex/gpt-6-luna
+- **TIMESTAMP:** 2026-12-02 06:51:22 EST
+- **MODEL:** claude/opus
 - **AGENT:** bob-cli-s9.15.1.8--plan
 
-# Monitor handoff
+**Plan:** /home/bryan/.sase/plans/202612/editor_acceptance_real_app.md
 
-This agent delegated the remaining work to a monitor turn.
-Monitor ID: kx1mjkba4ba8
-Inspect with: sase monitor show kx1mjkba4ba8
-Monitor turn: bob-cli-s9.15.1.8--mon
-Directory: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_20/sase/repos/linked/bob-plugins
 
-Command:
+## Proposed Plan Preview
 
-```sh
-npm run build && npm test && npm run validate
-```
+*Plan submitted for review.*
 
-Reason:
+**Plan file:** `/home/bryan/.sase/plans/202612/editor_acceptance_real_app.md`
 
-Run the bob-plugins build, full tests, and validation for editor acceptance
+> # Plan: Finish editor acceptance in real Obsidian
+> ## Scope and evidence
+> This child epic finishes phase `bob-cli-s9.15.1.8` (`editor-acceptance`) of
+> `plan:202612/plugin_editor_hot_path.md`. Seven agent turns worked that phase. Each ran
+> long real-app commands that ended its turn, and the last two stopped on the same
+> profiler blocker. The remainder does not fit one agent. All work happens in the linked
+> `bob-plugins` repository. Open it with `/sase_repo` and read its `AGENTS.md`. Paths
+> below are relative to that repository.
+> Already landed. Recheck it rather than redo it:
+> - `027874c0` expanded the editor CPU workload. It covers the migrated task, link,
 
-Next action:
-
-Review the monitored build, npm test, and validate results. Then complete the editor-acceptance phase on bob-cli-s9.15.1.8: collect three unchanged-tree low-load athena CPU runs for both the historical and expanded workloads; if a legitimate hotspot prevents a legacy ceiling below 14 ms, optimize it in scope and recalibrate. Set separately justified expanded budgets and review the bob-ledger-tools bundle ceiling without raising unrelated limits. Run the focused all-enabled Obsidian probe, the comparable three-scenario profiler through /sase_monitor, and real-Obsidian acceptance runners for the changed mark and chip families. Publish only sanitized reports, update docs with final measurements/budgets, run bob plugins sync and its post-sync smoke without force, write verified evidence on this bead, run epic-symbols, close only bob-cli-s9.15.1.8, and submit /sase_final.
-
+*See full plan file for details.*
 
 ## Prompt
 
+%id(8, clan=bob-cli-s9.15.1, bead=bob-cli-s9.15.1.8)
 %auto
 #gh:gh_bobs-org__bob-cli
-%id(8, clan=bob-cli-s9.15.1, bead=bob-cli-s9.15.1.8)
-%model:@medium
+%m:@xlarge 
 %w(bob-cli-s9.15.1.2,bob-cli-s9.15.1.3,bob-cli-s9.15.1.4,bob-cli-s9.15.1.5,bob-cli-s9.15.1.6,bob-cli-s9.15.1.7, for_epic=false)
 %w(bead=bob-cli-s9.15.1.2)
 %w(bead=bob-cli-s9.15.1.3)
@@ -70,40 +69,77 @@ single-agent tale unless one coder can clearly finish everything left.
 
 ## Response
 
-I’ll inspect the bead description, design, notes, and prior changes first, then I’ll complete the scoped work and verify the epic symbols before closing only this phase.
+Checking what earlier attempts of this phase already landed before deciding the next step.
 
-The bead is in progress and the description assigns editor acceptance, measurements, budget changes, and verified deployment. I’m checking the phase history and plan scope, plus the linked plugin checkout, before making changes so I can distinguish any earlier work from what remains.
+Prior attempts landed the CPU calibration and budget changes; the remaining blocker is the profiler's dependency-edit gesture (picker shows 1 row, target missing). Diagnosing that now.
 
-The phase has no earlier work or notes, and the linked plugin tree already contains all six implementation phases with a clean working tree. The plan’s acceptance work remains: production coverage, repeated CPU calibration, real Obsidian parity/performance probes, tighter budgets, deployment, and evidence on this bead. I’m now tracing the current harnesses and their documented run requirements.
+Tracing the picker's warm-candidate path, which landed after the gesture fix and is the likely cause of the missing target row.
 
-The first CPU probe could not start because this linked checkout has no installed `node_modules`; the code tree itself is clean. I’ll install from the committed lockfile, then rerun the gate. The host load is currently above the real profiler’s published low-load threshold, so I’m treating any athena profiling as best effort and will preserve that limitation if the required window does not open.
+Adding sanitized diagnostics to the profiler's dependency-stage failure path so I can see why the target row is missing, then reproducing.
 
-The synthetic gate passes, but its three measured typing bests are 13.57, 13.65, and 14.00 ms under elevated host load; that does not support lowering the 14 ms ceiling using the plan’s calibration rule. I’m investigating the typing cost and the missing integrated provider coverage before settling the new budgets. The existing test also reports zero daily-note bank marks as expected; bank output is covered separately on a bank-month fixture.
+Now writing the sanitized stage diagnostic into the profiler failure path.
 
-The existing bundle ceilings are stale: the current `bob-ledger-tools` bundle sits only about 30 KB below its old ceiling, and `bob-mail` has less than 1 KB of headroom. The full build freshness check is still running; I’ll use its completion and exact bundle hashes to reset only the ceilings for bundles changed by this editor work.
+Key finding: the picker's pool (166 candidates, `cacheReady: true`) lacks the target task entirely. Reading how that pool is built.
 
-The bundle check has not emitted progress beyond its start banner yet. I’m keeping the same process alive and will use its final result before proceeding; it has not been restarted.
+The pool comes from the Tasks plugin cache plus open buffers. Extending the diagnostic to check whether the Tasks cache contains the target note, then rerunning.
 
-The integrated workload now registers every migrated mark provider through production setup and paints representative task, structure, date, theme, event, mail, chip, dependency, home, and wake-history output. The wake-history fixture initially used a future time relative to the frozen test clock, so I corrected it to a same-day past wake. I’m adding the separate expanded timing and cache-counter report now while preserving the old timed composition for apples-to-apples comparison.
+Tasks cache is Warm with 4,870 tasks but none from `profiler-other.md`, and Obsidian's metadata cache shows no list items for that note. Probing the note's metadata state further.
 
-The first expanded run exposed that the new shared-scan limit was too strict for this fixture’s full visible document. I’m measuring actual scan counts and will set a bound that checks the intended caching behavior without encoding a guessed threshold.
+Now implementing the readiness waits.
 
-The expanded harness now registers all 21 migrated providers through production setup, checks their updates, records which providers paint, and confirms selection/viewport movement reuses cached document facts. Its first two timing runs varied sharply at host loads of 12–20; I’m keeping those as diagnostics and checking the exact acceptance/deployment gates before deciding which long measurements need a monitored follow-up.
+The focused all-enabled probe now passes (5m43s). Checking the report's index wait, loaded plugins, and dependency samples.
 
-The docs generator and strict site build are passing. The docs linter reports the validation page is over its 8,000-word guide cap (8,548 words) as a warning; I’m letting the remaining link/tutorial checks finish and will report it if the warning remains.
+Focused probe passes (metadata index wait was 98.9 s). Now checking what real-Obsidian acceptance runners exist, to size the remaining work.
 
-The documentation checks have reached the executable tutorial’s Rust build, which is still compiling its cached Bob CLI checkout. The docs portions completed so far have no errors; the only issue remains the word-count warning.
+Now editing the Markdown summary (fix the blank line that splits the table, disclose the index wait) and adding unit tests.
 
-I’m preparing to hand the low-load calibration and real Obsidian checks to `/sase_monitor`; the profile tools can wait up to two hours for their required quiet-host window. I’ll finish the current docs command before staging anything so no subprocess is left unmanaged.
+All 59 profiler unit tests pass. Checking the repeat driver and its tests against the new startup field.
 
-The tutorial build is competing with a Rust build and a backup job on the host, which explains the elevated load that invalidates a quiet-window calibration. I’m keeping the docs gate running to completion; I won’t start another heavy profile while those jobs are active.
+Updating the validation guide to document the readiness waits.
 
-The docs gate finished successfully: strict site build, link checks, tutorials, and all 449 documentation tests passed (one skipped). I also tightened the expanded CPU test to assert output by changed renderer family and to report first-use plus min/best/median/p95 for typing, selection, viewport, and selection with scrolling. I’m rerunning that focused harness before the monitored acceptance sequence.
+Both failures are just a missing `node_modules` (`@codemirror/state`) in this fresh checkout. Installing the locked dev dependencies and rerunning.
 
-The focused expanded harness passes with the new identity/output and selection-reuse assertions. The legacy gate also passed once at host load 10.1, with 12.85 ms typing best and 3.73 ms cursor best; that is one noisy run, not enough to lower its ceiling. I’m staging the full build, test, and validation pass now, then the continuation will collect clean low-load repetitions and finish deployment and real-app acceptance.
+`npm test` passes: 11,035 unit tests and 44 perf tests (5 unit tests skipped). Running `docs:check`.
 
-I expanded the CPU harness to register all 21 migrated providers through production setup, assert output across renderer families, check selection and viewport reuse, and report separate timings for typing, selection, viewport, and selection with scrolling. I also updated the performance and validation docs.
+Docs check passes. Running the required `bob plugins sync` (no bundle changes here, but the repo rule requires it).
 
-The focused harness passed. `docs:check` passed its implemented gates and 449 documentation tests (one skipped); it still reports a word-count warning for the validation guide. One legacy timing run passed at elevated host load, so it isn’t enough to recalibrate the budget.
+Sync reports everything up to date. Now authoring the child epic for the remaining acceptance work; loading the planning skill.
 
-Monitor `kx1mjk` is staged to run the build, full tests, and validation, then continue with low-load calibration, real Obsidian checks, deployment, and bead evidence. **The bead remains in progress and has not been closed.**
+Checking whether the repeat driver supports a gesture-mode baseline/candidate comparison, and whether any real-Obsidian runner already exercises viewport/selection incremental decorations.
+
+Writing the child epic plan for the remaining acceptance work.
+
+Keywords confirmed. Validating the plan.
+
+Plan validates. Recording the root cause, fix, and evidence on the phase bead before proposing.
+
+Proposal staged. Cleaning up the private diagnostic scratch, then finalizing.
+
+Those two directories date from Nov 30 and belong to earlier work, so I'm leaving them alone. Finalizing the turn.
+
+I fixed the profiler bug that blocked this phase, but `bob-cli-s9.15.1.8` stays open. The rest of the work is too big for one agent, so I proposed a child epic, and its land agent will close this phase.
+
+**The blocker:** The profiler runs Obsidian on a fresh copy of the vault, and Obsidian was still indexing about 2,300 notes when the dependency-edit gesture ran. The Tasks plugin reported itself ready, but its cache didn't yet include the note holding the target task. The picker therefore never offered that task, which is why the last two attempts failed the same way.
+
+**The fix:** It is in `bob-plugins` and changes only the profiler and its docs, not any plugin. The host commits it after this turn.
+- **Index wait:** before the first gesture, the profiler waits (untimed, capped at 20 minutes) for Obsidian to finish indexing. It reports how long it waited, and background-only profiles skip this.
+- **Target wait:** the dependency-edit setup waits until the Tasks cache contains the target task.
+- **Failure diagnostics:** if the picker ever misses its target again, the error now reports counts and flags only, never note text.
+- **Summary table:** a stray blank line that broke the Markdown table in the summary report is gone.
+- **Docs and tests:** `docs/develop/validation.md` describes the new waits, and there are 3 new unit tests.
+
+**What I verified:**
+- The focused all-enabled real-Obsidian probe now completes. It waited 98.9 s for indexing, and all 19 plugins loaded with verified builds. That run used my uncommitted change, so it is a sanity check only; I did not publish it.
+- All 59 profiler unit tests pass.
+- `npm test` passes after installing the missing dependencies with `npm ci`. The 3 successor-wiring failures logged in the bead's first note no longer reproduce.
+- `npm run validate` and `npm run docs:check` pass, and `bob plugins sync` reported every plugin up to date.
+
+**Proposed child epic (waiting for your approval):**
+1. **`viewport-probe`:** a new real-Obsidian test that marks stay correct across scrolling, folds, edits above the viewport, undo/redo, Source mode, multiple selections, file switches, plugin reload, and metadata- or time-only refreshes.
+2. **`surface-acceptance`:** run the existing real-Obsidian mark, chip, and card tests, and check any failure against the pre-epic code.
+3. **`real-app-matrix`:** extend the repeat driver so gesture runs can compare the pre-epic plugin builds (`52934af1`) against the final ones on the same frozen vault copy. Then run that comparison, publish sanitized reports, and try the Mac measurement as best-effort. This step takes several hours.
+4. **`deploy-closeout`:** check that the deployed builds match the committed ones, run the real-Obsidian smoke test, reconcile the docs, and write the acceptance summary.
+
+The baseline-versus-final comparison will also include the other latency work landed since `52934af1` (`bob-cli-s9.14`, `bob-cli-s9.16`). The plan says this must be disclosed with the results. Per-editor speedup claims will rest on the existing synthetic benchmark (`scripts/test-editor-update-cpu-performance.cjs`), not on this run.
+
+I recorded the root cause and evidence on the bead, and it has no leftover epic-symbol entries.
