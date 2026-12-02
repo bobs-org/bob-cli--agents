@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t6](../../users/bbugyi200/machines/athena/hoods/bob-cli-t6/README.md) / bob-cli-t6.1
 
-**Global name:** `bbugyi200.athena.bob-cli-t6.1` · **State:** active · **Source run:** `run-214be00f66be9c22f34eefd9bcfb5f5e`
+**Global name:** `bbugyi200.athena.bob-cli-t6.1` · **State:** completed · **Source run:** `run-214be00f66be9c22f34eefd9bcfb5f5e`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t6
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-t6](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t6/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-12-02T22:10:03.999280+00:00
-- Commits: 0
+- Timing: 2026-12-02T22:10:03.999280+00:00 → 2026-12-02T22:46:37.996200+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`496add7`](https://github.com/bobs-org/bob-cli/commit/496add7b94de300410737a1f366c34a6adfda36b) | feat(periods,capture)!: learn the vault root (root.md identity, @root refusal) | 2026-12-02 17:46:04 EST |
 
 ## Neighbors
 

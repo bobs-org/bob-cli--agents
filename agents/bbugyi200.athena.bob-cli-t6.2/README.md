@@ -14,16 +14,48 @@
 - Provider: grok
 - Timing: 2026-12-02T22:09:57.281285+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
 
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{bead: bob-cli-t6.2, kind: file, label: Root Card visual preview (light/dark × wide/narrow) plus serialized HTML, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261202170904/root-ca… |
+
+#### artifacts
+
+```yaml
+- bead: bob-cli-t6.2
+  kind: file
+  label: Root Card visual preview (light/dark × wide/narrow) plus serialized HTML
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261202170904/root-card-preview-t6.2-85c94a2f3784.tgz
+  ref: file:explicit:b0b1cf7d0ebffcf831676b9c
+  source_path: /tmp/root-card-preview-t6.2.tgz
+- bead: bob-cli-t6.2
+  kind: image
+  label: Root Card light 1280 expanded
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261202170904/root-light-1280-expanded-current-3606b7e22701.png
+  ref: file:explicit:8b1e3e3d29e9da1068d1903a
+  source_path: /tmp/root-card-preview/root-light-1280-expanded-current.png
+- bead: bob-cli-t6.2
+  kind: image
+  label: Root Card dark 1280 expanded
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261202170904/root-dark-1280-expanded-current-e4e4169ecf9c.png
+  ref: file:explicit:703a1a4e9ee78f79c223e68f
+  source_path: /tmp/root-card-preview/root-dark-1280-expanded-current.png
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-t6.1](../bbugyi200.athena.bob-cli-t6.1/README.md) | bob-cli-t6 hood | active |
+| [bob-cli-t6.1](../bbugyi200.athena.bob-cli-t6.1/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.3](../bbugyi200.athena.bob-cli-t6.3/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.4](../bbugyi200.athena.bob-cli-t6.4/README.md) | bob-cli-t6 hood | waiting |
 | [bob-cli-t6.5](../bbugyi200.athena.bob-cli-t6.5/README.md) | bob-cli-t6 hood | waiting |
