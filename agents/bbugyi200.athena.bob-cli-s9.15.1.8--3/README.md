@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.15.1.8](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md) / bob-cli-s9.15.1.8--3
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.15.1.8--3` · **State:** active · **Source run:** `run-b19e8f9349a419e10fd1c1468380de0c`
+**Global name:** `bbugyi200.athena.bob-cli-s9.15.1.8--3` · **State:** completed · **Source run:** `run-b19e8f9349a419e10fd1c1468380de0c`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -11,12 +11,32 @@
 - Bead: [bob-cli-s9.15.1.8](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.15.1.8.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-02T05:33:20.497835+00:00
+- Timing: 2026-12-02T05:33:20.497835+00:00 → 2026-12-02T06:01:29.049507+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{bead: bob-cli-s9.15.1.8, kind: markdown, label: Editor CPU calibration, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261202003240/editor-cpu-calibration-78554aba68ae.md, ref: fil… |
+
+#### artifacts
+
+```yaml
+- bead: bob-cli-s9.15.1.8
+  kind: markdown
+  label: Editor CPU calibration
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261202003240/editor-cpu-calibration-78554aba68ae.md
+  ref: file:explicit:06185f69398eb2e4dda44b77
+  source_path: /tmp/editor-cpu-calibration.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -61,7 +81,7 @@
 | [bob-cli-s9.14.1.2](../bbugyi200.athena.bob-cli-s9.14.1.2/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.14.1.3](../bbugyi200.athena.bob-cli-s9.14.1.3/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.14.1.4](../bbugyi200.athena.bob-cli-s9.14.1.4/README.md) | bob-cli-s9 hood | completed |
-| [bob-cli-s9.14.1.5](../bbugyi200.athena.bob-cli-s9.14.1.5/README.md) | bob-cli-s9 hood | waiting |
+| [bob-cli-s9.14.1.5](../bbugyi200.athena.bob-cli-s9.14.1.5/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.14.1.6](../bbugyi200.athena.bob-cli-s9.14.1.6/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.14.1.7](../bbugyi200.athena.bob-cli-s9.14.1.7/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.14.1.land](../bbugyi200.athena.bob-cli-s9.14.1.land/README.md) | bob-cli-s9 hood | waiting |
