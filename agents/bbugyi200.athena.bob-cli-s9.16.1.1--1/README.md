@@ -2,28 +2,66 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.16.1.1](../../sessions/bbugyi200.athena.bob-cli-s9.16.1.1.md) / bob-cli-s9.16.1.1--1
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.16.1.1--1` · **State:** completed · **Source run:** `run-a5428c9dcb5fbe6049cd38bd240f9f01`
+**Global name:** `bbugyi200.athena.bob-cli-s9.16.1.1--1` · **State:** completed · **Source run:** `run-41815fc482c69f55562de816785caafa`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
 ## Summary
 
 - Bead: [bob-cli-s9.16.1.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.16.1.1.md)
-- Model: gpt-6-luna
-- Provider: codex
-- Timing: 2026-12-01T22:23:08.013793+00:00 → 2026-12-01T22:32:34.787252+00:00
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-02T01:13:02.291603+00:00 → 2026-12-02T01:25:02.223613+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{bead: bob-cli-s9.16.1.1, kind: file, label: dependency gestures synthetic baseline (JSON) @03c68bbe, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261201201218/dependency-gestures… |
+
+#### artifacts
+
+```yaml
+- bead: bob-cli-s9.16.1.1
+  kind: file
+  label: dependency gestures synthetic baseline (JSON) @03c68bbe
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201201218/dependency-gestures-synthetic-baseline-2743a8c327eb.json
+  ref: file:explicit:c9caaa5ebf4c3b940a21050f
+  source_path: /tmp/bob-cli-s9.16.1.1-baseline/dependency-gestures-synthetic-baseline.json
+- bead: bob-cli-s9.16.1.1
+  kind: markdown
+  label: dependency gestures synthetic baseline (Markdown) @03c68bbe
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201201218/dependency-gestures-synthetic-baseline-675b58bb8937.md
+  ref: file:explicit:4fa37cc79d12adfb1436f1ba
+  source_path: /tmp/bob-cli-s9.16.1.1-baseline/dependency-gestures-synthetic-baseline.md
+- bead: bob-cli-s9.16.1.1
+  kind: file
+  label: dependency_edit athena all-enabled baseline (JSON) @03c68bbe
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201201218/dependency-edit-athena-baseline-d09991f1c8aa.json
+  ref: file:explicit:00c62ee790e682325335d42e
+  source_path: /tmp/bob-cli-s9.16.1.1-baseline/dependency-edit-athena-baseline.json
+- bead: bob-cli-s9.16.1.1
+  kind: markdown
+  label: dependency_edit athena all-enabled baseline (Markdown) @03c68bbe
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201201218/dependency-edit-athena-baseline-be1cebb59a74.md
+  ref: file:explicit:8216570c53c06cbbbaa2e5f4
+  source_path: /tmp/bob-cli-s9.16.1.1-baseline/dependency-edit-athena-baseline.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-s9.16](../../sessions/bbugyi200.athena.bob-cli-s9.16.md) (session · 3) | ancestor | active 1, completed 2 |
-| [bob-cli-s9.16.1.2](../bbugyi200.athena.bob-cli-s9.16.1.2/README.md) | bob-cli-s9.16.1 hood | waiting |
+| [bob-cli-s9.16.1.2](../bbugyi200.athena.bob-cli-s9.16.1.2/README.md) | bob-cli-s9.16.1 hood | completed |
 | [bob-cli-s9.16.1.3](../bbugyi200.athena.bob-cli-s9.16.1.3/README.md) | bob-cli-s9.16.1 hood | waiting |
 | [bob-cli-s9.16.1.4](../bbugyi200.athena.bob-cli-s9.16.1.4/README.md) | bob-cli-s9.16.1 hood | waiting |
 | [bob-cli-s9.16.1.5](../bbugyi200.athena.bob-cli-s9.16.1.5/README.md) | bob-cli-s9.16.1 hood | waiting |
@@ -55,7 +93,7 @@
 | [bob-cli-s9.13.1.3](../../sessions/bbugyi200.athena.bob-cli-s9.13.1.3.md) (session · 12) | bob-cli-s9 hood | active 1, completed 6, failed 5 |
 | [bob-cli-s9.13.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.13.1.land.md) (session · 36) | bob-cli-s9 hood | active 1, completed 24, failed 11 |
 | [bob-cli-s9.14](../../sessions/bbugyi200.athena.bob-cli-s9.14.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
-| [bob-cli-s9.14.1.1](../../sessions/bbugyi200.athena.bob-cli-s9.14.1.1.md) (session · 16) | bob-cli-s9 hood | active 1, completed 9, failed 6 |
+| [bob-cli-s9.14.1.1](../../sessions/bbugyi200.athena.bob-cli-s9.14.1.1.md) (session · 18) | bob-cli-s9 hood | active 1, completed 10, failed 7 |
 | [bob-cli-s9.14.1.2](../bbugyi200.athena.bob-cli-s9.14.1.2/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.14.1.3](../bbugyi200.athena.bob-cli-s9.14.1.3/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.14.1.4](../bbugyi200.athena.bob-cli-s9.14.1.4/README.md) | bob-cli-s9 hood | waiting |
@@ -68,7 +106,7 @@
 | [bob-cli-s9.15.1.2](../bbugyi200.athena.bob-cli-s9.15.1.2/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.3](../bbugyi200.athena.bob-cli-s9.15.1.3/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.4](../bbugyi200.athena.bob-cli-s9.15.1.4/README.md) | bob-cli-s9 hood | completed |
-| [bob-cli-s9.15.1.5](../bbugyi200.athena.bob-cli-s9.15.1.5/README.md) | bob-cli-s9 hood | waiting |
+| [bob-cli-s9.15.1.5](../bbugyi200.athena.bob-cli-s9.15.1.5/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.6](../bbugyi200.athena.bob-cli-s9.15.1.6/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.7](../bbugyi200.athena.bob-cli-s9.15.1.7/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.8](../bbugyi200.athena.bob-cli-s9.15.1.8/README.md) | bob-cli-s9 hood | waiting |

@@ -8,10 +8,10 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-s9` · Members: 4 · Bead: [bob-cli-
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-s9.16.1.1--mon [active]"]
-  n1["bob-cli-s9.16.1.1--mon-0 [failed]"]
+  n0["bob-cli-s9.16.1.1--1 [completed]"]
+  n1["bob-cli-s9.16.1.1--mon [completed]"]
   n0 --> n1
-  n2["bob-cli-s9.16.1.1--1 [completed]"]
+  n2["bob-cli-s9.16.1.1--mon-0 [failed]"]
   n0 --> n2
   n3["bob-cli-s9.16.1.1--plan [completed]"]
   n0 --> n3
@@ -21,17 +21,56 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon"></a>mon | bob-cli-s9.16.1.1--mon | active | opus / claude | 2026-12-02T00:13:31.611340+00:00 | 0 | — | — |
+| <a id="member-1"></a>1 | bob-cli-s9.16.1.1--1 | completed | opus / claude | 2026-12-02T01:13:02.291603+00:00 → 2026-12-02T01:25:02.223613+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.16.1.1--1/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.16.1.1--1/chat.md) |
+| <a id="member-mon"></a>mon | bob-cli-s9.16.1.1--mon | completed | opus / claude | 2026-12-02T00:13:31.611340+00:00 → 2026-12-02T01:13:02.533839+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.16.1.1--mon/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | bob-cli-s9.16.1.1--mon-0 | failed | gpt-6-luna / codex | 2026-12-01T22:29:45.781161+00:00 → 2026-12-01T22:32:41.593517+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.16.1.1--mon-0/chat.md) |
-| <a id="member-1"></a>1 | bob-cli-s9.16.1.1--1 | completed | gpt-6-luna / codex | 2026-12-01T22:23:08.013793+00:00 → 2026-12-01T22:32:34.787252+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.16.1.1--1/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.16.1.1--1/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-s9.16.1.1--plan | completed | opus / claude | 2026-12-01T22:51:00.705406+00:00 → 2026-12-02T00:15:38.261061+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.16.1.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.16.1.1--plan/chat.md) |
+
+## Variables
+
+| Role | Variable | Value |
+|---|---|---|
+| 1 | `artifacts` | \[{bead: bob-cli-s9.16.1.1, kind: file, label: dependency gestures synthetic baseline (JSON) @03c68bbe, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261201201218/dependency-gestures… |
+
+#### artifacts
+
+**Role:** `1`
+
+```yaml
+- bead: bob-cli-s9.16.1.1
+  kind: file
+  label: dependency gestures synthetic baseline (JSON) @03c68bbe
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201201218/dependency-gestures-synthetic-baseline-2743a8c327eb.json
+  ref: file:explicit:c9caaa5ebf4c3b940a21050f
+  source_path: /tmp/bob-cli-s9.16.1.1-baseline/dependency-gestures-synthetic-baseline.json
+- bead: bob-cli-s9.16.1.1
+  kind: markdown
+  label: dependency gestures synthetic baseline (Markdown) @03c68bbe
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201201218/dependency-gestures-synthetic-baseline-675b58bb8937.md
+  ref: file:explicit:4fa37cc79d12adfb1436f1ba
+  source_path: /tmp/bob-cli-s9.16.1.1-baseline/dependency-gestures-synthetic-baseline.md
+- bead: bob-cli-s9.16.1.1
+  kind: file
+  label: dependency_edit athena all-enabled baseline (JSON) @03c68bbe
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201201218/dependency-edit-athena-baseline-d09991f1c8aa.json
+  ref: file:explicit:00c62ee790e682325335d42e
+  source_path: /tmp/bob-cli-s9.16.1.1-baseline/dependency-edit-athena-baseline.json
+- bead: bob-cli-s9.16.1.1
+  kind: markdown
+  label: dependency_edit athena all-enabled baseline (Markdown) @03c68bbe
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261201201218/dependency-edit-athena-baseline-be1cebb59a74.md
+  ref: file:explicit:8216570c53c06cbbbaa2e5f4
+  source_path: /tmp/bob-cli-s9.16.1.1-baseline/dependency-edit-athena-baseline.md
+```
+
+Values are truncated for display; see each member's agent meta.json for the full values.
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-s9.16](bbugyi200.athena.bob-cli-s9.16.md) (session · 3) | ancestor | active 1, completed 2 |
-| [bob-cli-s9.16.1.2](../agents/bbugyi200.athena.bob-cli-s9.16.1.2/README.md) | bob-cli-s9.16.1 hood | waiting |
+| [bob-cli-s9.16.1.2](../agents/bbugyi200.athena.bob-cli-s9.16.1.2/README.md) | bob-cli-s9.16.1 hood | completed |
 | [bob-cli-s9.16.1.3](../agents/bbugyi200.athena.bob-cli-s9.16.1.3/README.md) | bob-cli-s9.16.1 hood | waiting |
 | [bob-cli-s9.16.1.4](../agents/bbugyi200.athena.bob-cli-s9.16.1.4/README.md) | bob-cli-s9.16.1 hood | waiting |
 | [bob-cli-s9.16.1.5](../agents/bbugyi200.athena.bob-cli-s9.16.1.5/README.md) | bob-cli-s9.16.1 hood | waiting |
@@ -63,7 +102,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s9.13.1.3](bbugyi200.athena.bob-cli-s9.13.1.3.md) (session · 12) | bob-cli-s9 hood | active 1, completed 6, failed 5 |
 | [bob-cli-s9.13.1.land](bbugyi200.athena.bob-cli-s9.13.1.land.md) (session · 36) | bob-cli-s9 hood | active 1, completed 24, failed 11 |
 | [bob-cli-s9.14](bbugyi200.athena.bob-cli-s9.14.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
-| [bob-cli-s9.14.1.1](bbugyi200.athena.bob-cli-s9.14.1.1.md) (session · 16) | bob-cli-s9 hood | active 1, completed 9, failed 6 |
+| [bob-cli-s9.14.1.1](bbugyi200.athena.bob-cli-s9.14.1.1.md) (session · 18) | bob-cli-s9 hood | active 1, completed 10, failed 7 |
 | [bob-cli-s9.14.1.2](../agents/bbugyi200.athena.bob-cli-s9.14.1.2/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.14.1.3](../agents/bbugyi200.athena.bob-cli-s9.14.1.3/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.14.1.4](../agents/bbugyi200.athena.bob-cli-s9.14.1.4/README.md) | bob-cli-s9 hood | waiting |
@@ -76,7 +115,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s9.15.1.2](../agents/bbugyi200.athena.bob-cli-s9.15.1.2/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.3](../agents/bbugyi200.athena.bob-cli-s9.15.1.3/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.4](../agents/bbugyi200.athena.bob-cli-s9.15.1.4/README.md) | bob-cli-s9 hood | completed |
-| [bob-cli-s9.15.1.5](../agents/bbugyi200.athena.bob-cli-s9.15.1.5/README.md) | bob-cli-s9 hood | waiting |
+| [bob-cli-s9.15.1.5](../agents/bbugyi200.athena.bob-cli-s9.15.1.5/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.6](../agents/bbugyi200.athena.bob-cli-s9.15.1.6/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.7](../agents/bbugyi200.athena.bob-cli-s9.15.1.7/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.8](../agents/bbugyi200.athena.bob-cli-s9.15.1.8/README.md) | bob-cli-s9 hood | waiting |
