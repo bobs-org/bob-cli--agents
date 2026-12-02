@@ -9,7 +9,7 @@ Owner: `bbugyi200.apollo` · Hood: `research` · Members: 3
 ```mermaid
 flowchart TD
   n0["research.6u.linker.w0--gate [completed]"]
-  n1["research.6u.linker.w0--plan [active]"]
+  n1["research.6u.linker.w0--plan [dismissed]"]
   n0 --> n1
   n2["research.6u.linker.w0--mon [completed]"]
   n0 --> n2
@@ -20,7 +20,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-gate"></a>gate | research.6u.linker.w0--gate | completed | opus / claude | 2026-11-30T09:06:34.511944+00:00 → 2026-11-30T09:07:00.751345+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.research.6u.linker.w0--gate/chat.md) |
-| <a id="member-plan"></a>plan | research.6u.linker.w0--plan | active | opus / claude | 2026-11-29T22:38:10.540552+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.research.6u.linker.w0--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.research.6u.linker.w0--plan/chat.md) |
+| <a id="member-plan"></a>plan | research.6u.linker.w0--plan | dismissed | opus / claude | 2026-11-29T17:38:10.540552 → 2026-11-29T18:08:22.562013 | 0 | [Prompt](../agents/bbugyi200.apollo.research.6u.linker.w0--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.research.6u.linker.w0--plan/chat.md) |
 | <a id="member-mon"></a>mon | research.6u.linker.w0--mon | completed | opus / claude | 2026-11-30T09:06:53.024643+00:00 → 2026-11-30T09:12:04.586880+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.research.6u.linker.w0--mon/chat.md) |
 
 ## Neighbors

@@ -51,7 +51,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.6u.grk](../bbugyi200.apollo.research.6u.grk/README.md) | research.6u hood | completed |
 | [research.6u.image](../bbugyi200.apollo.research.6u.image/README.md) | research.6u hood | completed |
 | [research.6u.linker](../bbugyi200.apollo.research.6u.linker/README.md) | research.6u hood | completed |
-| [research.6u.linker.w0](../../sessions/bbugyi200.apollo.research.6u.linker.w0.md) (session · 3) | research.6u hood | active 1, completed 2 |
+| [research.6u.linker.w0](../../sessions/bbugyi200.apollo.research.6u.linker.w0.md) (session · 3) | research.6u hood | completed 2, dismissed 1 |
 | [research.6u.mus](../bbugyi200.apollo.research.6u.mus/README.md) | research.6u hood | completed |
 | [research.0.cdx](../bbugyi200.apollo.research.0.cdx/README.md) | research hood | completed |
 | [research.0.cld](../bbugyi200.apollo.research.0.cld/README.md) | research hood | completed |
