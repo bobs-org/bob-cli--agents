@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t2](../../users/bbugyi200/machines/athena/hoods/bob-cli-t2/README.md) / bob-cli-t2.8
 
-**Global name:** `bbugyi200.athena.bob-cli-t2.8` · **State:** waiting · **Source run:** `run-a63ebf7c30ccaeb96b548056e79772c1`
+**Global name:** `bbugyi200.athena.bob-cli-t2.8` · **State:** completed · **Source run:** `run-a63ebf7c30ccaeb96b548056e79772c1`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t2
 
@@ -12,12 +12,12 @@
 - Epic: [bob-cli-t2](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t2/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 20261202133354
+- Timing: 2026-12-02T22:46:04.677038+00:00 → 2026-12-02T23:05:35.587786+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 

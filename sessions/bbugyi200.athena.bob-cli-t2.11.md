@@ -55,6 +55,6 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-t2.5](../agents/bbugyi200.athena.bob-cli-t2.5/README.md) | bob-cli-t2 hood | completed |
 | [bob-cli-t2.6](../agents/bbugyi200.athena.bob-cli-t2.6/README.md) | bob-cli-t2 hood | completed |
 | [bob-cli-t2.7](../agents/bbugyi200.athena.bob-cli-t2.7/README.md) | bob-cli-t2 hood | completed |
-| [bob-cli-t2.8](../agents/bbugyi200.athena.bob-cli-t2.8/README.md) | bob-cli-t2 hood | waiting |
+| [bob-cli-t2.8](../agents/bbugyi200.athena.bob-cli-t2.8/README.md) | bob-cli-t2 hood | completed |
 | [bob-cli-t2.9](../agents/bbugyi200.athena.bob-cli-t2.9/README.md) | bob-cli-t2 hood | waiting |
 | [bob-cli-t2.land](../agents/bbugyi200.athena.bob-cli-t2.land/README.md) | bob-cli-t2 hood | waiting |
