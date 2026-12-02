@@ -1,0 +1,12 @@
+%model:@medium
+#gh:gh_bobs-org__bob-cli @plan:202612/type_expansion_types_the_lead.md
+
+The above plan has been reviewed and approved. Implement it now.
+
+%macros_enabled:false
+Reviewer decisions for this plan (final · reviewer via ACE):
+- lead_on_expansion = expand (planner default: expand). Implement the "lead_on_expansion = expand" branch; ignore "lead_on_expansion = tab_hint". Context: "When an expanded type row carries a lead, should the expansion itself type the lead?".
+- memory_lead_record = yes 🧠. Memory edits are authorized for decisions:capture-expands-unique-type-prefixes, decisions only. Context: "Record the new lead behavior and mark capture-expands-unique-type-prefixes superseded in part?".
+No other memory note may be edited.
+Implement only the branches selected above.
+%macros_enabled:true
