@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-3068bf40fc28781f5097570c1a1d6c83"}
+{"commits":[{"committed_at":1796185431,"sha":"b46d23a9a87eccf01ecdc5a7c8341252532a5dcc","subject":"fix(capture): repair name-closure test isolation and refusal copy"}],"schema_version":2,"source_run_id":"run-3068bf40fc28781f5097570c1a1d6c83"}

@@ -8,8 +8,8 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-su` · Members: 3 · Bead: [bob-cli-
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-su.land--code [active]"]
-  n1["bob-cli-su.land--plan [active]"]
+  n0["bob-cli-su.land--code [completed]"]
+  n1["bob-cli-su.land--plan [completed]"]
   n0 --> n1
   n2["bob-cli-su.land--gate [completed]"]
   n0 --> n2
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | bob-cli-su.land--code | active | muse-spark-1.3-contributor / muse | 2026-12-02T03:56:36.967698+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | bob-cli-su.land--plan | active | opus / claude | 2026-12-02T03:37:39.458789+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-su.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-su.land--plan/chat.md) |
+| <a id="member-code"></a>code | bob-cli-su.land--code | completed | muse-spark-1.3-contributor / muse | 2026-12-02T03:56:36.967698+00:00 → 2026-12-02T04:25:04.371698+00:00 | [1](../agents/bbugyi200.athena.bob-cli-su.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.bob-cli-su.land--code/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-su.land--plan | completed | opus / claude | 2026-12-02T03:37:39.458789+00:00 → 2026-12-02T04:25:04.371698+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-su.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-su.land--plan/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-su.land--gate | completed | opus / claude | 2026-12-02T03:55:48.657000+00:00 → 2026-12-02T03:55:55.126562+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-su.land--gate/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | bob-cli | [`b46d23a`](https://github.com/bobs-org/bob-cli/commit/b46d23a9a87eccf01ecdc5a7c8341252532a5dcc) | fix(capture): repair name-closure test isolation and refusal copy | 2026-12-01 23:23:51 EST |
 
 ## Neighbors
 

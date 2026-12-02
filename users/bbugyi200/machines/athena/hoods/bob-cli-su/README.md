@@ -2,17 +2,17 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / bob-cli-su
 
-**Global hood:** `bbugyi200.athena.bob-cli-su` · **Runs:** 17 · **Sessions:** 3 · **States:** active 2, completed 12, failed 2, waiting 1
+**Global hood:** `bbugyi200.athena.bob-cli-su` · **Runs:** 17 · **Sessions:** 3 · **States:** completed 14, failed 2, waiting 1
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [bob-cli-su.5--mon-0](../../../../../../sessions/bbugyi200.athena.bob-cli-su.5.md#member-mon-0) | completed | grok-4.6 / grok | 2026-12-02T02:53:23.855364+00:00 → 2026-12-02T03:34:41.364115+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-su.5--mon-0/chat.md) |
 | [bob-cli-su.1](../../../../../../agents/bbugyi200.athena.bob-cli-su.1/README.md) | completed | grok-4.6 / grok | 2026-12-01T20:00:15.684620+00:00 → 2026-12-01T20:56:20.522496+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-su.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-su.1/chat.md) |
 | [bob-cli-su.5--1](../../../../../../sessions/bbugyi200.athena.bob-cli-su.5.md#member-1) | completed | grok-4.6 / grok | 2026-12-02T02:44:52.478324+00:00 → 2026-12-02T02:54:37.712821+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-su.5--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-su.5--1/chat.md) |
-| [bob-cli-su.land--code](../../../../../../sessions/bbugyi200.athena.bob-cli-su.land.md#member-code) | active | muse-spark-1.3-contributor / muse | 2026-12-02T03:56:36.967698+00:00 | 0 | — |
+| [bob-cli-su.land--code](../../../../../../sessions/bbugyi200.athena.bob-cli-su.land.md#member-code) | completed | muse-spark-1.3-contributor / muse | 2026-12-02T03:56:36.967698+00:00 → 2026-12-02T04:25:04.371698+00:00 | 1 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-su.land--code/chat.md) |
 | [bob-cli-su.4--mon-0](../../../../../../sessions/bbugyi200.athena.bob-cli-su.4.md#member-mon-0) | completed | opus / claude | 2026-12-02T01:27:07.869421+00:00 → 2026-12-02T01:56:07.303364+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-su.4--mon-0/chat.md) |
 | [bob-cli-su.4--plan](../../../../../../sessions/bbugyi200.athena.bob-cli-su.4.md#member-plan) | completed | opus / claude | 2026-12-01T22:44:46.911488+00:00 → 2026-12-02T00:34:19.262593+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-su.4--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-su.4--plan/chat.md) |
-| [bob-cli-su.land--plan](../../../../../../sessions/bbugyi200.athena.bob-cli-su.land.md#member-plan) | active | opus / claude | 2026-12-02T03:37:39.458789+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-su.land--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-su.land--plan/chat.md) |
+| [bob-cli-su.land--plan](../../../../../../sessions/bbugyi200.athena.bob-cli-su.land.md#member-plan) | completed | opus / claude | 2026-12-02T03:37:39.458789+00:00 → 2026-12-02T04:25:04.371698+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-su.land--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-su.land--plan/chat.md) |
 | [bob-cli-su.4](../../../../../../agents/bbugyi200.athena.bob-cli-su.4/README.md) | waiting | gpt-6-luna / codex | 20261201145933 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-su.4/prompt.md) |
 | [bob-cli-su.5--mon](../../../../../../sessions/bbugyi200.athena.bob-cli-su.5.md#member-mon) | failed | grok-4.6 / grok | 2026-12-02T02:26:41.528541+00:00 → 2026-12-02T02:44:52.753467+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-su.5--mon/chat.md) |
 | [bob-cli-su.land--gate](../../../../../../sessions/bbugyi200.athena.bob-cli-su.land.md#member-gate) | completed | opus / claude | 2026-12-02T03:55:48.657000+00:00 → 2026-12-02T03:55:55.126562+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-su.land--gate/chat.md) |
