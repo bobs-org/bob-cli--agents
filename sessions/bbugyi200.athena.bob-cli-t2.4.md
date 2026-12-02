@@ -40,7 +40,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-t2.13](../agents/bbugyi200.athena.bob-cli-t2.13/README.md) | bob-cli-t2 hood | waiting |
 | [bob-cli-t2.2](../agents/bbugyi200.athena.bob-cli-t2.2/README.md) | bob-cli-t2 hood | completed |
 | [bob-cli-t2.3](../agents/bbugyi200.athena.bob-cli-t2.3/README.md) | bob-cli-t2 hood | completed |
-| [bob-cli-t2.5](../agents/bbugyi200.athena.bob-cli-t2.5/README.md) | bob-cli-t2 hood | waiting |
+| [bob-cli-t2.5](../agents/bbugyi200.athena.bob-cli-t2.5/README.md) | bob-cli-t2 hood | completed |
 | [bob-cli-t2.6](../agents/bbugyi200.athena.bob-cli-t2.6/README.md) | bob-cli-t2 hood | waiting |
 | [bob-cli-t2.7](../agents/bbugyi200.athena.bob-cli-t2.7/README.md) | bob-cli-t2 hood | waiting |
 | [bob-cli-t2.8](../agents/bbugyi200.athena.bob-cli-t2.8/README.md) | bob-cli-t2 hood | waiting |
