@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.14.1.1](../../sessions/bbugyi200.athena.bob-cli-s9.14.1.1.md) / bob-cli-s9.14.1.1--mon-7
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.14.1.1--mon-7` · **State:** active · **Source run:** `run-2b6afc82808d7444d416576fba6c528d`
+**Global name:** `bbugyi200.athena.bob-cli-s9.14.1.1--mon-7` · **State:** failed · **Source run:** `run-2b6afc82808d7444d416576fba6c528d`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -11,8 +11,12 @@
 - Bead: [bob-cli-s9.14.1.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.14.1.1.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-02T01:40:42.734066+00:00
+- Timing: 2026-12-02T01:40:42.734066+00:00 → 2026-12-02T02:48:06.239596+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -59,13 +63,13 @@
 | [bob-cli-s9.15.1.5](../bbugyi200.athena.bob-cli-s9.15.1.5/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.6](../bbugyi200.athena.bob-cli-s9.15.1.6/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.7](../bbugyi200.athena.bob-cli-s9.15.1.7/README.md) | bob-cli-s9 hood | completed |
-| [bob-cli-s9.15.1.8](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md) (session · 2) | bob-cli-s9 hood | active 1, completed 1 |
+| [bob-cli-s9.15.1.8](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md) (session · 4) | bob-cli-s9 hood | active 1, completed 2, failed 1 |
 | [bob-cli-s9.15.1.land](../bbugyi200.athena.bob-cli-s9.15.1.land/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.16](../../sessions/bbugyi200.athena.bob-cli-s9.16.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
 | [bob-cli-s9.16.1.1](../../sessions/bbugyi200.athena.bob-cli-s9.16.1.1.md) (session · 4) | bob-cli-s9 hood | completed 3, failed 1 |
 | [bob-cli-s9.16.1.2](../bbugyi200.athena.bob-cli-s9.16.1.2/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.16.1.3](../bbugyi200.athena.bob-cli-s9.16.1.3/README.md) | bob-cli-s9 hood | completed |
-| [bob-cli-s9.16.1.4](../../sessions/bbugyi200.athena.bob-cli-s9.16.1.4.md) (session · 7) | bob-cli-s9 hood | active 1, completed 4, failed 2 |
+| [bob-cli-s9.16.1.4](../../sessions/bbugyi200.athena.bob-cli-s9.16.1.4.md) (session · 13) | bob-cli-s9 hood | active 1, completed 8, failed 4 |
 | [bob-cli-s9.16.1.5](../bbugyi200.athena.bob-cli-s9.16.1.5/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.16.1.6](../bbugyi200.athena.bob-cli-s9.16.1.6/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.16.1.land](../bbugyi200.athena.bob-cli-s9.16.1.land/README.md) | bob-cli-s9 hood | waiting |
