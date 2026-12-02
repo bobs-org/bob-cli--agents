@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-t2` · Members: 2 · Bead: [bob-cli-
 ```mermaid
 flowchart TD
   n0["bob-cli-t2.12--mon [active]"]
-  n1["bob-cli-t2.12--plan [active]"]
+  n1["bob-cli-t2.12--plan [completed]"]
   n0 --> n1
 ```
 
@@ -18,7 +18,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-mon"></a>mon | bob-cli-t2.12--mon | active | gpt-6-luna / codex | 2026-12-02T23:25:20.970670+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | bob-cli-t2.12--plan | active | gpt-6-luna / codex | 2026-12-02T22:51:49.499724+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-t2.12--plan/prompt.md) | — |
+| <a id="member-plan"></a>plan | bob-cli-t2.12--plan | completed | gpt-6-luna / codex | 2026-12-02T22:51:49.499724+00:00 → 2026-12-02T23:27:14.170892+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-t2.12--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-t2.12--plan/chat.md) |
 
 ## Neighbors
 
