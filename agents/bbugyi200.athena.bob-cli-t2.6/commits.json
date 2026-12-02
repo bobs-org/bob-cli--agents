@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-1d51f92f20da3aa765872fe98300435c"}
+{"commits":[{"committed_at":1796251835,"sha":"e0544cdbee7f18d7148a12ef0ce81bf72ff9ba75","subject":"feat(capture): attach Gap Note offers, -g, hint, and covered warnings"}],"schema_version":2,"source_run_id":"run-1d51f92f20da3aa765872fe98300435c"}

@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t2](../../users/bbugyi200/machines/athena/hoods/bob-cli-t2/README.md) / bob-cli-t2.6
 
-**Global name:** `bbugyi200.athena.bob-cli-t2.6` · **State:** waiting · **Source run:** `run-1d51f92f20da3aa765872fe98300435c`
+**Global name:** `bbugyi200.athena.bob-cli-t2.6` · **State:** completed · **Source run:** `run-1d51f92f20da3aa765872fe98300435c`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t2
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-t2](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t2/README.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 20261202133351
-- Commits: 0
+- Timing: 2026-12-02T22:04:17.041836+00:00 → 2026-12-02T22:51:26.740416+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`e0544cd`](https://github.com/bobs-org/bob-cli/commit/e0544cdbee7f18d7148a12ef0ce81bf72ff9ba75) | feat(capture): attach Gap Note offers, -g, hint, and covered warnings | 2026-12-02 17:50:35 EST |
 
 ## Neighbors
 
