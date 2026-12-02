@@ -26,7 +26,7 @@
 | [bob-cli-s9.15](../../sessions/bbugyi200.athena.bob-cli-s9.15.md) (session · 3) | ancestor | active 1, completed 2 |
 | [bob-cli-s9.15.1.8.1.1](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.1.md) (session · 11) | descendant | completed 8, failed 3 |
 | [bob-cli-s9.15.1.8.1.2](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.2.md) (session · 5) | descendant | completed 5 |
-| [bob-cli-s9.15.1.8.1.3](../bbugyi200.athena.bob-cli-s9.15.1.8.1.3/README.md) | descendant | waiting |
+| [bob-cli-s9.15.1.8.1.3](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.3.md) (session · 2) | descendant | active 1, completed 1 |
 | [bob-cli-s9.15.1.8.1.4](../bbugyi200.athena.bob-cli-s9.15.1.8.1.4/README.md) | descendant | waiting |
 | [bob-cli-s9.15.1.8.1.land](../bbugyi200.athena.bob-cli-s9.15.1.8.1.land/README.md) | descendant | waiting |
 | [bob-cli-s9.15.1.1](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.1.md) (session · 3) | bob-cli-s9.15.1 hood | completed 2, failed 1 |
