@@ -8,8 +8,8 @@ Owner: `bbugyi200.apollo` · Hood: `bob-cli-sr` · Members: 3 · Bead: [bob-cli-
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-sr.land--code [active]"]
-  n1["bob-cli-sr.land--plan [active]"]
+  n0["bob-cli-sr.land--code [completed]"]
+  n1["bob-cli-sr.land--plan [completed]"]
   n0 --> n1
   n2["bob-cli-sr.land--gate [completed]"]
   n0 --> n2
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | bob-cli-sr.land--code | active | muse-spark-1.3-contributor / muse | 2026-12-02T20:44:50.229544+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | bob-cli-sr.land--plan | active | opus / claude | 2026-12-02T20:10:35.131792+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-sr.land--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-sr.land--plan/chat.md) |
+| <a id="member-code"></a>code | bob-cli-sr.land--code | completed | muse-spark-1.3-contributor / muse | 2026-12-02T20:44:50.229544+00:00 → 2026-12-02T22:44:15.278532+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-sr.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.apollo.bob-cli-sr.land--code/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-sr.land--plan | completed | opus / claude | 2026-12-02T20:10:35.131792+00:00 → 2026-12-02T22:44:15.278532+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-sr.land--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-sr.land--plan/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-sr.land--gate | completed | opus / claude | 2026-12-02T20:44:08.026157+00:00 → 2026-12-02T20:44:16.472719+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-sr.land--gate/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | bob-cli | [`07aef50`](https://github.com/bobs-org/bob-cli/commit/07aef50cf7b6a43fd446e90111f8cb04ae4ca233) | fix(capture): land line-owned %c with shared destinations and clip rows | 2026-12-02 17:34:32 EST |
 
 ## Neighbors
 
