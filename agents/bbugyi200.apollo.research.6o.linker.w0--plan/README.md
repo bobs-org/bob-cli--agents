@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / [research.6o.linker.w0](../../sessions/bbugyi200.apollo.research.6o.linker.w0.md) / research.6o.linker.w0--plan
 
-**Global name:** `bbugyi200.apollo.research.6o.linker.w0--plan` · **State:** active · **Source run:** `run-1ce19d4c3b71eefbb7d6d71ebef0d624`
+**Global name:** `bbugyi200.apollo.research.6o.linker.w0--plan` · **State:** dismissed · **Source run:** `run-1ce19d4c3b71eefbb7d6d71ebef0d624`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research
 
@@ -10,7 +10,7 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-11-27T19:34:51.935589+00:00
+- Timing: 2026-11-27T14:34:51.935589 → 2026-11-27T14:56:15.892286
 - Commits: 0
 
 ## Files
