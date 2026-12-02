@@ -1,0 +1,38 @@
+# Agent: bob-cli-t1.6--1
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t1](../../users/bbugyi200/machines/athena/hoods/bob-cli-t1/README.md) / [bob-cli-t1.6](../../sessions/bbugyi200.athena.bob-cli-t1.6.md) / bob-cli-t1.6--1
+
+**Global name:** `bbugyi200.athena.bob-cli-t1.6--1` · **State:** active · **Source run:** `run-bbaabedfa37ce79fe45f4b5b0fe3197b`
+
+**Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t1
+
+## Summary
+
+- Bead: [bob-cli-t1.6](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t1/bob-cli-t1.6.md)
+- Model: gpt-6-luna
+- Provider: codex
+- Timing: 2026-12-02T16:43:58.412424+00:00
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-t1.1](../bbugyi200.athena.bob-cli-t1.1/README.md) | bob-cli-t1 hood | completed |
+| [bob-cli-t1.10](../bbugyi200.athena.bob-cli-t1.10/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.11](../bbugyi200.athena.bob-cli-t1.11/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.12](../../sessions/bbugyi200.athena.bob-cli-t1.12.md) (session · 5) | bob-cli-t1 hood | completed 4, failed 1 |
+| [bob-cli-t1.13](../bbugyi200.athena.bob-cli-t1.13/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.14](../bbugyi200.athena.bob-cli-t1.14/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.2](../bbugyi200.athena.bob-cli-t1.2/README.md) | bob-cli-t1 hood | completed |
+| [bob-cli-t1.3](../bbugyi200.athena.bob-cli-t1.3/README.md) | bob-cli-t1 hood | completed |
+| [bob-cli-t1.4](../bbugyi200.athena.bob-cli-t1.4/README.md) | bob-cli-t1 hood | completed |
+| [bob-cli-t1.5](../bbugyi200.athena.bob-cli-t1.5/README.md) | bob-cli-t1 hood | completed |
+| [bob-cli-t1.7](../bbugyi200.athena.bob-cli-t1.7/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.8](../bbugyi200.athena.bob-cli-t1.8/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.9](../../sessions/bbugyi200.athena.bob-cli-t1.9.md) (session · 4) | bob-cli-t1 hood | active 1, completed 2, failed 1 |
+| [bob-cli-t1.land](../bbugyi200.athena.bob-cli-t1.land/README.md) | bob-cli-t1 hood | waiting |

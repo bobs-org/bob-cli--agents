@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t1](../../users/bbugyi200/machines/athena/hoods/bob-cli-t1/README.md) / [bob-cli-t1.9](../../sessions/bbugyi200.athena.bob-cli-t1.9.md) / bob-cli-t1.9--1
 
-**Global name:** `bbugyi200.athena.bob-cli-t1.9--1` · **State:** active · **Source run:** `run-daed5aebea4693db2a10c6cd625d99cc`
+**Global name:** `bbugyi200.athena.bob-cli-t1.9--1` · **State:** completed · **Source run:** `run-daed5aebea4693db2a10c6cd625d99cc`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t1
 
@@ -11,12 +11,12 @@
 - Bead: [bob-cli-t1.9](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t1/bob-cli-t1.9.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-02T16:11:35.966405+00:00
+- Timing: 2026-12-02T16:11:35.966405+00:00 → 2026-12-02T16:47:38.018368+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
@@ -31,8 +31,8 @@
 | [bob-cli-t1.2](../bbugyi200.athena.bob-cli-t1.2/README.md) | bob-cli-t1 hood | completed |
 | [bob-cli-t1.3](../bbugyi200.athena.bob-cli-t1.3/README.md) | bob-cli-t1 hood | completed |
 | [bob-cli-t1.4](../bbugyi200.athena.bob-cli-t1.4/README.md) | bob-cli-t1 hood | completed |
-| [bob-cli-t1.5](../bbugyi200.athena.bob-cli-t1.5/README.md) | bob-cli-t1 hood | waiting |
-| [bob-cli-t1.6](../../sessions/bbugyi200.athena.bob-cli-t1.6.md) (session · 2) | bob-cli-t1 hood | active 1, completed 1 |
+| [bob-cli-t1.5](../bbugyi200.athena.bob-cli-t1.5/README.md) | bob-cli-t1 hood | completed |
+| [bob-cli-t1.6](../../sessions/bbugyi200.athena.bob-cli-t1.6.md) (session · 3) | bob-cli-t1 hood | active 1, completed 1, failed 1 |
 | [bob-cli-t1.7](../bbugyi200.athena.bob-cli-t1.7/README.md) | bob-cli-t1 hood | waiting |
 | [bob-cli-t1.8](../bbugyi200.athena.bob-cli-t1.8/README.md) | bob-cli-t1 hood | waiting |
 | [bob-cli-t1.land](../bbugyi200.athena.bob-cli-t1.land/README.md) | bob-cli-t1 hood | waiting |
