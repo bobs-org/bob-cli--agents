@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t2](../../users/bbugyi200/machines/athena/hoods/bob-cli-t2/README.md) / bob-cli-t2.13
 
-**Global name:** `bbugyi200.athena.bob-cli-t2.13` · **State:** waiting · **Source run:** `run-d662de75c13083a495919fb5d6222d5f`
+**Global name:** `bbugyi200.athena.bob-cli-t2.13` · **State:** completed · **Source run:** `run-d662de75c13083a495919fb5d6222d5f`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t2
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-t2](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t2/README.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 20261202133357
-- Commits: 0
+- Timing: 2026-12-03T07:32:01.035050+00:00 → 2026-12-03T07:39:46.544092+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`eb75da6`](https://github.com/bobs-org/bob-cli/commit/eb75da6ff3b534dac5bd6e72a48afcc579c438bd) | docs(gap-notes): record annotation contract | 2026-12-03 02:39:09 EST |
 
 ## Neighbors
 
@@ -27,7 +33,7 @@
 | [bob-cli-t2.10](../bbugyi200.athena.bob-cli-t2.10/README.md) | bob-cli-t2 hood | completed |
 | [bob-cli-t2.11](../../sessions/bbugyi200.athena.bob-cli-t2.11.md) (session · 7) | bob-cli-t2 hood | completed 4, failed 3 |
 | [bob-cli-t2.11](../bbugyi200.athena.bob-cli-t2.11/README.md) | bob-cli-t2 hood | completed |
-| [bob-cli-t2.12](../../sessions/bbugyi200.athena.bob-cli-t2.12.md) (session · 17) | bob-cli-t2 hood | active 2, completed 11, failed 4 |
+| [bob-cli-t2.12](../../sessions/bbugyi200.athena.bob-cli-t2.12.md) (session · 19) | bob-cli-t2 hood | completed 14, failed 5 |
 | [bob-cli-t2.2](../bbugyi200.athena.bob-cli-t2.2/README.md) | bob-cli-t2 hood | completed |
 | [bob-cli-t2.3](../bbugyi200.athena.bob-cli-t2.3/README.md) | bob-cli-t2 hood | completed |
 | [bob-cli-t2.4](../../sessions/bbugyi200.athena.bob-cli-t2.4.md) (session · 3) | bob-cli-t2 hood | completed 3 |

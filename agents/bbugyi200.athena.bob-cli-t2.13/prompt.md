@@ -1,7 +1,7 @@
+%auto
 #gh:gh_bobs-org__bob-cli
 %id(13, clan=bob-cli-t2, bead=bob-cli-t2.13)
 %model:@small
-%auto
 %w(bob-cli-t2.10,bob-cli-t2.12,bob-cli-t2.3,bob-cli-t2.6, for_epic=false)
 %w(bead=bob-cli-t2.10)
 %w(bead=bob-cli-t2.12)

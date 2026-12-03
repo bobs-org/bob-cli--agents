@@ -37,8 +37,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-t2.10](../agents/bbugyi200.athena.bob-cli-t2.10/README.md) | bob-cli-t2 hood | completed |
 | [bob-cli-t2.11](bbugyi200.athena.bob-cli-t2.11.md) (session · 7) | bob-cli-t2 hood | completed 4, failed 3 |
 | [bob-cli-t2.11](../agents/bbugyi200.athena.bob-cli-t2.11/README.md) | bob-cli-t2 hood | completed |
-| [bob-cli-t2.12](bbugyi200.athena.bob-cli-t2.12.md) (session · 17) | bob-cli-t2 hood | active 2, completed 11, failed 4 |
-| [bob-cli-t2.13](../agents/bbugyi200.athena.bob-cli-t2.13/README.md) | bob-cli-t2 hood | waiting |
+| [bob-cli-t2.12](bbugyi200.athena.bob-cli-t2.12.md) (session · 19) | bob-cli-t2 hood | completed 14, failed 5 |
+| [bob-cli-t2.13](../agents/bbugyi200.athena.bob-cli-t2.13/README.md) | bob-cli-t2 hood | completed |
 | [bob-cli-t2.2](../agents/bbugyi200.athena.bob-cli-t2.2/README.md) | bob-cli-t2 hood | completed |
 | [bob-cli-t2.3](../agents/bbugyi200.athena.bob-cli-t2.3/README.md) | bob-cli-t2 hood | completed |
 | [bob-cli-t2.5](../agents/bbugyi200.athena.bob-cli-t2.5/README.md) | bob-cli-t2 hood | completed |
