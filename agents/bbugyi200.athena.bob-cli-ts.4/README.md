@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-ts](../../users/bbugyi200/machines/athena/hoods/bob-cli-ts/README.md) / bob-cli-ts.4
 
-**Global name:** `bbugyi200.athena.bob-cli-ts.4` · **State:** waiting · **Source run:** `run-6ca158db0fd90d3ecc2732fc617845d2`
+**Global name:** `bbugyi200.athena.bob-cli-ts.4` · **State:** completed · **Source run:** `run-6ca158db0fd90d3ecc2732fc617845d2`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-ts
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-ts](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-ts/README.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 20261203105809
-- Commits: 0
+- Timing: 2026-12-03T17:52:24.922458+00:00 → 2026-12-03T19:27:17.030153+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`3eb3e17`](https://github.com/bobs-org/bob-cli/commit/3eb3e17e455799cd2a684317bf84d7887b80494c) | feat(note-snapshot): project album and record editions | 2026-12-03 14:26:34 EST |
 
 ## Neighbors
 

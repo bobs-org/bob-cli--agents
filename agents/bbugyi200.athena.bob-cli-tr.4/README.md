@@ -32,4 +32,4 @@
 | [bob-cli-tr.1](../bbugyi200.athena.bob-cli-tr.1/README.md) | bob-cli-tr hood | completed |
 | [bob-cli-tr.2](../../sessions/bbugyi200.athena.bob-cli-tr.2.md) (session · 3) | bob-cli-tr hood | completed 3 |
 | [bob-cli-tr.3](../../sessions/bbugyi200.athena.bob-cli-tr.3.md) (session · 9) | bob-cli-tr hood | completed 6, failed 3 |
-| [bob-cli-tr.land](../bbugyi200.athena.bob-cli-tr.land/README.md) | bob-cli-tr hood | waiting |
+| [bob-cli-tr.land](../../sessions/bbugyi200.athena.bob-cli-tr.land.md) (session · 3) | bob-cli-tr hood | active 2, completed 1 |
