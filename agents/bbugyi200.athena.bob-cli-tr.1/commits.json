@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-3e87ef5680823141321681822b1db858"}
+{"commits":[{"committed_at":1796312722,"sha":"93ffd7ad392bbc6be48ef32f58853bca6c2335cc","subject":"feat(capture): emit day_span.start_now projection for bare = starts"}],"schema_version":2,"source_run_id":"run-3e87ef5680823141321681822b1db858"}

@@ -24,7 +24,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-tr.1](../agents/bbugyi200.athena.bob-cli-tr.1/README.md) | bob-cli-tr hood | active |
+| [bob-cli-tr.1](../agents/bbugyi200.athena.bob-cli-tr.1/README.md) | bob-cli-tr hood | completed |
 | [bob-cli-tr.3](../agents/bbugyi200.athena.bob-cli-tr.3/README.md) | bob-cli-tr hood | waiting |
 | [bob-cli-tr.4](../agents/bbugyi200.athena.bob-cli-tr.4/README.md) | bob-cli-tr hood | waiting |
 | [bob-cli-tr.land](../agents/bbugyi200.athena.bob-cli-tr.land/README.md) | bob-cli-tr hood | waiting |
