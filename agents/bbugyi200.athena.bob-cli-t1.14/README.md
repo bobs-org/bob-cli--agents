@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t1](../../users/bbugyi200/machines/athena/hoods/bob-cli-t1/README.md) / bob-cli-t1.14
 
-**Global name:** `bbugyi200.athena.bob-cli-t1.14` · **State:** waiting · **Source run:** `run-13a010bc87340519f0257faa2f226ee1`
+**Global name:** `bbugyi200.athena.bob-cli-t1.14` · **State:** completed · **Source run:** `run-13a010bc87340519f0257faa2f226ee1`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t1
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-t1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t1/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 20261202091450
-- Commits: 0
+- Timing: 2026-12-03T08:04:08.750274+00:00 → 2026-12-03T08:22:27.737091+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`5498b5f`](https://github.com/bobs-org/bob-cli/commit/5498b5f0118b2d69e6acfd535a2feda809a706fb) | docs(capture): freeze keystroke latency budgets and record latency decision | 2026-12-03 03:21:44 EST |
 
 ## Neighbors
 

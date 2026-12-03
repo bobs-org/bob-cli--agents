@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-13a010bc87340519f0257faa2f226ee1"}
+{"commits":[{"committed_at":1796286104,"sha":"5498b5f0118b2d69e6acfd535a2feda809a706fb","subject":"docs(capture): freeze keystroke latency budgets and record latency decision"}],"schema_version":2,"source_run_id":"run-13a010bc87340519f0257faa2f226ee1"}
