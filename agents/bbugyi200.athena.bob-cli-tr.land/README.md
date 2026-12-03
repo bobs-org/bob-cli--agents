@@ -24,5 +24,5 @@
 |---|---|---|
 | [bob-cli-tr.1](../bbugyi200.athena.bob-cli-tr.1/README.md) | bob-cli-tr hood | completed |
 | [bob-cli-tr.2](../../sessions/bbugyi200.athena.bob-cli-tr.2.md) (session · 3) | bob-cli-tr hood | completed 3 |
-| [bob-cli-tr.3](../../sessions/bbugyi200.athena.bob-cli-tr.3.md) (session · 2) | bob-cli-tr hood | active 1, completed 1 |
+| [bob-cli-tr.3](../../sessions/bbugyi200.athena.bob-cli-tr.3.md) (session · 4) | bob-cli-tr hood | active 1, completed 2, failed 1 |
 | [bob-cli-tr.4](../bbugyi200.athena.bob-cli-tr.4/README.md) | bob-cli-tr hood | waiting |
