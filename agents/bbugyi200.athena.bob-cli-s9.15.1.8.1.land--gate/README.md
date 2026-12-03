@@ -2,16 +2,16 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.15.1.8.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) / bob-cli-s9.15.1.8.1.land--gate
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.15.1.8.1.land--gate` · **State:** completed · **Source run:** `run-019fe4d8e6ededeb48371a0e53eadf93`
+**Global name:** `bbugyi200.athena.bob-cli-s9.15.1.8.1.land--gate` · **State:** completed · **Source run:** `run-ae6104fca9be334548424f5b47393f39`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
 ## Summary
 
 - Bead: [bob-cli-s9.15.1.8.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.15.1.8.1.md)
-- Model: gpt-6-astra
-- Provider: codex
-- Timing: 2026-12-02T22:54:13.860289+00:00 → 2026-12-02T22:54:21.063482+00:00
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-03T11:55:25.336766+00:00 → 2026-12-03T11:55:40.616343+00:00
 - Commits: 0
 
 ## Files

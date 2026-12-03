@@ -1,37 +1,37 @@
 # Chat History - ace-run (bob-cli-s9.15.1.8.1.land--plan)
 
-- **TIMESTAMP:** 2026-12-02 17:54:21 EST
-- **MODEL:** codex/gpt-6-astra
+- **TIMESTAMP:** 2026-12-03 06:55:40 EST
+- **MODEL:** claude/opus
 - **AGENT:** bob-cli-s9.15.1.8.1.land--plan
 
-**Plan:** /home/bryan/.sase/plans/202612/editor_acceptance_landing.md
+**Plan:** /home/bryan/.sase/plans/202612/editor_acceptance_parity_finish.md
 
 
 ## Proposed Plan Preview
 
 *Plan submitted for review.*
 
-**Plan file:** `/home/bryan/.sase/plans/202612/editor_acceptance_landing.md`
+**Plan file:** `/home/bryan/.sase/plans/202612/editor_acceptance_parity_finish.md`
 
-> - **PARENT:**
->   [202612/editor_acceptance_real_app.md](202612/editor_acceptance_real_app.md)
-> - **BEAD:** bob-cli-s9.15.1.8.1
-> # Finish the editor acceptance landing
-> Complete the remaining work of `bob-cli-s9.15.1.8.1`, then close that epic and its
-> parent phase `bob-cli-s9.15.1.8` in this tale. There is no later land agent for this
-> tale. This is one bounded renderer fix plus repairs and reruns of existing acceptance
-> tools; it does not need another phase graph. Long measurements use `/sase_monitor` and
-> may require continuation turns by the same coding workflow.
-> All implementation paths below are relative to the linked `bob-plugins` checkout. Open
+> # Plan: Prove editor parity and finish real-Obsidian acceptance
+> ## Why a child epic
+> This child epic finishes the remaining work of `bob-cli-s9.15.1.8.1` ("Finish editor
+> acceptance in real Obsidian", `plan:202612/editor_acceptance_real_app.md`). That epic's
+> first landing proposed a medium tale (`plan:202612/editor_acceptance_landing.md`). The
+> tale's coder chain ran twelve turns. It finished step 1 and most of step 2's harness
+> repair, then stopped on a failing viewport run without a continuation. Steps 3–5 never
+> started. The rest needs one diagnosis-heavy correctness phase, an independent runner
+> phase, an hours-long load-gated measurement, and a deploy closeout. That is more than
+> one agent can finish. All plugin work happens in the linked `bob-plugins` repository.
 
 *See full plan file for details.*
 
 ## Prompt
 
+%id(land, clan=bob-cli-s9.15.1.8.1, bead=bob-cli-s9.15.1.8.1)
 %auto
 #gh:gh_bobs-org__bob-cli
-%id(land, clan=bob-cli-s9.15.1.8.1, bead=bob-cli-s9.15.1.8.1)
-%model:@large
+%m:@xlarge 
 %w(bob-cli-s9.15.1.8.1.1,bob-cli-s9.15.1.8.1.2,bob-cli-s9.15.1.8.1.3,bob-cli-s9.15.1.8.1.4, for_epic=false)
 %w(bead=bob-cli-s9.15.1.8.1.1)
 %w(bead=bob-cli-s9.15.1.8.1.2)
@@ -107,34 +107,85 @@ and report it in your final response.
 
 ## Response
 
-I’ll review the epic, every child note, and the source and commit history, then check integration with newer changes. I’m using the SASE memory and finalization skills for the required reads and closeout.
+Reading the epic's child landing plan and prior land-agent history to see what remains.
 
+Reviewing the most recent continuation agent (land--b) transcript to see where the tale coder stopped.
 
-The child notes report several gaps despite being closed: most viewport scenarios never ran, some renderer checks lacked a valid environment, and deployed-build verification was blocked by concurrent work. I’ll compare those outcomes with the plan’s acceptance rules before deciding whether the epic can close.
+Checking the epic's one bob-cli commit (3853ce41) against later drift in the module layout.
 
+Opened the bob-plugins checkout; now reviewing the epic's plugin commits and post-epic drift.
 
-The epic cannot close yet. Its newly added viewport runner requires a chip to be onscreen but only waits for DOM presence, so reproducing that failure on older plugin builds does not establish a pre-existing renderer bug. The matched run also timed out before the final matrix; the plan’s fallback applies only when a baseline gesture cannot run.
+Diffing the incremental vs rebuilt snapshots in the latest real-Obsidian viewport report to classify each of the 7 mismatches.
 
-I’ll use `/sase_plan` to define the remaining acceptance work and `/sase_new_task` to triage the unrelated reports before handing it off.
+Step 1 (copy-chip reuse fix + test registration) verifies cleanly. Now checking post-epic plugin drift (Gap Notes painting, Root Card, cabinets) for integration needs.
 
+Found one post-epic editor extension (Gap Notes section painter, `278e`) absent from the editor-performance inventory; inspecting its update predicate.
 
-I found another epic-caused issue in the chip fix: the new `updateDOM` hook always retains the old DOM, even when the chip text changes, leaving its label and click handlers stale. Its regression test is also missing from the explicit unit-test list. The 18 focused tests pass, but none tests that content-change case.
+Docs gate now fails only on `bob-navigation-hotkeys.md` (6077/6000, from vault-root drift, not this epic). Next: reverting the epic's now-redundant `#[path]` workaround in bob-cli.
 
+Reverted the redundant line. Running `just check` in parallel with reading the decisions roster and the parent phase.
 
-The newer plugin commits change Command Mode timers and vault-root navigation; I found no conflict with the editor work. Several follow-ups already have tracking beads. I also checked the documentation claims: `validation.md` exceeds a warning threshold, and `capture-syntax.md` is now under its hard cap. I’ll record those corrections along with each follow-up’s disposition.
+`just check` failed at compile — checking whether the 3 errors are from my one-line change or pre-existing on master.
 
+Clippy breakage is already tracked as `bob-cli-tf`. My edit passed fmt and type-check. Now loading the planning skill and the remaining decision roster entries.
 
-Follow-up triage is nearly complete: six existing tasks received corroboration, six distinct baseline failures now have separate tasks, and the title-block retry flake has its own draft. Viewport repair, valid-environment reruns, the matched measurements, and deploy verification remain epic work and will be in the tale’s closeout.
+Size guidance read. Before drafting, spot-checking whether the other inventory misses my grep found are real or false positives.
 
+Prior follow-up dispositions all hold (`bob-cli-s2`/`t2` docs budgets are now resolved). Now triaging my new findings with `/sase_new_task`.
 
-The medium tale is written and passes validation. Its final step explicitly closes this epic and then parent phase `bob-cli-s9.15.1.8`, including symbol cleanup and the plan status update. I’m recording the audit and triage notes before proposing it; the epic remains open because the acceptance gaps are unresolved.
+Searching for duplicates of each candidate: Gap section selection gate, unregistered unit tests, nav-hotkeys docs budget.
 
+`bob-cli-rs` is the same remediation (nav-hotkeys page headroom), now an actual hard failure at 6077. Checking which bead pushed it over the cap.
 
-The validated tale is staged. The epic and parent phase remain open, with the audit and all follow-up outcomes recorded. I’m waiting for the last task-link command to finish, then I’ll submit the SASE final declaration.
+Nav-docs overage was caused by active epic `bob-cli-t6` (vault root). Checking the clippy failure's provenance and the recent-task sweep before recording.
 
+No duplicate for the Gap painter bug. Recording corroborations and the active-epic note, then creating the one genuinely new bug task.
 
-The epic is **not ready to close**. I reproduced a stale copy-chip DOM bug and found incomplete viewport, surface-runner, matched-measurement, and deployment evidence.
+Now creating the new bug task for the Gap section caret-reveal staleness.
 
-I staged a validated medium tale covering the remaining work and closeout. All follow-ups are recorded: seven new tasks, six corroborations, and explicit dispositions for declined proposals.
+Follow-up triage done (`bob-cli-rs` +1, `bob-cli-tf` +1, `bob-cli-t6` discovered-issue note, new `bob-cli-tl`). Gathering exact runner script names and flags for the remaining-work plan.
 
-Focused tests: **18/18 passed**. No epic-symbol entries remain. The epic and parent phase stay open.
+Writing the remaining-work plan now: a child epic, since the previous medium tale needed 12 turns and still only got through part of the viewport step.
+
+Plan drafted. Confirming decision keywords and doing the audited plan reads so the links derive correctly.
+
+Plan validates. Checking epic-symbols, then recording the landing audit and follow-up outcomes on the epic before proposing.
+
+Audit note recorded. Proposing the child epic plan.
+
+I did not close epic `bob-cli-s9.15.1.8.1`; it still has unfinished work, and I've proposed a child epic to finish it.
+
+The earlier plan for the remaining work ran twelve agent turns and stopped on a failing real-Obsidian viewport run. Nothing was set up to pick it up again, and its later steps never started.
+
+**Verified done:**
+- **Copy-chip fix (`d2262132`):** an edited copy chip can no longer keep its old text or its old click handlers. Its regression test is now part of `npm test` and passes.
+- **Viewport runner:** most of its repairs have landed, and its offline tests pass.
+
+**Still open:**
+- **Viewport run:** the last clean run (source `13e52c5f`, real `bob`) passed 20 of 27 steps. Seven steps show decorations differing from what a plugin reload produces:
+  - a calendar event-time widget stays visible in Source mode;
+  - one decoration goes missing after switching back to Live Preview;
+  - checkbox rows and the editor root differ after some steps;
+  - scroll position after scrolling to the end is off by 72 px;
+  - the copy chip's "copied" flash is still showing when the comparison runs.
+
+  The report doesn't record which detail differs, so it can't yet say which are real rendering bugs and which are test artifacts.
+- **Four card runners** (card-foot, record-card, intention-card, frontmatter-takeover) still have no valid result. The copy and command chip suites haven't been rerun since the fix.
+- **Before-versus-after timing comparison:** none exists yet.
+- **Deploy:** deployed builds haven't been hash-checked, the deployed-vault smoke test hasn't run, and the docs haven't been reconciled.
+
+**Proposed child epic** "Prove editor parity and finish real-Obsidian acceptance" (staged for your approval):
+1. **viewport-parity** and **surface-verdicts**, which can run in parallel.
+2. **matched-matrix**, the before-versus-after timing run.
+3. **deploy-evidence**.
+
+Its land agent closes the child epic, then this one, then phase `bob-cli-s9.15.1.8`, and leaves `bob-cli-s9.15.1` to its own land agent.
+
+**Integration:** nothing landed since the epic started duplicates or conflicts with its work. The new Gaps section painter has no row in the editor-performance doc; the deploy-evidence phase adds it. In bob-cli I removed the `#[path]` line on `vault_cache` that this epic's `3853ce41` added; it was a workaround for an old duplicate file that's already gone. `just check` didn't fully pass: formatting passed and the change compiles, but it stops on three clippy errors already on master (tracked as `bob-cli-tf`), so the tests never ran.
+
+**Follow-ups** (the earlier ones are all still tracked as before):
+- **New `bob-cli-tl`:** Gaps pins don't reveal their raw text when the cursor moves onto them, and the Gaps unit test isn't part of `npm test`.
+- **`bob-cli-rs`:** added a +1. The navigation-hotkeys reference page is now over its word limit (6077/6000), which is the only thing failing `docs:check`. I also added a note to `bob-cli-t6`, whose vault-root changes pushed it over and also left a vault-root unit test out of `npm test`.
+- **`bob-cli-tf`:** added a +1 with a fresh reproduction on current master.
+
+There are no `--epic-symbol` entries for this epic, and bob-cli has no `just symvision` recipe. The full audit and these outcomes are in note #2 on `bob-cli-s9.15.1.8.1`. The bob-cli change commits when this turn ends; the epic stays open until the child epic lands.

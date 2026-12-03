@@ -2,21 +2,27 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.15.1.8.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) / bob-cli-s9.15.1.8.1.land--plan
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.15.1.8.1.land--plan` · **State:** completed · **Source run:** `run-bedfcb7995eebed5780a25201b598257`
+**Global name:** `bbugyi200.athena.bob-cli-s9.15.1.8.1.land--plan` · **State:** active · **Source run:** `run-2eb2dae9aaaddc1ff06bfc7503d61c0c`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
 ## Summary
 
 - Bead: [bob-cli-s9.15.1.8.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.15.1.8.1.md)
-- Model: gpt-6-astra
-- Provider: codex
-- Timing: 2026-12-02T22:37:05.771407+00:00 → 2026-12-03T00:01:15.618391+00:00
-- Commits: 0
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-03T11:33:51.355101+00:00 → 2026-12-03T11:55:46.605557+00:00
+- Commits: [1](#commits)
 
 ## Files
 
 [Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`a9739ea`](https://github.com/bobs-org/bob-cli/commit/a9739ea08ece404e25339cefbd0ca0102d107a11) | chore(native): drop the redundant vault\_cache path attribute | 2026-12-03 06:53:33 EST |
 
 ## Neighbors
 

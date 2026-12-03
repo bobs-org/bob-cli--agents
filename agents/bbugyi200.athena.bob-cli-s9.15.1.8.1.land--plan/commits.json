@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-bedfcb7995eebed5780a25201b598257"}
+{"commits":[{"committed_at":1796298813,"sha":"a9739ea08ece404e25339cefbd0ca0102d107a11","subject":"chore(native): drop the redundant vault_cache path attribute"}],"schema_version":2,"source_run_id":"run-2eb2dae9aaaddc1ff06bfc7503d61c0c"}
