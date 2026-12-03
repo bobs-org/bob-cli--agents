@@ -25,7 +25,7 @@
 |---|---|---|
 | [bob-cli-s9.15.1.8](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md) (session · 15) | ancestor | active 1, completed 10, failed 4 |
 | [bob-cli-s9.15](../../sessions/bbugyi200.athena.bob-cli-s9.15.md) (session · 3) | ancestor | active 1, completed 2 |
-| [bob-cli-s9.15.1.8.1.5.1](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.1.md) (session · 3) | bob-cli-s9.15.1.8.1.5 hood | active 1, completed 2 |
+| [bob-cli-s9.15.1.8.1.5.1](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.1.md) (session · 3) | bob-cli-s9.15.1.8.1.5 hood | completed 3 |
 | [bob-cli-s9.15.1.8.1.5.2](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.2.md) (session · 2) | bob-cli-s9.15.1.8.1.5 hood | active 2 |
 | [bob-cli-s9.15.1.8.1.5.3](../bbugyi200.athena.bob-cli-s9.15.1.8.1.5.3/README.md) | bob-cli-s9.15.1.8.1.5 hood | waiting |
 | [bob-cli-s9.15.1.8.1.5.land](../bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md) | bob-cli-s9.15.1.8.1.5 hood | waiting |

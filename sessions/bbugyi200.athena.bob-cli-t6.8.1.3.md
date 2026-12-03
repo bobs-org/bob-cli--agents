@@ -37,7 +37,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-t6.8](bbugyi200.athena.bob-cli-t6.8.md) (session · 3) | ancestor | active 1, completed 2 |
 | [bob-cli-t6.8.1.1](../agents/bbugyi200.athena.bob-cli-t6.8.1.1/README.md) | bob-cli-t6.8.1 hood | completed |
 | [bob-cli-t6.8.1.2](../agents/bbugyi200.athena.bob-cli-t6.8.1.2/README.md) | bob-cli-t6.8.1 hood | completed |
-| [bob-cli-t6.8.1.land](bbugyi200.athena.bob-cli-t6.8.1.land.md) (session · 4) | bob-cli-t6.8.1 hood | active 1, completed 3 |
+| [bob-cli-t6.8.1.land](bbugyi200.athena.bob-cli-t6.8.1.land.md) (session · 5) | bob-cli-t6.8.1 hood | completed 5 |
 | [bob-cli-t6.1](../agents/bbugyi200.athena.bob-cli-t6.1/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.2](../agents/bbugyi200.athena.bob-cli-t6.2/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.3](../agents/bbugyi200.athena.bob-cli-t6.3/README.md) | bob-cli-t6 hood | completed |

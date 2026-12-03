@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-s9` · Members: 3 · Bead: [bob-cli-
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-s9.15.1.8.1.5.1--1 [active]"]
+  n0["bob-cli-s9.15.1.8.1.5.1--1 [completed]"]
   n1["bob-cli-s9.15.1.8.1.5.1--plan [completed]"]
   n0 --> n1
   n2["bob-cli-s9.15.1.8.1.5.1--mon [completed]"]
@@ -19,7 +19,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-1"></a>1 | bob-cli-s9.15.1.8.1.5.1--1 | active | gpt-6-luna / codex | 2026-12-03T12:10:40.681263+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.1--1/prompt.md) | — |
+| <a id="member-1"></a>1 | bob-cli-s9.15.1.8.1.5.1--1 | completed | gpt-6-luna / codex | 2026-12-03T12:10:40.681263+00:00 → 2026-12-03T12:14:55.547992+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.1--1/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.1--1/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-s9.15.1.8.1.5.1--plan | completed | gpt-6-luna / codex | 2026-12-03T11:57:47.999454+00:00 → 2026-12-03T12:09:08.224693+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.1--plan/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-s9.15.1.8.1.5.1--mon | completed | gpt-6-luna / codex | 2026-12-03T12:06:49.496266+00:00 → 2026-12-03T12:10:40.813485+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.1--mon/chat.md) |
 
