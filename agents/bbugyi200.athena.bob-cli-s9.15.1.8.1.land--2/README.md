@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.15.1.8.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) / bob-cli-s9.15.1.8.1.land--2
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.15.1.8.1.land--2` · **State:** active · **Source run:** `run-1ed00c54d581a84d22a5b1de68e0e9a7`
+**Global name:** `bbugyi200.athena.bob-cli-s9.15.1.8.1.land--2` · **State:** completed · **Source run:** `run-1ed00c54d581a84d22a5b1de68e0e9a7`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -11,12 +11,12 @@
 - Bead: [bob-cli-s9.15.1.8.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.15.1.8.1.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-03T00:11:39.860108+00:00
+- Timing: 2026-12-03T00:11:39.860108+00:00 → 2026-12-03T00:37:29.071145+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
