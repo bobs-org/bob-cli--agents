@@ -8,8 +8,8 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-t2` · Members: 3 · Bead: [bob-cli-
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-t2.land--plan [active]"]
-  n1["bob-cli-t2.land--code [active]"]
+  n0["bob-cli-t2.land--plan [completed]"]
+  n1["bob-cli-t2.land--code [completed]"]
   n0 --> n1
   n2["bob-cli-t2.land--gate [completed]"]
   n0 --> n2
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | bob-cli-t2.land--plan | active | opus / claude | 2026-12-03T07:40:12.032920+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-t2.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-t2.land--plan/chat.md) |
-| <a id="member-code"></a>code | bob-cli-t2.land--code | active | muse-spark-1.3-contributor / muse | 2026-12-03T08:06:16.631784+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | bob-cli-t2.land--plan | completed | opus / claude | 2026-12-03T07:40:12.032920+00:00 → 2026-12-03T08:41:19.652571+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-t2.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-t2.land--plan/chat.md) |
+| <a id="member-code"></a>code | bob-cli-t2.land--code | completed | muse-spark-1.3-contributor / muse | 2026-12-03T08:06:16.631784+00:00 → 2026-12-03T08:41:19.652571+00:00 | [1](../agents/bbugyi200.athena.bob-cli-t2.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.bob-cli-t2.land--code/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-t2.land--gate | completed | opus / claude | 2026-12-03T08:05:30.378406+00:00 → 2026-12-03T08:05:37.136799+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-t2.land--gate/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | bob-cli | [`d962ee6`](https://github.com/bobs-org/bob-cli/commit/d962ee6a3ba5a3c04141e2f75a0cca6e3296221d) | feat(gaps): land Gap Notes registration and condense reference prose | 2026-12-03 03:39:50 EST |
 
 ## Neighbors
 

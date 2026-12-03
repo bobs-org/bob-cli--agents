@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t2](../../users/bbugyi200/machines/athena/hoods/bob-cli-t2/README.md) / [bob-cli-t2.land](../../sessions/bbugyi200.athena.bob-cli-t2.land.md) / bob-cli-t2.land--code
 
-**Global name:** `bbugyi200.athena.bob-cli-t2.land--code` · **State:** active · **Source run:** `run-8205ef17279c575f8a01a326ac31ca49`
+**Global name:** `bbugyi200.athena.bob-cli-t2.land--code` · **State:** completed · **Source run:** `run-8205ef17279c575f8a01a326ac31ca49`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t2
 
@@ -11,8 +11,18 @@
 - Bead: [bob-cli-t2](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t2/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-12-03T08:06:16.631784+00:00
-- Commits: 0
+- Timing: 2026-12-03T08:06:16.631784+00:00 → 2026-12-03T08:41:19.652571+00:00
+- Commits: [1](#commits)
+
+## Files
+
+[Chat](chat.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`d962ee6`](https://github.com/bobs-org/bob-cli/commit/d962ee6a3ba5a3c04141e2f75a0cca6e3296221d) | feat(gaps): land Gap Notes registration and condense reference prose | 2026-12-03 03:39:50 EST |
 
 ## Neighbors
 
