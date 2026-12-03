@@ -23,4 +23,4 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-tk.1](../bbugyi200.athena.bob-cli-tk.1/README.md) | bob-cli-tk hood | completed |
-| [bob-cli-tk.2](../bbugyi200.athena.bob-cli-tk.2/README.md) | bob-cli-tk hood | active |
+| [bob-cli-tk.2](../../sessions/bbugyi200.athena.bob-cli-tk.2.md) (session · 4) | bob-cli-tk hood | active 1, completed 3 |
