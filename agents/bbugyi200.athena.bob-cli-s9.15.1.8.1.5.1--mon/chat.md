@@ -1,133 +1,86 @@
 # Chat History - ace-run (bob-cli-s9.15.1.8.1.5.1--mon)
 
-- **TIMESTAMP:** 2026-12-03 07:09:45 EST
-- **MODEL:** codex/gpt-6-luna
+- **TIMESTAMP:** 2026-12-03 08:17:17 EST
+- **MODEL:** claude/opus
 - **AGENT:** bob-cli-s9.15.1.8.1.5.1--mon
 
 ## Prompt
 
-sase monitor start --command 'cd sase/repos/linked/bob-plugins && npm ci && npm run build && node --test --require ./scripts/hermetic-bob-env.cjs scripts/test-obsidian-editor-viewport-e2e.cjs scripts/test-ledger-tools-daily-context-incremental.cjs && bob plugins sync' --reason 'Install dependencies, build the viewport diagnostics, run the focused renderer regressions, and sync the plugin checkout'
+sase monitor start --command 'sh /tmp/btmp/vp-final.sh' --reason 'Clean committed-tree real-Obsidian viewport acceptance for bob-cli-s9.15.1.8.1.5.1 (probe refuses uncommitted plugin source, so it runs after this turn commits bob-plugins)'
 
 ## Response
 
-sase: running unwrapped (no profile (monitor.tool_wrap is verify))
-
-added 6 packages, and audited 7 packages in 430ms
-
-found 0 vulnerabilities
-
-> bob-plugins@0.1.0 build
-> node scripts/build-plugins.mjs
-
-  unchanged block-id-prompt
-  unchanged bob-articles
-  unchanged bob-chips
-  unchanged bob-command-mode
-  unchanged bob-emoji
-  built     bob-ledger-tools
-  unchanged bob-mail
-  unchanged bob-navigation-hotkeys
-  unchanged task-status-cycler
-TAP version 13
-# Subtest: every migrated renderer paints the fixture
-ok 1 - every migrated renderer paints the fixture
-  ---
-  duration_ms: 16.157048
-  ...
-# Subtest: calendar event decorations rebuild when Live Preview mode changes without other updates
-ok 2 - calendar event decorations rebuild when Live Preview mode changes without other updates
-  ---
-  duration_ms: 4.802596
-  ...
-# Subtest: typing in the viewport equals a fresh full build without full-text reads
-ok 3 - typing in the viewport equals a fresh full build without full-text reads
-  ---
-  duration_ms: 7.056489
-  ...
-# Subtest: selection-only updates preserve independent marks and match fresh builds
-ok 4 - selection-only updates preserve independent marks and match fresh builds
-  ---
-  duration_ms: 2.757793
-  ...
-# Subtest: viewport-only movement matches a fresh build and keeps the cursor hint
-ok 5 - viewport-only movement matches a fresh build and keeps the cursor hint
-  ---
-  duration_ms: 2.2473
-  ...
-# Subtest: an offscreen edit leaves visible output untouched
-ok 6 - an offscreen edit leaves visible output untouched
-  ---
-  duration_ms: 2.976281
-  ...
-# Subtest: a fence opener above the viewport refreshes newly affected visible rows
-ok 7 - a fence opener above the viewport refreshes newly affected visible rows
-  ---
-  duration_ms: 2.594071
-  ...
-# Subtest: viewport fixture uses canonical daily and bank notes and carries each probe surface
-ok 8 - viewport fixture uses canonical daily and bank notes and carries each probe surface
-  ---
-  duration_ms: 30.193707
-  ...
-# Subtest: visible provider assertions require an active-editor element intersecting the viewport
-ok 9 - visible provider assertions require an active-editor element intersecting the viewport
-  ---
-  duration_ms: 0.239026
-  ...
-# Subtest: canonical snapshots preserve order and compare data and widget labels without exposing them
-ok 10 - canonical snapshots preserve order and compare data and widget labels without exposing them
-  ---
-  duration_ms: 3.204987
-  ...
-# Subtest: fixture dates reject impossible dates and report mismatch details stay structural
-ok 11 - fixture dates reject impossible dates and report mismatch details stay structural
-  ---
-  duration_ms: 1.496517
-  ...
-# Subtest: snapshot mismatch reports capped row, class, data-hash, and label changes without values
-ok 12 - snapshot mismatch reports capped row, class, data-hash, and label changes without values
-  ---
-  duration_ms: 0.644139
-  ...
-1..12
-# tests 12
-# suites 0
-# pass 12
-# fail 0
-# cancelled 0
-# skipped 0
-# todo 0
-# duration_ms 608.073898
-bob plugins: using enclosing checkout /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/sase/repos/linked/bob-plugins (default is /home/bryan/projects/github/bobs-org/bob-plugins; pass --repo to override)
-bob plugins: warning: git pull failed (error: cannot pull with rebase: You have unstaged changes.); fetched remote refs instead — checkout files unchanged
-Bob Plugins - sync - /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/sase/repos/linked/bob-plugins -> /home/bryan/bob
-
-  ok block-id-prompt         up to date
-  ok bob-articles            up to date
-  ok bob-chips               up to date
-  ok bob-command-mode        up to date
-  ok bob-emoji               up to date
-             warning plugin bob-emoji vault folder .obsidian/plugins/bob-emoji has 4 tracked files (.obsidian/plugins/bob-emoji/data.json, .obsidian/plugins/bob-emoji/main.js, .obsidian/plugins/bob-emoji/manifest.json) in vault Git. Remove them from the index and add `.obsidian/plugins/bob-emoji/` to the vault .gitignore so deploys stay out of version control. bob never runs `git rm --cached`: untracking on one host deletes the files on the others at their next pull.
-  ok bob-ledger-tools        copied main.js   +3 -1
-             @@ -204018,7 +204018,9 @@
-                          const requested = (update.transactions || []).some((transaction) =>
-                            (transaction.effects || []).some((effect) => refresh && effect && typeo…
-                          );
-             -            if (update.docChanged || update.viewportChanged || update.selectionSet ||…
-             +            const modeOrFileChanged = typeof dailyContextNeedsFullRender === "functio…
-             +              dailyContextNeedsFullRender(update, {});
-             +            if (update.docChanged || update.viewportChanged || update.selectionSet ||…
-                            this.decorations = updateDailyContextDecorations(plugin, this.decoratio…
-                              build: (view, options) => plugin.buildCalendarEventDecorations(view, …
-                              refreshEffect: () => ensureGcalEventsRefreshEffect(),
-             ↳ backed up to /home/bryan/.local/state/bob-cli/plugin-backups/20261203-070937/bob-ledger-tools/main.js
-             deployed from uncommitted build  /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/sase/repos/linked/bob-plugins  athena  5fac068  2026-12-03T12:09:37Z
-  ok bob-mail                up to date
-  ok bob-navigation-hotkeys  up to date
-  ok bob-project-tasks       up to date
-  ok bob-vim-surround        up to date
-  ok bob-vim-yank-flash      up to date
-  ok task-status-cycler      up to date
-
-1 copied - 0 skipped - 33 unchanged - backups in /home/bryan/.local/state/bob-cli/plugin-backups/20261203-070937
+sase tool run 6715f4842ecc9bc5d728c3e221d6356d
+bob-cli HEAD: e8c5aa74eaff0d893f3283f0b0f3e5dd3fa91a31
+BOB_BIN version: bob 0.6.0
+bob-plugins HEAD: e1031d4ccf8700b283b7539a46262b673a2805fc
+run 1 exit=0
+PASS real-Obsidian editor viewport probe (27 rebuild comparisons)
+run 2 exit=0
+PASS real-Obsidian editor viewport probe (27 rebuild comparisons)
+run 1: pass=True schema=1 sourceSha=e1031d4ccf8700b283b7539a46262b673a2805fc clean=True
+  builds: {"bob-ledger-tools": {"version": "1.187.1", "mainSha256": "0de6b644864ea1c2f6d1074abf5058acfbb3c85a3945064f3048bd8073bb3e8c"}, "bob-chips": {"version": "0.16.0", "mainSha256": "4448e144b25b32f1f73a178a923331e0a1586af111bf17be270f623087a91b7f"}}
+  bobShim: {'calls': 473, 'unsupported': 0} failures: []
+  modeProbe: {'toSource': {'gesture': 'editor:toggle-source', 'layoutChanges': 1}, 'toLivePreview': {'gesture': 'editor:toggle-source', 'layoutChanges': 1}} copyChip: {'copied': True, 'characters': 26, 'view': 'live-preview', 'feedback': {'copiedShown': True, 'settledBeforeComparison': True}}
+  steps equal: 27/27
+    initial-live-preview: match
+    canonical-bank-row-visible: match
+    daily-provider-families-visible: match
+    scroll-to-end: match
+    scroll-back-to-start: match
+    fold-heading: match
+    unfold-heading: match
+    fold-list-block: match
+    unfold-list-block: match
+    insert-newline-above-viewport: match
+    delete-newline-above-viewport: match
+    undo-redo-edit: match
+    undo: match
+    redo: match
+    undo-restore: match
+    switch-to-source-mode: match
+    switch-back-to-live-preview: match
+    multiple-nonempty-selections-enter-tokens: match
+    multiple-selections-leave-tokens: match
+    switch-to-cross-note-target: match
+    switch-back-to-long-note: match
+    cross-note-metadata-only-refresh: match
+    shared-clock-time-only-refresh: match
+    disable-and-reenable-ledger-tools-and-chips: match
+    copy-chip-action: match
+    dependency-chip-opens-target: match
+    return-to-live-preview-after-actions: match
+run 2: pass=True schema=1 sourceSha=e1031d4ccf8700b283b7539a46262b673a2805fc clean=True
+  builds: {"bob-ledger-tools": {"version": "1.187.1", "mainSha256": "0de6b644864ea1c2f6d1074abf5058acfbb3c85a3945064f3048bd8073bb3e8c"}, "bob-chips": {"version": "0.16.0", "mainSha256": "4448e144b25b32f1f73a178a923331e0a1586af111bf17be270f623087a91b7f"}}
+  bobShim: {'calls': 473, 'unsupported': 0} failures: []
+  modeProbe: {'toSource': {'gesture': 'editor:toggle-source', 'layoutChanges': 1}, 'toLivePreview': {'gesture': 'editor:toggle-source', 'layoutChanges': 1}} copyChip: {'copied': True, 'characters': 26, 'view': 'live-preview', 'feedback': {'copiedShown': True, 'settledBeforeComparison': True}}
+  steps equal: 27/27
+    initial-live-preview: match
+    canonical-bank-row-visible: match
+    daily-provider-families-visible: match
+    scroll-to-end: match
+    scroll-back-to-start: match
+    fold-heading: match
+    unfold-heading: match
+    fold-list-block: match
+    unfold-list-block: match
+    insert-newline-above-viewport: match
+    delete-newline-above-viewport: match
+    undo-redo-edit: match
+    undo: match
+    redo: match
+    undo-restore: match
+    switch-to-source-mode: match
+    switch-back-to-live-preview: match
+    multiple-nonempty-selections-enter-tokens: match
+    multiple-selections-leave-tokens: match
+    switch-to-cross-note-target: match
+    switch-back-to-long-note: match
+    cross-note-metadata-only-refresh: match
+    shared-clock-time-only-refresh: match
+    disable-and-reenable-ledger-tools-and-chips: match
+    copy-chip-action: match
+    dependency-chip-opens-target: match
+    return-to-live-preview-after-actions: match
+succeeded  exit=0  duration=177579ms
 
