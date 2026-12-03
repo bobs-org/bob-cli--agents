@@ -33,6 +33,10 @@
 | [bob-cli-t1.11.1.land](../../sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md) (session · 13) | bob-cli-t1 hood | completed 9, failed 4 |
 | [bob-cli-t1.13](../bbugyi200.athena.bob-cli-t1.13/README.md) | bob-cli-t1 hood | completed |
 | [bob-cli-t1.14](../bbugyi200.athena.bob-cli-t1.14/README.md) | bob-cli-t1 hood | completed |
+| [bob-cli-t1.15.1](../bbugyi200.athena.bob-cli-t1.15.1/README.md) | bob-cli-t1 hood | active |
+| [bob-cli-t1.15.2](../bbugyi200.athena.bob-cli-t1.15.2/README.md) | bob-cli-t1 hood | active |
+| [bob-cli-t1.15.3](../bbugyi200.athena.bob-cli-t1.15.3/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.15.land](../bbugyi200.athena.bob-cli-t1.15.land/README.md) | bob-cli-t1 hood | waiting |
 | [bob-cli-t1.2](../bbugyi200.athena.bob-cli-t1.2/README.md) | bob-cli-t1 hood | completed |
 | [bob-cli-t1.3](../bbugyi200.athena.bob-cli-t1.3/README.md) | bob-cli-t1 hood | completed |
 | [bob-cli-t1.4](../bbugyi200.athena.bob-cli-t1.4/README.md) | bob-cli-t1 hood | completed |
@@ -41,4 +45,4 @@
 | [bob-cli-t1.7](../bbugyi200.athena.bob-cli-t1.7/README.md) | bob-cli-t1 hood | completed |
 | [bob-cli-t1.8](../bbugyi200.athena.bob-cli-t1.8/README.md) | bob-cli-t1 hood | completed |
 | [bob-cli-t1.9](../../sessions/bbugyi200.athena.bob-cli-t1.9.md) (session · 9) | bob-cli-t1 hood | completed 6, failed 3 |
-| [bob-cli-t1.land](../bbugyi200.athena.bob-cli-t1.land/README.md) | bob-cli-t1 hood | waiting |
+| [bob-cli-t1.land](../../sessions/bbugyi200.athena.bob-cli-t1.land.md) (session · 3) | bob-cli-t1 hood | active 1, completed 2 |
