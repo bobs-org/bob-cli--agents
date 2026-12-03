@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research](../../users/bbugyi200/machines/apollo/hoods/research/README.md) / research.7f.cld
 
-**Global name:** `bbugyi200.apollo.research.7f.cld` · **State:** active · **Source run:** `run-59ed7f10a31648c6f0f41f4733714e9a`
+**Global name:** `bbugyi200.apollo.research.7f.cld` · **State:** completed · **Source run:** `run-59ed7f10a31648c6f0f41f4733714e9a`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-03T14:40:56.790497+00:00
+- Timing: 2026-12-03T14:40:56.790497+00:00 → 2026-12-03T15:01:35.724069+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/album\_notes\_as\_ref\_pdfs\_\_cld.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261203094005/album\_notes\_as\_ref\_pdfs\_\_cld-da3328975009.md, re… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/album_notes_as_ref_pdfs__cld.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261203094005/album_notes_as_ref_pdfs__cld-da3328975009.md
+  ref: file:explicit:150cb6bc0f1a5ea8f2f7ff95
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_12/sase/repos/research/202612/album_notes_as_ref_pdfs__cld.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -24,7 +43,7 @@
 | [research.7f.cdx](../bbugyi200.apollo.research.7f.cdx/README.md) | research.7f hood | completed |
 | [research.7f.final](../bbugyi200.apollo.research.7f.final/README.md) | research.7f hood | waiting |
 | [research.7f.gem](../bbugyi200.apollo.research.7f.gem/README.md) | research.7f hood | active |
-| [research.7f.grk](../bbugyi200.apollo.research.7f.grk/README.md) | research.7f hood | active |
+| [research.7f.grk](../bbugyi200.apollo.research.7f.grk/README.md) | research.7f hood | completed |
 | [research.7f.image](../bbugyi200.apollo.research.7f.image/README.md) | research.7f hood | waiting |
 | [research.7f.linker](../bbugyi200.apollo.research.7f.linker/README.md) | research.7f hood | waiting |
 | [research.7f.mus](../bbugyi200.apollo.research.7f.mus/README.md) | research.7f hood | completed |
