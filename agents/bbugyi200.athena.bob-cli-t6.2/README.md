@@ -73,4 +73,4 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [bob-cli-t6.8.1.3](../../sessions/bbugyi200.athena.bob-cli-t6.8.1.3.md) (session · 3) | bob-cli-t6 hood | completed 3 |
 | [bob-cli-t6.8.1.3](../bbugyi200.athena.bob-cli-t6.8.1.3/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.8.1.land](../../sessions/bbugyi200.athena.bob-cli-t6.8.1.land.md) (session · 5) | bob-cli-t6 hood | completed 5 |
-| [bob-cli-t6.land](../bbugyi200.athena.bob-cli-t6.land/README.md) | bob-cli-t6 hood | waiting |
+| [bob-cli-t6.land](../bbugyi200.athena.bob-cli-t6.land/README.md) | bob-cli-t6 hood | completed |

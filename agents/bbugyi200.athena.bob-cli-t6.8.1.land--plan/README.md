@@ -54,4 +54,4 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [bob-cli-t6.5](../bbugyi200.athena.bob-cli-t6.5/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.6](../bbugyi200.athena.bob-cli-t6.6/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.7](../bbugyi200.athena.bob-cli-t6.7/README.md) | bob-cli-t6 hood | completed |
-| [bob-cli-t6.land](../bbugyi200.athena.bob-cli-t6.land/README.md) | bob-cli-t6 hood | waiting |
+| [bob-cli-t6.land](../bbugyi200.athena.bob-cli-t6.land/README.md) | bob-cli-t6 hood | completed |
