@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-c0c0219bd67bb6b5c03372ff8541f583"}
+{"commits":[{"committed_at":1796322966,"sha":"617149f805e2b5974b014170ee63e407a07920a6","subject":"feat(ref): route snapshot callouts through shared renderer"}],"schema_version":2,"source_run_id":"run-c0c0219bd67bb6b5c03372ff8541f583"}
