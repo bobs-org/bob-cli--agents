@@ -22,8 +22,8 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-t1.15.1](../bbugyi200.athena.bob-cli-t1.15.1/README.md) | bob-cli-t1.15 hood | active |
-| [bob-cli-t1.15.2](../../sessions/bbugyi200.athena.bob-cli-t1.15.2.md) (session · 4) | bob-cli-t1.15 hood | active 1, completed 2, failed 1 |
+| [bob-cli-t1.15.1](../bbugyi200.athena.bob-cli-t1.15.1/README.md) | bob-cli-t1.15 hood | completed |
+| [bob-cli-t1.15.2](../../sessions/bbugyi200.athena.bob-cli-t1.15.2.md) (session · 8) | bob-cli-t1.15 hood | active 2, completed 3, failed 3 |
 | [bob-cli-t1.15.3](../bbugyi200.athena.bob-cli-t1.15.3/README.md) | bob-cli-t1.15 hood | waiting |
 | [bob-cli-t1.1](../bbugyi200.athena.bob-cli-t1.1/README.md) | bob-cli-t1 hood | completed |
 | [bob-cli-t1.10](../bbugyi200.athena.bob-cli-t1.10/README.md) | bob-cli-t1 hood | completed |

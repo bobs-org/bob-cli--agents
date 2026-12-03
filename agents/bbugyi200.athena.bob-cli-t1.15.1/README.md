@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t1](../../users/bbugyi200/machines/athena/hoods/bob-cli-t1/README.md) / bob-cli-t1.15.1
 
-**Global name:** `bbugyi200.athena.bob-cli-t1.15.1` · **State:** active · **Source run:** `run-b9b7d86a13252902dbf57c93c4b0f374`
+**Global name:** `bbugyi200.athena.bob-cli-t1.15.1` · **State:** completed · **Source run:** `run-b9b7d86a13252902dbf57c93c4b0f374`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t1
 
@@ -12,18 +12,24 @@
 - Epic: [bob-cli-t1.15](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t1/bob-cli-t1.15.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-03T08:56:27.207542+00:00
-- Commits: 0
+- Timing: 2026-12-03T08:56:27.207542+00:00 → 2026-12-03T10:00:16.189102+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`1157a30`](https://github.com/bobs-org/bob-cli/commit/1157a309c14da32d28fa49c36afd1bbfedcc56ba) | fix(capture): scope request caches and repair t1 sweep regressions | 2026-12-03 04:59:29 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-t1.15.2](../../sessions/bbugyi200.athena.bob-cli-t1.15.2.md) (session · 4) | bob-cli-t1.15 hood | active 1, completed 2, failed 1 |
+| [bob-cli-t1.15.2](../../sessions/bbugyi200.athena.bob-cli-t1.15.2.md) (session · 8) | bob-cli-t1.15 hood | active 2, completed 3, failed 3 |
 | [bob-cli-t1.15.3](../bbugyi200.athena.bob-cli-t1.15.3/README.md) | bob-cli-t1.15 hood | waiting |
 | [bob-cli-t1.15.land](../bbugyi200.athena.bob-cli-t1.15.land/README.md) | bob-cli-t1.15 hood | waiting |
 | [bob-cli-t1.1](../bbugyi200.athena.bob-cli-t1.1/README.md) | bob-cli-t1 hood | completed |

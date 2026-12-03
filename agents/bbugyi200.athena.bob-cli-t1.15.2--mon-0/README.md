@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t1](../../users/bbugyi200/machines/athena/hoods/bob-cli-t1/README.md) / [bob-cli-t1.15.2](../../sessions/bbugyi200.athena.bob-cli-t1.15.2.md) / bob-cli-t1.15.2--mon-0
 
-**Global name:** `bbugyi200.athena.bob-cli-t1.15.2--mon-0` · **State:** active · **Source run:** `run-67a22bc6f33b68dd1d5f0412e1fae9a6`
+**Global name:** `bbugyi200.athena.bob-cli-t1.15.2--mon-0` · **State:** failed · **Source run:** `run-67a22bc6f33b68dd1d5f0412e1fae9a6`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t1
 
@@ -11,14 +11,18 @@
 - Bead: [bob-cli-t1.15.2](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t1/bob-cli-t1.15.2.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-03T09:40:53.206002+00:00
+- Timing: 2026-12-03T09:40:53.206002+00:00 → 2026-12-03T09:48:15.006138+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-t1.15.1](../bbugyi200.athena.bob-cli-t1.15.1/README.md) | bob-cli-t1.15 hood | active |
+| [bob-cli-t1.15.1](../bbugyi200.athena.bob-cli-t1.15.1/README.md) | bob-cli-t1.15 hood | completed |
 | [bob-cli-t1.15.3](../bbugyi200.athena.bob-cli-t1.15.3/README.md) | bob-cli-t1.15 hood | waiting |
 | [bob-cli-t1.15.land](../bbugyi200.athena.bob-cli-t1.15.land/README.md) | bob-cli-t1.15 hood | waiting |
 | [bob-cli-t1.1](../bbugyi200.athena.bob-cli-t1.1/README.md) | bob-cli-t1 hood | completed |
