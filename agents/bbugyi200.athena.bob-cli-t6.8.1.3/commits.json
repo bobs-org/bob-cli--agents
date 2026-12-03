@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-ab9981ba60e15cad3d9b89ac183d37fa"}
+{"commits":[{"committed_at":1796290458,"sha":"e43c9a6c4af926238d97424b49f63840c3dc6397","subject":"chore(dev): let bob-host-currency find bob in ~/.cargo/bin over SSH"}],"schema_version":2,"source_run_id":"run-b5d2b82fd4acc85711d362b0aff07046"}

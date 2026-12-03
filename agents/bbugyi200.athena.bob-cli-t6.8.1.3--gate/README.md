@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t6](../../users/bbugyi200/machines/athena/hoods/bob-cli-t6/README.md) / [bob-cli-t6.8.1.3](../../sessions/bbugyi200.athena.bob-cli-t6.8.1.3.md) / bob-cli-t6.8.1.3--gate
 
-**Global name:** `bbugyi200.athena.bob-cli-t6.8.1.3--gate` · **State:** active · **Source run:** `run-70bd405fff95202d81ac9e616051dc1a`
+**Global name:** `bbugyi200.athena.bob-cli-t6.8.1.3--gate` · **State:** completed · **Source run:** `run-70bd405fff95202d81ac9e616051dc1a`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t6
 
@@ -11,8 +11,12 @@
 - Bead: [bob-cli-t6.8.1.3](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t6/bob-cli-t6.8.1.3.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-03T09:35:22.664720+00:00
+- Timing: 2026-12-03T10:54:32.560766+00:00 → 2026-12-03T10:54:59.663485+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 

@@ -2,22 +2,23 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t6](../../users/bbugyi200/machines/athena/hoods/bob-cli-t6/README.md) / bob-cli-t6.8.1.3
 
-**Global name:** `bbugyi200.athena.bob-cli-t6.8.1.3` · **State:** waiting · **Source run:** `run-ab9981ba60e15cad3d9b89ac183d37fa`
+**Global name:** `bbugyi200.athena.bob-cli-t6.8.1.3` · **State:** completed · **Source run:** `run-b5d2b82fd4acc85711d362b0aff07046`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t6
 
 ## Summary
 
 - Bead: [bob-cli-t6.8.1.3](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t6/bob-cli-t6.8.1.3.md)
-- Epic: [bob-cli-t6.8.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t6/bob-cli-t6.8.1.md)
-- Model: gpt-6-luna
-- Provider: codex
-- Timing: 20261202202209
-- Commits: 0
+- Model: —
+- Provider: —
+- Timing: 2026-12-03T09:34:18+00:00 → 2026-12-03T09:34:18+00:00
+- Commits: [1](#commits)
 
-## Files
+## Commits
 
-[Prompt](prompt.md)
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`e43c9a6`](https://github.com/bobs-org/bob-cli/commit/e43c9a6c4af926238d97424b49f63840c3dc6397) | chore(dev): let bob-host-currency find bob in ~/.cargo/bin over SSH | 2026-12-03 04:34:18 EST |
 
 ## Neighbors
 
