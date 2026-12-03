@@ -33,7 +33,7 @@
 | [bob-cli-t2.10](../bbugyi200.athena.bob-cli-t2.10/README.md) | bob-cli-t2 hood | completed |
 | [bob-cli-t2.11](../../sessions/bbugyi200.athena.bob-cli-t2.11.md) (session · 7) | bob-cli-t2 hood | completed 4, failed 3 |
 | [bob-cli-t2.11](../bbugyi200.athena.bob-cli-t2.11/README.md) | bob-cli-t2 hood | completed |
-| [bob-cli-t2.12](../../sessions/bbugyi200.athena.bob-cli-t2.12.md) (session · 7) | bob-cli-t2 hood | active 1, completed 3, failed 3 |
+| [bob-cli-t2.12](../../sessions/bbugyi200.athena.bob-cli-t2.12.md) (session · 17) | bob-cli-t2 hood | active 2, completed 11, failed 4 |
 | [bob-cli-t2.13](../bbugyi200.athena.bob-cli-t2.13/README.md) | bob-cli-t2 hood | waiting |
 | [bob-cli-t2.3](../bbugyi200.athena.bob-cli-t2.3/README.md) | bob-cli-t2 hood | completed |
 | [bob-cli-t2.4](../../sessions/bbugyi200.athena.bob-cli-t2.4.md) (session · 3) | bob-cli-t2 hood | completed 3 |
