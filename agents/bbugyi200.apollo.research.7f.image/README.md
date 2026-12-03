@@ -12,10 +12,29 @@
 - Provider: codex
 - Timing: 20261203094010
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: image, label: image:202612/album\_reading\_editions/album\_reading\_editions\_infographic.png, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261203094010/album\_reading\_editions\_i… |
+
+#### artifacts
+
+```yaml
+- kind: image
+  label: image:202612/album_reading_editions/album_reading_editions_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261203094010/album_reading_editions_infographic-f71cc3e0e6db.png
+  ref: file:explicit:5f5723c307adf3b4541f6d31
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_10/sase/repos/research/202612/album_reading_editions/album_reading_editions_infographic.png
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -23,7 +42,7 @@
 |---|---|---|
 | [research.7f.cdx](../bbugyi200.apollo.research.7f.cdx/README.md) | research.7f hood | completed |
 | [research.7f.cld](../bbugyi200.apollo.research.7f.cld/README.md) | research.7f hood | completed |
-| [research.7f.final](../bbugyi200.apollo.research.7f.final/README.md) | research.7f hood | waiting |
+| [research.7f.final](../bbugyi200.apollo.research.7f.final/README.md) | research.7f hood | completed |
 | [research.7f.gem](../bbugyi200.apollo.research.7f.gem/README.md) | research.7f hood | completed |
 | [research.7f.grk](../bbugyi200.apollo.research.7f.grk/README.md) | research.7f hood | completed |
 | [research.7f.linker](../bbugyi200.apollo.research.7f.linker/README.md) | research.7f hood | waiting |
