@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / bob-cli-t6
 
-**Global hood:** `bbugyi200.athena.bob-cli-t6` · **Runs:** 19 · **Sessions:** 2 · **States:** active 3, completed 12, failed 1, waiting 3
+**Global hood:** `bbugyi200.athena.bob-cli-t6` · **Runs:** 19 · **Sessions:** 2 · **States:** active 2, completed 13, failed 1, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -19,7 +19,7 @@
 | [bob-cli-t6.5](../../../../../../agents/bbugyi200.athena.bob-cli-t6.5/README.md) | completed | grok-4.6 / grok | 2026-12-02T22:47:24.026618+00:00 → 2026-12-02T23:01:06.160670+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-t6.5/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-t6.5/chat.md) |
 | [bob-cli-t6.8--gate](../../../../../../sessions/bbugyi200.athena.bob-cli-t6.8.md#member-gate) | completed | opus / claude | 2026-12-03T01:20:32.607491+00:00 → 2026-12-03T01:20:48.929138+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-t6.8--gate/chat.md) |
 | [bob-cli-t6.4--mon-0](../../../../../../sessions/bbugyi200.athena.bob-cli-t6.4.md#member-mon-0) | completed | gpt-6-luna / codex | 2026-12-02T23:44:36.825091+00:00 → 2026-12-02T23:46:45.982582+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-t6.4--mon-0/chat.md) |
-| [bob-cli-t6.8.1.2](../../../../../../agents/bbugyi200.athena.bob-cli-t6.8.1.2/README.md) | active | grok-4.6 / grok | 2026-12-03T01:22:47.432956+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-t6.8.1.2/prompt.md) |
+| [bob-cli-t6.8.1.2](../../../../../../agents/bbugyi200.athena.bob-cli-t6.8.1.2/README.md) | completed | grok-4.6 / grok | 2026-12-03T01:22:47.432956+00:00 → 2026-12-03T02:18:47.327515+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-t6.8.1.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-t6.8.1.2/chat.md) |
 | [bob-cli-t6.8.1.3](../../../../../../agents/bbugyi200.athena.bob-cli-t6.8.1.3/README.md) | waiting | gpt-6-luna / codex | 20261202202209 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-t6.8.1.3/prompt.md) |
 | [bob-cli-t6.8--mon](../../../../../../sessions/bbugyi200.athena.bob-cli-t6.8.md#member-mon) | completed | opus / claude | 2026-12-03T01:20:47.762360+00:00 → 2026-12-03T01:23:10.249451+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-t6.8--mon/chat.md) |
 | [bob-cli-t6.3](../../../../../../agents/bbugyi200.athena.bob-cli-t6.3/README.md) | completed | gpt-6-luna / codex | 2026-12-02T22:10:10.816868+00:00 → 2026-12-02T22:30:19.904793+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-t6.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-t6.3/chat.md) |
