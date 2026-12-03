@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t1](../../users/bbugyi200/machines/athena/hoods/bob-cli-t1/README.md) / [bob-cli-t1.15.land](../../sessions/bbugyi200.athena.bob-cli-t1.15.land.md) / bob-cli-t1.15.land--code
 
-**Global name:** `bbugyi200.athena.bob-cli-t1.15.land--code` · **State:** active · **Source run:** `run-5741197d506e4c3f0daa799a454ad3f2`
+**Global name:** `bbugyi200.athena.bob-cli-t1.15.land--code` · **State:** completed · **Source run:** `run-5741197d506e4c3f0daa799a454ad3f2`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t1
 
@@ -11,8 +11,18 @@
 - Bead: [bob-cli-t1.15](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t1/bob-cli-t1.15.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-12-03T14:08:56.149972+00:00
-- Commits: 0
+- Timing: 2026-12-03T14:08:56.149972+00:00 → 2026-12-03T18:12:59.765209+00:00
+- Commits: [1](#commits)
+
+## Files
+
+[Chat](chat.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`9cf8851`](https://github.com/bobs-org/bob-cli/commit/9cf8851d14e70b51a0d6575566a1f2131f85fa73) | docs(capture): label paint/settle rows CLI-only with app acceptance owed on bob-cli-tq | 2026-12-03 13:07:15 EST |
 
 ## Neighbors
 
