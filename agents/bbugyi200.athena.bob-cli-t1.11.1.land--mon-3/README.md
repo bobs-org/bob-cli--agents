@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t1](../../users/bbugyi200/machines/athena/hoods/bob-cli-t1/README.md) / [bob-cli-t1.11.1.land](../../sessions/bbugyi200.athena.bob-cli-t1.11.1.land.md) / bob-cli-t1.11.1.land--mon-3
 
-**Global name:** `bbugyi200.athena.bob-cli-t1.11.1.land--mon-3` · **State:** active · **Source run:** `run-84e2b22f60631b5fe2ae64d5d8327583`
+**Global name:** `bbugyi200.athena.bob-cli-t1.11.1.land--mon-3` · **State:** completed · **Source run:** `run-84e2b22f60631b5fe2ae64d5d8327583`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t1
 
@@ -11,8 +11,12 @@
 - Bead: [bob-cli-t1.11.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t1/bob-cli-t1.11.1.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-03T06:40:23.439033+00:00
+- Timing: 2026-12-03T06:40:23.439033+00:00 → 2026-12-03T07:10:13.024857+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
