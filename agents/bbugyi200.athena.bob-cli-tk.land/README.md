@@ -1,0 +1,26 @@
+# Agent: bob-cli-tk.land
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-tk](../../users/bbugyi200/machines/athena/hoods/bob-cli-tk/README.md) / bob-cli-tk.land
+
+**Global name:** `bbugyi200.athena.bob-cli-tk.land` · **State:** waiting · **Source run:** `run-40eb9bbff66ecb5f13f0efed48f5e7b8`
+
+**Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-tk
+
+## Summary
+
+- Bead: [bob-cli-tk](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-tk/README.md)
+- Model: opus
+- Provider: claude
+- Timing: 20261203091354
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-tk.1](../bbugyi200.athena.bob-cli-tk.1/README.md) | bob-cli-tk hood | completed |
+| [bob-cli-tk.2](../bbugyi200.athena.bob-cli-tk.2/README.md) | bob-cli-tk hood | active |
