@@ -2,17 +2,16 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.15.1.8.1.5.1](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.1.md) / bob-cli-s9.15.1.8.1.5.1--plan
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.15.1.8.1.5.1--plan` · **State:** completed · **Source run:** `run-66b11549deb4f6c94e77ee1360600ac9`
+**Global name:** `bbugyi200.athena.bob-cli-s9.15.1.8.1.5.1--plan` · **State:** completed · **Source run:** `run-b4f660ec2b2565bccfa3817b8b573286`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
 ## Summary
 
 - Bead: [bob-cli-s9.15.1.8.1.5.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.15.1.8.1.5.1.md)
-- Epic: [bob-cli-s9.15.1.8.1.5](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.15.1.8.1.5.md)
-- Model: gpt-6-luna
-- Provider: codex
-- Timing: 2026-12-03T11:57:47.999454+00:00 → 2026-12-03T12:09:08.224693+00:00
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-03T12:27:39.987478+00:00 → 2026-12-03T13:14:14.787108+00:00
 - Commits: 0
 
 ## Files
@@ -25,7 +24,7 @@
 |---|---|---|
 | [bob-cli-s9.15.1.8](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.md) (session · 15) | ancestor | active 1, completed 10, failed 4 |
 | [bob-cli-s9.15](../../sessions/bbugyi200.athena.bob-cli-s9.15.md) (session · 3) | ancestor | active 1, completed 2 |
-| [bob-cli-s9.15.1.8.1.5.2](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.2.md) (session · 2) | bob-cli-s9.15.1.8.1.5 hood | active 2 |
+| [bob-cli-s9.15.1.8.1.5.2](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.2.md) (session · 3) | bob-cli-s9.15.1.8.1.5 hood | completed 3 |
 | [bob-cli-s9.15.1.8.1.5.3](../bbugyi200.athena.bob-cli-s9.15.1.8.1.5.3/README.md) | bob-cli-s9.15.1.8.1.5 hood | waiting |
 | [bob-cli-s9.15.1.8.1.5.4](../bbugyi200.athena.bob-cli-s9.15.1.8.1.5.4/README.md) | bob-cli-s9.15.1.8.1.5 hood | waiting |
 | [bob-cli-s9.15.1.8.1.5.land](../bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md) | bob-cli-s9.15.1.8.1.5 hood | waiting |
