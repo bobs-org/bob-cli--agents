@@ -28,6 +28,6 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-tr.1](../agents/bbugyi200.athena.bob-cli-tr.1/README.md) | bob-cli-tr hood | completed |
-| [bob-cli-tr.3](bbugyi200.athena.bob-cli-tr.3.md) (session · 4) | bob-cli-tr hood | active 1, completed 2, failed 1 |
-| [bob-cli-tr.4](../agents/bbugyi200.athena.bob-cli-tr.4/README.md) | bob-cli-tr hood | waiting |
+| [bob-cli-tr.3](bbugyi200.athena.bob-cli-tr.3.md) (session · 9) | bob-cli-tr hood | completed 6, failed 3 |
+| [bob-cli-tr.4](../agents/bbugyi200.athena.bob-cli-tr.4/README.md) | bob-cli-tr hood | completed |
 | [bob-cli-tr.land](../agents/bbugyi200.athena.bob-cli-tr.land/README.md) | bob-cli-tr hood | waiting |
