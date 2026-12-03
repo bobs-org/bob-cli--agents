@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.15.1.8.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) / bob-cli-s9.15.1.8.1.land--3
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.15.1.8.1.land--3` · **State:** active · **Source run:** `run-eea5e2c6ba83cb1ad30b24235353f1f2`
+**Global name:** `bbugyi200.athena.bob-cli-s9.15.1.8.1.land--3` · **State:** completed · **Source run:** `run-eea5e2c6ba83cb1ad30b24235353f1f2`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -11,12 +11,18 @@
 - Bead: [bob-cli-s9.15.1.8.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.15.1.8.1.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-03T00:38:51.160496+00:00
-- Commits: 0
+- Timing: 2026-12-03T00:38:51.160496+00:00 → 2026-12-03T00:47:15.428363+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`3853ce4`](https://github.com/bobs-org/bob-cli/commit/3853ce41e30aab746cfd45456bfb7a7cbe98e319) | fix(native): disambiguate vault cache modules | 2026-12-02 19:45:46 EST |
 
 ## Neighbors
 
