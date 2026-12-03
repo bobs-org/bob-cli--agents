@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.15.1.8.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) / bob-cli-s9.15.1.8.1.land--code
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.15.1.8.1.land--code` · **State:** active · **Source run:** `run-c8966cf03068a8fb013e392773221faf`
+**Global name:** `bbugyi200.athena.bob-cli-s9.15.1.8.1.land--code` · **State:** completed · **Source run:** `run-c8966cf03068a8fb013e392773221faf`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -11,8 +11,31 @@
 - Bead: [bob-cli-s9.15.1.8.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/bob-cli-s9.15.1.8.1.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-02T22:54:58.300551+00:00
+- Timing: 2026-12-02T22:54:58.300551+00:00 → 2026-12-03T00:01:15.618391+00:00
 - Commits: 0
+- Variables: [1](#variables)
+
+## Files
+
+[Chat](chat.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: bob-plugins npm test timing flakes during conflict repair, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261202175426/bob-plugins-conflict-repair-timing-fla… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: bob-plugins npm test timing flakes during conflict repair
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261202175426/bob-plugins-conflict-repair-timing-flakes-d4c8b4efecf6.md
+  ref: file:explicit:83db0e597827cefce81a1721
+  source_path: /tmp/bob-plugins-conflict-repair-timing-flakes.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
