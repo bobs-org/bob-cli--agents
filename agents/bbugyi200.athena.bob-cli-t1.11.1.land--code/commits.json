@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-7bd0d782cfaba684fd72c8aa08c12c2f"}
+{"commits":[{"committed_at":1796273325,"sha":"cf4425fb106d696d1f26e2590de203e014845306","subject":"docs(capture): register picker-hold, gap-note, and pending-preview guards"}],"schema_version":2,"source_run_id":"run-7bd0d782cfaba684fd72c8aa08c12c2f"}

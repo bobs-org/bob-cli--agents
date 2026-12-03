@@ -2,26 +2,35 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [bob-cli-t1](../users/bbugyi200/machines/athena/hoods/bob-cli-t1/README.md) / bob-cli-t1.11.1.land
 
-Owner: `bbugyi200.athena` · Hood: `bob-cli-t1` · Members: 3 · Bead: [bob-cli-t1.11.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t1/bob-cli-t1.11.1.md)
+Owner: `bbugyi200.athena` · Hood: `bob-cli-t1` · Members: 4 · Bead: [bob-cli-t1.11.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t1/bob-cli-t1.11.1.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-t1.11.1.land--code [active]"]
-  n1["bob-cli-t1.11.1.land--gate [completed]"]
+  n0["bob-cli-t1.11.1.land--mon [active]"]
+  n1["bob-cli-t1.11.1.land--code [completed]"]
   n0 --> n1
-  n2["bob-cli-t1.11.1.land--plan [active]"]
+  n2["bob-cli-t1.11.1.land--gate [completed]"]
   n0 --> n2
+  n3["bob-cli-t1.11.1.land--plan [completed]"]
+  n0 --> n3
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | bob-cli-t1.11.1.land--code | active | grok-4.6 / grok | 2026-12-03T04:13:30.217060+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | bob-cli-t1.11.1.land--mon | active | grok-4.6 / grok | 2026-12-03T04:47:46.217122+00:00 | 0 | — | — |
+| <a id="member-code"></a>code | bob-cli-t1.11.1.land--code | completed | grok-4.6 / grok | 2026-12-03T04:13:30.217060+00:00 → 2026-12-03T04:50:26.291308+00:00 | [1](../agents/bbugyi200.athena.bob-cli-t1.11.1.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.bob-cli-t1.11.1.land--code/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-t1.11.1.land--gate | completed | gpt-6-astra / codex | 2026-12-03T04:12:48.936711+00:00 → 2026-12-03T04:12:56.492867+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-t1.11.1.land--gate/chat.md) |
-| <a id="member-plan"></a>plan | bob-cli-t1.11.1.land--plan | active | gpt-6-astra / codex | 2026-12-03T04:01:38.984095+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-t1.11.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-t1.11.1.land--plan/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-t1.11.1.land--plan | completed | gpt-6-astra / codex | 2026-12-03T04:01:38.984095+00:00 → 2026-12-03T04:50:26.291308+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-t1.11.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-t1.11.1.land--plan/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | bob-cli | [`cf4425f`](https://github.com/bobs-org/bob-cli/commit/cf4425fb106d696d1f26e2590de203e014845306) | docs(capture): register picker-hold, gap-note, and pending-preview guards | 2026-12-02 23:48:45 EST |
 
 ## Neighbors
 
