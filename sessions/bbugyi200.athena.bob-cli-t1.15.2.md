@@ -2,39 +2,42 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [bob-cli-t1](../users/bbugyi200/machines/athena/hoods/bob-cli-t1/README.md) / bob-cli-t1.15.2
 
-Owner: `bbugyi200.athena` · Hood: `bob-cli-t1` · Members: 8 · Bead: [bob-cli-t1.15.2](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t1/bob-cli-t1.15.2.md)
+Owner: `bbugyi200.athena` · Hood: `bob-cli-t1` · Members: 9 · Bead: [bob-cli-t1.15.2](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t1/bob-cli-t1.15.2.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-t1.15.2--2 [completed]"]
-  n1["bob-cli-t1.15.2--3 [active]"]
+  n0["bob-cli-t1.15.2--4 [active]"]
+  n1["bob-cli-t1.15.2--2 [completed]"]
   n0 --> n1
-  n2["bob-cli-t1.15.2--mon-0 [failed]"]
+  n2["bob-cli-t1.15.2--3 [completed]"]
   n0 --> n2
-  n3["bob-cli-t1.15.2--mon-1 [failed]"]
+  n3["bob-cli-t1.15.2--mon-0 [failed]"]
   n0 --> n3
-  n4["bob-cli-t1.15.2--plan [completed]"]
+  n4["bob-cli-t1.15.2--mon-1 [failed]"]
   n0 --> n4
-  n5["bob-cli-t1.15.2--mon-2 [active]"]
+  n5["bob-cli-t1.15.2--plan [completed]"]
   n0 --> n5
-  n6["bob-cli-t1.15.2--1 [completed]"]
+  n6["bob-cli-t1.15.2--mon-2 [completed]"]
   n0 --> n6
-  n7["bob-cli-t1.15.2--mon [failed]"]
+  n7["bob-cli-t1.15.2--1 [completed]"]
   n0 --> n7
+  n8["bob-cli-t1.15.2--mon [failed]"]
+  n0 --> n8
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
+| <a id="member-4"></a>4 | bob-cli-t1.15.2--4 | active | gpt-6-luna / codex | 2026-12-03T10:10:45.315982+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-t1.15.2--4/prompt.md) | — |
 | <a id="member-2"></a>2 | bob-cli-t1.15.2--2 | completed | gpt-6-luna / codex | 2026-12-03T09:48:14.540052+00:00 → 2026-12-03T09:51:17.444728+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-t1.15.2--2/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-t1.15.2--2/chat.md) |
-| <a id="member-3"></a>3 | bob-cli-t1.15.2--3 | active | gpt-6-luna / codex | 2026-12-03T09:59:37.522071+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-t1.15.2--3/prompt.md) | — |
+| <a id="member-3"></a>3 | bob-cli-t1.15.2--3 | completed | gpt-6-luna / codex | 2026-12-03T09:59:37.522071+00:00 → 2026-12-03T10:09:42.795190+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-t1.15.2--3/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-t1.15.2--3/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | bob-cli-t1.15.2--mon-0 | failed | gpt-6-luna / codex | 2026-12-03T09:40:53.206002+00:00 → 2026-12-03T09:48:15.006138+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-t1.15.2--mon-0/chat.md) |
 | <a id="member-mon-1"></a>mon-1 | bob-cli-t1.15.2--mon-1 | failed | gpt-6-luna / codex | 2026-12-03T09:50:38.534450+00:00 → 2026-12-03T09:59:37.616311+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-t1.15.2--mon-1/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-t1.15.2--plan | completed | gpt-6-luna / codex | 2026-12-03T08:56:20.909167+00:00 → 2026-12-03T09:28:42.529408+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-t1.15.2--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-t1.15.2--plan/chat.md) |
-| <a id="member-mon-2"></a>mon-2 | bob-cli-t1.15.2--mon-2 | active | gpt-6-luna / codex | 2026-12-03T10:03:29.861258+00:00 | 0 | — | — |
+| <a id="member-mon-2"></a>mon-2 | bob-cli-t1.15.2--mon-2 | completed | gpt-6-luna / codex | 2026-12-03T10:03:29.861258+00:00 → 2026-12-03T10:10:45.354381+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-t1.15.2--mon-2/chat.md) |
 | <a id="member-1"></a>1 | bob-cli-t1.15.2--1 | completed | gpt-6-luna / codex | 2026-12-03T09:37:36.917162+00:00 → 2026-12-03T09:42:24.323188+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-t1.15.2--1/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-t1.15.2--1/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-t1.15.2--mon | failed | gpt-6-luna / codex | 2026-12-03T09:24:37.507747+00:00 → 2026-12-03T09:37:37.372390+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-t1.15.2--mon/chat.md) |
 
