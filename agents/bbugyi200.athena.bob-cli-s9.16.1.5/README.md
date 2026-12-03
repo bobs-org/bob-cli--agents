@@ -77,7 +77,7 @@
 | [bob-cli-s9.15.1.8.1.2](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.2.md) (session · 5) | bob-cli-s9 hood | completed 5 |
 | [bob-cli-s9.15.1.8.1.3](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.3.md) (session · 3) | bob-cli-s9 hood | completed 3 |
 | [bob-cli-s9.15.1.8.1.4](../bbugyi200.athena.bob-cli-s9.15.1.8.1.4/README.md) | bob-cli-s9 hood | completed |
-| [bob-cli-s9.15.1.8.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) (session · 11) | bob-cli-s9 hood | active 2, completed 6, failed 3 |
+| [bob-cli-s9.15.1.8.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) (session · 13) | bob-cli-s9 hood | active 1, completed 7, failed 5 |
 | [bob-cli-s9.15.1.land](../bbugyi200.athena.bob-cli-s9.15.1.land/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.17](../../sessions/bbugyi200.athena.bob-cli-s9.17.md) (session · 3) | bob-cli-s9 hood | completed 3 |
 | … and 10 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) | bob-cli-s9 hood | — |

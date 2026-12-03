@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-t6](../../users/bbugyi200/machines/athena/hoods/bob-cli-t6/README.md) / bob-cli-t6.7
 
-**Global name:** `bbugyi200.athena.bob-cli-t6.7` · **State:** waiting · **Source run:** `run-63b87feb163e060682218634413cfec7`
+**Global name:** `bbugyi200.athena.bob-cli-t6.7` · **State:** completed · **Source run:** `run-63b87feb163e060682218634413cfec7`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-t6
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-t6](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-t6/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 20261202170909
-- Commits: 0
+- Timing: 2026-12-03T00:44:34.955982+00:00 → 2026-12-03T01:03:31.264255+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`9ad2f2c`](https://github.com/bobs-org/bob-cli/commit/9ad2f2c88fed59467190c5b4faa251b6a2f9db28) | docs(finish): sweep vault-root docs and regenerate memory pages | 2026-12-02 20:02:26 EST |
 
 ## Neighbors
 
