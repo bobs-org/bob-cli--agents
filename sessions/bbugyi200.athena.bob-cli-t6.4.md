@@ -39,5 +39,9 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-t6.5](../agents/bbugyi200.athena.bob-cli-t6.5/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.6](../agents/bbugyi200.athena.bob-cli-t6.6/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.7](../agents/bbugyi200.athena.bob-cli-t6.7/README.md) | bob-cli-t6 hood | completed |
-| [bob-cli-t6.8](../agents/bbugyi200.athena.bob-cli-t6.8/README.md) | bob-cli-t6 hood | waiting |
+| [bob-cli-t6.8](bbugyi200.athena.bob-cli-t6.8.md) (session · 3) | bob-cli-t6 hood | active 1, completed 2 |
+| [bob-cli-t6.8.1.1](../agents/bbugyi200.athena.bob-cli-t6.8.1.1/README.md) | bob-cli-t6 hood | active |
+| [bob-cli-t6.8.1.2](../agents/bbugyi200.athena.bob-cli-t6.8.1.2/README.md) | bob-cli-t6 hood | active |
+| [bob-cli-t6.8.1.3](../agents/bbugyi200.athena.bob-cli-t6.8.1.3/README.md) | bob-cli-t6 hood | waiting |
+| [bob-cli-t6.8.1.land](../agents/bbugyi200.athena.bob-cli-t6.8.1.land/README.md) | bob-cli-t6 hood | waiting |
 | [bob-cli-t6.land](../agents/bbugyi200.athena.bob-cli-t6.land/README.md) | bob-cli-t6 hood | waiting |
