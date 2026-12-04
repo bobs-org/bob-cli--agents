@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`dbdc7d2`](https://github.com/bobs-org/bob-cli/commit/dbdc7d24b28b2e72b2a3119155800738d4ad16ec) | feat(plugins): run deploy inclusion proof in both stamp arms | 2026-11-27 13:42:45 EST |
+| — | `dbdc7d2` | feat(plugins): run deploy inclusion proof in both stamp arms | 2026-11-27 13:42:45 EST |
 
 ## Neighbors
 
@@ -32,4 +32,4 @@
 | [bob-cli-r8.1](../bbugyi200.athena.bob-cli-r8.1/README.md) | bob-cli-r8 hood | completed |
 | [bob-cli-r8.3](../../sessions/bbugyi200.athena.bob-cli-r8.3.md) (session · 5) | bob-cli-r8 hood | completed 4, failed 1 |
 | [bob-cli-r8.4](../bbugyi200.athena.bob-cli-r8.4/README.md) | bob-cli-r8 hood | completed |
-| [bob-cli-r8.land](../../sessions/bbugyi200.athena.bob-cli-r8.land.md) (session · 3) | bob-cli-r8 hood | active 1, completed 2 |
+| [bob-cli-r8.land](../../sessions/bbugyi200.athena.bob-cli-r8.land.md) (session · 3) | bob-cli-r8 hood | completed 2, dismissed 1 |

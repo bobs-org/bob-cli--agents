@@ -33,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 2 | bob-cli | [`1878531`](https://github.com/bobs-org/bob-cli/commit/187853158344f2978486c3d0164b4fe6f7040fd1) | fix(docs): replace stale gitignored mount copies instead of treating them as authored | 2026-11-27 11:24:24 EST |
+| 2 | — | `1878531` | fix(docs): replace stale gitignored mount copies instead of treating them as authored | 2026-11-27 11:24:24 EST |
 
 ## Neighbors
 
@@ -42,4 +42,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-r7.1](../agents/bbugyi200.athena.bob-cli-r7.1/README.md) | bob-cli-r7 hood | completed |
 | [bob-cli-r7.3](../agents/bbugyi200.athena.bob-cli-r7.3/README.md) | bob-cli-r7 hood | completed |
 | [bob-cli-r7.4](bbugyi200.athena.bob-cli-r7.4.md) (session · 5) | bob-cli-r7 hood | completed 5 |
-| [bob-cli-r7.land](bbugyi200.athena.bob-cli-r7.land.md) (session · 3) | bob-cli-r7 hood | active 1, completed 2 |
+| [bob-cli-r7.land](bbugyi200.athena.bob-cli-r7.land.md) (session · 3) | bob-cli-r7 hood | completed 2, dismissed 1 |

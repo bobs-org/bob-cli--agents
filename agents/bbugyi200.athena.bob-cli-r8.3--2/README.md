@@ -25,4 +25,4 @@
 | [bob-cli-r8.1](../bbugyi200.athena.bob-cli-r8.1/README.md) | bob-cli-r8 hood | completed |
 | [bob-cli-r8.2](../bbugyi200.athena.bob-cli-r8.2/README.md) | bob-cli-r8 hood | completed |
 | [bob-cli-r8.4](../bbugyi200.athena.bob-cli-r8.4/README.md) | bob-cli-r8 hood | completed |
-| [bob-cli-r8.land](../../sessions/bbugyi200.athena.bob-cli-r8.land.md) (session · 3) | bob-cli-r8 hood | active 1, completed 2 |
+| [bob-cli-r8.land](../../sessions/bbugyi200.athena.bob-cli-r8.land.md) (session · 3) | bob-cli-r8 hood | completed 2, dismissed 1 |

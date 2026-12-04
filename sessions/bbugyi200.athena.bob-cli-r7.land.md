@@ -11,7 +11,7 @@ flowchart TD
   n0["bob-cli-r7.land--mon [completed]"]
   n1["bob-cli-r7.land--gate [completed]"]
   n0 --> n1
-  n2["bob-cli-r7.land--plan [active]"]
+  n2["bob-cli-r7.land--plan [dismissed]"]
   n0 --> n2
 ```
 
@@ -21,7 +21,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-mon"></a>mon | bob-cli-r7.land--mon | completed | opus / claude | 2026-11-27T18:01:07.260535+00:00 → 2026-11-27T18:04:02.911450+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-r7.land--mon/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-r7.land--gate | completed | opus / claude | 2026-11-27T18:00:54.861737+00:00 → 2026-11-27T18:01:08.414824+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-r7.land--gate/chat.md) |
-| <a id="member-plan"></a>plan | bob-cli-r7.land--plan | active | opus / claude | 2026-11-27T17:30:17.488211+00:00 → 2026-11-27T18:01:14.409707+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-r7.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-r7.land--plan/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-r7.land--plan | dismissed | opus / claude | 2026-11-27T12:30:17.488211 → 2026-11-27T13:01:14.693630 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-r7.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-r7.land--plan/chat.md) |
 
 ## Neighbors
 

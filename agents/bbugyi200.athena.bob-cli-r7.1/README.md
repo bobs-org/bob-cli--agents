@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`2671238`](https://github.com/bobs-org/bob-cli/commit/26712382e5f1e6a38e9b819c0e4e1dc1470aa111) | fix(meetings): whitespace-insensitive WISPr dossier kicker assertion | 2026-11-27 10:34:57 EST |
+| — | `2671238` | fix(meetings): whitespace-insensitive WISPr dossier kicker assertion | 2026-11-27 10:34:57 EST |
 
 ## Neighbors
 
@@ -32,4 +32,4 @@
 | [bob-cli-r7.2](../../sessions/bbugyi200.athena.bob-cli-r7.2.md) (session · 5) | bob-cli-r7 hood | completed 4, failed 1 |
 | [bob-cli-r7.3](../bbugyi200.athena.bob-cli-r7.3/README.md) | bob-cli-r7 hood | completed |
 | [bob-cli-r7.4](../../sessions/bbugyi200.athena.bob-cli-r7.4.md) (session · 5) | bob-cli-r7 hood | completed 5 |
-| [bob-cli-r7.land](../../sessions/bbugyi200.athena.bob-cli-r7.land.md) (session · 3) | bob-cli-r7 hood | active 1, completed 2 |
+| [bob-cli-r7.land](../../sessions/bbugyi200.athena.bob-cli-r7.land.md) (session · 3) | bob-cli-r7 hood | completed 2, dismissed 1 |
