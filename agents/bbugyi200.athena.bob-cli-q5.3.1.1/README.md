@@ -31,7 +31,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-q5.3](../../sessions/bbugyi200.athena.bob-cli-q5.3.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-q5.3](../../sessions/bbugyi200.athena.bob-cli-q5.3.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [bob-cli-q5.3.1.2](../bbugyi200.athena.bob-cli-q5.3.1.2/README.md) | bob-cli-q5.3.1 hood | completed |
 | [bob-cli-q5.3.1.3](../../sessions/bbugyi200.athena.bob-cli-q5.3.1.3.md) (session · 7) | bob-cli-q5.3.1 hood | completed 6, failed 1 |
 | [bob-cli-q5.3.1.land](../../sessions/bbugyi200.athena.bob-cli-q5.3.1.land.md) (session · 3) | bob-cli-q5.3.1 hood | completed 3 |
@@ -42,14 +42,14 @@
 | [bob-cli-q5.1.1.4](../bbugyi200.athena.bob-cli-q5.1.1.4/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.1.1.5](../bbugyi200.athena.bob-cli-q5.1.1.5/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.1.1.land](../../sessions/bbugyi200.athena.bob-cli-q5.1.1.land.md) (session · 3) | bob-cli-q5 hood | completed 3 |
-| [bob-cli-q5.2](../../sessions/bbugyi200.athena.bob-cli-q5.2.md) (session · 3) | bob-cli-q5 hood | active 1, completed 2 |
+| [bob-cli-q5.2](../../sessions/bbugyi200.athena.bob-cli-q5.2.md) (session · 3) | bob-cli-q5 hood | completed 2, dismissed 1 |
 | [bob-cli-q5.2.1.1](../../sessions/bbugyi200.athena.bob-cli-q5.2.1.1.md) (session · 5) | bob-cli-q5 hood | completed 3, failed 2 |
 | [bob-cli-q5.2.1.2](../../sessions/bbugyi200.athena.bob-cli-q5.2.1.2.md) (session · 5) | bob-cli-q5 hood | completed 4, failed 1 |
 | [bob-cli-q5.2.1.2](../bbugyi200.athena.bob-cli-q5.2.1.2/README.md) | bob-cli-q5 hood | failed |
 | [bob-cli-q5.2.1.3](../bbugyi200.athena.bob-cli-q5.2.1.3/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.2.1.4](../bbugyi200.athena.bob-cli-q5.2.1.4/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.2.1.land](../../sessions/bbugyi200.athena.bob-cli-q5.2.1.land.md) (session · 3) | bob-cli-q5 hood | completed 3 |
-| [bob-cli-q5.4](../../sessions/bbugyi200.athena.bob-cli-q5.4.md) (session · 3) | bob-cli-q5 hood | active 1, completed 2 |
+| [bob-cli-q5.4](../../sessions/bbugyi200.athena.bob-cli-q5.4.md) (session · 3) | bob-cli-q5 hood | completed 2, dismissed 1 |
 | [bob-cli-q5.4.1.1](../../sessions/bbugyi200.athena.bob-cli-q5.4.1.1.md) (session · 3) | bob-cli-q5 hood | completed 2, failed 1 |
 | [bob-cli-q5.4.1.2](../bbugyi200.athena.bob-cli-q5.4.1.2/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.4.1.3](../bbugyi200.athena.bob-cli-q5.4.1.3/README.md) | bob-cli-q5 hood | completed |
@@ -75,7 +75,7 @@
 | [bob-cli-q5.7.1.2](../../sessions/bbugyi200.athena.bob-cli-q5.7.1.2.md) (session · 3) | bob-cli-q5 hood | completed 2, failed 1 |
 | [bob-cli-q5.7.1.3](../../sessions/bbugyi200.athena.bob-cli-q5.7.1.3.md) (session · 3) | bob-cli-q5 hood | completed 3 |
 | [bob-cli-q5.7.1.land](../../sessions/bbugyi200.athena.bob-cli-q5.7.1.land.md) (session · 11) | bob-cli-q5 hood | completed 9, failed 2 |
-| [bob-cli-q5.8](../../sessions/bbugyi200.athena.bob-cli-q5.8.md) (session · 3) | bob-cli-q5 hood | active 1, completed 2 |
+| [bob-cli-q5.8](../../sessions/bbugyi200.athena.bob-cli-q5.8.md) (session · 3) | bob-cli-q5 hood | completed 2, dismissed 1 |
 | [bob-cli-q5.8.1.1](../../sessions/bbugyi200.athena.bob-cli-q5.8.1.1.md) (session · 8) | bob-cli-q5 hood | completed 4, failed 4 |
 | [bob-cli-q5.8.1.2](../bbugyi200.athena.bob-cli-q5.8.1.2/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.8.1.3](../../sessions/bbugyi200.athena.bob-cli-q5.8.1.3.md) (session · 5) | bob-cli-q5 hood | completed 3, failed 2 |
