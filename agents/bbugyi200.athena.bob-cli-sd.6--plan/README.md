@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-sd](../../users/bbugyi200/machines/athena/hoods/bob-cli-sd/README.md) / [bob-cli-sd.6](../../sessions/bbugyi200.athena.bob-cli-sd.6.md) / bob-cli-sd.6--plan
 
-**Global name:** `bbugyi200.athena.bob-cli-sd.6--plan` · **State:** active · **Source run:** `run-75b974686b312ae0999aa606ee9fc0c8`
+**Global name:** `bbugyi200.athena.bob-cli-sd.6--plan` · **State:** dismissed · **Source run:** `run-75b974686b312ae0999aa606ee9fc0c8`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-sd
 
@@ -12,7 +12,7 @@
 - Epic: [bob-cli-sd](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-sd/README.md)
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-12-01T16:31:36.927870+00:00 → 2026-12-01T16:39:49.283707+00:00
+- Timing: 2026-12-01T11:31:36.927870 → 2026-12-01T11:39:49.580320
 - Commits: 0
 
 ## Files
