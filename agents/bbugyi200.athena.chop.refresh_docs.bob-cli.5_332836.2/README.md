@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [chop](../../users/bbugyi200/machines/athena/hoods/chop/README.md) / chop.refresh\_docs.bob-cli.5\_332836.2
 
-**Global name:** `bbugyi200.athena.chop.refresh_docs.bob-cli.5_332836.2` · **State:** active · **Source run:** `run-685970588ddd1c89c9d9404961bb3b54`
+**Global name:** `bbugyi200.athena.chop.refresh_docs.bob-cli.5_332836.2` · **State:** dismissed · **Source run:** `run-685970588ddd1c89c9d9404961bb3b54`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** chop
 
@@ -10,7 +10,7 @@
 
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 20261130123242
+- Timing: 2026-11-30T12:32:42
 - Commits: 0
 
 ## Files
@@ -21,7 +21,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [chop.refresh\_docs.bob-cli.5\_332836.1](../bbugyi200.athena.chop.refresh_docs.bob-cli.5_332836.1/README.md) | chop.refresh\_docs.bob-cli.5\_332836 hood | active |
+| [chop.refresh\_docs.bob-cli.5\_332836.1](../bbugyi200.athena.chop.refresh_docs.bob-cli.5_332836.1/README.md) | chop.refresh\_docs.bob-cli.5\_332836 hood | dismissed |
 | [chop.refresh\_docs.bob-cli.0\_587608.1](../../sessions/bbugyi200.athena.chop.refresh_docs.bob-cli.0_587608.1.md) (session · 5) | chop.refresh\_docs.bob-cli hood | completed 2, dismissed 1, failed 2 |
 | [chop.refresh\_docs.bob-cli.0\_587608.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.0_587608.2/README.md) | chop.refresh\_docs.bob-cli hood | dismissed |
 | [chop.refresh\_docs.bob-cli.0\_713245.1](../../sessions/bbugyi200.athena.chop.refresh_docs.bob-cli.0_713245.1.md) (session · 3) | chop.refresh\_docs.bob-cli hood | completed 2, failed 1 |
