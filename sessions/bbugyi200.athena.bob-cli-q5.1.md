@@ -11,7 +11,7 @@ flowchart TD
   n0["bob-cli-q5.1--mon [completed]"]
   n1["bob-cli-q5.1--gate [completed]"]
   n0 --> n1
-  n2["bob-cli-q5.1--plan [active]"]
+  n2["bob-cli-q5.1--plan [dismissed]"]
   n0 --> n2
 ```
 
@@ -21,7 +21,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-mon"></a>mon | bob-cli-q5.1--mon | completed | gpt-6-astra / codex | 2026-11-25T15:35:54.721005+00:00 → 2026-11-25T15:40:15.986934+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-q5.1--mon/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-q5.1--gate | completed | gpt-6-astra / codex | 2026-11-25T15:35:42.684835+00:00 → 2026-11-25T15:36:02.701504+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-q5.1--gate/chat.md) |
-| <a id="member-plan"></a>plan | bob-cli-q5.1--plan | active | gpt-6-astra / codex | 2026-11-25T15:26:19.042255+00:00 → 2026-11-25T15:36:18.584063+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-q5.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-q5.1--plan/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-q5.1--plan | dismissed | gpt-6-astra / codex | 2026-11-25T10:26:19.042255 → 2026-11-25T10:36:18.902675 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-q5.1--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-q5.1--plan/chat.md) |
 
 ## Neighbors
 
@@ -66,7 +66,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-q5.6.1.3](../agents/bbugyi200.athena.bob-cli-q5.6.1.3/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.6.1.4](../agents/bbugyi200.athena.bob-cli-q5.6.1.4/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.6.1.land](bbugyi200.athena.bob-cli-q5.6.1.land.md) (session · 9) | bob-cli-q5 hood | completed 8, failed 1 |
-| [bob-cli-q5.7](bbugyi200.athena.bob-cli-q5.7.md) (session · 3) | bob-cli-q5 hood | active 1, completed 2 |
+| [bob-cli-q5.7](bbugyi200.athena.bob-cli-q5.7.md) (session · 3) | bob-cli-q5 hood | completed 2, dismissed 1 |
 | [bob-cli-q5.7.1.1](../agents/bbugyi200.athena.bob-cli-q5.7.1.1/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.7.1.2](bbugyi200.athena.bob-cli-q5.7.1.2.md) (session · 3) | bob-cli-q5 hood | completed 2, failed 1 |
 | [bob-cli-q5.7.1.3](bbugyi200.athena.bob-cli-q5.7.1.3.md) (session · 3) | bob-cli-q5 hood | completed 3 |
