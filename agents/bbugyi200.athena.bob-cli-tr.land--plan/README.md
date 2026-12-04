@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-tr](../../users/bbugyi200/machines/athena/hoods/bob-cli-tr/README.md) / [bob-cli-tr.land](../../sessions/bbugyi200.athena.bob-cli-tr.land.md) / bob-cli-tr.land--plan
 
-**Global name:** `bbugyi200.athena.bob-cli-tr.land--plan` · **State:** active · **Source run:** `run-b49e89586341b161890b8a87fbb27601`
+**Global name:** `bbugyi200.athena.bob-cli-tr.land--plan` · **State:** dismissed · **Source run:** `run-b49e89586341b161890b8a87fbb27601`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-tr
 
@@ -11,7 +11,7 @@
 - Bead: [bob-cli-tr](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-tr/README.md)
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-12-03T19:10:26.508062+00:00
+- Timing: 2026-12-03T14:10:26.508062 → 2026-12-03T15:51:57.719785
 - Commits: 0
 
 ## Files

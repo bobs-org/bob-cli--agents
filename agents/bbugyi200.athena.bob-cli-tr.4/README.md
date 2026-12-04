@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`c37870e`](https://github.com/bobs-org/bob-cli/commit/c37870e7bf058695724feb06c1a39d95101f818a) | docs(gap-time): record the channel ribbon and start-now decision | 2026-12-03 14:09:10 EST |
+| — | `c37870e` | docs(gap-time): record the channel ribbon and start-now decision | 2026-12-03 14:09:10 EST |
 
 ## Neighbors
 
@@ -32,4 +32,4 @@
 | [bob-cli-tr.1](../bbugyi200.athena.bob-cli-tr.1/README.md) | bob-cli-tr hood | completed |
 | [bob-cli-tr.2](../../sessions/bbugyi200.athena.bob-cli-tr.2.md) (session · 3) | bob-cli-tr hood | completed 3 |
 | [bob-cli-tr.3](../../sessions/bbugyi200.athena.bob-cli-tr.3.md) (session · 9) | bob-cli-tr hood | completed 6, failed 3 |
-| [bob-cli-tr.land](../../sessions/bbugyi200.athena.bob-cli-tr.land.md) (session · 3) | bob-cli-tr hood | active 2, completed 1 |
+| [bob-cli-tr.land](../../sessions/bbugyi200.athena.bob-cli-tr.land.md) (session · 3) | bob-cli-tr hood | completed 2, dismissed 1 |

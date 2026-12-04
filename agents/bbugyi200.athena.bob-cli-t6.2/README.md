@@ -24,7 +24,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`f68df80`](https://github.com/bobs-org/bob-cli/commit/f68df80000eda47fd45e831d402adf2932fe31c1) | docs(memory): add Root Card glossary and vault-root path-canonical decision | 2026-12-02 17:57:41 EST |
+| — | `f68df80` | docs(memory): add Root Card glossary and vault-root path-canonical decision | 2026-12-02 17:57:41 EST |
 
 ## Variables
 
@@ -67,7 +67,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [bob-cli-t6.5](../bbugyi200.athena.bob-cli-t6.5/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.6](../bbugyi200.athena.bob-cli-t6.6/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.7](../bbugyi200.athena.bob-cli-t6.7/README.md) | bob-cli-t6 hood | completed |
-| [bob-cli-t6.8](../../sessions/bbugyi200.athena.bob-cli-t6.8.md) (session · 3) | bob-cli-t6 hood | active 1, completed 2 |
+| [bob-cli-t6.8](../../sessions/bbugyi200.athena.bob-cli-t6.8.md) (session · 3) | bob-cli-t6 hood | completed 2, dismissed 1 |
 | [bob-cli-t6.8.1.1](../bbugyi200.athena.bob-cli-t6.8.1.1/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.8.1.2](../bbugyi200.athena.bob-cli-t6.8.1.2/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.8.1.3](../../sessions/bbugyi200.athena.bob-cli-t6.8.1.3.md) (session · 3) | bob-cli-t6 hood | completed 3 |

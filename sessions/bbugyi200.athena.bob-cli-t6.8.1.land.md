@@ -33,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | bob-cli | [`e8c5aa7`](https://github.com/bobs-org/bob-cli/commit/e8c5aa74eaff0d893f3283f0b0f3e5dd3fa91a31) | test(areas): re-root CLI fixture expectations | 2026-12-03 06:56:25 EST |
+| code | — | `e8c5aa7` | test(areas): re-root CLI fixture expectations | 2026-12-03 06:56:25 EST |
 
 ## Variables
 
@@ -60,7 +60,7 @@ Values are truncated for display; see each member's agent meta.json for the full
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-t6.8](bbugyi200.athena.bob-cli-t6.8.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-t6.8](bbugyi200.athena.bob-cli-t6.8.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [bob-cli-t6.8.1.1](../agents/bbugyi200.athena.bob-cli-t6.8.1.1/README.md) | bob-cli-t6.8.1 hood | completed |
 | [bob-cli-t6.8.1.2](../agents/bbugyi200.athena.bob-cli-t6.8.1.2/README.md) | bob-cli-t6.8.1 hood | completed |
 | [bob-cli-t6.8.1.3](bbugyi200.athena.bob-cli-t6.8.1.3.md) (session · 3) | bob-cli-t6.8.1 hood | completed 3 |

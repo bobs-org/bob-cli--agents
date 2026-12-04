@@ -22,13 +22,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`e43c9a6`](https://github.com/bobs-org/bob-cli/commit/e43c9a6c4af926238d97424b49f63840c3dc6397) | chore(dev): let bob-host-currency find bob in ~/.cargo/bin over SSH | 2026-12-03 04:34:18 EST |
+| — | `e43c9a6` | chore(dev): let bob-host-currency find bob in ~/.cargo/bin over SSH | 2026-12-03 04:34:18 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-t6.8](../../sessions/bbugyi200.athena.bob-cli-t6.8.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-t6.8](../../sessions/bbugyi200.athena.bob-cli-t6.8.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [bob-cli-t6.8.1.1](../bbugyi200.athena.bob-cli-t6.8.1.1/README.md) | bob-cli-t6.8.1 hood | completed |
 | [bob-cli-t6.8.1.2](../bbugyi200.athena.bob-cli-t6.8.1.2/README.md) | bob-cli-t6.8.1 hood | completed |
 | [bob-cli-t6.8.1.land](../../sessions/bbugyi200.athena.bob-cli-t6.8.1.land.md) (session · 5) | bob-cli-t6.8.1 hood | completed 5 |

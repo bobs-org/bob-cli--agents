@@ -48,4 +48,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-tr.1](../agents/bbugyi200.athena.bob-cli-tr.1/README.md) | bob-cli-tr hood | completed |
 | [bob-cli-tr.2](bbugyi200.athena.bob-cli-tr.2.md) (session · 3) | bob-cli-tr hood | completed 3 |
 | [bob-cli-tr.4](../agents/bbugyi200.athena.bob-cli-tr.4/README.md) | bob-cli-tr hood | completed |
-| [bob-cli-tr.land](bbugyi200.athena.bob-cli-tr.land.md) (session · 3) | bob-cli-tr hood | active 2, completed 1 |
+| [bob-cli-tr.land](bbugyi200.athena.bob-cli-tr.land.md) (session · 3) | bob-cli-tr hood | completed 2, dismissed 1 |

@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`ad296c2`](https://github.com/bobs-org/bob-cli/commit/ad296c2bab952c18829a39f5b4d2c13075156466) | feat(areas)!: root the area graph at the vault root root.md | 2026-12-02 21:33:35 EST |
+| — | `ad296c2` | feat(areas)!: root the area graph at the vault root root.md | 2026-12-02 21:33:35 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-t6.8](../../sessions/bbugyi200.athena.bob-cli-t6.8.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-t6.8](../../sessions/bbugyi200.athena.bob-cli-t6.8.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [bob-cli-t6.8.1.2](../bbugyi200.athena.bob-cli-t6.8.1.2/README.md) | bob-cli-t6.8.1 hood | completed |
 | [bob-cli-t6.8.1.3](../../sessions/bbugyi200.athena.bob-cli-t6.8.1.3.md) (session · 3) | bob-cli-t6.8.1 hood | completed 3 |
 | [bob-cli-t6.8.1.3](../bbugyi200.athena.bob-cli-t6.8.1.3/README.md) | bob-cli-t6.8.1 hood | completed |

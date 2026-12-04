@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`93ffd7a`](https://github.com/bobs-org/bob-cli/commit/93ffd7ad392bbc6be48ef32f58853bca6c2335cc) | feat(capture): emit day\_span.start\_now projection for bare = starts | 2026-12-03 10:45:22 EST |
+| — | `93ffd7a` | feat(capture): emit day\_span.start\_now projection for bare = starts | 2026-12-03 10:45:22 EST |
 
 ## Neighbors
 
@@ -32,4 +32,4 @@
 | [bob-cli-tr.2](../../sessions/bbugyi200.athena.bob-cli-tr.2.md) (session · 3) | bob-cli-tr hood | completed 3 |
 | [bob-cli-tr.3](../../sessions/bbugyi200.athena.bob-cli-tr.3.md) (session · 9) | bob-cli-tr hood | completed 6, failed 3 |
 | [bob-cli-tr.4](../bbugyi200.athena.bob-cli-tr.4/README.md) | bob-cli-tr hood | completed |
-| [bob-cli-tr.land](../../sessions/bbugyi200.athena.bob-cli-tr.land.md) (session · 3) | bob-cli-tr hood | active 2, completed 1 |
+| [bob-cli-tr.land](../../sessions/bbugyi200.athena.bob-cli-tr.land.md) (session · 3) | bob-cli-tr hood | completed 2, dismissed 1 |

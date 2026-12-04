@@ -22,13 +22,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`9a592c4`](https://github.com/bobs-org/bob-cli/commit/9a592c46925eca70d389c6c940cce87da6f1414d) | docs(memory): record areas-hang-from-the-vault-root after the vault re-root | 2026-12-03 06:07:07 EST |
+| — | `9a592c4` | docs(memory): record areas-hang-from-the-vault-root after the vault re-root | 2026-12-03 06:07:07 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-t6.8](../../sessions/bbugyi200.athena.bob-cli-t6.8.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-t6.8](../../sessions/bbugyi200.athena.bob-cli-t6.8.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [bob-cli-t6.8.1.1](../bbugyi200.athena.bob-cli-t6.8.1.1/README.md) | bob-cli-t6.8.1 hood | completed |
 | [bob-cli-t6.8.1.2](../bbugyi200.athena.bob-cli-t6.8.1.2/README.md) | bob-cli-t6.8.1 hood | completed |
 | [bob-cli-t6.8.1.land](../../sessions/bbugyi200.athena.bob-cli-t6.8.1.land.md) (session · 5) | bob-cli-t6.8.1 hood | completed 5 |

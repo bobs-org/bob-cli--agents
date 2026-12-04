@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`1b566fd`](https://github.com/bobs-org/bob-cli/commit/1b566fd65944fc8fcb46f2116ebc337c38e04ccd) | chore(vault-root): point the temporary \[\[org\]\] allowance at its follow-up task | 2026-12-03 08:01:47 EST |
+| — | `1b566fd` | chore(vault-root): point the temporary \[\[org\]\] allowance at its follow-up task | 2026-12-03 08:01:47 EST |
 
 ## Variables
 
@@ -55,7 +55,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [bob-cli-t6.5](../bbugyi200.athena.bob-cli-t6.5/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.6](../bbugyi200.athena.bob-cli-t6.6/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.7](../bbugyi200.athena.bob-cli-t6.7/README.md) | bob-cli-t6 hood | completed |
-| [bob-cli-t6.8](../../sessions/bbugyi200.athena.bob-cli-t6.8.md) (session · 3) | bob-cli-t6 hood | active 1, completed 2 |
+| [bob-cli-t6.8](../../sessions/bbugyi200.athena.bob-cli-t6.8.md) (session · 3) | bob-cli-t6 hood | completed 2, dismissed 1 |
 | [bob-cli-t6.8.1.1](../bbugyi200.athena.bob-cli-t6.8.1.1/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.8.1.2](../bbugyi200.athena.bob-cli-t6.8.1.2/README.md) | bob-cli-t6 hood | completed |
 | [bob-cli-t6.8.1.3](../../sessions/bbugyi200.athena.bob-cli-t6.8.1.3.md) (session · 3) | bob-cli-t6 hood | completed 3 |

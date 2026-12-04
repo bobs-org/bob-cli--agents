@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-tr](../../users/bbugyi200/machines/athena/hoods/bob-cli-tr/README.md) / [bob-cli-tr.land](../../sessions/bbugyi200.athena.bob-cli-tr.land.md) / bob-cli-tr.land--code
 
-**Global name:** `bbugyi200.athena.bob-cli-tr.land--code` · **State:** active · **Source run:** `run-183927d79db37933ca343d21145b4f4a`
+**Global name:** `bbugyi200.athena.bob-cli-tr.land--code` · **State:** completed · **Source run:** `run-183927d79db37933ca343d21145b4f4a`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-tr
 
@@ -11,7 +11,7 @@
 - Bead: [bob-cli-tr](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-tr/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-12-03T19:20:59.236875+00:00
+- Timing: 2026-12-03T19:20:59.236875+00:00 → 2026-12-03T20:51:57.424533+00:00
 - Commits: 0
 
 ## Neighbors
