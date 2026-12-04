@@ -11,7 +11,7 @@ flowchart TD
   n0["bob-cli-q5.5--gate [completed]"]
   n1["bob-cli-q5.5--mon [completed]"]
   n0 --> n1
-  n2["bob-cli-q5.5--plan [active]"]
+  n2["bob-cli-q5.5--plan [dismissed]"]
   n0 --> n2
 ```
 
@@ -21,7 +21,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-gate"></a>gate | bob-cli-q5.5--gate | completed | gpt-6-astra / codex | 2026-11-26T20:36:33.383201+00:00 → 2026-11-26T20:36:59.773363+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-q5.5--gate/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-q5.5--mon | completed | gpt-6-astra / codex | 2026-11-26T20:36:57.000157+00:00 → 2026-11-26T20:40:57.131160+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-q5.5--mon/chat.md) |
-| <a id="member-plan"></a>plan | bob-cli-q5.5--plan | active | gpt-6-astra / codex | 2026-11-26T20:18:59.587146+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-q5.5--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-q5.5--plan/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-q5.5--plan | dismissed | gpt-6-astra / codex | 2026-11-26T15:18:59.587146 → 2026-11-26T15:37:15.246190 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-q5.5--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-q5.5--plan/chat.md) |
 
 ## Neighbors
 
