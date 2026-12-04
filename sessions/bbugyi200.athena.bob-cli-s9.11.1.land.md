@@ -52,7 +52,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s9.10.1.8](../agents/bbugyi200.athena.bob-cli-s9.10.1.8/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.10.1.land](bbugyi200.athena.bob-cli-s9.10.1.land.md) (session · 3) | bob-cli-s9 hood | completed 3 |
 | [bob-cli-s9.12](bbugyi200.athena.bob-cli-s9.12.md) (session · 3) | bob-cli-s9 hood | completed 2, failed 1 |
-| [bob-cli-s9.13](bbugyi200.athena.bob-cli-s9.13.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
+| [bob-cli-s9.13](bbugyi200.athena.bob-cli-s9.13.md) (session · 3) | bob-cli-s9 hood | completed 2, dismissed 1 |
 | [bob-cli-s9.13.1.1](bbugyi200.athena.bob-cli-s9.13.1.1.md) (session · 5) | bob-cli-s9 hood | completed 3, failed 2 |
 | [bob-cli-s9.13.1.2](../agents/bbugyi200.athena.bob-cli-s9.13.1.2/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.13.1.3](bbugyi200.athena.bob-cli-s9.13.1.3.md) (session · 12) | bob-cli-s9 hood | active 1, completed 6, failed 5 |

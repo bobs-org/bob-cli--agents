@@ -81,7 +81,7 @@ Values are truncated for display; see each member's agent meta.json for the full
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-s9.13](bbugyi200.athena.bob-cli-s9.13.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-s9.13](bbugyi200.athena.bob-cli-s9.13.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [bob-cli-s9.13.1.1](bbugyi200.athena.bob-cli-s9.13.1.1.md) (session · 5) | bob-cli-s9.13.1 hood | completed 3, failed 2 |
 | [bob-cli-s9.13.1.2](../agents/bbugyi200.athena.bob-cli-s9.13.1.2/README.md) | bob-cli-s9.13.1 hood | completed |
 | [bob-cli-s9.13.1.land](bbugyi200.athena.bob-cli-s9.13.1.land.md) (session · 36) | bob-cli-s9.13.1 hood | active 1, completed 24, failed 11 |
