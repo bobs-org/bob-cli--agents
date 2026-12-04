@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | bob-cli | [`35522a4`](https://github.com/bobs-org/bob-cli/commit/35522a4ebaf9b26a72bcba5222b04bbbf5c90b01) | perf(cache): skip unchanged envelope rewrites and finish stats coverage | 2026-12-01 08:44:53 EST |
+| code | — | `35522a4` | perf(cache): skip unchanged envelope rewrites and finish stats coverage | 2026-12-01 08:44:53 EST |
 
 ## Variables
 
@@ -104,7 +104,7 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [bob-cli-s9.15.1.8.1.5.3](bbugyi200.athena.bob-cli-s9.15.1.8.1.5.3.md) (session · 5) | bob-cli-s9 hood | completed 4, failed 1 |
 | [bob-cli-s9.15.1.8.1.5.4](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.4/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.8.1.5.land](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md) | bob-cli-s9 hood | completed |
-| [bob-cli-s9.15.1.8.1.land](bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) (session · 18) | bob-cli-s9 hood | active 2, completed 10, failed 6 |
+| [bob-cli-s9.15.1.8.1.land](bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) (session · 18) | bob-cli-s9 hood | active 1, completed 10, dismissed 1, failed 6 |
 | [bob-cli-s9.15.1.land](../agents/bbugyi200.athena.bob-cli-s9.15.1.land/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.16](bbugyi200.athena.bob-cli-s9.16.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
 | [bob-cli-s9.16.1.1](bbugyi200.athena.bob-cli-s9.16.1.1.md) (session · 4) | bob-cli-s9 hood | completed 3, failed 1 |

@@ -63,10 +63,10 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| plan | bob-cli | [`e7d91c1`](https://github.com/bobs-org/bob-cli/commit/e7d91c19fa7f9f2017906f727e604fbfeb1fac1f) | feat(capture): reuse cached snapshot facts for targets | 2026-12-01 00:52:15 EST |
-| 2 | bob-cli | [`ac7ebee`](https://github.com/bobs-org/bob-cli/commit/ac7ebee994f5cea6c60356ee2c663a230af06dd2) | test(capture): fix notebook policy test arguments | 2026-12-01 01:15:06 EST |
-| 6 | bob-cli | [`0594490`](https://github.com/bobs-org/bob-cli/commit/059449053911a6788875a5e9e5bd9657ff1fceab) | fix(capture): skip non-task routes in related calibration | 2026-12-01 02:41:54 EST |
-| — | bob-cli | [`7932d53`](https://github.com/bobs-org/bob-cli/commit/7932d5318a29971ae348a5c0cd48e8b3303337ab) | perf(cache): parse read-only cache misses like bypass | 2026-12-01 07:11:33 EST |
+| plan | — | `e7d91c1` | feat(capture): reuse cached snapshot facts for targets | 2026-12-01 00:52:15 EST |
+| 2 | — | `ac7ebee` | test(capture): fix notebook policy test arguments | 2026-12-01 01:15:06 EST |
+| 6 | — | `0594490` | fix(capture): skip non-task routes in related calibration | 2026-12-01 02:41:54 EST |
+| — | — | `7932d53` | perf(cache): parse read-only cache misses like bypass | 2026-12-01 07:11:33 EST |
 
 ## Neighbors
 
@@ -121,7 +121,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s9.15.1.8.1.5.3](bbugyi200.athena.bob-cli-s9.15.1.8.1.5.3.md) (session · 5) | bob-cli-s9 hood | completed 4, failed 1 |
 | [bob-cli-s9.15.1.8.1.5.4](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.4/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.8.1.5.land](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md) | bob-cli-s9 hood | completed |
-| [bob-cli-s9.15.1.8.1.land](bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) (session · 18) | bob-cli-s9 hood | active 2, completed 10, failed 6 |
+| [bob-cli-s9.15.1.8.1.land](bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) (session · 18) | bob-cli-s9 hood | active 1, completed 10, dismissed 1, failed 6 |
 | [bob-cli-s9.15.1.land](../agents/bbugyi200.athena.bob-cli-s9.15.1.land/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.16](bbugyi200.athena.bob-cli-s9.16.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
 | [bob-cli-s9.16.1.1](bbugyi200.athena.bob-cli-s9.16.1.1.md) (session · 4) | bob-cli-s9 hood | completed 3, failed 1 |

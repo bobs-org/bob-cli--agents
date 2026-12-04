@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-s9](../../users/bbugyi200/machines/athena/hoods/bob-cli-s9/README.md) / [bob-cli-s9.10](../../sessions/bbugyi200.athena.bob-cli-s9.10.md) / bob-cli-s9.10--plan
 
-**Global name:** `bbugyi200.athena.bob-cli-s9.10--plan` · **State:** active · **Source run:** `run-18440df3f698dd735ffb30f9d9690564`
+**Global name:** `bbugyi200.athena.bob-cli-s9.10--plan` · **State:** dismissed · **Source run:** `run-18440df3f698dd735ffb30f9d9690564`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-s9
 
@@ -12,7 +12,7 @@
 - Epic: [bob-cli-s9](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-s9/README.md)
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-11-30T23:19:50.841328+00:00 → 2026-11-30T23:29:57.984425+00:00
+- Timing: 2026-11-30T18:19:50.841328 → 2026-11-30T18:29:58.270034
 - Commits: 0
 
 ## Files
@@ -73,7 +73,7 @@
 | [bob-cli-s9.15.1.8.1.5.3](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.3.md) (session · 5) | bob-cli-s9 hood | completed 4, failed 1 |
 | [bob-cli-s9.15.1.8.1.5.4](../bbugyi200.athena.bob-cli-s9.15.1.8.1.5.4/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.8.1.5.land](../bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md) | bob-cli-s9 hood | completed |
-| [bob-cli-s9.15.1.8.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) (session · 18) | bob-cli-s9 hood | active 2, completed 10, failed 6 |
+| [bob-cli-s9.15.1.8.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) (session · 18) | bob-cli-s9 hood | active 1, completed 10, dismissed 1, failed 6 |
 | [bob-cli-s9.15.1.land](../bbugyi200.athena.bob-cli-s9.15.1.land/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.16](../../sessions/bbugyi200.athena.bob-cli-s9.16.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
 | [bob-cli-s9.16.1.1](../../sessions/bbugyi200.athena.bob-cli-s9.16.1.1.md) (session · 4) | bob-cli-s9 hood | completed 3, failed 1 |

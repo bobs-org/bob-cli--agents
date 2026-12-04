@@ -23,14 +23,14 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`8ab7f02`](https://github.com/bobs-org/bob-cli/commit/8ab7f0282a0837f26becc7f1d967ede1a97c5281) | docs(mail-link-marks): note the minute freshness window for activation revalidation | 2026-11-30 10:53:23 EST |
+| — | `8ab7f02` | docs(mail-link-marks): note the minute freshness window for activation revalidation | 2026-11-30 10:53:23 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-s9.1](../../sessions/bbugyi200.athena.bob-cli-s9.1.md) (session · 7) | bob-cli-s9 hood | completed 5, failed 2 |
-| [bob-cli-s9.10](../../sessions/bbugyi200.athena.bob-cli-s9.10.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
+| [bob-cli-s9.10](../../sessions/bbugyi200.athena.bob-cli-s9.10.md) (session · 3) | bob-cli-s9 hood | completed 2, dismissed 1 |
 | [bob-cli-s9.10](../bbugyi200.athena.bob-cli-s9.10/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.10.1.1](../bbugyi200.athena.bob-cli-s9.10.1.1/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.10.1.2](../bbugyi200.athena.bob-cli-s9.10.1.2/README.md) | bob-cli-s9 hood | completed |

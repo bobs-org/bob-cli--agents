@@ -22,7 +22,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`07baa52`](https://github.com/bobs-org/bob-cli/commit/07baa5291f2ce7b476b405bb9ffd20f9a0f70be6) | test(stats): keep cache parity helpers test-local | 2026-11-30 23:19:54 EST |
+| — | `07baa52` | test(stats): keep cache parity helpers test-local | 2026-11-30 23:19:54 EST |
 
 ## Neighbors
 
@@ -78,7 +78,7 @@
 | [bob-cli-s9.15.1.8.1.5.3](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.3.md) (session · 5) | bob-cli-s9 hood | completed 4, failed 1 |
 | [bob-cli-s9.15.1.8.1.5.4](../bbugyi200.athena.bob-cli-s9.15.1.8.1.5.4/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.8.1.5.land](../bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md) | bob-cli-s9 hood | completed |
-| [bob-cli-s9.15.1.8.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) (session · 18) | bob-cli-s9 hood | active 2, completed 10, failed 6 |
+| [bob-cli-s9.15.1.8.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) (session · 18) | bob-cli-s9 hood | active 1, completed 10, dismissed 1, failed 6 |
 | [bob-cli-s9.15.1.land](../bbugyi200.athena.bob-cli-s9.15.1.land/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.16](../../sessions/bbugyi200.athena.bob-cli-s9.16.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
 | [bob-cli-s9.16.1.1](../../sessions/bbugyi200.athena.bob-cli-s9.16.1.1.md) (session · 4) | bob-cli-s9 hood | completed 3, failed 1 |

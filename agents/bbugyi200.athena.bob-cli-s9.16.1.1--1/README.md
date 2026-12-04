@@ -68,7 +68,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [bob-cli-s9.16.1.6](../../sessions/bbugyi200.athena.bob-cli-s9.16.1.6.md) (session · 3) | bob-cli-s9.16.1 hood | completed 3 |
 | [bob-cli-s9.16.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.16.1.land.md) (session · 5) | bob-cli-s9.16.1 hood | completed 5 |
 | [bob-cli-s9.1](../../sessions/bbugyi200.athena.bob-cli-s9.1.md) (session · 7) | bob-cli-s9 hood | completed 5, failed 2 |
-| [bob-cli-s9.10](../../sessions/bbugyi200.athena.bob-cli-s9.10.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
+| [bob-cli-s9.10](../../sessions/bbugyi200.athena.bob-cli-s9.10.md) (session · 3) | bob-cli-s9 hood | completed 2, dismissed 1 |
 | [bob-cli-s9.10](../bbugyi200.athena.bob-cli-s9.10/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.10.1.1](../bbugyi200.athena.bob-cli-s9.10.1.1/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.10.1.2](../bbugyi200.athena.bob-cli-s9.10.1.2/README.md) | bob-cli-s9 hood | completed |

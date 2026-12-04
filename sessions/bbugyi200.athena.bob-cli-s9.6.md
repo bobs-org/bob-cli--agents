@@ -27,14 +27,14 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 1 | bob-cli | [`84f1793`](https://github.com/bobs-org/bob-cli/commit/84f1793ac31687fa8417a268647ca0813a28ec43) | feat(plugins): retire stamped leftover plugin folders on sync | 2026-11-30 11:29:47 EST |
+| 1 | — | `84f1793` | feat(plugins): retire stamped leftover plugin folders on sync | 2026-11-30 11:29:47 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-s9.1](bbugyi200.athena.bob-cli-s9.1.md) (session · 7) | bob-cli-s9 hood | completed 5, failed 2 |
-| [bob-cli-s9.10](bbugyi200.athena.bob-cli-s9.10.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
+| [bob-cli-s9.10](bbugyi200.athena.bob-cli-s9.10.md) (session · 3) | bob-cli-s9 hood | completed 2, dismissed 1 |
 | [bob-cli-s9.10](../agents/bbugyi200.athena.bob-cli-s9.10/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.10.1.1](../agents/bbugyi200.athena.bob-cli-s9.10.1.1/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.10.1.2](../agents/bbugyi200.athena.bob-cli-s9.10.1.2/README.md) | bob-cli-s9 hood | completed |

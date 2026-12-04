@@ -24,8 +24,8 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`4fe01f6`](https://github.com/bobs-org/bob-cli/commit/4fe01f61a0736de5a1472926f0ccd44fd897ef9f) | docs(capture): index relation label spelling for search | 2026-11-30 21:20:30 EST |
-| bob-cli | [`4585fac`](https://github.com/bobs-org/bob-cli/commit/4585fac7ccce54354ef23841d1256aac6ad3d91f) | feat(cache): add shared vault fact cache core | 2026-11-30 21:32:51 EST |
+| — | `4fe01f6` | docs(capture): index relation label spelling for search | 2026-11-30 21:20:30 EST |
+| — | `4585fac` | feat(cache): add shared vault fact cache core | 2026-11-30 21:32:51 EST |
 
 ## Variables
 
@@ -100,7 +100,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [bob-cli-s9.15.1.8.1.5.3](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.3.md) (session · 5) | bob-cli-s9 hood | completed 4, failed 1 |
 | [bob-cli-s9.15.1.8.1.5.4](../bbugyi200.athena.bob-cli-s9.15.1.8.1.5.4/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.8.1.5.land](../bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md) | bob-cli-s9 hood | completed |
-| [bob-cli-s9.15.1.8.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) (session · 18) | bob-cli-s9 hood | active 2, completed 10, failed 6 |
+| [bob-cli-s9.15.1.8.1.land](../../sessions/bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) (session · 18) | bob-cli-s9 hood | active 1, completed 10, dismissed 1, failed 6 |
 | [bob-cli-s9.15.1.land](../bbugyi200.athena.bob-cli-s9.15.1.land/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.16](../../sessions/bbugyi200.athena.bob-cli-s9.16.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
 | [bob-cli-s9.16.1.1](../../sessions/bbugyi200.athena.bob-cli-s9.16.1.1.md) (session · 4) | bob-cli-s9 hood | completed 3, failed 1 |

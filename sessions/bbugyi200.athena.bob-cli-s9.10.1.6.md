@@ -57,12 +57,12 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| plan | bob-cli | [`68f96b6`](https://github.com/bobs-org/bob-cli/commit/68f96b62bcc2c5959c8d8b5cf632a8bf89003fa1) | feat(stats): cache stats inputs for reports | 2026-11-30 22:29:33 EST |
-| 1 | bob-cli | [`a506f06`](https://github.com/bobs-org/bob-cli/commit/a506f0689dd2beaa69d3697c3a6bddd074361096) | test(stats): fix stats cache parity harness | 2026-11-30 22:43:12 EST |
-| 2 | bob-cli | [`3126f74`](https://github.com/bobs-org/bob-cli/commit/3126f743c8b11fb2fc38628b76584cb30ac3966a) | test(stats): keep parity helpers scoped to stats integration test | 2026-11-30 22:55:24 EST |
-| 3 | bob-cli | [`896c548`](https://github.com/bobs-org/bob-cli/commit/896c548d0b2bbb5029aaa25101dcfb721d16590d) | test(stats): keep cache parity helpers test-local | 2026-11-30 23:10:44 EST |
-| 4 | bob-cli | [`07baa52`](https://github.com/bobs-org/bob-cli/commit/07baa5291f2ce7b476b405bb9ffd20f9a0f70be6) | test(stats): keep cache parity helpers test-local | 2026-11-30 23:19:54 EST |
-| 5 | bob-cli | [`c8e1ecc`](https://github.com/bobs-org/bob-cli/commit/c8e1ecc2b887bfe5992471c77e17a1eae310b75e) | test(stats): keep cache parity helpers test-local. | 2026-11-30 23:29:12 EST |
+| plan | — | `68f96b6` | feat(stats): cache stats inputs for reports | 2026-11-30 22:29:33 EST |
+| 1 | — | `a506f06` | test(stats): fix stats cache parity harness | 2026-11-30 22:43:12 EST |
+| 2 | — | `3126f74` | test(stats): keep parity helpers scoped to stats integration test | 2026-11-30 22:55:24 EST |
+| 3 | — | `896c548` | test(stats): keep cache parity helpers test-local | 2026-11-30 23:10:44 EST |
+| 4 | — | `07baa52` | test(stats): keep cache parity helpers test-local | 2026-11-30 23:19:54 EST |
+| 5 | — | `c8e1ecc` | test(stats): keep cache parity helpers test-local. | 2026-11-30 23:29:12 EST |
 
 ## Neighbors
 
@@ -118,7 +118,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s9.15.1.8.1.5.3](bbugyi200.athena.bob-cli-s9.15.1.8.1.5.3.md) (session · 5) | bob-cli-s9 hood | completed 4, failed 1 |
 | [bob-cli-s9.15.1.8.1.5.4](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.4/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.15.1.8.1.5.land](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.5.land/README.md) | bob-cli-s9 hood | completed |
-| [bob-cli-s9.15.1.8.1.land](bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) (session · 18) | bob-cli-s9 hood | active 2, completed 10, failed 6 |
+| [bob-cli-s9.15.1.8.1.land](bbugyi200.athena.bob-cli-s9.15.1.8.1.land.md) (session · 18) | bob-cli-s9 hood | active 1, completed 10, dismissed 1, failed 6 |
 | [bob-cli-s9.15.1.land](../agents/bbugyi200.athena.bob-cli-s9.15.1.land/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.16](bbugyi200.athena.bob-cli-s9.16.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
 | [bob-cli-s9.16.1.1](bbugyi200.athena.bob-cli-s9.16.1.1.md) (session · 4) | bob-cli-s9 hood | completed 3, failed 1 |

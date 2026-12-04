@@ -27,14 +27,14 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 1 | bob-cli | [`b54acdd`](https://github.com/bobs-org/bob-cli/commit/b54acddfb8632461d8e71a93548300e0f993deda) | feat(tick): add dirty-input gates to tick commands | 2026-11-30 20:31:05 EST |
+| 1 | — | `b54acdd` | feat(tick): add dirty-input gates to tick commands | 2026-11-30 20:31:05 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-s9.1](bbugyi200.athena.bob-cli-s9.1.md) (session · 7) | bob-cli-s9 hood | completed 5, failed 2 |
-| [bob-cli-s9.10](bbugyi200.athena.bob-cli-s9.10.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
+| [bob-cli-s9.10](bbugyi200.athena.bob-cli-s9.10.md) (session · 3) | bob-cli-s9 hood | completed 2, dismissed 1 |
 | [bob-cli-s9.10](../agents/bbugyi200.athena.bob-cli-s9.10/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.10.1.1](../agents/bbugyi200.athena.bob-cli-s9.10.1.1/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.10.1.2](../agents/bbugyi200.athena.bob-cli-s9.10.1.2/README.md) | bob-cli-s9 hood | completed |

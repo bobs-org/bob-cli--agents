@@ -17,7 +17,7 @@ flowchart TD
   n0 --> n3
   n4["bob-cli-s9.15.1.8.1.land--mon-2 [failed]"]
   n0 --> n4
-  n5["bob-cli-s9.15.1.8.1.land--plan [active]"]
+  n5["bob-cli-s9.15.1.8.1.land--plan [dismissed]"]
   n0 --> n5
   n6["bob-cli-s9.15.1.8.1.land--mon-3 [failed]"]
   n0 --> n6
@@ -54,7 +54,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-2"></a>2 | bob-cli-s9.15.1.8.1.land--2 | completed | gpt-6-luna / codex | 2026-12-03T00:11:39.860108+00:00 → 2026-12-03T00:37:29.071145+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.land--2/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.land--2/chat.md) |
 | <a id="member-6"></a>6 | bob-cli-s9.15.1.8.1.land--6 | completed | gpt-6-luna / codex | 2026-12-03T01:15:24.296607+00:00 → 2026-12-03T01:20:23.744447+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.land--6/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.land--6/chat.md) |
 | <a id="member-mon-2"></a>mon-2 | bob-cli-s9.15.1.8.1.land--mon-2 | failed | gpt-6-luna / codex | 2026-12-03T00:45:02.586823+00:00 → 2026-12-03T00:49:49.319729+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.land--mon-2/chat.md) |
-| <a id="member-plan"></a>plan | bob-cli-s9.15.1.8.1.land--plan | active | opus / claude | 2026-12-03T11:33:51.355101+00:00 → 2026-12-03T11:55:46.605557+00:00 | [1](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.land--plan/README.md#commits) | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.land--plan/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-s9.15.1.8.1.land--plan | dismissed | opus / claude | 2026-12-03T06:33:51.355101 → 2026-12-03T06:55:46.861689 | [1](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.land--plan/README.md#commits) | [Prompt](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.land--plan/chat.md) |
 | <a id="member-mon-3"></a>mon-3 | bob-cli-s9.15.1.8.1.land--mon-3 | failed | gpt-6-luna / codex | 2026-12-03T01:00:09.726294+00:00 → 2026-12-03T01:03:49.357993+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.land--mon-3/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-s9.15.1.8.1.land--mon | completed | opus / claude | 2026-12-03T11:55:39.637030+00:00 → 2026-12-03T11:58:12.144355+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.land--mon/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | bob-cli-s9.15.1.8.1.land--mon-0 | failed | gpt-6-luna / codex | 2026-12-03T00:07:51.144212+00:00 → 2026-12-03T00:11:40.188215+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-s9.15.1.8.1.land--mon-0/chat.md) |
@@ -72,8 +72,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 3 | bob-cli | [`3853ce4`](https://github.com/bobs-org/bob-cli/commit/3853ce41e30aab746cfd45456bfb7a7cbe98e319) | fix(native): disambiguate vault cache modules | 2026-12-02 19:45:46 EST |
-| plan | bob-cli | [`a9739ea`](https://github.com/bobs-org/bob-cli/commit/a9739ea08ece404e25339cefbd0ca0102d107a11) | chore(native): drop the redundant vault\_cache path attribute | 2026-12-03 06:53:33 EST |
+| 3 | — | `3853ce4` | fix(native): disambiguate vault cache modules | 2026-12-02 19:45:46 EST |
+| plan | — | `a9739ea` | chore(native): drop the redundant vault\_cache path attribute | 2026-12-03 06:53:33 EST |
 
 ## Variables
 
@@ -119,7 +119,7 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [bob-cli-s9.15.1.7](../agents/bbugyi200.athena.bob-cli-s9.15.1.7/README.md) | bob-cli-s9.15.1 hood | completed |
 | [bob-cli-s9.15.1.land](../agents/bbugyi200.athena.bob-cli-s9.15.1.land/README.md) | bob-cli-s9.15.1 hood | waiting |
 | [bob-cli-s9.1](bbugyi200.athena.bob-cli-s9.1.md) (session · 7) | bob-cli-s9 hood | completed 5, failed 2 |
-| [bob-cli-s9.10](bbugyi200.athena.bob-cli-s9.10.md) (session · 3) | bob-cli-s9 hood | active 1, completed 2 |
+| [bob-cli-s9.10](bbugyi200.athena.bob-cli-s9.10.md) (session · 3) | bob-cli-s9 hood | completed 2, dismissed 1 |
 | [bob-cli-s9.10](../agents/bbugyi200.athena.bob-cli-s9.10/README.md) | bob-cli-s9 hood | waiting |
 | [bob-cli-s9.10.1.1](../agents/bbugyi200.athena.bob-cli-s9.10.1.1/README.md) | bob-cli-s9 hood | completed |
 | [bob-cli-s9.10.1.2](../agents/bbugyi200.athena.bob-cli-s9.10.1.2/README.md) | bob-cli-s9 hood | completed |
