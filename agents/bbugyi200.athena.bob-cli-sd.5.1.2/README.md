@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`733c227`](https://github.com/bobs-org/bob-cli/commit/733c22766b792f3f2126cc5b7bbb6e5bf2223f5d) | feat(capture): render moved dependents and final task blocks | 2026-12-01 08:16:08 EST |
+| — | `733c227` | feat(capture): render moved dependents and final task blocks | 2026-12-01 08:16:08 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-sd.5](../../sessions/bbugyi200.athena.bob-cli-sd.5.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-sd.5](../../sessions/bbugyi200.athena.bob-cli-sd.5.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [bob-cli-sd.5.1.1](../bbugyi200.athena.bob-cli-sd.5.1.1/README.md) | bob-cli-sd.5.1 hood | completed |
 | [bob-cli-sd.5.1.3](../../sessions/bbugyi200.athena.bob-cli-sd.5.1.3.md) (session · 4) | bob-cli-sd.5.1 hood | active 1, completed 1, failed 2 |
 | [bob-cli-sd.5.1.3](../bbugyi200.athena.bob-cli-sd.5.1.3/README.md) | bob-cli-sd.5.1 hood | completed |
@@ -40,7 +40,7 @@
 | [bob-cli-sd.10](../bbugyi200.athena.bob-cli-sd.10/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.2](../bbugyi200.athena.bob-cli-sd.2/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.3](../bbugyi200.athena.bob-cli-sd.3/README.md) | bob-cli-sd hood | completed |
-| [bob-cli-sd.4](../../sessions/bbugyi200.athena.bob-cli-sd.4.md) (session · 3) | bob-cli-sd hood | active 1, completed 2 |
+| [bob-cli-sd.4](../../sessions/bbugyi200.athena.bob-cli-sd.4.md) (session · 3) | bob-cli-sd hood | completed 2, dismissed 1 |
 | [bob-cli-sd.4.1.1](../../sessions/bbugyi200.athena.bob-cli-sd.4.1.1.md) (session · 5) | bob-cli-sd hood | completed 4, failed 1 |
 | [bob-cli-sd.4.1.1](../bbugyi200.athena.bob-cli-sd.4.1.1/README.md) | bob-cli-sd hood | active |
 | [bob-cli-sd.4.1.2](../bbugyi200.athena.bob-cli-sd.4.1.2/README.md) | bob-cli-sd hood | completed |
@@ -53,7 +53,7 @@
 | [bob-cli-sd.6.1.land](../../sessions/bbugyi200.athena.bob-cli-sd.6.1.land.md) (session · 5) | bob-cli-sd hood | completed 4, failed 1 |
 | [bob-cli-sd.7](../../sessions/bbugyi200.athena.bob-cli-sd.7.md) (session · 5) | bob-cli-sd hood | completed 5 |
 | [bob-cli-sd.8](../bbugyi200.athena.bob-cli-sd.8/README.md) | bob-cli-sd hood | completed |
-| [bob-cli-sd.9](../../sessions/bbugyi200.athena.bob-cli-sd.9.md) (session · 3) | bob-cli-sd hood | active 1, completed 2 |
+| [bob-cli-sd.9](../../sessions/bbugyi200.athena.bob-cli-sd.9.md) (session · 3) | bob-cli-sd hood | completed 2, dismissed 1 |
 | [bob-cli-sd.9.1.1](../bbugyi200.athena.bob-cli-sd.9.1.1/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.9.1.2](../bbugyi200.athena.bob-cli-sd.9.1.2/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.9.1.3](../../sessions/bbugyi200.athena.bob-cli-sd.9.1.3.md) (session · 13) | bob-cli-sd hood | completed 8, failed 5 |

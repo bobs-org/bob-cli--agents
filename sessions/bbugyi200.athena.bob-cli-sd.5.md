@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-sd` · Members: 3 · Bead: [bob-cli-
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-sd.5--plan [active]"]
+  n0["bob-cli-sd.5--plan [dismissed]"]
   n1["bob-cli-sd.5--mon [completed]"]
   n0 --> n1
   n2["bob-cli-sd.5--gate [completed]"]
@@ -19,7 +19,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | bob-cli-sd.5--plan | active | gpt-6-astra / codex | 2026-12-01T11:58:05.335174+00:00 → 2026-12-01T12:08:52.821598+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-sd.5--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-sd.5--plan/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-sd.5--plan | dismissed | gpt-6-astra / codex | 2026-12-01T06:58:05.335174 → 2026-12-01T07:08:53.100803 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-sd.5--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-sd.5--plan/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-sd.5--mon | completed | gpt-6-astra / codex | 2026-12-01T12:08:45.447918+00:00 → 2026-12-01T12:11:05.175145+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-sd.5--mon/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-sd.5--gate | completed | gpt-6-astra / codex | 2026-12-01T12:08:33.197507+00:00 → 2026-12-01T12:08:46.513656+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-sd.5--gate/chat.md) |
 
@@ -38,7 +38,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-sd.10](../agents/bbugyi200.athena.bob-cli-sd.10/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.2](../agents/bbugyi200.athena.bob-cli-sd.2/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.3](../agents/bbugyi200.athena.bob-cli-sd.3/README.md) | bob-cli-sd hood | completed |
-| [bob-cli-sd.4](bbugyi200.athena.bob-cli-sd.4.md) (session · 3) | bob-cli-sd hood | active 1, completed 2 |
+| [bob-cli-sd.4](bbugyi200.athena.bob-cli-sd.4.md) (session · 3) | bob-cli-sd hood | completed 2, dismissed 1 |
 | [bob-cli-sd.4.1.1](bbugyi200.athena.bob-cli-sd.4.1.1.md) (session · 5) | bob-cli-sd hood | completed 4, failed 1 |
 | [bob-cli-sd.4.1.1](../agents/bbugyi200.athena.bob-cli-sd.4.1.1/README.md) | bob-cli-sd hood | active |
 | [bob-cli-sd.4.1.2](../agents/bbugyi200.athena.bob-cli-sd.4.1.2/README.md) | bob-cli-sd hood | completed |
@@ -51,7 +51,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-sd.6.1.land](bbugyi200.athena.bob-cli-sd.6.1.land.md) (session · 5) | bob-cli-sd hood | completed 4, failed 1 |
 | [bob-cli-sd.7](bbugyi200.athena.bob-cli-sd.7.md) (session · 5) | bob-cli-sd hood | completed 5 |
 | [bob-cli-sd.8](../agents/bbugyi200.athena.bob-cli-sd.8/README.md) | bob-cli-sd hood | completed |
-| [bob-cli-sd.9](bbugyi200.athena.bob-cli-sd.9.md) (session · 3) | bob-cli-sd hood | active 1, completed 2 |
+| [bob-cli-sd.9](bbugyi200.athena.bob-cli-sd.9.md) (session · 3) | bob-cli-sd hood | completed 2, dismissed 1 |
 | [bob-cli-sd.9.1.1](../agents/bbugyi200.athena.bob-cli-sd.9.1.1/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.9.1.2](../agents/bbugyi200.athena.bob-cli-sd.9.1.2/README.md) | bob-cli-sd hood | completed |
 | [bob-cli-sd.9.1.3](bbugyi200.athena.bob-cli-sd.9.1.3.md) (session · 13) | bob-cli-sd hood | completed 8, failed 5 |
