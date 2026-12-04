@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`9412c59`](https://github.com/bobs-org/bob-cli/commit/9412c5999e1992d8443e0457a2720033d0e11c10) | docs(snooze): document the Obsidian Snooze Card gestures and undo semantics | 2026-11-27 03:15:50 EST |
+| — | `9412c59` | docs(snooze): document the Obsidian Snooze Card gestures and undo semantics | 2026-11-27 03:15:50 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-q5.6](../../sessions/bbugyi200.athena.bob-cli-q5.6.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-q5.6](../../sessions/bbugyi200.athena.bob-cli-q5.6.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [bob-cli-q5.6.1.1](../bbugyi200.athena.bob-cli-q5.6.1.1/README.md) | bob-cli-q5.6.1 hood | completed |
 | [bob-cli-q5.6.1.2](../bbugyi200.athena.bob-cli-q5.6.1.2/README.md) | bob-cli-q5.6.1 hood | completed |
 | [bob-cli-q5.6.1.4](../bbugyi200.athena.bob-cli-q5.6.1.4/README.md) | bob-cli-q5.6.1 hood | completed |
@@ -83,5 +83,5 @@
 | [bob-cli-q5.8.1.6.2](../bbugyi200.athena.bob-cli-q5.8.1.6.2/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.8.1.6.3](../../sessions/bbugyi200.athena.bob-cli-q5.8.1.6.3.md) (session · 7) | bob-cli-q5 hood | completed 5, failed 2 |
 | [bob-cli-q5.8.1.6.4](../../sessions/bbugyi200.athena.bob-cli-q5.8.1.6.4.md) (session · 5) | bob-cli-q5 hood | completed 4, failed 1 |
-| [bob-cli-q5.8.1.6.5](../../sessions/bbugyi200.athena.bob-cli-q5.8.1.6.5.md) (session · 10) | bob-cli-q5 hood | active 2, completed 8 |
+| [bob-cli-q5.8.1.6.5](../../sessions/bbugyi200.athena.bob-cli-q5.8.1.6.5.md) (session · 10) | bob-cli-q5 hood | active 1, completed 8, dismissed 1 |
 | … and 20 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/bob-cli-q5/README.md) | bob-cli-q5 hood | — |

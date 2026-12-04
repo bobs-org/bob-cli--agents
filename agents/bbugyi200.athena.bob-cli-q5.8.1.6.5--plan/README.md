@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-q5](../../users/bbugyi200/machines/athena/hoods/bob-cli-q5/README.md) / [bob-cli-q5.8.1.6.5](../../sessions/bbugyi200.athena.bob-cli-q5.8.1.6.5.md) / bob-cli-q5.8.1.6.5--plan
 
-**Global name:** `bbugyi200.athena.bob-cli-q5.8.1.6.5--plan` · **State:** active · **Source run:** `run-077ff7a8b4a50538c542ec98e5bfe950`
+**Global name:** `bbugyi200.athena.bob-cli-q5.8.1.6.5--plan` · **State:** dismissed · **Source run:** `run-077ff7a8b4a50538c542ec98e5bfe950`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-q5
 
@@ -12,7 +12,7 @@
 - Epic: [bob-cli-q5.8.1.6.5.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-q5/bob-cli-q5.8.1.6.5.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-11-27T11:44:59.222016+00:00 → 2026-11-27T11:58:56.786056+00:00
+- Timing: 2026-11-27T06:44:59.222016 → 2026-11-27T06:58:57.042260
 - Commits: 0
 
 ## Files
@@ -75,7 +75,7 @@
 | [bob-cli-q5.5.1.5](../../sessions/bbugyi200.athena.bob-cli-q5.5.1.5.md) (session · 3) | bob-cli-q5 hood | completed 3 |
 | [bob-cli-q5.5.1.6](../bbugyi200.athena.bob-cli-q5.5.1.6/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.5.1.land](../../sessions/bbugyi200.athena.bob-cli-q5.5.1.land.md) (session · 23) | bob-cli-q5 hood | completed 13, failed 10 |
-| [bob-cli-q5.6](../../sessions/bbugyi200.athena.bob-cli-q5.6.md) (session · 3) | bob-cli-q5 hood | active 1, completed 2 |
+| [bob-cli-q5.6](../../sessions/bbugyi200.athena.bob-cli-q5.6.md) (session · 3) | bob-cli-q5 hood | completed 2, dismissed 1 |
 | [bob-cli-q5.6.1.1](../bbugyi200.athena.bob-cli-q5.6.1.1/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.6.1.2](../bbugyi200.athena.bob-cli-q5.6.1.2/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.6.1.3](../bbugyi200.athena.bob-cli-q5.6.1.3/README.md) | bob-cli-q5 hood | completed |

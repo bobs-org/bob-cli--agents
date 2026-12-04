@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-q5](../../users/bbugyi200/machines/athena/hoods/bob-cli-q5/README.md) / [bob-cli-q5.6](../../sessions/bbugyi200.athena.bob-cli-q5.6.md) / bob-cli-q5.6--plan
 
-**Global name:** `bbugyi200.athena.bob-cli-q5.6--plan` · **State:** active · **Source run:** `run-1e5b41e1c31a6d7ab5a04dc7c7d17afd`
+**Global name:** `bbugyi200.athena.bob-cli-q5.6--plan` · **State:** dismissed · **Source run:** `run-1e5b41e1c31a6d7ab5a04dc7c7d17afd`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-q5
 
@@ -12,7 +12,7 @@
 - Epic: [bob-cli-q5](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-q5/README.md)
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-11-27T06:25:36.191808+00:00 → 2026-11-27T06:34:17.714968+00:00
+- Timing: 2026-11-27T01:25:36.191808 → 2026-11-27T01:34:17.997879
 - Commits: 0
 
 ## Files
@@ -77,5 +77,5 @@
 | [bob-cli-q5.8.1.6.2](../bbugyi200.athena.bob-cli-q5.8.1.6.2/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.8.1.6.3](../../sessions/bbugyi200.athena.bob-cli-q5.8.1.6.3.md) (session · 7) | bob-cli-q5 hood | completed 5, failed 2 |
 | [bob-cli-q5.8.1.6.4](../../sessions/bbugyi200.athena.bob-cli-q5.8.1.6.4.md) (session · 5) | bob-cli-q5 hood | completed 4, failed 1 |
-| [bob-cli-q5.8.1.6.5](../../sessions/bbugyi200.athena.bob-cli-q5.8.1.6.5.md) (session · 10) | bob-cli-q5 hood | active 2, completed 8 |
+| [bob-cli-q5.8.1.6.5](../../sessions/bbugyi200.athena.bob-cli-q5.8.1.6.5.md) (session · 10) | bob-cli-q5 hood | active 1, completed 8, dismissed 1 |
 | … and 20 more in the [hood roster](../../users/bbugyi200/machines/athena/hoods/bob-cli-q5/README.md) | bob-cli-q5 hood | — |

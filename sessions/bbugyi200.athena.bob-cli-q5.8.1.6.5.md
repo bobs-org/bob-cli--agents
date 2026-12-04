@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-q5` · Members: 10 · Bead: [bob-cli
 ```mermaid
 flowchart TD
   n0["bob-cli-q5.8.1.6.5--2 [completed]"]
-  n1["bob-cli-q5.8.1.6.5--plan [active]"]
+  n1["bob-cli-q5.8.1.6.5--plan [dismissed]"]
   n0 --> n1
   n2["bob-cli-q5.8.1.6.5--3 [completed]"]
   n0 --> n2
@@ -34,7 +34,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-2"></a>2 | bob-cli-q5.8.1.6.5--2 | completed | muse-spark-1.3-contributor / muse | 2026-11-27T10:52:59.140491+00:00 → 2026-11-27T11:10:04.773797+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-q5.8.1.6.5--2/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-q5.8.1.6.5--2/chat.md) |
-| <a id="member-plan"></a>plan | bob-cli-q5.8.1.6.5--plan | active | opus / claude | 2026-11-27T11:44:59.222016+00:00 → 2026-11-27T11:58:56.786056+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-q5.8.1.6.5--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-q5.8.1.6.5--plan/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-q5.8.1.6.5--plan | dismissed | opus / claude | 2026-11-27T06:44:59.222016 → 2026-11-27T06:58:57.042260 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-q5.8.1.6.5--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-q5.8.1.6.5--plan/chat.md) |
 | <a id="member-3"></a>3 | bob-cli-q5.8.1.6.5--3 | completed | muse-spark-1.3-contributor / muse | 2026-11-27T11:15:34.177458+00:00 → 2026-11-27T11:22:18.981574+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-q5.8.1.6.5--3/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-q5.8.1.6.5--3/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-q5.8.1.6.5--mon | completed | opus / claude | 2026-11-27T11:58:49.645302+00:00 → 2026-11-27T12:01:34.077415+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-q5.8.1.6.5--mon/chat.md) |
 | <a id="member-1"></a>1 | bob-cli-q5.8.1.6.5--1 | completed | muse-spark-1.3-contributor / muse | 2026-11-27T10:36:58.396944+00:00 → 2026-11-27T10:41:31.725287+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-q5.8.1.6.5--1/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-q5.8.1.6.5--1/chat.md) |
@@ -100,7 +100,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-q5.5.1.5](bbugyi200.athena.bob-cli-q5.5.1.5.md) (session · 3) | bob-cli-q5 hood | completed 3 |
 | [bob-cli-q5.5.1.6](../agents/bbugyi200.athena.bob-cli-q5.5.1.6/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.5.1.land](bbugyi200.athena.bob-cli-q5.5.1.land.md) (session · 23) | bob-cli-q5 hood | completed 13, failed 10 |
-| [bob-cli-q5.6](bbugyi200.athena.bob-cli-q5.6.md) (session · 3) | bob-cli-q5 hood | active 1, completed 2 |
+| [bob-cli-q5.6](bbugyi200.athena.bob-cli-q5.6.md) (session · 3) | bob-cli-q5 hood | completed 2, dismissed 1 |
 | [bob-cli-q5.6.1.1](../agents/bbugyi200.athena.bob-cli-q5.6.1.1/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.6.1.2](../agents/bbugyi200.athena.bob-cli-q5.6.1.2/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.6.1.3](../agents/bbugyi200.athena.bob-cli-q5.6.1.3/README.md) | bob-cli-q5 hood | completed |

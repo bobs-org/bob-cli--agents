@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-q5` · Members: 3 · Bead: [bob-cli-
 ```mermaid
 flowchart TD
   n0["bob-cli-q5.6--mon [completed]"]
-  n1["bob-cli-q5.6--plan [active]"]
+  n1["bob-cli-q5.6--plan [dismissed]"]
   n0 --> n1
   n2["bob-cli-q5.6--gate [completed]"]
   n0 --> n2
@@ -20,7 +20,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-mon"></a>mon | bob-cli-q5.6--mon | completed | gpt-6-astra / codex | 2026-11-27T06:34:10.431843+00:00 → 2026-11-27T06:36:29.792403+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-q5.6--mon/chat.md) |
-| <a id="member-plan"></a>plan | bob-cli-q5.6--plan | active | gpt-6-astra / codex | 2026-11-27T06:25:36.191808+00:00 → 2026-11-27T06:34:17.714968+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-q5.6--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-q5.6--plan/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-q5.6--plan | dismissed | gpt-6-astra / codex | 2026-11-27T01:25:36.191808 → 2026-11-27T01:34:17.997879 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-q5.6--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-q5.6--plan/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-q5.6--gate | completed | gpt-6-astra / codex | 2026-11-27T06:33:56.755724+00:00 → 2026-11-27T06:34:11.820517+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-q5.6--gate/chat.md) |
 
 ## Neighbors
@@ -81,5 +81,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-q5.8.1.6.2](../agents/bbugyi200.athena.bob-cli-q5.8.1.6.2/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.8.1.6.3](bbugyi200.athena.bob-cli-q5.8.1.6.3.md) (session · 7) | bob-cli-q5 hood | completed 5, failed 2 |
 | [bob-cli-q5.8.1.6.4](bbugyi200.athena.bob-cli-q5.8.1.6.4.md) (session · 5) | bob-cli-q5 hood | completed 4, failed 1 |
-| [bob-cli-q5.8.1.6.5](bbugyi200.athena.bob-cli-q5.8.1.6.5.md) (session · 10) | bob-cli-q5 hood | active 2, completed 8 |
+| [bob-cli-q5.8.1.6.5](bbugyi200.athena.bob-cli-q5.8.1.6.5.md) (session · 10) | bob-cli-q5 hood | active 1, completed 8, dismissed 1 |
 | … and 20 more in the [hood roster](../users/bbugyi200/machines/athena/hoods/bob-cli-q5/README.md) | bob-cli-q5 hood | — |

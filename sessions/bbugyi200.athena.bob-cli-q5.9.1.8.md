@@ -33,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 2 | bob-cli | [`21eb1cc`](https://github.com/bobs-org/bob-cli/commit/21eb1ccec61839c086b9205d73f7d021df1778ea) | docs(snooze): add Snoozed Task guide and glossary | 2026-11-27 22:16:54 EST |
+| 2 | — | `21eb1cc` | docs(snooze): add Snoozed Task guide and glossary | 2026-11-27 22:16:54 EST |
 
 ## Neighbors
 
@@ -44,8 +44,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-q5.9.1.2](../agents/bbugyi200.athena.bob-cli-q5.9.1.2/README.md) | bob-cli-q5.9.1 hood | completed |
 | [bob-cli-q5.9.1.3](../agents/bbugyi200.athena.bob-cli-q5.9.1.3/README.md) | bob-cli-q5.9.1 hood | completed |
 | [bob-cli-q5.9.1.4](bbugyi200.athena.bob-cli-q5.9.1.4.md) (session · 3) | bob-cli-q5.9.1 hood | completed 3 |
-| [bob-cli-q5.9.1.5](bbugyi200.athena.bob-cli-q5.9.1.5.md) (session · 3) | bob-cli-q5.9.1 hood | active 3 |
-| [bob-cli-q5.9.1.6](bbugyi200.athena.bob-cli-q5.9.1.6.md) (session · 2) | bob-cli-q5.9.1 hood | active 2 |
+| [bob-cli-q5.9.1.5](bbugyi200.athena.bob-cli-q5.9.1.5.md) (session · 3) | bob-cli-q5.9.1 hood | active 2, dismissed 1 |
+| [bob-cli-q5.9.1.6](bbugyi200.athena.bob-cli-q5.9.1.6.md) (session · 2) | bob-cli-q5.9.1 hood | active 1, dismissed 1 |
 | [bob-cli-q5.9.1.7](../agents/bbugyi200.athena.bob-cli-q5.9.1.7/README.md) | bob-cli-q5.9.1 hood | completed |
 | [bob-cli-q5.9.1.9](../agents/bbugyi200.athena.bob-cli-q5.9.1.9/README.md) | bob-cli-q5.9.1 hood | completed |
 | [bob-cli-q5.9.1.land](../agents/bbugyi200.athena.bob-cli-q5.9.1.land/README.md) | bob-cli-q5.9.1 hood | completed |
@@ -83,7 +83,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-q5.5.1.5](bbugyi200.athena.bob-cli-q5.5.1.5.md) (session · 3) | bob-cli-q5 hood | completed 3 |
 | [bob-cli-q5.5.1.6](../agents/bbugyi200.athena.bob-cli-q5.5.1.6/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.5.1.land](bbugyi200.athena.bob-cli-q5.5.1.land.md) (session · 23) | bob-cli-q5 hood | completed 13, failed 10 |
-| [bob-cli-q5.6](bbugyi200.athena.bob-cli-q5.6.md) (session · 3) | bob-cli-q5 hood | active 1, completed 2 |
+| [bob-cli-q5.6](bbugyi200.athena.bob-cli-q5.6.md) (session · 3) | bob-cli-q5 hood | completed 2, dismissed 1 |
 | [bob-cli-q5.6.1.1](../agents/bbugyi200.athena.bob-cli-q5.6.1.1/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.6.1.2](../agents/bbugyi200.athena.bob-cli-q5.6.1.2/README.md) | bob-cli-q5 hood | completed |
 | [bob-cli-q5.6.1.3](../agents/bbugyi200.athena.bob-cli-q5.6.1.3/README.md) | bob-cli-q5 hood | completed |
