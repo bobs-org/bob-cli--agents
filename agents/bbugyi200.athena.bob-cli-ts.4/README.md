@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`3eb3e17`](https://github.com/bobs-org/bob-cli/commit/3eb3e17e455799cd2a684317bf84d7887b80494c) | feat(note-snapshot): project album and record editions | 2026-12-03 14:26:34 EST |
+| — | `3eb3e17` | feat(note-snapshot): project album and record editions | 2026-12-03 14:26:34 EST |
 
 ## Neighbors
 
@@ -32,6 +32,6 @@
 | [bob-cli-ts.1](../../sessions/bbugyi200.athena.bob-cli-ts.1.md) (session · 3) | bob-cli-ts hood | completed 2, failed 1 |
 | [bob-cli-ts.2](../bbugyi200.athena.bob-cli-ts.2/README.md) | bob-cli-ts hood | completed |
 | [bob-cli-ts.3](../bbugyi200.athena.bob-cli-ts.3/README.md) | bob-cli-ts hood | completed |
-| [bob-cli-ts.5](../bbugyi200.athena.bob-cli-ts.5/README.md) | bob-cli-ts hood | waiting |
+| [bob-cli-ts.5](../bbugyi200.athena.bob-cli-ts.5/README.md) | bob-cli-ts hood | dismissed |
 | [bob-cli-ts.6](../bbugyi200.athena.bob-cli-ts.6/README.md) | bob-cli-ts hood | waiting |
-| [bob-cli-ts.land](../bbugyi200.athena.bob-cli-ts.land/README.md) | bob-cli-ts hood | waiting |
+| [bob-cli-ts.land](../bbugyi200.athena.bob-cli-ts.land/README.md) | bob-cli-ts hood | dismissed |

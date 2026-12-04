@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`d467a4c`](https://github.com/bobs-org/bob-cli/commit/d467a4c4777f86a8e526f8aaa5db96ef40bef305) | feat(albums): add engine-neutral album edition model | 2026-12-03 11:37:58 EST |
+| — | `d467a4c` | feat(albums): add engine-neutral album edition model | 2026-12-03 11:37:58 EST |
 
 ## Neighbors
 
@@ -32,6 +32,6 @@
 | [bob-cli-ts.1](../../sessions/bbugyi200.athena.bob-cli-ts.1.md) (session · 3) | bob-cli-ts hood | completed 2, failed 1 |
 | [bob-cli-ts.3](../bbugyi200.athena.bob-cli-ts.3/README.md) | bob-cli-ts hood | completed |
 | [bob-cli-ts.4](../bbugyi200.athena.bob-cli-ts.4/README.md) | bob-cli-ts hood | completed |
-| [bob-cli-ts.5](../bbugyi200.athena.bob-cli-ts.5/README.md) | bob-cli-ts hood | waiting |
+| [bob-cli-ts.5](../bbugyi200.athena.bob-cli-ts.5/README.md) | bob-cli-ts hood | dismissed |
 | [bob-cli-ts.6](../bbugyi200.athena.bob-cli-ts.6/README.md) | bob-cli-ts hood | waiting |
-| [bob-cli-ts.land](../bbugyi200.athena.bob-cli-ts.land/README.md) | bob-cli-ts hood | waiting |
+| [bob-cli-ts.land](../bbugyi200.athena.bob-cli-ts.land/README.md) | bob-cli-ts hood | dismissed |

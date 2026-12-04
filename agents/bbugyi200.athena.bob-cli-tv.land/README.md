@@ -23,5 +23,5 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-tv.1](../bbugyi200.athena.bob-cli-tv.1/README.md) | bob-cli-tv hood | completed |
-| [bob-cli-tv.2](../bbugyi200.athena.bob-cli-tv.2/README.md) | bob-cli-tv hood | waiting |
-| [bob-cli-tv.3](../bbugyi200.athena.bob-cli-tv.3/README.md) | bob-cli-tv hood | waiting |
+| [bob-cli-tv.2](../bbugyi200.athena.bob-cli-tv.2/README.md) | bob-cli-tv hood | dismissed |
+| [bob-cli-tv.3](../bbugyi200.athena.bob-cli-tv.3/README.md) | bob-cli-tv hood | dismissed |

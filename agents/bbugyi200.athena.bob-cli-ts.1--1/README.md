@@ -22,7 +22,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`f8f88e6`](https://github.com/bobs-org/bob-cli/commit/f8f88e6e1c135fcabb64bf65cede20e1246b5a66) | fix(note-snapshot): harden print rendering | 2026-12-03 11:54:42 EST |
+| — | `f8f88e6` | fix(note-snapshot): harden print rendering | 2026-12-03 11:54:42 EST |
 
 ## Neighbors
 
@@ -31,6 +31,6 @@
 | [bob-cli-ts.2](../bbugyi200.athena.bob-cli-ts.2/README.md) | bob-cli-ts hood | completed |
 | [bob-cli-ts.3](../bbugyi200.athena.bob-cli-ts.3/README.md) | bob-cli-ts hood | completed |
 | [bob-cli-ts.4](../bbugyi200.athena.bob-cli-ts.4/README.md) | bob-cli-ts hood | completed |
-| [bob-cli-ts.5](../bbugyi200.athena.bob-cli-ts.5/README.md) | bob-cli-ts hood | waiting |
+| [bob-cli-ts.5](../bbugyi200.athena.bob-cli-ts.5/README.md) | bob-cli-ts hood | dismissed |
 | [bob-cli-ts.6](../bbugyi200.athena.bob-cli-ts.6/README.md) | bob-cli-ts hood | waiting |
-| [bob-cli-ts.land](../bbugyi200.athena.bob-cli-ts.land/README.md) | bob-cli-ts hood | waiting |
+| [bob-cli-ts.land](../bbugyi200.athena.bob-cli-ts.land/README.md) | bob-cli-ts hood | dismissed |

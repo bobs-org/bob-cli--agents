@@ -25,5 +25,5 @@
 |---|---|---|
 | [bob-cli-tu.1](../bbugyi200.athena.bob-cli-tu.1/README.md) | bob-cli-tu hood | completed |
 | [bob-cli-tu.2](../bbugyi200.athena.bob-cli-tu.2/README.md) | bob-cli-tu hood | active |
-| [bob-cli-tu.3](../bbugyi200.athena.bob-cli-tu.3/README.md) | bob-cli-tu hood | waiting |
-| [bob-cli-tu.land](../bbugyi200.athena.bob-cli-tu.land/README.md) | bob-cli-tu hood | waiting |
+| [bob-cli-tu.3](../bbugyi200.athena.bob-cli-tu.3/README.md) | bob-cli-tu hood | dismissed |
+| [bob-cli-tu.land](../bbugyi200.athena.bob-cli-tu.land/README.md) | bob-cli-tu hood | dismissed |

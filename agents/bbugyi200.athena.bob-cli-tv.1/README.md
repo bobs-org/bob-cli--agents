@@ -23,12 +23,12 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`dad9132`](https://github.com/bobs-org/bob-cli/commit/dad9132916866c1991a032d7d24fd76db890b7cd) | feat(gap-notes): Gap Notes follow their stretch (follow-core) | 2026-12-03 14:51:11 EST |
+| — | `dad9132` | feat(gap-notes): Gap Notes follow their stretch (follow-core) | 2026-12-03 14:51:11 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-tv.2](../bbugyi200.athena.bob-cli-tv.2/README.md) | bob-cli-tv hood | waiting |
-| [bob-cli-tv.3](../bbugyi200.athena.bob-cli-tv.3/README.md) | bob-cli-tv hood | waiting |
+| [bob-cli-tv.2](../bbugyi200.athena.bob-cli-tv.2/README.md) | bob-cli-tv hood | dismissed |
+| [bob-cli-tv.3](../bbugyi200.athena.bob-cli-tv.3/README.md) | bob-cli-tv hood | dismissed |
 | [bob-cli-tv.land](../bbugyi200.athena.bob-cli-tv.land/README.md) | bob-cli-tv hood | waiting |

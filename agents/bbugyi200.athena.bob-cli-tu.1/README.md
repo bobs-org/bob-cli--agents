@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`d127f55`](https://github.com/bobs-org/bob-cli/commit/d127f550af7e5504a257532d88b36bbda4a58594) | feat(records)!: shared note stamp writer with backdate support | 2026-12-03 14:49:28 EST |
+| — | `d127f55` | feat(records)!: shared note stamp writer with backdate support | 2026-12-03 14:49:28 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-tu.2](../bbugyi200.athena.bob-cli-tu.2/README.md) | bob-cli-tu hood | active |
-| [bob-cli-tu.3](../bbugyi200.athena.bob-cli-tu.3/README.md) | bob-cli-tu hood | waiting |
+| [bob-cli-tu.3](../bbugyi200.athena.bob-cli-tu.3/README.md) | bob-cli-tu hood | dismissed |
 | [bob-cli-tu.4](../bbugyi200.athena.bob-cli-tu.4/README.md) | bob-cli-tu hood | active |
-| [bob-cli-tu.land](../bbugyi200.athena.bob-cli-tu.land/README.md) | bob-cli-tu hood | waiting |
+| [bob-cli-tu.land](../bbugyi200.athena.bob-cli-tu.land/README.md) | bob-cli-tu hood | dismissed |
