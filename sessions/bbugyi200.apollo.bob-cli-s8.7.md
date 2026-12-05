@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | bob-cli | [`82d39c1`](https://github.com/bobs-org/bob-cli/commit/82d39c103eacc29aee10e51c945aadb70dc46ce5) | docs(stats): Day Strip GAPS fact, shared ribbon contract and budgets, day\_ribbon config, Gap Time Obsidian surface | 2026-11-30 19:57:15 EST |
+| code | — | `82d39c1` | docs(stats): Day Strip GAPS fact, shared ribbon contract and budgets, day\_ribbon config, Gap Time Obsidian surface | 2026-11-30 19:57:15 EST |
 
 ## Variables
 
@@ -71,7 +71,7 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [bob-cli-s8.11](../agents/bbugyi200.apollo.bob-cli-s8.11/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.12](../agents/bbugyi200.apollo.bob-cli-s8.12/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.2](../agents/bbugyi200.apollo.bob-cli-s8.2/README.md) | bob-cli-s8 hood | completed |
-| [bob-cli-s8.3](bbugyi200.apollo.bob-cli-s8.3.md) (session · 3) | bob-cli-s8 hood | active 1, completed 2 |
+| [bob-cli-s8.3](bbugyi200.apollo.bob-cli-s8.3.md) (session · 3) | bob-cli-s8 hood | completed 2, dismissed 1 |
 | [bob-cli-s8.3.1.1](../agents/bbugyi200.apollo.bob-cli-s8.3.1.1/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.3.1.2](../agents/bbugyi200.apollo.bob-cli-s8.3.1.2/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.3.1.3](../agents/bbugyi200.apollo.bob-cli-s8.3.1.3/README.md) | bob-cli-s8 hood | completed |
@@ -82,4 +82,4 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [bob-cli-s8.6](bbugyi200.apollo.bob-cli-s8.6.md) (session · 17) | bob-cli-s8 hood | completed 12, failed 5 |
 | [bob-cli-s8.8](bbugyi200.apollo.bob-cli-s8.8.md) (session · 17) | bob-cli-s8 hood | completed 10, failed 7 |
 | [bob-cli-s8.9](bbugyi200.apollo.bob-cli-s8.9.md) (session · 3) | bob-cli-s8 hood | completed 3 |
-| [bob-cli-s8.land](bbugyi200.apollo.bob-cli-s8.land.md) (session · 2) | bob-cli-s8 hood | active 1, completed 1 |
+| [bob-cli-s8.land](bbugyi200.apollo.bob-cli-s8.land.md) (session · 2) | bob-cli-s8 hood | completed 1, dismissed 1 |

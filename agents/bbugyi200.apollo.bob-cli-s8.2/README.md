@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`b84f940`](https://github.com/bobs-org/bob-cli/commit/b84f9404ac709fa8074a0a5409e98c08ca123351) | feat(settle): settle events on buffered span via EventSpan::buffered | 2026-11-30 04:34:34 EST |
+| — | `b84f940` | feat(settle): settle events on buffered span via EventSpan::buffered | 2026-11-30 04:34:34 EST |
 
 ## Neighbors
 
@@ -33,7 +33,7 @@
 | [bob-cli-s8.10](../../sessions/bbugyi200.apollo.bob-cli-s8.10.md) (session · 11) | bob-cli-s8 hood | completed 10, failed 1 |
 | [bob-cli-s8.11](../bbugyi200.apollo.bob-cli-s8.11/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.12](../bbugyi200.apollo.bob-cli-s8.12/README.md) | bob-cli-s8 hood | completed |
-| [bob-cli-s8.3](../../sessions/bbugyi200.apollo.bob-cli-s8.3.md) (session · 3) | bob-cli-s8 hood | active 1, completed 2 |
+| [bob-cli-s8.3](../../sessions/bbugyi200.apollo.bob-cli-s8.3.md) (session · 3) | bob-cli-s8 hood | completed 2, dismissed 1 |
 | [bob-cli-s8.3.1.1](../bbugyi200.apollo.bob-cli-s8.3.1.1/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.3.1.2](../bbugyi200.apollo.bob-cli-s8.3.1.2/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.3.1.3](../bbugyi200.apollo.bob-cli-s8.3.1.3/README.md) | bob-cli-s8 hood | completed |
@@ -45,4 +45,4 @@
 | [bob-cli-s8.7](../../sessions/bbugyi200.apollo.bob-cli-s8.7.md) (session · 3) | bob-cli-s8 hood | completed 3 |
 | [bob-cli-s8.8](../../sessions/bbugyi200.apollo.bob-cli-s8.8.md) (session · 17) | bob-cli-s8 hood | completed 10, failed 7 |
 | [bob-cli-s8.9](../../sessions/bbugyi200.apollo.bob-cli-s8.9.md) (session · 3) | bob-cli-s8 hood | completed 3 |
-| [bob-cli-s8.land](../../sessions/bbugyi200.apollo.bob-cli-s8.land.md) (session · 2) | bob-cli-s8 hood | active 1, completed 1 |
+| [bob-cli-s8.land](../../sessions/bbugyi200.apollo.bob-cli-s8.land.md) (session · 2) | bob-cli-s8 hood | completed 1, dismissed 1 |

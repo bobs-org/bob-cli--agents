@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`56e7e16`](https://github.com/bobs-org/bob-cli/commit/56e7e161261d0cde8296e49690c86b09e4fe8c54) | feat(day-span): add pure Gap Time engine, conformance vectors, and contract | 2026-11-30 05:36:03 EST |
+| — | `56e7e16` | feat(day-span): add pure Gap Time engine, conformance vectors, and contract | 2026-11-30 05:36:03 EST |
 
 ## Neighbors
 
@@ -33,7 +33,7 @@
 | [bob-cli-s8.11](../bbugyi200.apollo.bob-cli-s8.11/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.12](../bbugyi200.apollo.bob-cli-s8.12/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.2](../bbugyi200.apollo.bob-cli-s8.2/README.md) | bob-cli-s8 hood | completed |
-| [bob-cli-s8.3](../../sessions/bbugyi200.apollo.bob-cli-s8.3.md) (session · 3) | bob-cli-s8 hood | active 1, completed 2 |
+| [bob-cli-s8.3](../../sessions/bbugyi200.apollo.bob-cli-s8.3.md) (session · 3) | bob-cli-s8 hood | completed 2, dismissed 1 |
 | [bob-cli-s8.3.1.1](../bbugyi200.apollo.bob-cli-s8.3.1.1/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.3.1.2](../bbugyi200.apollo.bob-cli-s8.3.1.2/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.3.1.3](../bbugyi200.apollo.bob-cli-s8.3.1.3/README.md) | bob-cli-s8 hood | completed |
@@ -45,4 +45,4 @@
 | [bob-cli-s8.7](../../sessions/bbugyi200.apollo.bob-cli-s8.7.md) (session · 3) | bob-cli-s8 hood | completed 3 |
 | [bob-cli-s8.8](../../sessions/bbugyi200.apollo.bob-cli-s8.8.md) (session · 17) | bob-cli-s8 hood | completed 10, failed 7 |
 | [bob-cli-s8.9](../../sessions/bbugyi200.apollo.bob-cli-s8.9.md) (session · 3) | bob-cli-s8 hood | completed 3 |
-| [bob-cli-s8.land](../../sessions/bbugyi200.apollo.bob-cli-s8.land.md) (session · 2) | bob-cli-s8 hood | active 1, completed 1 |
+| [bob-cli-s8.land](../../sessions/bbugyi200.apollo.bob-cli-s8.land.md) (session · 2) | bob-cli-s8 hood | completed 1, dismissed 1 |

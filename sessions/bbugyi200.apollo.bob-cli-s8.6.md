@@ -69,12 +69,12 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | bob-cli | [`16c16f6`](https://github.com/bobs-org/bob-cli/commit/16c16f6985ba33f55a48e083924edbc8d6456b69) | feat(periods): add Gap Time reports and briefs | 2026-11-30 18:54:13 EST |
-| 1 | bob-cli | [`ced61d5`](https://github.com/bobs-org/bob-cli/commit/ced61d55176a6aaaec052efd9b272d6d5badab48) | test(periods): fix Gap Time integration fixtures | 2026-11-30 19:18:29 EST |
-| 2 | bob-cli | [`883e4d5`](https://github.com/bobs-org/bob-cli/commit/883e4d53166273515ace48d4c75d625bf1a32a4d) | fix(reconcile): freeze snapshot membership and restore retry wait diagnostics | 2026-11-30 19:26:38 EST |
-| 3 | bob-cli | [`93784f4`](https://github.com/bobs-org/bob-cli/commit/93784f454737ded6735f58fe664c2841dbd4b5b7) | docs(reference): trim pages to meet word budgets | 2026-11-30 20:09:28 EST |
-| 4 | bob-cli | [`8f6d648`](https://github.com/bobs-org/bob-cli/commit/8f6d648edffb2261671beb202142e059896a0109) | docs: repair capture token gate and contract snapshot | 2026-11-30 20:46:06 EST |
-| 5 | bob-cli | [`4fe01f6`](https://github.com/bobs-org/bob-cli/commit/4fe01f61a0736de5a1472926f0ccd44fd897ef9f) | docs(capture): index relation label spelling for search | 2026-11-30 21:20:30 EST |
+| code | — | `16c16f6` | feat(periods): add Gap Time reports and briefs | 2026-11-30 18:54:13 EST |
+| 1 | — | `ced61d5` | test(periods): fix Gap Time integration fixtures | 2026-11-30 19:18:29 EST |
+| 2 | — | `883e4d5` | fix(reconcile): freeze snapshot membership and restore retry wait diagnostics | 2026-11-30 19:26:38 EST |
+| 3 | — | `93784f4` | docs(reference): trim pages to meet word budgets | 2026-11-30 20:09:28 EST |
+| 4 | — | `8f6d648` | docs: repair capture token gate and contract snapshot | 2026-11-30 20:46:06 EST |
+| 5 | — | `4fe01f6` | docs(capture): index relation label spelling for search | 2026-11-30 21:20:30 EST |
 
 ## Neighbors
 
@@ -85,7 +85,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s8.11](../agents/bbugyi200.apollo.bob-cli-s8.11/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.12](../agents/bbugyi200.apollo.bob-cli-s8.12/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.2](../agents/bbugyi200.apollo.bob-cli-s8.2/README.md) | bob-cli-s8 hood | completed |
-| [bob-cli-s8.3](bbugyi200.apollo.bob-cli-s8.3.md) (session · 3) | bob-cli-s8 hood | active 1, completed 2 |
+| [bob-cli-s8.3](bbugyi200.apollo.bob-cli-s8.3.md) (session · 3) | bob-cli-s8 hood | completed 2, dismissed 1 |
 | [bob-cli-s8.3.1.1](../agents/bbugyi200.apollo.bob-cli-s8.3.1.1/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.3.1.2](../agents/bbugyi200.apollo.bob-cli-s8.3.1.2/README.md) | bob-cli-s8 hood | completed |
 | [bob-cli-s8.3.1.3](../agents/bbugyi200.apollo.bob-cli-s8.3.1.3/README.md) | bob-cli-s8 hood | completed |
@@ -96,4 +96,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s8.7](bbugyi200.apollo.bob-cli-s8.7.md) (session · 3) | bob-cli-s8 hood | completed 3 |
 | [bob-cli-s8.8](bbugyi200.apollo.bob-cli-s8.8.md) (session · 17) | bob-cli-s8 hood | completed 10, failed 7 |
 | [bob-cli-s8.9](bbugyi200.apollo.bob-cli-s8.9.md) (session · 3) | bob-cli-s8 hood | completed 3 |
-| [bob-cli-s8.land](bbugyi200.apollo.bob-cli-s8.land.md) (session · 2) | bob-cli-s8 hood | active 1, completed 1 |
+| [bob-cli-s8.land](bbugyi200.apollo.bob-cli-s8.land.md) (session · 2) | bob-cli-s8 hood | completed 1, dismissed 1 |

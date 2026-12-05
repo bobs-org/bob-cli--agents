@@ -9,7 +9,7 @@ Owner: `bbugyi200.apollo` · Hood: `bob-cli-s8` · Members: 3 · Bead: [bob-cli-
 ```mermaid
 flowchart TD
   n0["bob-cli-s8.3--mon [completed]"]
-  n1["bob-cli-s8.3--plan [active]"]
+  n1["bob-cli-s8.3--plan [dismissed]"]
   n0 --> n1
   n2["bob-cli-s8.3--gate [completed]"]
   n0 --> n2
@@ -20,7 +20,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-mon"></a>mon | bob-cli-s8.3--mon | completed | gpt-6-astra / codex | 2026-11-30T11:41:56.568474+00:00 → 2026-11-30T11:44:35.597760+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.3--mon/chat.md) |
-| <a id="member-plan"></a>plan | bob-cli-s8.3--plan | active | gpt-6-astra / codex | 2026-11-30T11:31:27.387407+00:00 → 2026-11-30T11:42:07.007383+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-s8.3--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.3--plan/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-s8.3--plan | dismissed | gpt-6-astra / codex | 2026-11-30T06:31:27.387407 → 2026-11-30T06:42:07.462328 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-s8.3--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.3--plan/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-s8.3--gate | completed | gpt-6-astra / codex | 2026-11-30T11:41:39.652066+00:00 → 2026-11-30T11:41:57.864191+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-s8.3--gate/chat.md) |
 
 ## Neighbors
@@ -43,4 +43,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-s8.7](bbugyi200.apollo.bob-cli-s8.7.md) (session · 3) | bob-cli-s8 hood | completed 3 |
 | [bob-cli-s8.8](bbugyi200.apollo.bob-cli-s8.8.md) (session · 17) | bob-cli-s8 hood | completed 10, failed 7 |
 | [bob-cli-s8.9](bbugyi200.apollo.bob-cli-s8.9.md) (session · 3) | bob-cli-s8 hood | completed 3 |
-| [bob-cli-s8.land](bbugyi200.apollo.bob-cli-s8.land.md) (session · 2) | bob-cli-s8 hood | active 1, completed 1 |
+| [bob-cli-s8.land](bbugyi200.apollo.bob-cli-s8.land.md) (session · 2) | bob-cli-s8 hood | completed 1, dismissed 1 |
