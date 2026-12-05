@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`52db8a3`](https://github.com/bobs-org/bob-cli/commit/52db8a37207ca1d9009cd3c49d8be01e6b29b40f) | feat(capture)!: activate line-owned clipboard capture in grammar 41 | 2026-12-02 00:49:04 EST |
+| — | `52db8a3` | feat(capture)!: activate line-owned clipboard capture in grammar 41 | 2026-12-02 00:49:04 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-sr.5](../../sessions/bbugyi200.apollo.bob-cli-sr.5.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-sr.5](../../sessions/bbugyi200.apollo.bob-cli-sr.5.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [bob-cli-sr.5.1.1](../bbugyi200.apollo.bob-cli-sr.5.1.1/README.md) | bob-cli-sr.5.1 hood | completed |
 | [bob-cli-sr.5.1.2](../bbugyi200.apollo.bob-cli-sr.5.1.2/README.md) | bob-cli-sr.5.1 hood | completed |
 | [bob-cli-sr.5.1.3](../bbugyi200.apollo.bob-cli-sr.5.1.3/README.md) | bob-cli-sr.5.1 hood | completed |

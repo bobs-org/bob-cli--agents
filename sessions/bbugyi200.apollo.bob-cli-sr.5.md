@@ -8,7 +8,7 @@ Owner: `bbugyi200.apollo` · Hood: `bob-cli-sr` · Members: 3 · Bead: [bob-cli-
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-sr.5--plan [active]"]
+  n0["bob-cli-sr.5--plan [dismissed]"]
   n1["bob-cli-sr.5--mon [completed]"]
   n0 --> n1
   n2["bob-cli-sr.5--gate [completed]"]
@@ -19,7 +19,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | bob-cli-sr.5--plan | active | gpt-6-astra / codex | 2026-12-01T19:28:19.113787+00:00 → 2026-12-01T19:36:17.606882+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-sr.5--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-sr.5--plan/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-sr.5--plan | dismissed | gpt-6-astra / codex | 2026-12-01T14:28:19.113787 → 2026-12-01T14:36:18.104488 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-sr.5--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-sr.5--plan/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-sr.5--mon | completed | gpt-6-astra / codex | 2026-12-01T19:36:08.681721+00:00 → 2026-12-01T19:41:09.669981+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-sr.5--mon/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-sr.5--gate | completed | gpt-6-astra / codex | 2026-12-01T19:35:48.976244+00:00 → 2026-12-01T19:36:10.390608+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-sr.5--gate/chat.md) |
 

@@ -22,13 +22,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`c02481d`](https://github.com/bobs-org/bob-cli/commit/c02481d9f4101fed1881e294bf1870f578ff940e) | feat(capture): place line-owned clip sites in task and note blocks | 2026-12-01 19:01:35 EST |
+| — | `c02481d` | feat(capture): place line-owned clip sites in task and note blocks | 2026-12-01 19:01:35 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-sr.5](../../sessions/bbugyi200.apollo.bob-cli-sr.5.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-sr.5](../../sessions/bbugyi200.apollo.bob-cli-sr.5.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [bob-cli-sr.5.1.1](../bbugyi200.apollo.bob-cli-sr.5.1.1/README.md) | bob-cli-sr.5.1 hood | completed |
 | [bob-cli-sr.5.1.2](../bbugyi200.apollo.bob-cli-sr.5.1.2/README.md) | bob-cli-sr.5.1 hood | completed |
 | [bob-cli-sr.5.1.4](../bbugyi200.apollo.bob-cli-sr.5.1.4/README.md) | bob-cli-sr.5.1 hood | completed |

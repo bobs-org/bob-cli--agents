@@ -27,14 +27,14 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | bob-cli | [`aa8c801`](https://github.com/bobs-org/bob-cli/commit/aa8c801a5e8692cbf6168501c53b982ad5b00a91) | fix(capture): stop notebook child-line %c duplicating onto the parent | 2026-12-02 02:30:27 EST |
-| code | bob-cli | [`c9a7d72`](https://github.com/bobs-org/bob-cli/commit/c9a7d72cec3e10302476debf6db04ac11c1d275d) | docs(capture): finish grammar-41 clip help and docs | 2026-12-02 02:31:33 EST |
+| code | — | `aa8c801` | fix(capture): stop notebook child-line %c duplicating onto the parent | 2026-12-02 02:30:27 EST |
+| code | — | `c9a7d72` | docs(capture): finish grammar-41 clip help and docs | 2026-12-02 02:31:33 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-sr.5](bbugyi200.apollo.bob-cli-sr.5.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-sr.5](bbugyi200.apollo.bob-cli-sr.5.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [bob-cli-sr.5.1.1](../agents/bbugyi200.apollo.bob-cli-sr.5.1.1/README.md) | bob-cli-sr.5.1 hood | completed |
 | [bob-cli-sr.5.1.2](../agents/bbugyi200.apollo.bob-cli-sr.5.1.2/README.md) | bob-cli-sr.5.1 hood | completed |
 | [bob-cli-sr.5.1.3](../agents/bbugyi200.apollo.bob-cli-sr.5.1.3/README.md) | bob-cli-sr.5.1 hood | completed |

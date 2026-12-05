@@ -31,7 +31,7 @@
 | [bob-cli-sr.14](../bbugyi200.apollo.bob-cli-sr.14/README.md) | bob-cli-sr hood | completed |
 | [bob-cli-sr.2](../bbugyi200.apollo.bob-cli-sr.2/README.md) | bob-cli-sr hood | completed |
 | [bob-cli-sr.3](../bbugyi200.apollo.bob-cli-sr.3/README.md) | bob-cli-sr hood | completed |
-| [bob-cli-sr.5](../../sessions/bbugyi200.apollo.bob-cli-sr.5.md) (session · 3) | bob-cli-sr hood | active 1, completed 2 |
+| [bob-cli-sr.5](../../sessions/bbugyi200.apollo.bob-cli-sr.5.md) (session · 3) | bob-cli-sr hood | completed 2, dismissed 1 |
 | [bob-cli-sr.5.1.1](../bbugyi200.apollo.bob-cli-sr.5.1.1/README.md) | bob-cli-sr hood | completed |
 | [bob-cli-sr.5.1.2](../bbugyi200.apollo.bob-cli-sr.5.1.2/README.md) | bob-cli-sr hood | completed |
 | [bob-cli-sr.5.1.3](../bbugyi200.apollo.bob-cli-sr.5.1.3/README.md) | bob-cli-sr hood | completed |

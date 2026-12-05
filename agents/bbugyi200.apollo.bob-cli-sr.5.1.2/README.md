@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`cb610dd`](https://github.com/bobs-org/bob-cli/commit/cb610dd733901afd0b4029a032a8e6bd0c5e173d) | feat(capture): collect line-owned clip source anchors behind a grammar-40 adapter | 2026-12-01 17:24:49 EST |
+| — | `cb610dd` | feat(capture): collect line-owned clip source anchors behind a grammar-40 adapter | 2026-12-01 17:24:49 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-sr.5](../../sessions/bbugyi200.apollo.bob-cli-sr.5.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-sr.5](../../sessions/bbugyi200.apollo.bob-cli-sr.5.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [bob-cli-sr.5.1.1](../bbugyi200.apollo.bob-cli-sr.5.1.1/README.md) | bob-cli-sr.5.1 hood | completed |
 | [bob-cli-sr.5.1.3](../bbugyi200.apollo.bob-cli-sr.5.1.3/README.md) | bob-cli-sr.5.1 hood | completed |
 | [bob-cli-sr.5.1.4](../bbugyi200.apollo.bob-cli-sr.5.1.4/README.md) | bob-cli-sr.5.1 hood | completed |

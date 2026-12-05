@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`729ae77`](https://github.com/bobs-org/bob-cli/commit/729ae779e158b1c0faea96efd8b9403ec422acd4) | feat(capture): support plural clip plans with shared save and rollback | 2026-12-01 15:25:32 EST |
+| — | `729ae77` | feat(capture): support plural clip plans with shared save and rollback | 2026-12-01 15:25:32 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-sr.5](../../sessions/bbugyi200.apollo.bob-cli-sr.5.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-sr.5](../../sessions/bbugyi200.apollo.bob-cli-sr.5.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [bob-cli-sr.5.1.2](../bbugyi200.apollo.bob-cli-sr.5.1.2/README.md) | bob-cli-sr.5.1 hood | completed |
 | [bob-cli-sr.5.1.3](../bbugyi200.apollo.bob-cli-sr.5.1.3/README.md) | bob-cli-sr.5.1 hood | completed |
 | [bob-cli-sr.5.1.4](../bbugyi200.apollo.bob-cli-sr.5.1.4/README.md) | bob-cli-sr.5.1 hood | completed |
