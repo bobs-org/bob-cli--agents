@@ -18,5 +18,5 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-sz.2](../bbugyi200.apollo.bob-cli-sz.2/README.md) | bob-cli-sz hood | waiting |
-| [bob-cli-sz.land](../bbugyi200.apollo.bob-cli-sz.land/README.md) | bob-cli-sz hood | waiting |
+| [bob-cli-sz.2](../bbugyi200.apollo.bob-cli-sz.2/README.md) | bob-cli-sz hood | dismissed |
+| [bob-cli-sz.land](../bbugyi200.apollo.bob-cli-sz.land/README.md) | bob-cli-sz hood | dismissed |

@@ -22,11 +22,11 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`3136a4c`](https://github.com/bobs-org/bob-cli/commit/3136a4c46a76da97f8c04f5e43e124763b3befd7) | feat(capture)!: move Go To and hash aliases | 2026-12-02 11:02:18 EST |
+| — | `3136a4c` | feat(capture)!: move Go To and hash aliases | 2026-12-02 11:02:18 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-sz.2](../bbugyi200.apollo.bob-cli-sz.2/README.md) | bob-cli-sz hood | waiting |
-| [bob-cli-sz.land](../bbugyi200.apollo.bob-cli-sz.land/README.md) | bob-cli-sz hood | waiting |
+| [bob-cli-sz.2](../bbugyi200.apollo.bob-cli-sz.2/README.md) | bob-cli-sz hood | dismissed |
+| [bob-cli-sz.land](../bbugyi200.apollo.bob-cli-sz.land/README.md) | bob-cli-sz hood | dismissed |

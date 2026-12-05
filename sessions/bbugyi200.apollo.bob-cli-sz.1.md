@@ -42,13 +42,13 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| plan | bob-cli | [`a5d1823`](https://github.com/bobs-org/bob-cli/commit/a5d1823bba564352f33ca4586ebe328fd2011e07) | feat(capture)!: move Go To to backslash sigils | 2026-12-02 08:29:53 EST |
-| 1 | bob-cli | [`c4ae66b`](https://github.com/bobs-org/bob-cli/commit/c4ae66b4ccc72e1de3ddcb6767e18731aa652e51) | feat(capture): adopt backslash Go To syntax | 2026-12-02 09:30:46 EST |
-| 3 | bob-cli | [`3136a4c`](https://github.com/bobs-org/bob-cli/commit/3136a4c46a76da97f8c04f5e43e124763b3befd7) | feat(capture)!: move Go To and hash aliases | 2026-12-02 11:02:18 EST |
+| plan | — | `a5d1823` | feat(capture)!: move Go To to backslash sigils | 2026-12-02 08:29:53 EST |
+| 1 | — | `c4ae66b` | feat(capture): adopt backslash Go To syntax | 2026-12-02 09:30:46 EST |
+| 3 | — | `3136a4c` | feat(capture)!: move Go To and hash aliases | 2026-12-02 11:02:18 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-sz.2](../agents/bbugyi200.apollo.bob-cli-sz.2/README.md) | bob-cli-sz hood | waiting |
-| [bob-cli-sz.land](../agents/bbugyi200.apollo.bob-cli-sz.land/README.md) | bob-cli-sz hood | waiting |
+| [bob-cli-sz.2](../agents/bbugyi200.apollo.bob-cli-sz.2/README.md) | bob-cli-sz hood | dismissed |
+| [bob-cli-sz.land](../agents/bbugyi200.apollo.bob-cli-sz.land/README.md) | bob-cli-sz hood | dismissed |

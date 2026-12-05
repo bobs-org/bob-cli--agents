@@ -22,11 +22,11 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`c4ae66b`](https://github.com/bobs-org/bob-cli/commit/c4ae66b4ccc72e1de3ddcb6767e18731aa652e51) | feat(capture): adopt backslash Go To syntax | 2026-12-02 09:30:46 EST |
+| — | `c4ae66b` | feat(capture): adopt backslash Go To syntax | 2026-12-02 09:30:46 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-sz.2](../bbugyi200.apollo.bob-cli-sz.2/README.md) | bob-cli-sz hood | waiting |
-| [bob-cli-sz.land](../bbugyi200.apollo.bob-cli-sz.land/README.md) | bob-cli-sz hood | waiting |
+| [bob-cli-sz.2](../bbugyi200.apollo.bob-cli-sz.2/README.md) | bob-cli-sz hood | dismissed |
+| [bob-cli-sz.land](../bbugyi200.apollo.bob-cli-sz.land/README.md) | bob-cli-sz hood | dismissed |

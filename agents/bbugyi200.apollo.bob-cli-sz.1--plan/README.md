@@ -23,11 +23,11 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`a5d1823`](https://github.com/bobs-org/bob-cli/commit/a5d1823bba564352f33ca4586ebe328fd2011e07) | feat(capture)!: move Go To to backslash sigils | 2026-12-02 08:29:53 EST |
+| — | `a5d1823` | feat(capture)!: move Go To to backslash sigils | 2026-12-02 08:29:53 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-sz.2](../bbugyi200.apollo.bob-cli-sz.2/README.md) | bob-cli-sz hood | waiting |
-| [bob-cli-sz.land](../bbugyi200.apollo.bob-cli-sz.land/README.md) | bob-cli-sz hood | waiting |
+| [bob-cli-sz.2](../bbugyi200.apollo.bob-cli-sz.2/README.md) | bob-cli-sz hood | dismissed |
+| [bob-cli-sz.land](../bbugyi200.apollo.bob-cli-sz.land/README.md) | bob-cli-sz hood | dismissed |
