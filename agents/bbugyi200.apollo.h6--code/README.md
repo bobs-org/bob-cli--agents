@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`1557aac`](https://github.com/bobs-org/bob-cli/commit/1557aac14a7ec6587ce8260001e8bbeb2a8c38fc) | fix(capture): resolve Work Log backslash as directive-menu alias | 2026-12-02 12:28:04 EST |
+| — | `1557aac` | fix(capture): resolve Work Log backslash as directive-menu alias | 2026-12-02 12:28:04 EST |
