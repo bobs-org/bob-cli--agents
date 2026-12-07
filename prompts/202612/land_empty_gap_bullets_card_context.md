@@ -92,3 +92,15 @@ first (`sase bead epic-symbols <parent-bead>`), close it normally with
 parented plan ancestors while each remains fully complete. Stop at the first incomplete
 or ambiguous parent, record a note on that parent describing the blocker, and report it
 in your final response.
+
+%macros_enabled:false
+### Questions and Answers
+
+#### Q1: Force plugin sync
+
+> bob plugins sync refused to overwrite bob-ledger-tools in the vault. The protected deploy is Bob Ledger Tools 1.187.12, stamped dirty from a now-gone checkout at f99fe6f (feat(gaps): paint empty rows and suppress duplicate ghosts) on 2026-12-06T22:34:05Z. That bundle already includes empty-row Gaps paint, ghost rows, gapNoteClaimRow, and the pin-context kicker. The authoring checkout is gone; workspace 13 now runs unrelated research.8a.cld. Plugin-keys later landed as 62be6526, but the vault bytes still match no commit. -F would drop that abandoned dirty deploy and replace it with this tale's build: every {date, pin} Gap Note open resolves kicker, mini-ribbon, and exact-pin prefill from bob gaps list. Approve -F?
+
+- [x] **Approve -F (Recommended)** — Overwrite the abandoned dirty vault deploy so the approved card-context fix can land. The empty-row paint and claim/picker work already exist on master.
+- [ ] **Do not force** — Leave the vault on the abandoned dirty stamp. The code still commits; sync waits until that stamp is replaced another way.
+
+%macros_enabled:true
