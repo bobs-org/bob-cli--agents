@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `1iw` · Members: 5
 
 ```mermaid
 flowchart TD
-  n0["1iw--1 [active]"]
+  n0["1iw--1 [completed]"]
   n1["1iw--gate [completed]"]
   n0 --> n1
   n2["1iw--plan [completed]"]
@@ -23,7 +23,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-1"></a>1 | 1iw--1 | active | gpt-6-luna / codex | 2026-12-02T12:16:06.772709+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.1iw--1/prompt.md) | — |
+| <a id="member-1"></a>1 | 1iw--1 | completed | gpt-6-luna / codex | 2026-12-02T12:16:06.772709+00:00 → 2026-12-02T13:16:49.967938+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.1iw--1/prompt.md) | — |
 | <a id="member-gate"></a>gate | 1iw--gate | completed | opus / claude | 2026-12-02T11:32:19.726176+00:00 → 2026-12-02T11:33:21.434127+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.1iw--gate/chat.md) |
 | <a id="member-plan"></a>plan | 1iw--plan | completed | opus / claude | 2026-12-02T11:18:01.773129+00:00 → 2026-12-02T11:31:26.463578+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.1iw--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.1iw--plan/chat.md) |
 | <a id="member-mon"></a>mon | 1iw--mon | failed | gpt-6-luna / codex | 2026-12-02T12:12:57.746525+00:00 → 2026-12-02T12:16:07.243729+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.1iw--mon/chat.md) |
@@ -33,4 +33,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | bob-cli | [`3acab48`](https://github.com/bobs-org/bob-cli/commit/3acab4852dde5c79362981ae0155e64c85c8d087) | feat(capture): expand unique type prefixes with configured leads | 2026-12-02 07:14:28 EST |
+| code | — | `3acab48` | feat(capture): expand unique type prefixes with configured leads | 2026-12-02 07:14:28 EST |

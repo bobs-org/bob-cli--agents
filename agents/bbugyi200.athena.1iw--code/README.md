@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`3acab48`](https://github.com/bobs-org/bob-cli/commit/3acab4852dde5c79362981ae0155e64c85c8d087) | feat(capture): expand unique type prefixes with configured leads | 2026-12-02 07:14:28 EST |
+| — | `3acab48` | feat(capture): expand unique type prefixes with configured leads | 2026-12-02 07:14:28 EST |
