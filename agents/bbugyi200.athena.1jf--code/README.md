@@ -21,4 +21,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`b817d49`](https://github.com/bobs-org/bob-cli/commit/b817d49d3bfd194164f2a4cfacc70488ade0e2f4) | docs(gap-notes): document optional offer fields | 2026-12-03 08:59:08 EST |
+| — | `b817d49` | docs(gap-notes): document optional offer fields | 2026-12-03 08:59:08 EST |
