@@ -25,4 +25,4 @@
 |---|---|---|
 | [bob-cli-10t.1](../bbugyi200.apollo.bob-cli-10t.1/README.md) | bob-cli-10t hood | completed |
 | [bob-cli-10t.2](../bbugyi200.apollo.bob-cli-10t.2/README.md) | bob-cli-10t hood | completed |
-| [bob-cli-10t.land](../../sessions/bbugyi200.apollo.bob-cli-10t.land.md) (session · 3) | bob-cli-10t hood | active 2, completed 1 |
+| [bob-cli-10t.land](../../sessions/bbugyi200.apollo.bob-cli-10t.land.md) (session · 3) | bob-cli-10t hood | completed 3 |
