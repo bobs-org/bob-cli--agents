@@ -1,0 +1,15 @@
+# Hood: research.9q
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research.9q
+
+**Global hood:** `bbugyi200.apollo.research.9q` · **Runs:** 7 · **Sessions:** 0 · **States:** active 2, completed 1, waiting 4
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [research.9q.linker](../../../../../../agents/bbugyi200.apollo.research.9q.linker/README.md) | waiting | gemini-4-neon-xhigh / agy | 20261218131037 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9q.linker/prompt.md) |
+| [research.9q.gem](../../../../../../agents/bbugyi200.apollo.research.9q.gem/README.md) | active | gemini-4-neon-xhigh / agy | 2026-12-18T18:13:57.708220+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9q.gem/prompt.md) |
+| [research.9q.grk](../../../../../../agents/bbugyi200.apollo.research.9q.grk/README.md) | completed | grok-4.7 / grok | 2026-12-18T18:12:30.006387+00:00 → 2026-12-18T18:23:11.921196+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9q.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.9q.grk/chat.md) |
+| [research.9q.final](../../../../../../agents/bbugyi200.apollo.research.9q.final/README.md) | waiting | gemini-4-carbon-high / agy | 20261218131035 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9q.final/prompt.md) |
+| [research.9q.plan](../../../../../../agents/bbugyi200.apollo.research.9q.plan/README.md) | waiting | gemini-4-neon-xhigh / agy | 20261218131038 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9q.plan/prompt.md) |
+| [research.9q.image](../../../../../../agents/bbugyi200.apollo.research.9q.image/README.md) | waiting | gpt-6.3-astra / codex | 20261218131036 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9q.image/prompt.md) |
+| [research.9q.cdx](../../../../../../agents/bbugyi200.apollo.research.9q.cdx/README.md) | active | gpt-6.3-astra / codex | 2026-12-18T18:12:23.105421+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9q.cdx/prompt.md) |
