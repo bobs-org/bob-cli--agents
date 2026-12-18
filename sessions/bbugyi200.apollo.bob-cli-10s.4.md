@@ -42,5 +42,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-10s.1](bbugyi200.apollo.bob-cli-10s.1.md) (session · 19) | bob-cli-10s hood | completed 12, failed 7 |
 | [bob-cli-10s.2](../agents/bbugyi200.apollo.bob-cli-10s.2/README.md) | bob-cli-10s hood | completed |
 | [bob-cli-10s.3](bbugyi200.apollo.bob-cli-10s.3.md) (session · 3) | bob-cli-10s hood | completed 3 |
-| [bob-cli-10s.5](../agents/bbugyi200.apollo.bob-cli-10s.5/README.md) | bob-cli-10s hood | waiting |
+| [bob-cli-10s.5](bbugyi200.apollo.bob-cli-10s.5.md) (session · 2) | bob-cli-10s hood | active 1, completed 1 |
 | [bob-cli-10s.land](../agents/bbugyi200.apollo.bob-cli-10s.land/README.md) | bob-cli-10s hood | waiting |

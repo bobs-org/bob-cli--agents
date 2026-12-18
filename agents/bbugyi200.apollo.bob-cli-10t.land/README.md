@@ -24,4 +24,4 @@
 |---|---|---|
 | [bob-cli-10t.1](../bbugyi200.apollo.bob-cli-10t.1/README.md) | bob-cli-10t hood | completed |
 | [bob-cli-10t.2](../bbugyi200.apollo.bob-cli-10t.2/README.md) | bob-cli-10t hood | completed |
-| [bob-cli-10t.3](../bbugyi200.apollo.bob-cli-10t.3/README.md) | bob-cli-10t hood | waiting |
+| [bob-cli-10t.3](../bbugyi200.apollo.bob-cli-10t.3/README.md) | bob-cli-10t hood | completed |
