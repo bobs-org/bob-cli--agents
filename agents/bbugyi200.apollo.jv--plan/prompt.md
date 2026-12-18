@@ -1,0 +1,1 @@
+#gh:gh_bobs-org__bob-cli Can you help me complete the work associated with the ^fix-disappearing-note-drawer task in the ~/bob/bob.md file? #plan %m:@xlarge
