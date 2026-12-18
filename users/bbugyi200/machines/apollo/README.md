@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / apollo
 
-**Project:** bob-cli · **Hoods:** 552 · **Runs:** 6869
+**Project:** bob-cli · **Hoods:** 553 · **Runs:** 6894
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
@@ -251,6 +251,7 @@
 | [bo](hoods/bo/README.md) | 3 | 1 | completed 2, dismissed 1 |
 | [bob-cli-1](hoods/bob-cli-1/README.md) | 7 | 0 | completed 7 |
 | [bob-cli-10](hoods/bob-cli-10/README.md) | 4 | 0 | completed 4 |
+| [bob-cli-10s](hoods/bob-cli-10s/README.md) | 25 | 2 | active 1, completed 14, failed 7, waiting 3 |
 | [bob-cli-12](hoods/bob-cli-12/README.md) | 2 | 0 | completed 2 |
 | [bob-cli-13](hoods/bob-cli-13/README.md) | 3 | 0 | completed 3 |
 | [bob-cli-16](hoods/bob-cli-16/README.md) | 1 | 0 | completed 1 |
@@ -428,12 +429,12 @@
 | [bob-cli-s0](hoods/bob-cli-s0/README.md) | 33 | 3 | completed 22, failed 11 |
 | [bob-cli-s1](hoods/bob-cli-s1/README.md) | 9 | 1 | completed 9 |
 | [bob-cli-s3](hoods/bob-cli-s3/README.md) | 27 | 5 | completed 24, failed 3 |
-| [bob-cli-s8](hoods/bob-cli-s8/README.md) | 83 | 11 | active 2, completed 63, failed 18 |
+| [bob-cli-s8](hoods/bob-cli-s8/README.md) | 83 | 11 | completed 63, dismissed 2, failed 18 |
 | [bob-cli-sa](hoods/bob-cli-sa/README.md) | 18 | 1 | completed 15, failed 3 |
 | [bob-cli-sg](hoods/bob-cli-sg/README.md) | 13 | 1 | completed 9, failed 4 |
 | [bob-cli-sq](hoods/bob-cli-sq/README.md) | 18 | 5 | completed 15, failed 3 |
-| [bob-cli-sr](hoods/bob-cli-sr/README.md) | 29 | 4 | active 1, completed 28 |
-| [bob-cli-sz](hoods/bob-cli-sz/README.md) | 10 | 1 | active 1, completed 5, failed 2, waiting 2 |
+| [bob-cli-sr](hoods/bob-cli-sr/README.md) | 29 | 4 | completed 28, dismissed 1 |
+| [bob-cli-sz](hoods/bob-cli-sz/README.md) | 10 | 1 | active 1, completed 5, dismissed 2, failed 2 |
 | [bob-cli-t](hoods/bob-cli-t/README.md) | 2 | 0 | completed 2 |
 | [bob-cli-u](hoods/bob-cli-u/README.md) | 1 | 0 | completed 1 |
 | [bob\_ref\_status](hoods/bob_ref_status/README.md) | 1 | 0 | completed 1 |
@@ -538,10 +539,10 @@
 | [h0](hoods/h0/README.md) | 7 | 1 | completed 6, failed 1 |
 | [h3](hoods/h3/README.md) | 9 | 1 | completed 7, failed 2 |
 | [h5](hoods/h5/README.md) | 1 | 0 | completed 1 |
-| [h6](hoods/h6/README.md) | 3 | 1 | active 1, completed 2 |
+| [h6](hoods/h6/README.md) | 3 | 1 | completed 2, dismissed 1 |
 | [h7](hoods/h7/README.md) | 1 | 0 | completed 1 |
-| [ha](hoods/ha/README.md) | 2 | 0 | active 1, waiting 1 |
-| [hd](hoods/hd/README.md) | 2 | 1 | active 1, completed 1 |
+| [ha](hoods/ha/README.md) | 2 | 0 | dismissed 2 |
+| [hd](hoods/hd/README.md) | 2 | 1 | completed 2 |
 | [hf](hoods/hf/README.md) | 1 | 0 | completed 1 |
 | [home-2](hoods/home-2/README.md) | 6 | 0 | completed 6 |
 | [jr](hoods/jr/README.md) | 2 | 0 | completed 2 |
