@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research.9q
 
-**Global hood:** `bbugyi200.apollo.research.9q` · **Runs:** 7 · **Sessions:** 0 · **States:** active 2, completed 1, waiting 4
+**Global hood:** `bbugyi200.apollo.research.9q` · **Runs:** 7 · **Sessions:** 0 · **States:** active 1, completed 2, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -12,4 +12,4 @@
 | [research.9q.final](../../../../../../agents/bbugyi200.apollo.research.9q.final/README.md) | waiting | gemini-4-carbon-high / agy | 20261218131035 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9q.final/prompt.md) |
 | [research.9q.plan](../../../../../../agents/bbugyi200.apollo.research.9q.plan/README.md) | waiting | gemini-4-neon-xhigh / agy | 20261218131038 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9q.plan/prompt.md) |
 | [research.9q.image](../../../../../../agents/bbugyi200.apollo.research.9q.image/README.md) | waiting | gpt-6.3-astra / codex | 20261218131036 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9q.image/prompt.md) |
-| [research.9q.cdx](../../../../../../agents/bbugyi200.apollo.research.9q.cdx/README.md) | active | gpt-6.3-astra / codex | 2026-12-18T18:12:23.105421+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9q.cdx/prompt.md) |
+| [research.9q.cdx](../../../../../../agents/bbugyi200.apollo.research.9q.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-18T18:12:23.105421+00:00 → 2026-12-18T18:27:29.548651+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9q.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.9q.cdx/chat.md) |
