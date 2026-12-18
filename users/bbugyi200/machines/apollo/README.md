@@ -711,7 +711,7 @@
 | [research.7f](hoods/research.7f/README.md) | 8 | 0 | completed 8 |
 | [research.7g](hoods/research.7g/README.md) | 8 | 0 | active 4, completed 1, waiting 3 |
 | [research.9](hoods/research.9/README.md) | 4 | 0 | completed 4 |
-| [research.9q](hoods/research.9q/README.md) | 7 | 0 | completed 4, waiting 3 |
+| [research.9q](hoods/research.9q/README.md) | 7 | 0 | completed 5, waiting 2 |
 | [research.c](hoods/research.c/README.md) | 4 | 0 | completed 4 |
 | [research.cdx-10](hoods/research.cdx-10/README.md) | 1 | 0 | completed 1 |
 | [research.cdx-18](hoods/research.cdx-18/README.md) | 1 | 0 | completed 1 |
