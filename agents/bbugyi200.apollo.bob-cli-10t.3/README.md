@@ -1,0 +1,28 @@
+# Agent: bob-cli-10t.3
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-10t](../../users/bbugyi200/machines/apollo/hoods/bob-cli-10t/README.md) / bob-cli-10t.3
+
+**Global name:** `bbugyi200.apollo.bob-cli-10t.3` · **State:** waiting · **Source run:** `run-6f378b7a3ab0097100d262d9a4bc97d9`
+
+**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-10t
+
+## Summary
+
+- Bead: [bob-cli-10t.3](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-10t/bob-cli-10t.3.md)
+- Epic: [bob-cli-10t](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-10t/README.md)
+- Model: grok-4.6
+- Provider: grok
+- Timing: 20261218141207
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-10t.1](../bbugyi200.apollo.bob-cli-10t.1/README.md) | bob-cli-10t hood | completed |
+| [bob-cli-10t.2](../bbugyi200.apollo.bob-cli-10t.2/README.md) | bob-cli-10t hood | waiting |
+| [bob-cli-10t.land](../bbugyi200.apollo.bob-cli-10t.land/README.md) | bob-cli-10t hood | waiting |
