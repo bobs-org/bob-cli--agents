@@ -2,13 +2,13 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / bob-cli-10y
 
-**Global hood:** `bbugyi200.apollo.bob-cli-10y` · **Runs:** 14 · **Sessions:** 1 · **States:** completed 8, failed 3, waiting 3
+**Global hood:** `bbugyi200.apollo.bob-cli-10y` · **Runs:** 14 · **Sessions:** 1 · **States:** completed 9, failed 3, waiting 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [bob-cli-10y.2--mon-1](../../../../../../sessions/bbugyi200.apollo.bob-cli-10y.2.md#member-mon-1) | failed | gpt-6-luna / codex | 2026-12-19T05:43:23.768747+00:00 → 2026-12-19T06:06:38.922805+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-10y.2--mon-1/chat.md) |
 | [bob-cli-10y.2--mon-2](../../../../../../sessions/bbugyi200.apollo.bob-cli-10y.2.md#member-mon-2) | completed | gpt-6-luna / codex | 2026-12-19T06:09:40.927272+00:00 → 2026-12-19T06:33:27.905196+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-10y.2--mon-2/chat.md) |
-| [bob-cli-10y.4](../../../../../../agents/bbugyi200.apollo.bob-cli-10y.4/README.md) | waiting | grok-4.6 / grok | 20261218204629 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-10y.4/prompt.md) |
+| [bob-cli-10y.4](../../../../../../agents/bbugyi200.apollo.bob-cli-10y.4/README.md) | completed | grok-4.6 / grok | 2026-12-19T07:25:03.690749+00:00 → 2026-12-19T08:10:38.615256+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-10y.4/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-10y.4/chat.md) |
 | [bob-cli-10y.1](../../../../../../agents/bbugyi200.apollo.bob-cli-10y.1/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-12-19T01:47:31.111201+00:00 → 2026-12-19T03:57:08.709171+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-10y.1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-10y.1/chat.md) |
 | [bob-cli-10y.2--mon-0](../../../../../../sessions/bbugyi200.apollo.bob-cli-10y.2.md#member-mon-0) | failed | gpt-6-luna / codex | 2026-12-19T05:07:52.957740+00:00 → 2026-12-19T05:26:35.568925+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-10y.2--mon-0/chat.md) |
 | [bob-cli-10y.5](../../../../../../agents/bbugyi200.apollo.bob-cli-10y.5/README.md) | waiting | gemini-4-hydrogen-high / agy | 20261218204630 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-10y.5/prompt.md) |
