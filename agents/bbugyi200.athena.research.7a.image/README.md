@@ -21,7 +21,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.7a.cdx](../bbugyi200.athena.research.7a.cdx/README.md) | research.7a hood | active |
+| [research.7a.cdx](../bbugyi200.athena.research.7a.cdx/README.md) | research.7a hood | completed |
 | [research.7a.final](../bbugyi200.athena.research.7a.final/README.md) | research.7a hood | waiting |
 | [research.7a.gem](../bbugyi200.athena.research.7a.gem/README.md) | research.7a hood | active |
 | [research.7a.grk](../bbugyi200.athena.research.7a.grk/README.md) | research.7a hood | completed |
