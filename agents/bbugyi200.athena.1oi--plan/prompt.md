@@ -1,0 +1,1 @@
+#gh:gh_bobs-org__bob-cli Can you help me complete the work associated with the ^link-snipstop-to-docs task in the ~/bob/sase.md file? #plan %m:gpt-6.3-astra

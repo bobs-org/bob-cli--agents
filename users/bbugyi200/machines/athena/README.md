@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / athena
 
-**Project:** bob-cli · **Hoods:** 775 · **Runs:** 8066
+**Project:** bob-cli · **Hoods:** 776 · **Runs:** 8069
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
@@ -387,18 +387,19 @@
 | [1ij](hoods/1ij/README.md) | 3 | 1 | completed 3 |
 | [1im](hoods/1im/README.md) | 3 | 1 | completed 3 |
 | [1iq](hoods/1iq/README.md) | 3 | 1 | completed 3 |
-| [1iw](hoods/1iw/README.md) | 5 | 1 | active 1, completed 3, failed 1 |
+| [1iw](hoods/1iw/README.md) | 5 | 1 | completed 4, failed 1 |
 | [1j](hoods/1j/README.md) | 1 | 0 | completed 1 |
-| [1j7](hoods/1j7/README.md) | 4 | 1 | active 1, completed 3 |
+| [1j7](hoods/1j7/README.md) | 4 | 1 | completed 4 |
 | [1j8](hoods/1j8/README.md) | 3 | 1 | completed 3 |
-| [1ja](hoods/1ja/README.md) | 3 | 1 | active 2, completed 1 |
+| [1ja](hoods/1ja/README.md) | 3 | 1 | completed 2, dismissed 1 |
 | [1jb](hoods/1jb/README.md) | 3 | 1 | completed 3 |
 | [1je](hoods/1je/README.md) | 1 | 0 | completed 1 |
-| [1jf](hoods/1jf/README.md) | 4 | 1 | active 1, completed 3 |
-| [1jl](hoods/1jl/README.md) | 4 | 1 | active 1, completed 3 |
+| [1jf](hoods/1jf/README.md) | 4 | 1 | completed 4 |
+| [1jl](hoods/1jl/README.md) | 4 | 1 | completed 4 |
 | [1m](hoods/1m/README.md) | 1 | 0 | completed 1 |
 | [1n](hoods/1n/README.md) | 2 | 0 | completed 2 |
 | [1o](hoods/1o/README.md) | 4 | 0 | completed 4 |
+| [1oi](hoods/1oi/README.md) | 3 | 1 | completed 3 |
 | [1p](hoods/1p/README.md) | 1 | 0 | completed 1 |
 | [1q](hoods/1q/README.md) | 1 | 0 | completed 1 |
 | [1s](hoods/1s/README.md) | 1 | 0 | completed 1 |
@@ -710,39 +711,39 @@
 | [bob-cli-pq](hoods/bob-cli-pq/README.md) | 27 | 4 | active 1, completed 20, failed 6 |
 | [bob-cli-px](hoods/bob-cli-px/README.md) | 21 | 3 | completed 15, failed 6 |
 | [bob-cli-q4](hoods/bob-cli-q4/README.md) | 129 | 16 | completed 92, dismissed 3, failed 34 |
-| [bob-cli-q5](hoods/bob-cli-q5/README.md) | 283 | 39 | active 18, completed 212, dismissed 2, failed 46, stopped 1, waiting 4 |
+| [bob-cli-q5](hoods/bob-cli-q5/README.md) | 283 | 39 | active 3, completed 212, dismissed 16, failed 47, stopped 1, waiting 4 |
 | [bob-cli-q6](hoods/bob-cli-q6/README.md) | 35 | 2 | completed 19, dismissed 2, failed 14 |
 | [bob-cli-q7](hoods/bob-cli-q7/README.md) | 20 | 4 | completed 15, failed 5 |
 | [bob-cli-qi](hoods/bob-cli-qi/README.md) | 75 | 4 | active 1, completed 52, failed 22 |
 | [bob-cli-qm](hoods/bob-cli-qm/README.md) | 32 | 5 | completed 29, failed 3 |
-| [bob-cli-r7](hoods/bob-cli-r7/README.md) | 15 | 3 | active 1, completed 13, failed 1 |
-| [bob-cli-r8](hoods/bob-cli-r8/README.md) | 11 | 2 | active 1, completed 9, failed 1 |
+| [bob-cli-r7](hoods/bob-cli-r7/README.md) | 15 | 3 | completed 13, dismissed 1, failed 1 |
+| [bob-cli-r8](hoods/bob-cli-r8/README.md) | 11 | 2 | completed 9, dismissed 1, failed 1 |
 | [bob-cli-rb](hoods/bob-cli-rb/README.md) | 19 | 3 | completed 14, failed 5 |
 | [bob-cli-rc](hoods/bob-cli-rc/README.md) | 9 | 2 | completed 8, failed 1 |
 | [bob-cli-re](hoods/bob-cli-re/README.md) | 7 | 1 | completed 7 |
 | [bob-cli-rv](hoods/bob-cli-rv/README.md) | 24 | 5 | completed 21, failed 3 |
 | [bob-cli-rz](hoods/bob-cli-rz/README.md) | 24 | 3 | completed 18, failed 6 |
-| [bob-cli-s9](hoods/bob-cli-s9/README.md) | 308 | 38 | active 13, completed 222, failed 69, waiting 4 |
-| [bob-cli-sd](hoods/bob-cli-sd/README.md) | 92 | 18 | active 6, completed 72, failed 14 |
+| [bob-cli-s9](hoods/bob-cli-s9/README.md) | 308 | 38 | active 3, completed 222, dismissed 13, failed 69, waiting 1 |
+| [bob-cli-sd](hoods/bob-cli-sd/README.md) | 92 | 18 | active 2, completed 72, dismissed 4, failed 14 |
 | [bob-cli-sm](hoods/bob-cli-sm/README.md) | 16 | 2 | completed 12, failed 4 |
 | [bob-cli-su](hoods/bob-cli-su/README.md) | 17 | 3 | completed 14, failed 2, waiting 1 |
 | [bob-cli-t](hoods/bob-cli-t/README.md) | 16 | 3 | active 1, completed 1, dismissed 12, failed 2 |
-| [bob-cli-t1](hoods/bob-cli-t1/README.md) | 108 | 11 | active 4, completed 75, failed 29 |
+| [bob-cli-t1](hoods/bob-cli-t1/README.md) | 108 | 11 | completed 75, dismissed 3, failed 30 |
 | [bob-cli-t2](hoods/bob-cli-t2/README.md) | 44 | 4 | completed 36, failed 8 |
-| [bob-cli-t6](hoods/bob-cli-t6/README.md) | 26 | 4 | active 1, completed 24, failed 1 |
+| [bob-cli-t6](hoods/bob-cli-t6/README.md) | 26 | 4 | completed 24, dismissed 1, failed 1 |
 | [bob-cli-tk](hoods/bob-cli-tk/README.md) | 9 | 1 | completed 8, failed 1 |
-| [bob-cli-tr](hoods/bob-cli-tr/README.md) | 17 | 3 | active 2, completed 12, failed 3 |
-| [bob-cli-ts](hoods/bob-cli-ts/README.md) | 9 | 1 | completed 5, failed 1, waiting 3 |
+| [bob-cli-tr](hoods/bob-cli-tr/README.md) | 17 | 3 | completed 13, dismissed 1, failed 3 |
+| [bob-cli-ts](hoods/bob-cli-ts/README.md) | 9 | 1 | completed 5, dismissed 2, failed 1, waiting 1 |
 | [bob-cli-tt](hoods/bob-cli-tt/README.md) | 5 | 1 | completed 5 |
-| [bob-cli-tu](hoods/bob-cli-tu/README.md) | 5 | 0 | active 2, completed 1, waiting 2 |
-| [bob-cli-tv](hoods/bob-cli-tv/README.md) | 4 | 0 | completed 1, waiting 3 |
+| [bob-cli-tu](hoods/bob-cli-tu/README.md) | 5 | 0 | active 2, completed 1, dismissed 2 |
+| [bob-cli-tv](hoods/bob-cli-tv/README.md) | 4 | 0 | completed 1, dismissed 2, waiting 1 |
 | [bob-cli-u](hoods/bob-cli-u/README.md) | 6 | 1 | completed 2, dismissed 3, failed 1 |
 | [bob-cli-w](hoods/bob-cli-w/README.md) | 1 | 0 | dismissed 1 |
 | [bob\_ref\_status](hoods/bob_ref_status/README.md) | 1 | 0 | completed 1 |
 | [bq5](hoods/bq5/README.md) | 1 | 0 | completed 1 |
 | [bq6](hoods/bq6/README.md) | 1 | 0 | completed 1 |
 | [bqu](hoods/bqu/README.md) | 1 | 0 | completed 1 |
-| [chop](hoods/chop/README.md) | 103 | 14 | active 3, completed 45, dismissed 41, failed 13, waiting 1 |
+| [chop](hoods/chop/README.md) | 103 | 14 | active 1, completed 46, dismissed 43, failed 13 |
 | [ci](hoods/ci/README.md) | 2 | 1 | completed 1, dismissed 1 |
 | [gh\_bobs-org\_\_bob-cli-2](hoods/gh_bobs-org__bob-cli-2/README.md) | 4 | 0 | completed 4 |
 | [gh\_bobs-org\_\_bob-cli-5](hoods/gh_bobs-org__bob-cli-5/README.md) | 1 | 0 | completed 1 |
