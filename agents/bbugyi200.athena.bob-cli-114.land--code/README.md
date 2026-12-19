@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-114](../../users/bbugyi200/machines/athena/hoods/bob-cli-114/README.md) / [bob-cli-114.land](../../sessions/bbugyi200.athena.bob-cli-114.land.md) / bob-cli-114.land--code
 
-**Global name:** `bbugyi200.athena.bob-cli-114.land--code` · **State:** active · **Source run:** `run-5d8184aa908b7b0e246f403830466f9d`
+**Global name:** `bbugyi200.athena.bob-cli-114.land--code` · **State:** completed · **Source run:** `run-5d8184aa908b7b0e246f403830466f9d`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-114
 
@@ -11,8 +11,18 @@
 - Bead: [bob-cli-114](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-114/README.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-19T21:01:40.941303+00:00
-- Commits: 0
+- Timing: 2026-12-19T21:01:40.941303+00:00 → 2026-12-19T21:46:05.179640+00:00
+- Commits: [1](#commits)
+
+## Files
+
+[Chat](chat.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`8dd9c34`](https://github.com/bobs-org/bob-cli/commit/8dd9c34d2d9e4ddc2fcd740bd6190d22044ee0f0) | fix: refresh the snippets decision index and register agent image argument completions | 2026-12-19 16:43:15 EST |
 
 ## Neighbors
 
