@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-10v](../../users/bbugyi200/machines/apollo/hoods/bob-cli-10v/README.md) / bob-cli-10v.4
 
-**Global name:** `bbugyi200.apollo.bob-cli-10v.4` · **State:** waiting · **Source run:** `run-129ebcd645b0667578dda5935284b3d4`
+**Global name:** `bbugyi200.apollo.bob-cli-10v.4` · **State:** completed · **Source run:** `run-129ebcd645b0667578dda5935284b3d4`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-10v
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-10v](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-10v/README.md)
 - Model: gemini-4-hydrogen-xhigh
 - Provider: agy
-- Timing: 20261218161536
-- Commits: 0
+- Timing: 2026-12-19T05:31:37.193979+00:00 → 2026-12-19T06:45:26.306981+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`0a0445e`](https://github.com/bobs-org/bob-cli/commit/0a0445e6ebf91e3af3d3deeed66a87c6a61cfa06) | feat(albums): add automatic area walks, slice reports, filters, and currency probes | 2026-12-19 01:44:40 EST |
 
 ## Neighbors
 

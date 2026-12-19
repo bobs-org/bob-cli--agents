@@ -74,7 +74,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [bob-cli-10v.1](../agents/bbugyi200.apollo.bob-cli-10v.1/README.md) | bob-cli-10v hood | completed |
 | [bob-cli-10v.3](bbugyi200.apollo.bob-cli-10v.3.md) (session · 5) | bob-cli-10v hood | completed 4, failed 1 |
-| [bob-cli-10v.4](../agents/bbugyi200.apollo.bob-cli-10v.4/README.md) | bob-cli-10v hood | waiting |
+| [bob-cli-10v.4](../agents/bbugyi200.apollo.bob-cli-10v.4/README.md) | bob-cli-10v hood | completed |
 | [bob-cli-10v.5](../agents/bbugyi200.apollo.bob-cli-10v.5/README.md) | bob-cli-10v hood | waiting |
 | [bob-cli-10v.6](../agents/bbugyi200.apollo.bob-cli-10v.6/README.md) | bob-cli-10v hood | waiting |
 | [bob-cli-10v.7](../agents/bbugyi200.apollo.bob-cli-10v.7/README.md) | bob-cli-10v hood | waiting |
