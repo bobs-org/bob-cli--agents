@@ -2,12 +2,12 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research.9u
 
-**Global hood:** `bbugyi200.apollo.research.9u` · **Runs:** 7 · **Sessions:** 0 · **States:** active 1, completed 2, waiting 4
+**Global hood:** `bbugyi200.apollo.research.9u` · **Runs:** 7 · **Sessions:** 0 · **States:** completed 3, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [research.9u.grk](../../../../../../agents/bbugyi200.apollo.research.9u.grk/README.md) | completed | grok-4.7 / grok | 2026-12-19T02:11:10.756469+00:00 → 2026-12-19T02:24:22.746361+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9u.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.9u.grk/chat.md) |
-| [research.9u.gem](../../../../../../agents/bbugyi200.apollo.research.9u.gem/README.md) | active | gemini-4-neon-xhigh / agy | 2026-12-19T02:13:01.041412+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9u.gem/prompt.md) |
+| [research.9u.gem](../../../../../../agents/bbugyi200.apollo.research.9u.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-19T02:13:01.041412+00:00 → 2026-12-19T02:26:55.362418+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9u.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.9u.gem/chat.md) |
 | [research.9u.plan](../../../../../../agents/bbugyi200.apollo.research.9u.plan/README.md) | waiting | gemini-4-neon-xhigh / agy | 20261218210939 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9u.plan/prompt.md) |
 | [research.9u.linker](../../../../../../agents/bbugyi200.apollo.research.9u.linker/README.md) | waiting | gemini-4-neon-xhigh / agy | 20261218210938 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9u.linker/prompt.md) |
 | [research.9u.final](../../../../../../agents/bbugyi200.apollo.research.9u.final/README.md) | waiting | gemini-4-carbon-high / agy | 20261218210936 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9u.final/prompt.md) |
