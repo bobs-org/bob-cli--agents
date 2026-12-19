@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research.9t](../../users/bbugyi200/machines/apollo/hoods/research.9t/README.md) / research.9t.gem
 
-**Global name:** `bbugyi200.apollo.research.9t.gem` · **State:** active · **Source run:** `run-05935f10d7f29322490f02fb5b429915`
+**Global name:** `bbugyi200.apollo.research.9t.gem` · **State:** completed · **Source run:** `run-05935f10d7f29322490f02fb5b429915`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research.9t
 
@@ -10,13 +10,13 @@
 
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-19T01:52:37.666726+00:00
+- Timing: 2026-12-19T01:52:37.666726+00:00 → 2026-12-19T02:09:51.982442+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
