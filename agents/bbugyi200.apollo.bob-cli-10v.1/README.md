@@ -32,7 +32,7 @@
 | [bob-cli-10v.2](../../sessions/bbugyi200.apollo.bob-cli-10v.2.md) (session · 15) | bob-cli-10v hood | completed 9, failed 6 |
 | [bob-cli-10v.3](../../sessions/bbugyi200.apollo.bob-cli-10v.3.md) (session · 5) | bob-cli-10v hood | completed 4, failed 1 |
 | [bob-cli-10v.4](../bbugyi200.apollo.bob-cli-10v.4/README.md) | bob-cli-10v hood | completed |
-| [bob-cli-10v.5](../bbugyi200.apollo.bob-cli-10v.5/README.md) | bob-cli-10v hood | waiting |
+| [bob-cli-10v.5](../bbugyi200.apollo.bob-cli-10v.5/README.md) | bob-cli-10v hood | completed |
 | [bob-cli-10v.6](../bbugyi200.apollo.bob-cli-10v.6/README.md) | bob-cli-10v hood | waiting |
 | [bob-cli-10v.7](../bbugyi200.apollo.bob-cli-10v.7/README.md) | bob-cli-10v hood | completed |
 | [bob-cli-10v.8](../bbugyi200.apollo.bob-cli-10v.8/README.md) | bob-cli-10v hood | waiting |
