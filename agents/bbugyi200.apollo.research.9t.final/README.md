@@ -44,5 +44,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.9t.gem](../bbugyi200.apollo.research.9t.gem/README.md) | research.9t hood | completed |
 | [research.9t.grk](../bbugyi200.apollo.research.9t.grk/README.md) | research.9t hood | completed |
 | [research.9t.image](../bbugyi200.apollo.research.9t.image/README.md) | research.9t hood | completed |
-| [research.9t.linker](../bbugyi200.apollo.research.9t.linker/README.md) | research.9t hood | waiting |
-| [research.9t.plan](../bbugyi200.apollo.research.9t.plan/README.md) | research.9t hood | waiting |
+| [research.9t.linker](../bbugyi200.apollo.research.9t.linker/README.md) | research.9t hood | completed |
+| [research.9t.plan](../../sessions/bbugyi200.apollo.research.9t.plan.md) (session · 2) | research.9t hood | active 1, completed 1 |
