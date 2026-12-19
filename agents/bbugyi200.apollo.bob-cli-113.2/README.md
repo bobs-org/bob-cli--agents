@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-113](../../users/bbugyi200/machines/apollo/hoods/bob-cli-113/README.md) / bob-cli-113.2
 
-**Global name:** `bbugyi200.apollo.bob-cli-113.2` · **State:** active · **Source run:** `run-19115a8d60f8421f9047949f9adaa716`
+**Global name:** `bbugyi200.apollo.bob-cli-113.2` · **State:** completed · **Source run:** `run-19115a8d60f8421f9047949f9adaa716`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-113
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-113](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-113/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-12-19T13:39:31.776054+00:00
-- Commits: 0
+- Timing: 2026-12-19T13:39:31.776054+00:00 → 2026-12-19T15:34:14.375931+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`ae07da5`](https://github.com/bobs-org/bob-cli/commit/ae07da57b8cc55ef2c62b17c357792d6b51b2c6a) | feat(youtube): bot-gate-resilient metadata ladder, PDF dossiers, and video.json store | 2026-12-19 10:33:38 EST |
 
 ## Neighbors
 

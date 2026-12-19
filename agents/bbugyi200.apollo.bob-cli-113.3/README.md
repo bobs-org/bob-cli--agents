@@ -24,7 +24,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-113.1](../bbugyi200.apollo.bob-cli-113.1/README.md) | bob-cli-113 hood | completed |
-| [bob-cli-113.2](../bbugyi200.apollo.bob-cli-113.2/README.md) | bob-cli-113 hood | active |
+| [bob-cli-113.2](../bbugyi200.apollo.bob-cli-113.2/README.md) | bob-cli-113 hood | completed |
 | [bob-cli-113.4](../bbugyi200.apollo.bob-cli-113.4/README.md) | bob-cli-113 hood | waiting |
 | [bob-cli-113.5](../bbugyi200.apollo.bob-cli-113.5/README.md) | bob-cli-113 hood | waiting |
 | [bob-cli-113.6](../bbugyi200.apollo.bob-cli-113.6/README.md) | bob-cli-113 hood | waiting |
