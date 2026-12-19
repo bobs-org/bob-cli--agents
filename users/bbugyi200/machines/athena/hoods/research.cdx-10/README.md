@@ -1,0 +1,9 @@
+# Hood: research.cdx-10
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / research.cdx-10
+
+**Global hood:** `bbugyi200.athena.research.cdx-10` · **Runs:** 1 · **Sessions:** 0 · **States:** completed 1
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [research.cdx-10](../../../../../../agents/bbugyi200.athena.research.cdx-10/README.md) | completed | — | 2026-06-04T23:36:47+00:00 → 2026-06-04T23:36:47+00:00 | 1 | — |
