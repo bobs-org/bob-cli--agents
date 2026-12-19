@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-113](../../users/bbugyi200/machines/apollo/hoods/bob-cli-113/README.md) / bob-cli-113.3
 
-**Global name:** `bbugyi200.apollo.bob-cli-113.3` · **State:** waiting · **Source run:** `run-362100eb02eca4afab2923bf6c1869ad`
+**Global name:** `bbugyi200.apollo.bob-cli-113.3` · **State:** completed · **Source run:** `run-362100eb02eca4afab2923bf6c1869ad`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-113
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-113](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-113/README.md)
 - Model: gemini-4-hydrogen-xhigh
 - Provider: agy
-- Timing: 20261219065350
-- Commits: 0
+- Timing: 2026-12-19T15:35:16.311820+00:00 → 2026-12-19T19:38:18.403302+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`b6e0dd7`](https://github.com/bobs-org/bob-cli/commit/b6e0dd7ca2c99cdc31a6f03a73e566ec6eee27ce) | feat!: add YouTube ref create, ingest, gkeep verification, and docs | 2026-12-19 14:37:37 EST |
 
 ## Neighbors
 

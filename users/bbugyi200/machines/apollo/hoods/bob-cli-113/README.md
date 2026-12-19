@@ -2,12 +2,12 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / bob-cli-113
 
-**Global hood:** `bbugyi200.apollo.bob-cli-113` · **Runs:** 7 · **Sessions:** 0 · **States:** completed 2, waiting 5
+**Global hood:** `bbugyi200.apollo.bob-cli-113` · **Runs:** 7 · **Sessions:** 0 · **States:** completed 3, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [bob-cli-113.2](../../../../../../agents/bbugyi200.apollo.bob-cli-113.2/README.md) | completed | muse-spark-1.3-contributor / muse | 2026-12-19T13:39:31.776054+00:00 → 2026-12-19T15:34:14.375931+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-113.2/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-113.2/chat.md) |
-| [bob-cli-113.3](../../../../../../agents/bbugyi200.apollo.bob-cli-113.3/README.md) | waiting | gemini-4-hydrogen-xhigh / agy | 20261219065350 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-113.3/prompt.md) |
+| [bob-cli-113.3](../../../../../../agents/bbugyi200.apollo.bob-cli-113.3/README.md) | completed | gemini-4-hydrogen-xhigh / agy | 2026-12-19T15:35:16.311820+00:00 → 2026-12-19T19:38:18.403302+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-113.3/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-113.3/chat.md) |
 | [bob-cli-113.5](../../../../../../agents/bbugyi200.apollo.bob-cli-113.5/README.md) | waiting | muse-spark-1.3-contributor / muse | 20261219065352 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-113.5/prompt.md) |
 | [bob-cli-113.1](../../../../../../agents/bbugyi200.apollo.bob-cli-113.1/README.md) | completed | gpt-6-luna / codex | 2026-12-19T11:55:11.582796+00:00 → 2026-12-19T13:38:59.114320+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-113.1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-113.1/chat.md) |
 | [bob-cli-113.land](../../../../../../agents/bbugyi200.apollo.bob-cli-113.land/README.md) | waiting | gemini-4-neon-xhigh / agy | 20261219065354 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-113.land/prompt.md) |
