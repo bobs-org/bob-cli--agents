@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-714d4f28bca394d42623e2deff11e9b6"}
+{"commits":[{"committed_at":1797670378,"sha":"12b6028de07806b81713d6cc326b4ddc50cff19f","subject":"docs(bank): document flagged bank row groups, apply memory updates, and fix bank flag parent quotes"}],"schema_version":2,"source_run_id":"run-714d4f28bca394d42623e2deff11e9b6"}
