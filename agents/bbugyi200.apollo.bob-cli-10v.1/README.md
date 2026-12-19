@@ -29,7 +29,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-10v.2](../bbugyi200.apollo.bob-cli-10v.2/README.md) | bob-cli-10v hood | active |
+| [bob-cli-10v.2](../../sessions/bbugyi200.apollo.bob-cli-10v.2.md) (session · 2) | bob-cli-10v hood | active 1, completed 1 |
 | [bob-cli-10v.3](../bbugyi200.apollo.bob-cli-10v.3/README.md) | bob-cli-10v hood | waiting |
 | [bob-cli-10v.4](../bbugyi200.apollo.bob-cli-10v.4/README.md) | bob-cli-10v hood | waiting |
 | [bob-cli-10v.5](../bbugyi200.apollo.bob-cli-10v.5/README.md) | bob-cli-10v hood | waiting |
