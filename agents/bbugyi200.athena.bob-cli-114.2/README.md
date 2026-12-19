@@ -26,4 +26,4 @@
 | [bob-cli-114.3](../bbugyi200.athena.bob-cli-114.3/README.md) | bob-cli-114 hood | completed |
 | [bob-cli-114.4](../../sessions/bbugyi200.athena.bob-cli-114.4.md) (session · 25) | bob-cli-114 hood | completed 14, failed 11 |
 | [bob-cli-114.5](../bbugyi200.athena.bob-cli-114.5/README.md) | bob-cli-114 hood | completed |
-| [bob-cli-114.land](../bbugyi200.athena.bob-cli-114.land/README.md) | bob-cli-114 hood | waiting |
+| [bob-cli-114.land](../../sessions/bbugyi200.athena.bob-cli-114.land.md) (session · 3) | bob-cli-114 hood | active 2, completed 1 |
