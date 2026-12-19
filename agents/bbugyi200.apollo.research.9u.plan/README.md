@@ -25,5 +25,5 @@
 | [research.9u.final](../bbugyi200.apollo.research.9u.final/README.md) | research.9u hood | completed |
 | [research.9u.gem](../bbugyi200.apollo.research.9u.gem/README.md) | research.9u hood | completed |
 | [research.9u.grk](../bbugyi200.apollo.research.9u.grk/README.md) | research.9u hood | completed |
-| [research.9u.image](../bbugyi200.apollo.research.9u.image/README.md) | research.9u hood | waiting |
+| [research.9u.image](../bbugyi200.apollo.research.9u.image/README.md) | research.9u hood | completed |
 | [research.9u.linker](../bbugyi200.apollo.research.9u.linker/README.md) | research.9u hood | waiting |
