@@ -25,7 +25,7 @@ flowchart TD
   n0 --> n7
   n8["bob-cli-114.4--7 [completed]"]
   n0 --> n8
-  n9["bob-cli-114.4--c [active]"]
+  n9["bob-cli-114.4--c [completed]"]
   n0 --> n9
   n10["bob-cli-114.4--6 [completed]"]
   n0 --> n10
@@ -72,7 +72,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-mon-3"></a>mon-3 | bob-cli-114.4--mon-3 | failed | gpt-6-luna / codex | 2026-12-19T18:20:42.503169+00:00 → 2026-12-19T18:29:26.613477+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-114.4--mon-3/chat.md) |
 | <a id="member-mon-2"></a>mon-2 | bob-cli-114.4--mon-2 | failed | gpt-6-luna / codex | 2026-12-19T17:48:13.124553+00:00 → 2026-12-19T17:57:23.098727+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-114.4--mon-2/chat.md) |
 | <a id="member-7"></a>7 | bob-cli-114.4--7 | completed | gpt-6-luna / codex | 2026-12-19T18:58:45.300465+00:00 → 2026-12-19T19:08:27.671413+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-114.4--7/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-114.4--7/chat.md) |
-| <a id="member-c"></a>c | bob-cli-114.4--c | active | gpt-6-luna / codex | 2026-12-19T20:11:35.426896+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-114.4--c/prompt.md) | — |
+| <a id="member-c"></a>c | bob-cli-114.4--c | completed | gpt-6-luna / codex | 2026-12-19T20:11:35.426896+00:00 → 2026-12-19T20:15:01.694639+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-114.4--c/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-114.4--c/chat.md) |
 | <a id="member-6"></a>6 | bob-cli-114.4--6 | completed | gpt-6-luna / codex | 2026-12-19T18:45:34.856767+00:00 → 2026-12-19T18:51:25.448128+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-114.4--6/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-114.4--6/chat.md) |
 | <a id="member-mon-1"></a>mon-1 | bob-cli-114.4--mon-1 | failed | gpt-6-luna / codex | 2026-12-19T17:35:10.503607+00:00 → 2026-12-19T17:44:42.056644+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-114.4--mon-1/chat.md) |
 | <a id="member-3"></a>3 | bob-cli-114.4--3 | completed | gpt-6-luna / codex | 2026-12-19T17:44:41.541847+00:00 → 2026-12-19T17:49:38.886092+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-114.4--3/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-114.4--3/chat.md) |
@@ -96,5 +96,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-114.1](../agents/bbugyi200.athena.bob-cli-114.1/README.md) | bob-cli-114 hood | completed |
 | [bob-cli-114.2](../agents/bbugyi200.athena.bob-cli-114.2/README.md) | bob-cli-114 hood | completed |
 | [bob-cli-114.3](../agents/bbugyi200.athena.bob-cli-114.3/README.md) | bob-cli-114 hood | completed |
-| [bob-cli-114.5](../agents/bbugyi200.athena.bob-cli-114.5/README.md) | bob-cli-114 hood | waiting |
+| [bob-cli-114.5](../agents/bbugyi200.athena.bob-cli-114.5/README.md) | bob-cli-114 hood | completed |
 | [bob-cli-114.land](../agents/bbugyi200.athena.bob-cli-114.land/README.md) | bob-cli-114 hood | waiting |
