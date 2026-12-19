@@ -9,9 +9,9 @@ Owner: `bbugyi200.apollo` · Hood: `bob-cli-10y` · Members: 3 · Bead: [bob-cli
 ```mermaid
 flowchart TD
   n0["bob-cli-10y.land--gate [completed]"]
-  n1["bob-cli-10y.land--plan [active]"]
+  n1["bob-cli-10y.land--plan [completed]"]
   n0 --> n1
-  n2["bob-cli-10y.land--code [active]"]
+  n2["bob-cli-10y.land--code [completed]"]
   n0 --> n2
 ```
 
@@ -20,8 +20,14 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-gate"></a>gate | bob-cli-10y.land--gate | completed | gemini-4-neon-xhigh / agy | 2026-12-19T09:08:01.685918+00:00 → 2026-12-19T09:08:14.317781+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-10y.land--gate/chat.md) |
-| <a id="member-plan"></a>plan | bob-cli-10y.land--plan | active | gemini-4-neon-xhigh / agy | 2026-12-19T08:54:26.149814+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-10y.land--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-10y.land--plan/chat.md) |
-| <a id="member-code"></a>code | bob-cli-10y.land--code | active | gemini-4-hydrogen-xhigh / agy | 2026-12-19T09:09:15.572571+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | bob-cli-10y.land--plan | completed | gemini-4-neon-xhigh / agy | 2026-12-19T08:54:26.149814+00:00 → 2026-12-19T10:14:48.011847+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-10y.land--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-10y.land--plan/chat.md) |
+| <a id="member-code"></a>code | bob-cli-10y.land--code | completed | gemini-4-hydrogen-xhigh / agy | 2026-12-19T09:09:15.572571+00:00 → 2026-12-19T10:14:48.011847+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-10y.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.apollo.bob-cli-10y.land--code/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | bob-cli | [`472cc17`](https://github.com/bobs-org/bob-cli/commit/472cc17f732fd85426fcca946810cf36197ba7f7) | fix(bank): harden bank flag append, route checks, and acceptance coverage | 2026-12-19 05:13:05 EST |
 
 ## Neighbors
 
