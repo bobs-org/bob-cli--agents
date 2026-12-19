@@ -8,8 +8,8 @@ Owner: `bbugyi200.apollo` · Hood: `bob-cli-112` · Members: 3 · Bead: [bob-cli
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-112.land--code [active]"]
-  n1["bob-cli-112.land--plan [active]"]
+  n0["bob-cli-112.land--code [completed]"]
+  n1["bob-cli-112.land--plan [completed]"]
   n0 --> n1
   n2["bob-cli-112.land--gate [completed]"]
   n0 --> n2
@@ -19,8 +19,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | bob-cli-112.land--code | active | gpt-6-luna / codex | 2026-12-19T14:50:58.070233+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | bob-cli-112.land--plan | active | gemini-4-neon-high / agy | 2026-12-19T14:40:16.942415+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-112.land--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-112.land--plan/chat.md) |
+| <a id="member-code"></a>code | bob-cli-112.land--code | completed | gpt-6-luna / codex | 2026-12-19T14:50:58.070233+00:00 → 2026-12-19T17:39:54.198208+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-112.land--code/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-112.land--plan | completed | gemini-4-neon-high / agy | 2026-12-19T14:40:16.942415+00:00 → 2026-12-19T17:39:54.198208+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-112.land--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-112.land--plan/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-112.land--gate | completed | gemini-4-neon-high / agy | 2026-12-19T14:49:57.585374+00:00 → 2026-12-19T14:50:06.542970+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-112.land--gate/chat.md) |
 
 ## Neighbors

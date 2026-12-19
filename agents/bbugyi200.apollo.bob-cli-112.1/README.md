@@ -26,4 +26,4 @@
 | [bob-cli-112.2](../bbugyi200.apollo.bob-cli-112.2/README.md) | bob-cli-112 hood | completed |
 | [bob-cli-112.3](../bbugyi200.apollo.bob-cli-112.3/README.md) | bob-cli-112 hood | completed |
 | [bob-cli-112.4](../bbugyi200.apollo.bob-cli-112.4/README.md) | bob-cli-112 hood | completed |
-| [bob-cli-112.land](../../sessions/bbugyi200.apollo.bob-cli-112.land.md) (session · 3) | bob-cli-112 hood | active 2, completed 1 |
+| [bob-cli-112.land](../../sessions/bbugyi200.apollo.bob-cli-112.land.md) (session · 3) | bob-cli-112 hood | completed 3 |
