@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-10v](../../users/bbugyi200/machines/apollo/hoods/bob-cli-10v/README.md) / [bob-cli-10v.land](../../sessions/bbugyi200.apollo.bob-cli-10v.land.md) / bob-cli-10v.land--plan
 
-**Global name:** `bbugyi200.apollo.bob-cli-10v.land--plan` · **State:** active · **Source run:** `run-28d357b78541edffe2b924adad800de0`
+**Global name:** `bbugyi200.apollo.bob-cli-10v.land--plan` · **State:** completed · **Source run:** `run-28d357b78541edffe2b924adad800de0`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-10v
 
@@ -11,7 +11,7 @@
 - Bead: [bob-cli-10v](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-10v/README.md)
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-19T10:09:37.102598+00:00
+- Timing: 2026-12-19T10:09:37.102598+00:00 → 2026-12-19T11:18:47.960678+00:00
 - Commits: 0
 
 ## Files
