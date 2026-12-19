@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-114](../../users/bbugyi200/machines/athena/hoods/bob-cli-114/README.md) / [bob-cli-114.4](../../sessions/bbugyi200.athena.bob-cli-114.4.md) / bob-cli-114.4--mon-6
 
-**Global name:** `bbugyi200.athena.bob-cli-114.4--mon-6` · **State:** active · **Source run:** `run-a648d41ec2e8cd1c5fca828a0d6ee07a`
+**Global name:** `bbugyi200.athena.bob-cli-114.4--mon-6` · **State:** failed · **Source run:** `run-a648d41ec2e8cd1c5fca828a0d6ee07a`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-114
 
@@ -11,8 +11,12 @@
 - Bead: [bob-cli-114.4](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-114/bob-cli-114.4.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-19T19:07:01.790875+00:00
+- Timing: 2026-12-19T19:07:01.790875+00:00 → 2026-12-19T19:15:14.316128+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
