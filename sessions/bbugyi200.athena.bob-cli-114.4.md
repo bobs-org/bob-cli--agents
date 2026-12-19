@@ -2,7 +2,7 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [bob-cli-114](../users/bbugyi200/machines/athena/hoods/bob-cli-114/README.md) / bob-cli-114.4
 
-Owner: `bbugyi200.athena` · Hood: `bob-cli-114` · Members: 24 · Bead: [bob-cli-114.4](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-114/bob-cli-114.4.md)
+Owner: `bbugyi200.athena` · Hood: `bob-cli-114` · Members: 25 · Bead: [bob-cli-114.4](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-114/bob-cli-114.4.md)
 
 ## Lineage
 
@@ -17,7 +17,7 @@ flowchart TD
   n0 --> n3
   n4["bob-cli-114.4--8 [completed]"]
   n0 --> n4
-  n5["bob-cli-114.4--mon-a [active]"]
+  n5["bob-cli-114.4--mon-a [completed]"]
   n0 --> n5
   n6["bob-cli-114.4--mon-3 [failed]"]
   n0 --> n6
@@ -25,36 +25,38 @@ flowchart TD
   n0 --> n7
   n8["bob-cli-114.4--7 [completed]"]
   n0 --> n8
-  n9["bob-cli-114.4--6 [completed]"]
+  n9["bob-cli-114.4--c [active]"]
   n0 --> n9
-  n10["bob-cli-114.4--mon-1 [failed]"]
+  n10["bob-cli-114.4--6 [completed]"]
   n0 --> n10
-  n11["bob-cli-114.4--3 [completed]"]
+  n11["bob-cli-114.4--mon-1 [failed]"]
   n0 --> n11
-  n12["bob-cli-114.4--mon-0 [failed]"]
+  n12["bob-cli-114.4--3 [completed]"]
   n0 --> n12
-  n13["bob-cli-114.4--mon [failed]"]
+  n13["bob-cli-114.4--mon-0 [failed]"]
   n0 --> n13
-  n14["bob-cli-114.4--4 [completed]"]
+  n14["bob-cli-114.4--mon [failed]"]
   n0 --> n14
-  n15["bob-cli-114.4--b [completed]"]
+  n15["bob-cli-114.4--4 [completed]"]
   n0 --> n15
-  n16["bob-cli-114.4--5 [completed]"]
+  n16["bob-cli-114.4--b [completed]"]
   n0 --> n16
-  n17["bob-cli-114.4--mon-6 [failed]"]
+  n17["bob-cli-114.4--5 [completed]"]
   n0 --> n17
-  n18["bob-cli-114.4--a [completed]"]
+  n18["bob-cli-114.4--mon-6 [failed]"]
   n0 --> n18
-  n19["bob-cli-114.4--mon-4 [failed]"]
+  n19["bob-cli-114.4--a [completed]"]
   n0 --> n19
-  n20["bob-cli-114.4--mon-9 [failed]"]
+  n20["bob-cli-114.4--mon-4 [failed]"]
   n0 --> n20
-  n21["bob-cli-114.4--9 [completed]"]
+  n21["bob-cli-114.4--mon-9 [failed]"]
   n0 --> n21
-  n22["bob-cli-114.4--1 [completed]"]
+  n22["bob-cli-114.4--9 [completed]"]
   n0 --> n22
-  n23["bob-cli-114.4--mon-7 [failed]"]
+  n23["bob-cli-114.4--1 [completed]"]
   n0 --> n23
+  n24["bob-cli-114.4--mon-7 [failed]"]
+  n0 --> n24
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -66,10 +68,11 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-2"></a>2 | bob-cli-114.4--2 | completed | gpt-6-luna / codex | 2026-12-19T17:30:18.245337+00:00 → 2026-12-19T17:37:24.469999+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-114.4--2/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-114.4--2/chat.md) |
 | <a id="member-mon-8"></a>mon-8 | bob-cli-114.4--mon-8 | failed | gpt-6-luna / codex | 2026-12-19T19:22:30.199241+00:00 → 2026-12-19T19:32:13.462697+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-114.4--mon-8/chat.md) |
 | <a id="member-8"></a>8 | bob-cli-114.4--8 | completed | gpt-6-luna / codex | 2026-12-19T19:15:13.900545+00:00 → 2026-12-19T19:19:18.273298+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-114.4--8/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-114.4--8/chat.md) |
-| <a id="member-mon-a"></a>mon-a | bob-cli-114.4--mon-a | active | gpt-6-luna / codex | 2026-12-19T20:01:05.844221+00:00 | 0 | — | — |
+| <a id="member-mon-a"></a>mon-a | bob-cli-114.4--mon-a | completed | gpt-6-luna / codex | 2026-12-19T20:01:05.844221+00:00 → 2026-12-19T20:11:35.701514+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-114.4--mon-a/chat.md) |
 | <a id="member-mon-3"></a>mon-3 | bob-cli-114.4--mon-3 | failed | gpt-6-luna / codex | 2026-12-19T18:20:42.503169+00:00 → 2026-12-19T18:29:26.613477+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-114.4--mon-3/chat.md) |
 | <a id="member-mon-2"></a>mon-2 | bob-cli-114.4--mon-2 | failed | gpt-6-luna / codex | 2026-12-19T17:48:13.124553+00:00 → 2026-12-19T17:57:23.098727+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-114.4--mon-2/chat.md) |
 | <a id="member-7"></a>7 | bob-cli-114.4--7 | completed | gpt-6-luna / codex | 2026-12-19T18:58:45.300465+00:00 → 2026-12-19T19:08:27.671413+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-114.4--7/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-114.4--7/chat.md) |
+| <a id="member-c"></a>c | bob-cli-114.4--c | active | gpt-6-luna / codex | 2026-12-19T20:11:35.426896+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-114.4--c/prompt.md) | — |
 | <a id="member-6"></a>6 | bob-cli-114.4--6 | completed | gpt-6-luna / codex | 2026-12-19T18:45:34.856767+00:00 → 2026-12-19T18:51:25.448128+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-114.4--6/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-114.4--6/chat.md) |
 | <a id="member-mon-1"></a>mon-1 | bob-cli-114.4--mon-1 | failed | gpt-6-luna / codex | 2026-12-19T17:35:10.503607+00:00 → 2026-12-19T17:44:42.056644+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-114.4--mon-1/chat.md) |
 | <a id="member-3"></a>3 | bob-cli-114.4--3 | completed | gpt-6-luna / codex | 2026-12-19T17:44:41.541847+00:00 → 2026-12-19T17:49:38.886092+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-114.4--3/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-114.4--3/chat.md) |
