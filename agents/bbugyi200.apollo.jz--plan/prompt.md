@@ -1,0 +1,1 @@
+#gh:gh_bobs-org__bob-cli Can you help me complete the work associated with the ^fix-h-l-and-nums task in the ~/bob/bob.md file? #plan %m:gpt-6.3-astra
