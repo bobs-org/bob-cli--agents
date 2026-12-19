@@ -25,5 +25,5 @@
 |---|---|---|
 | [bob-cli-112.1](../bbugyi200.apollo.bob-cli-112.1/README.md) | bob-cli-112 hood | completed |
 | [bob-cli-112.2](../bbugyi200.apollo.bob-cli-112.2/README.md) | bob-cli-112 hood | completed |
-| [bob-cli-112.3](../bbugyi200.apollo.bob-cli-112.3/README.md) | bob-cli-112 hood | waiting |
+| [bob-cli-112.3](../bbugyi200.apollo.bob-cli-112.3/README.md) | bob-cli-112 hood | completed |
 | [bob-cli-112.land](../bbugyi200.apollo.bob-cli-112.land/README.md) | bob-cli-112 hood | waiting |
