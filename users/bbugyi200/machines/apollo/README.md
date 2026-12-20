@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / apollo
 
-**Project:** bob-cli · **Hoods:** 766 · **Runs:** 7044
+**Project:** bob-cli · **Hoods:** 767 · **Runs:** 7052
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
@@ -253,7 +253,7 @@
 | [bob-cli-10](hoods/bob-cli-10/README.md) | 4 | 0 | completed 4 |
 | [bob-cli-10s](hoods/bob-cli-10s/README.md) | 34 | 4 | completed 24, failed 10 |
 | [bob-cli-10t](hoods/bob-cli-10t/README.md) | 6 | 1 | completed 6 |
-| [bob-cli-10v](hoods/bob-cli-10v/README.md) | 33 | 3 | active 1, completed 24, failed 8 |
+| [bob-cli-10v](hoods/bob-cli-10v/README.md) | 33 | 3 | completed 25, failed 8 |
 | [bob-cli-10y](hoods/bob-cli-10y/README.md) | 17 | 2 | completed 14, failed 3 |
 | [bob-cli-112](hoods/bob-cli-112/README.md) | 7 | 1 | completed 7 |
 | [bob-cli-113](hoods/bob-cli-113/README.md) | 18 | 2 | completed 18 |
@@ -726,6 +726,7 @@
 | [research.9s](hoods/research.9s/README.md) | 8 | 1 | active 1, completed 7 |
 | [research.9t](hoods/research.9t/README.md) | 8 | 1 | active 1, completed 7 |
 | [research.9u](hoods/research.9u/README.md) | 8 | 1 | active 1, completed 7 |
+| [research.9v](hoods/research.9v/README.md) | 8 | 0 | active 2, completed 2, waiting 4 |
 | [research.c](hoods/research.c/README.md) | 4 | 0 | completed 4 |
 | [research.cdx-10](hoods/research.cdx-10/README.md) | 1 | 0 | completed 1 |
 | [research.cdx-18](hoods/research.cdx-18/README.md) | 1 | 0 | completed 1 |
