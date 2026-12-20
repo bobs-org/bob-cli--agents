@@ -33,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 2 | bob-cli | [`9893b7d`](https://github.com/bobs-org/bob-cli/commit/9893b7d5bb578a64ed2d663b2f0734bd0d404739) | feat(albums): hang root albums from vault root with an area field | 2026-12-19 00:30:27 EST |
+| 2 | — | `9893b7d` | feat(albums): hang root albums from vault root with an area field | 2026-12-19 00:30:27 EST |
 
 ## Neighbors
 
@@ -46,4 +46,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-10v.6](../agents/bbugyi200.apollo.bob-cli-10v.6/README.md) | bob-cli-10v hood | completed |
 | [bob-cli-10v.7](../agents/bbugyi200.apollo.bob-cli-10v.7/README.md) | bob-cli-10v hood | completed |
 | [bob-cli-10v.8](../agents/bbugyi200.apollo.bob-cli-10v.8/README.md) | bob-cli-10v hood | completed |
-| [bob-cli-10v.land](bbugyi200.apollo.bob-cli-10v.land.md) (session · 7) | bob-cli-10v hood | active 1, completed 5, failed 1 |
+| [bob-cli-10v.land](bbugyi200.apollo.bob-cli-10v.land.md) (session · 7) | bob-cli-10v hood | completed 6, failed 1 |

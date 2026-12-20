@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`51a4ee7`](https://github.com/bobs-org/bob-cli/commit/51a4ee76bbbf6007cbc7e244e4d435c6ea0d0402) | feat(records): parse, validate, and evaluate choice-field rules | 2026-12-18 18:38:25 EST |
+| — | `51a4ee7` | feat(records): parse, validate, and evaluate choice-field rules | 2026-12-18 18:38:25 EST |
 
 ## Neighbors
 
@@ -36,4 +36,4 @@
 | [bob-cli-10v.6](../bbugyi200.apollo.bob-cli-10v.6/README.md) | bob-cli-10v hood | completed |
 | [bob-cli-10v.7](../bbugyi200.apollo.bob-cli-10v.7/README.md) | bob-cli-10v hood | completed |
 | [bob-cli-10v.8](../bbugyi200.apollo.bob-cli-10v.8/README.md) | bob-cli-10v hood | completed |
-| [bob-cli-10v.land](../../sessions/bbugyi200.apollo.bob-cli-10v.land.md) (session · 7) | bob-cli-10v hood | active 1, completed 5, failed 1 |
+| [bob-cli-10v.land](../../sessions/bbugyi200.apollo.bob-cli-10v.land.md) (session · 7) | bob-cli-10v hood | completed 6, failed 1 |

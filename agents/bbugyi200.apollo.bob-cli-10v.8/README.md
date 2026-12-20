@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`dc8d44b`](https://github.com/bobs-org/bob-cli/commit/dc8d44ba1fd0853b045d4d579261d7de9c8afc51) | docs(albums): document choice-field rules and root albums | 2026-12-19 05:08:35 EST |
+| — | `dc8d44b` | docs(albums): document choice-field rules and root albums | 2026-12-19 05:08:35 EST |
 
 ## Neighbors
 
@@ -36,4 +36,4 @@
 | [bob-cli-10v.5](../bbugyi200.apollo.bob-cli-10v.5/README.md) | bob-cli-10v hood | completed |
 | [bob-cli-10v.6](../bbugyi200.apollo.bob-cli-10v.6/README.md) | bob-cli-10v hood | completed |
 | [bob-cli-10v.7](../bbugyi200.apollo.bob-cli-10v.7/README.md) | bob-cli-10v hood | completed |
-| [bob-cli-10v.land](../../sessions/bbugyi200.apollo.bob-cli-10v.land.md) (session · 7) | bob-cli-10v hood | active 1, completed 5, failed 1 |
+| [bob-cli-10v.land](../../sessions/bbugyi200.apollo.bob-cli-10v.land.md) (session · 7) | bob-cli-10v hood | completed 6, failed 1 |

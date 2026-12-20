@@ -63,10 +63,10 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| plan | bob-cli | [`1e6abe9`](https://github.com/bobs-org/bob-cli/commit/1e6abe9120242a958ba87bc576529f91b4cdca69) | feat(records): wire choice rules through capture and album updates | 2026-12-18 19:17:14 EST |
-| 1 | bob-cli | [`7ad6be7`](https://github.com/bobs-org/bob-cli/commit/7ad6be7d2d3550ad41b2c003a0e779dd2fab87b8) | fix(albums): remove duplicate rule inverse field | 2026-12-18 19:27:40 EST |
-| 2 | bob-cli | [`771b861`](https://github.com/bobs-org/bob-cli/commit/771b86107705c82cac685d662cca71d815f13493) | fix(albums): restore choice rule unset parsing | 2026-12-18 19:57:56 EST |
-| 7 | bob-cli | [`2cefa49`](https://github.com/bobs-org/bob-cli/commit/2cefa49504e66e36c782577b2fb244a4905ca572) | test(capture): assert missing fields in dry-run output | 2026-12-18 22:25:53 EST |
+| plan | — | `1e6abe9` | feat(records): wire choice rules through capture and album updates | 2026-12-18 19:17:14 EST |
+| 1 | — | `7ad6be7` | fix(albums): remove duplicate rule inverse field | 2026-12-18 19:27:40 EST |
+| 2 | — | `771b861` | fix(albums): restore choice rule unset parsing | 2026-12-18 19:57:56 EST |
+| 7 | — | `2cefa49` | test(capture): assert missing fields in dry-run output | 2026-12-18 22:25:53 EST |
 
 ## Neighbors
 
@@ -79,4 +79,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-10v.6](../agents/bbugyi200.apollo.bob-cli-10v.6/README.md) | bob-cli-10v hood | completed |
 | [bob-cli-10v.7](../agents/bbugyi200.apollo.bob-cli-10v.7/README.md) | bob-cli-10v hood | completed |
 | [bob-cli-10v.8](../agents/bbugyi200.apollo.bob-cli-10v.8/README.md) | bob-cli-10v hood | completed |
-| [bob-cli-10v.land](bbugyi200.apollo.bob-cli-10v.land.md) (session · 7) | bob-cli-10v hood | active 1, completed 5, failed 1 |
+| [bob-cli-10v.land](bbugyi200.apollo.bob-cli-10v.land.md) (session · 7) | bob-cli-10v hood | completed 6, failed 1 |

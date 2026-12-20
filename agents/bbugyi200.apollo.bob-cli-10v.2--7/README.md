@@ -22,7 +22,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`2cefa49`](https://github.com/bobs-org/bob-cli/commit/2cefa49504e66e36c782577b2fb244a4905ca572) | test(capture): assert missing fields in dry-run output | 2026-12-18 22:25:53 EST |
+| — | `2cefa49` | test(capture): assert missing fields in dry-run output | 2026-12-18 22:25:53 EST |
 
 ## Neighbors
 
@@ -35,4 +35,4 @@
 | [bob-cli-10v.6](../bbugyi200.apollo.bob-cli-10v.6/README.md) | bob-cli-10v hood | completed |
 | [bob-cli-10v.7](../bbugyi200.apollo.bob-cli-10v.7/README.md) | bob-cli-10v hood | completed |
 | [bob-cli-10v.8](../bbugyi200.apollo.bob-cli-10v.8/README.md) | bob-cli-10v hood | completed |
-| [bob-cli-10v.land](../../sessions/bbugyi200.apollo.bob-cli-10v.land.md) (session · 7) | bob-cli-10v hood | active 1, completed 5, failed 1 |
+| [bob-cli-10v.land](../../sessions/bbugyi200.apollo.bob-cli-10v.land.md) (session · 7) | bob-cli-10v hood | completed 6, failed 1 |

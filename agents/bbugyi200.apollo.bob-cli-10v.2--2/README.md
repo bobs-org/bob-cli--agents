@@ -22,7 +22,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`771b861`](https://github.com/bobs-org/bob-cli/commit/771b86107705c82cac685d662cca71d815f13493) | fix(albums): restore choice rule unset parsing | 2026-12-18 19:57:56 EST |
+| — | `771b861` | fix(albums): restore choice rule unset parsing | 2026-12-18 19:57:56 EST |
 
 ## Neighbors
 
@@ -35,4 +35,4 @@
 | [bob-cli-10v.6](../bbugyi200.apollo.bob-cli-10v.6/README.md) | bob-cli-10v hood | completed |
 | [bob-cli-10v.7](../bbugyi200.apollo.bob-cli-10v.7/README.md) | bob-cli-10v hood | completed |
 | [bob-cli-10v.8](../bbugyi200.apollo.bob-cli-10v.8/README.md) | bob-cli-10v hood | completed |
-| [bob-cli-10v.land](../../sessions/bbugyi200.apollo.bob-cli-10v.land.md) (session · 7) | bob-cli-10v hood | active 1, completed 5, failed 1 |
+| [bob-cli-10v.land](../../sessions/bbugyi200.apollo.bob-cli-10v.land.md) (session · 7) | bob-cli-10v hood | completed 6, failed 1 |

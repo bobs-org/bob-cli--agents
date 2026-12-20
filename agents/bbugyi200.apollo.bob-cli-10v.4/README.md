@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`0a0445e`](https://github.com/bobs-org/bob-cli/commit/0a0445e6ebf91e3af3d3deeed66a87c6a61cfa06) | feat(albums): add automatic area walks, slice reports, filters, and currency probes | 2026-12-19 01:44:40 EST |
+| — | `0a0445e` | feat(albums): add automatic area walks, slice reports, filters, and currency probes | 2026-12-19 01:44:40 EST |
 
 ## Neighbors
 
@@ -36,4 +36,4 @@
 | [bob-cli-10v.6](../bbugyi200.apollo.bob-cli-10v.6/README.md) | bob-cli-10v hood | completed |
 | [bob-cli-10v.7](../bbugyi200.apollo.bob-cli-10v.7/README.md) | bob-cli-10v hood | completed |
 | [bob-cli-10v.8](../bbugyi200.apollo.bob-cli-10v.8/README.md) | bob-cli-10v hood | completed |
-| [bob-cli-10v.land](../../sessions/bbugyi200.apollo.bob-cli-10v.land.md) (session · 7) | bob-cli-10v hood | active 1, completed 5, failed 1 |
+| [bob-cli-10v.land](../../sessions/bbugyi200.apollo.bob-cli-10v.land.md) (session · 7) | bob-cli-10v hood | completed 6, failed 1 |
