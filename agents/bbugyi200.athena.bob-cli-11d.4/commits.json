@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-e1179bfc577b54d6803ea6f4a0b0c917"}
+{"commits":[{"committed_at":1797787492,"sha":"7b267c781df61e1484c7aa8355056772c42ff187","subject":"feat(agents): report managed task relations and export guarded request attachments"}],"schema_version":2,"source_run_id":"run-e1179bfc577b54d6803ea6f4a0b0c917"}
