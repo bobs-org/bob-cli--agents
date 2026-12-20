@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-d2eb05697f11333ed39795f4b0bd3a4c"}
+{"commits":[{"committed_at":1797785315,"sha":"430bab8bbc108860a1dd26825371e88613f1290f","subject":"feat(agents): include ordered task rows, inline parts, attachments and metadata in request snapshots"}],"schema_version":2,"source_run_id":"run-d2eb05697f11333ed39795f4b0bd3a4c"}

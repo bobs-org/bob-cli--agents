@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / bob-cli-11d
 
-**Global hood:** `bbugyi200.athena.bob-cli-11d` · **Runs:** 9 · **Sessions:** 0 · **States:** active 2, completed 1, waiting 6
+**Global hood:** `bbugyi200.athena.bob-cli-11d` · **Runs:** 9 · **Sessions:** 0 · **States:** active 1, completed 2, waiting 6
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -12,6 +12,6 @@
 | [bob-cli-11d.5](../../../../../../agents/bbugyi200.athena.bob-cli-11d.5/README.md) | waiting | gpt-6.3-astra / codex | 20261220110820 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-11d.5/prompt.md) |
 | [bob-cli-11d.7](../../../../../../agents/bbugyi200.athena.bob-cli-11d.7/README.md) | waiting | gpt-6.3-astra / codex | 20261220110822 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-11d.7/prompt.md) |
 | [bob-cli-11d.land](../../../../../../agents/bbugyi200.athena.bob-cli-11d.land/README.md) | waiting | opus / claude | 20261220110824 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-11d.land/prompt.md) |
-| [bob-cli-11d.2](../../../../../../agents/bbugyi200.athena.bob-cli-11d.2/README.md) | active | gpt-6.3-astra / codex | 2026-12-20T16:15:48.722975+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-11d.2/prompt.md) |
+| [bob-cli-11d.2](../../../../../../agents/bbugyi200.athena.bob-cli-11d.2/README.md) | completed | gpt-6.3-astra / codex | 2026-12-20T16:15:48.722975+00:00 → 2026-12-20T16:49:16.272884+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-11d.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-11d.2/chat.md) |
 | [bob-cli-11d.4](../../../../../../agents/bbugyi200.athena.bob-cli-11d.4/README.md) | waiting | gpt-6.3-astra / codex | 20261220110819 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-11d.4/prompt.md) |
 | [bob-cli-11d.3](../../../../../../agents/bbugyi200.athena.bob-cli-11d.3/README.md) | active | gpt-6.3-astra / codex | 2026-12-20T16:38:56.596516+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-11d.3/prompt.md) |
