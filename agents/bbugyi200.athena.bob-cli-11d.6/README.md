@@ -10,7 +10,7 @@
 
 - Bead: [bob-cli-11d.6](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11d/bob-cli-11d.6.md)
 - Epic: [bob-cli-11d](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11d/README.md)
-- Model: gpt-6.3-astra
+- Model: gpt-6-luna
 - Provider: codex
 - Timing: 20261220110821
 - Commits: 0
@@ -25,7 +25,7 @@
 |---|---|---|
 | [bob-cli-11d.1](../bbugyi200.athena.bob-cli-11d.1/README.md) | bob-cli-11d hood | completed |
 | [bob-cli-11d.2](../bbugyi200.athena.bob-cli-11d.2/README.md) | bob-cli-11d hood | completed |
-| [bob-cli-11d.3](../bbugyi200.athena.bob-cli-11d.3/README.md) | bob-cli-11d hood | active |
+| [bob-cli-11d.3](../bbugyi200.athena.bob-cli-11d.3/README.md) | bob-cli-11d hood | completed |
 | [bob-cli-11d.4](../bbugyi200.athena.bob-cli-11d.4/README.md) | bob-cli-11d hood | completed |
 | [bob-cli-11d.5](../bbugyi200.athena.bob-cli-11d.5/README.md) | bob-cli-11d hood | completed |
 | [bob-cli-11d.7](../bbugyi200.athena.bob-cli-11d.7/README.md) | bob-cli-11d hood | waiting |
