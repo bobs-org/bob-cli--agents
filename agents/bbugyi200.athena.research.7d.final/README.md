@@ -23,7 +23,7 @@
 |---|---|---|
 | [research.7d.cdx](../bbugyi200.athena.research.7d.cdx/README.md) | research.7d hood | completed |
 | [research.7d.cld](../bbugyi200.athena.research.7d.cld/README.md) | research.7d hood | active |
-| [research.7d.gem](../bbugyi200.athena.research.7d.gem/README.md) | research.7d hood | active |
+| [research.7d.gem](../bbugyi200.athena.research.7d.gem/README.md) | research.7d hood | completed |
 | [research.7d.grk](../bbugyi200.athena.research.7d.grk/README.md) | research.7d hood | completed |
 | [research.7d.image](../bbugyi200.athena.research.7d.image/README.md) | research.7d hood | waiting |
 | [research.7d.linker](../bbugyi200.athena.research.7d.linker/README.md) | research.7d hood | waiting |

@@ -12,10 +12,29 @@
 - Provider: claude
 - Timing: 2026-12-20T15:06:48.332863+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/bob\_bead\_full\_task\_mirror\_\_cld.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261220100518/bob\_bead\_full\_task\_mirror\_\_cld-eab6bb919c01.md… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/bob_bead_full_task_mirror__cld.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261220100518/bob_bead_full_task_mirror__cld-eab6bb919c01.md
+  ref: file:explicit:162f71b6a294c23f93adc99c
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_13/sase/repos/research/202612/bob_bead_full_task_mirror__cld.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -23,7 +42,7 @@
 |---|---|---|
 | [research.7d.cdx](../bbugyi200.athena.research.7d.cdx/README.md) | research.7d hood | completed |
 | [research.7d.final](../bbugyi200.athena.research.7d.final/README.md) | research.7d hood | waiting |
-| [research.7d.gem](../bbugyi200.athena.research.7d.gem/README.md) | research.7d hood | active |
+| [research.7d.gem](../bbugyi200.athena.research.7d.gem/README.md) | research.7d hood | completed |
 | [research.7d.grk](../bbugyi200.athena.research.7d.grk/README.md) | research.7d hood | completed |
 | [research.7d.image](../bbugyi200.athena.research.7d.image/README.md) | research.7d hood | waiting |
 | [research.7d.linker](../bbugyi200.athena.research.7d.linker/README.md) | research.7d hood | waiting |
