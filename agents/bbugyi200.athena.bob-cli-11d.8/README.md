@@ -10,8 +10,8 @@
 
 - Bead: [bob-cli-11d.8](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11d/bob-cli-11d.8.md)
 - Epic: [bob-cli-11d](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11d/README.md)
-- Model: gpt-6.3-astra
-- Provider: codex
+- Model: muse-spark-1.3-contributor
+- Provider: muse
 - Timing: 20261220110823
 - Commits: 0
 
@@ -29,5 +29,5 @@
 | [bob-cli-11d.4](../bbugyi200.athena.bob-cli-11d.4/README.md) | bob-cli-11d hood | completed |
 | [bob-cli-11d.5](../bbugyi200.athena.bob-cli-11d.5/README.md) | bob-cli-11d hood | completed |
 | [bob-cli-11d.6](../bbugyi200.athena.bob-cli-11d.6/README.md) | bob-cli-11d hood | completed |
-| [bob-cli-11d.7](../bbugyi200.athena.bob-cli-11d.7/README.md) | bob-cli-11d hood | waiting |
+| [bob-cli-11d.7](../bbugyi200.athena.bob-cli-11d.7/README.md) | bob-cli-11d hood | completed |
 | [bob-cli-11d.land](../bbugyi200.athena.bob-cli-11d.land/README.md) | bob-cli-11d hood | waiting |

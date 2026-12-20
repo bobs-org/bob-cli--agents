@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-11d](../../users/bbugyi200/machines/athena/hoods/bob-cli-11d/README.md) / bob-cli-11d.7
 
-**Global name:** `bbugyi200.athena.bob-cli-11d.7` · **State:** waiting · **Source run:** `run-7de281eec6eb0b0bca16a9dc2da20373`
+**Global name:** `bbugyi200.athena.bob-cli-11d.7` · **State:** completed · **Source run:** `run-7de281eec6eb0b0bca16a9dc2da20373`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-11d
 
@@ -10,14 +10,14 @@
 
 - Bead: [bob-cli-11d.7](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11d/bob-cli-11d.7.md)
 - Epic: [bob-cli-11d](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11d/README.md)
-- Model: gpt-6.3-astra
-- Provider: codex
-- Timing: 20261220110822
+- Model: grok-4.6
+- Provider: grok
+- Timing: 2026-12-20T18:19:08.094960+00:00 → 2026-12-20T18:41:42.178696+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
