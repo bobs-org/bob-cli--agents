@@ -8,8 +8,8 @@ Owner: `bbugyi200.apollo` · Hood: `bob-cli-11c` · Members: 3 · Bead: [bob-cli
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-11c.land--code [active]"]
-  n1["bob-cli-11c.land--plan [active]"]
+  n0["bob-cli-11c.land--code [completed]"]
+  n1["bob-cli-11c.land--plan [completed]"]
   n0 --> n1
   n2["bob-cli-11c.land--gate [completed]"]
   n0 --> n2
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | bob-cli-11c.land--code | active | gpt-6.3-astra / codex | 2026-12-20T22:11:57.483666+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | bob-cli-11c.land--plan | active | opus / claude | 2026-12-20T21:58:58.272595+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-11c.land--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-11c.land--plan/chat.md) |
+| <a id="member-code"></a>code | bob-cli-11c.land--code | completed | gpt-6.3-astra / codex | 2026-12-20T22:11:57.483666+00:00 → 2026-12-20T22:47:15.812490+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-11c.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.apollo.bob-cli-11c.land--code/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-11c.land--plan | completed | opus / claude | 2026-12-20T21:58:58.272595+00:00 → 2026-12-20T22:47:15.812490+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-11c.land--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-11c.land--plan/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-11c.land--gate | completed | opus / claude | 2026-12-20T22:10:55.345649+00:00 → 2026-12-20T22:11:03.289446+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-11c.land--gate/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | bob-cli | [`12682e3`](https://github.com/bobs-org/bob-cli/commit/12682e39a40b907fd6a17181406385dbde64318b) | fix(gcal): let b reopen an answered ack card to fix its note | 2026-12-20 17:45:38 EST |
 
 ## Neighbors
 

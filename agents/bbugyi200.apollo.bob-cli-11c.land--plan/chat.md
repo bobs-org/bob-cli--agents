@@ -4,6 +4,11 @@
 - **MODEL:** claude/opus
 - **AGENT:** bob-cli-11c.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_bobs_org__bob_cli-ace_run-bob_cli_11c_land__plan-261220_105814.md`
+- 2. --code — `~/.sase/chats/202612/gh_bobs_org__bob_cli-ace_run-bob_cli_11c_land__code-261220_105814.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/gcal_ack_back_key_landing.md
 
 
