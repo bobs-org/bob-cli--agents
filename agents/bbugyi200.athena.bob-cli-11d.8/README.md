@@ -30,4 +30,4 @@
 | [bob-cli-11d.5](../bbugyi200.athena.bob-cli-11d.5/README.md) | bob-cli-11d hood | completed |
 | [bob-cli-11d.6](../bbugyi200.athena.bob-cli-11d.6/README.md) | bob-cli-11d hood | completed |
 | [bob-cli-11d.7](../bbugyi200.athena.bob-cli-11d.7/README.md) | bob-cli-11d hood | completed |
-| [bob-cli-11d.land](../../sessions/bbugyi200.athena.bob-cli-11d.land.md) (session · 3) | bob-cli-11d hood | active 2, completed 1 |
+| [bob-cli-11d.land](../../sessions/bbugyi200.athena.bob-cli-11d.land.md) (session · 3) | bob-cli-11d hood | completed 3 |

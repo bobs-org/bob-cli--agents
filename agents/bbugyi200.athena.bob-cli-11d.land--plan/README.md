@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-11d](../../users/bbugyi200/machines/athena/hoods/bob-cli-11d/README.md) / [bob-cli-11d.land](../../sessions/bbugyi200.athena.bob-cli-11d.land.md) / bob-cli-11d.land--plan
 
-**Global name:** `bbugyi200.athena.bob-cli-11d.land--plan` · **State:** active · **Source run:** `run-8b8ddfacbae4a6fad07d97b6c4d83422`
+**Global name:** `bbugyi200.athena.bob-cli-11d.land--plan` · **State:** completed · **Source run:** `run-8b8ddfacbae4a6fad07d97b6c4d83422`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-11d
 
@@ -11,7 +11,7 @@
 - Bead: [bob-cli-11d](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11d/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-20T19:15:48.559278+00:00
+- Timing: 2026-12-20T19:15:48.559278+00:00 → 2026-12-20T20:57:09.422035+00:00
 - Commits: 0
 
 ## Files
