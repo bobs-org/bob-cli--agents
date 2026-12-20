@@ -10,7 +10,7 @@
 
 - Bead: [bob-cli-11c.6](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11c/bob-cli-11c.6.md)
 - Epic: [bob-cli-11c](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11c/README.md)
-- Model: gpt-6-luna
+- Model: gpt-6.3-astra
 - Provider: codex
 - Timing: 20261220105811
 - Commits: 0
@@ -25,7 +25,7 @@
 |---|---|---|
 | [bob-cli-11c.1](../bbugyi200.apollo.bob-cli-11c.1/README.md) | bob-cli-11c hood | completed |
 | [bob-cli-11c.2](../bbugyi200.apollo.bob-cli-11c.2/README.md) | bob-cli-11c hood | completed |
-| [bob-cli-11c.3](../../sessions/bbugyi200.apollo.bob-cli-11c.3.md) (session · 3) | bob-cli-11c hood | active 1, completed 1, failed 1 |
+| [bob-cli-11c.3](../../sessions/bbugyi200.apollo.bob-cli-11c.3.md) (session · 5) | bob-cli-11c hood | completed 4, failed 1 |
 | [bob-cli-11c.4](../bbugyi200.apollo.bob-cli-11c.4/README.md) | bob-cli-11c hood | completed |
 | [bob-cli-11c.5](../bbugyi200.apollo.bob-cli-11c.5/README.md) | bob-cli-11c hood | completed |
 | [bob-cli-11c.7](../bbugyi200.apollo.bob-cli-11c.7/README.md) | bob-cli-11c hood | waiting |

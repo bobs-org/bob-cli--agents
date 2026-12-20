@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-11c](../../users/bbugyi200/machines/apollo/hoods/bob-cli-11c/README.md) / [bob-cli-11c.3](../../sessions/bbugyi200.apollo.bob-cli-11c.3.md) / bob-cli-11c.3--1
 
-**Global name:** `bbugyi200.apollo.bob-cli-11c.3--1` · **State:** active · **Source run:** `run-bedde785ee641434736923438c9af9de`
+**Global name:** `bbugyi200.apollo.bob-cli-11c.3--1` · **State:** completed · **Source run:** `run-bedde785ee641434736923438c9af9de`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-11c
 
@@ -11,12 +11,12 @@
 - Bead: [bob-cli-11c.3](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11c/bob-cli-11c.3.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-20T18:49:11.379825+00:00
+- Timing: 2026-12-20T18:49:11.379825+00:00 → 2026-12-20T19:18:58.902442+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
