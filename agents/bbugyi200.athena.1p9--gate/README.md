@@ -22,4 +22,4 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [1p9.f0](../bbugyi200.athena.1p9.f0/README.md) | descendant | active |
+| [1p9.f0](../../sessions/bbugyi200.athena.1p9.f0.md) (session · 3) | descendant | completed 3 |
