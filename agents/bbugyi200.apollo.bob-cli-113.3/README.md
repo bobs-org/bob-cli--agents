@@ -34,4 +34,4 @@
 | [bob-cli-113.4](../bbugyi200.apollo.bob-cli-113.4/README.md) | bob-cli-113 hood | completed |
 | [bob-cli-113.5](../../sessions/bbugyi200.apollo.bob-cli-113.5.md) (session · 10) | bob-cli-113 hood | completed 10 |
 | [bob-cli-113.6](../bbugyi200.apollo.bob-cli-113.6/README.md) | bob-cli-113 hood | completed |
-| [bob-cli-113.land](../../sessions/bbugyi200.apollo.bob-cli-113.land.md) (session · 3) | bob-cli-113 hood | active 2, completed 1 |
+| [bob-cli-113.land](../../sessions/bbugyi200.apollo.bob-cli-113.land.md) (session · 3) | bob-cli-113 hood | completed 3 |

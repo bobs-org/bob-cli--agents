@@ -4,6 +4,11 @@
 - **MODEL:** agy/gemini-4-neon-xhigh
 - **AGENT:** bob-cli-113.land--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_bobs_org__bob_cli-ace_run-bob_cli_113_land__plan-261219_065354.md`
+- 2. --code — `~/.sase/chats/202612/gh_bobs_org__bob_cli-ace_run-bob_cli_113_land__code-261219_065354.md`
+
 **Plan:** /home/bryan/.sase/plans/202612/youtube_ref_landing_fixes.md
 
 
