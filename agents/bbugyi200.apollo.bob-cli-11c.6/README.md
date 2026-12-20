@@ -34,6 +34,6 @@
 | [bob-cli-11c.3](../../sessions/bbugyi200.apollo.bob-cli-11c.3.md) (session · 5) | bob-cli-11c hood | completed 4, failed 1 |
 | [bob-cli-11c.4](../bbugyi200.apollo.bob-cli-11c.4/README.md) | bob-cli-11c hood | completed |
 | [bob-cli-11c.5](../bbugyi200.apollo.bob-cli-11c.5/README.md) | bob-cli-11c hood | completed |
-| [bob-cli-11c.7](../bbugyi200.apollo.bob-cli-11c.7/README.md) | bob-cli-11c hood | waiting |
+| [bob-cli-11c.7](../bbugyi200.apollo.bob-cli-11c.7/README.md) | bob-cli-11c hood | completed |
 | [bob-cli-11c.8](../bbugyi200.apollo.bob-cli-11c.8/README.md) | bob-cli-11c hood | waiting |
 | [bob-cli-11c.land](../bbugyi200.apollo.bob-cli-11c.land/README.md) | bob-cli-11c hood | waiting |
