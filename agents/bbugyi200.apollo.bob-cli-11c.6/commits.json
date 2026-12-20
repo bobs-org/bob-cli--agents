@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-c140a6896239a69723052725e4c8d297"}
+{"commits":[{"committed_at":1797798495,"sha":"959327b3bf3e504a8b70d233ad5c5a32c0438b8d","subject":"fix(gcal): guard private note drafts and report what sync kept"}],"schema_version":2,"source_run_id":"run-c140a6896239a69723052725e4c8d297"}
