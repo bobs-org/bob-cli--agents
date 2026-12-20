@@ -1,0 +1,32 @@
+# Agent: bob-cli-11c.3--1
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-11c](../../users/bbugyi200/machines/apollo/hoods/bob-cli-11c/README.md) / [bob-cli-11c.3](../../sessions/bbugyi200.apollo.bob-cli-11c.3.md) / bob-cli-11c.3--1
+
+**Global name:** `bbugyi200.apollo.bob-cli-11c.3--1` · **State:** active · **Source run:** `run-bedde785ee641434736923438c9af9de`
+
+**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-11c
+
+## Summary
+
+- Bead: [bob-cli-11c.3](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11c/bob-cli-11c.3.md)
+- Model: grok-4.6
+- Provider: grok
+- Timing: 2026-12-20T18:49:11.379825+00:00
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-11c.1](../bbugyi200.apollo.bob-cli-11c.1/README.md) | bob-cli-11c hood | completed |
+| [bob-cli-11c.2](../bbugyi200.apollo.bob-cli-11c.2/README.md) | bob-cli-11c hood | completed |
+| [bob-cli-11c.4](../bbugyi200.apollo.bob-cli-11c.4/README.md) | bob-cli-11c hood | completed |
+| [bob-cli-11c.5](../bbugyi200.apollo.bob-cli-11c.5/README.md) | bob-cli-11c hood | completed |
+| [bob-cli-11c.6](../bbugyi200.apollo.bob-cli-11c.6/README.md) | bob-cli-11c hood | waiting |
+| [bob-cli-11c.7](../bbugyi200.apollo.bob-cli-11c.7/README.md) | bob-cli-11c hood | waiting |
+| [bob-cli-11c.8](../bbugyi200.apollo.bob-cli-11c.8/README.md) | bob-cli-11c hood | waiting |
+| [bob-cli-11c.land](../bbugyi200.apollo.bob-cli-11c.land/README.md) | bob-cli-11c hood | waiting |
