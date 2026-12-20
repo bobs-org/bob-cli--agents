@@ -13,17 +13,23 @@
 - Model: gpt-6-luna
 - Provider: codex
 - Timing: 20261220105809
-- Commits: 0
+- Commits: [1](#commits)
 
 ## Files
 
 [Prompt](prompt.md)
 
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`f7a3798`](https://github.com/bobs-org/bob-cli/commit/f7a3798dc2059bf289e59219b3eaf7a7909e52f7) | fix(gcal): repair ack session navigation keys | 2026-12-20 12:40:41 EST |
+
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-11c.1](../bbugyi200.apollo.bob-cli-11c.1/README.md) | bob-cli-11c hood | active |
+| [bob-cli-11c.1](../bbugyi200.apollo.bob-cli-11c.1/README.md) | bob-cli-11c hood | completed |
 | [bob-cli-11c.2](../bbugyi200.apollo.bob-cli-11c.2/README.md) | bob-cli-11c hood | completed |
 | [bob-cli-11c.3](../bbugyi200.apollo.bob-cli-11c.3/README.md) | bob-cli-11c hood | waiting |
 | [bob-cli-11c.5](../bbugyi200.apollo.bob-cli-11c.5/README.md) | bob-cli-11c hood | waiting |
