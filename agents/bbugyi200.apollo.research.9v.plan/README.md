@@ -26,6 +26,6 @@
 | [research.9v.final](../bbugyi200.apollo.research.9v.final/README.md) | research.9v hood | completed |
 | [research.9v.gem](../bbugyi200.apollo.research.9v.gem/README.md) | research.9v hood | completed |
 | [research.9v.grk](../bbugyi200.apollo.research.9v.grk/README.md) | research.9v hood | completed |
-| [research.9v.image](../bbugyi200.apollo.research.9v.image/README.md) | research.9v hood | waiting |
+| [research.9v.image](../bbugyi200.apollo.research.9v.image/README.md) | research.9v hood | completed |
 | [research.9v.linker](../bbugyi200.apollo.research.9v.linker/README.md) | research.9v hood | waiting |
 | [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |
