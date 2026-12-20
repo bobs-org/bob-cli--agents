@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-11c](../../users/bbugyi200/machines/apollo/hoods/bob-cli-11c/README.md) / bob-cli-11c.8
 
-**Global name:** `bbugyi200.apollo.bob-cli-11c.8` · **State:** waiting · **Source run:** `run-4ac9eaf6ab8b31c795d799406cbf2bbc`
+**Global name:** `bbugyi200.apollo.bob-cli-11c.8` · **State:** completed · **Source run:** `run-4ac9eaf6ab8b31c795d799406cbf2bbc`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-11c
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-11c](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11c/README.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261220105813
-- Commits: 0
+- Timing: 2026-12-20T21:09:54.115066+00:00 → 2026-12-20T21:58:41.870202+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`15cde8c`](https://github.com/bobs-org/bob-cli/commit/15cde8c110d9b038c02c7daa306ab6489ddbd292) | feat(gcal): undo private note changes and browse orphan notes | 2026-12-20 16:57:58 EST |
 
 ## Neighbors
 
