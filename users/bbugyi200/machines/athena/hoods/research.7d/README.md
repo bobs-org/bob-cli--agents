@@ -1,0 +1,16 @@
+# Hood: research.7d
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / research.7d
+
+**Global hood:** `bbugyi200.athena.research.7d` · **Runs:** 8 · **Sessions:** 0 · **States:** active 2, completed 2, waiting 4
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [research.7d.plan](../../../../../../agents/bbugyi200.athena.research.7d.plan/README.md) | waiting | opus / claude | 20261220100524 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.7d.plan/prompt.md) |
+| [research.7d.linker](../../../../../../agents/bbugyi200.athena.research.7d.linker/README.md) | waiting | opus / claude | 20261220100523 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.7d.linker/prompt.md) |
+| [research.7d.cld](../../../../../../agents/bbugyi200.athena.research.7d.cld/README.md) | active | opus / claude | 2026-12-20T15:06:48.332863+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.7d.cld/prompt.md) |
+| [research.7d.cdx](../../../../../../agents/bbugyi200.athena.research.7d.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-20T15:06:39.437970+00:00 → 2026-12-20T15:20:11.631619+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.7d.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.7d.cdx/chat.md) |
+| [research.7d.grk](../../../../../../agents/bbugyi200.athena.research.7d.grk/README.md) | completed | grok-4.7 / grok | 2026-12-20T15:07:50.281449+00:00 → 2026-12-20T15:17:41.492937+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.7d.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.7d.grk/chat.md) |
+| [research.7d.final](../../../../../../agents/bbugyi200.athena.research.7d.final/README.md) | waiting | claude-fable-5 / claude | 20261220100521 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.7d.final/prompt.md) |
+| [research.7d.gem](../../../../../../agents/bbugyi200.athena.research.7d.gem/README.md) | active | gemini-4-neon-xhigh / agy | 2026-12-20T15:07:57.719629+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.7d.gem/prompt.md) |
+| [research.7d.image](../../../../../../agents/bbugyi200.athena.research.7d.image/README.md) | waiting | gpt-6.3-astra / codex | 20261220100522 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.7d.image/prompt.md) |
