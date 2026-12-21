@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research.9y](../../users/bbugyi200/machines/apollo/hoods/research.9y/README.md) / research.9y.cdx
 
-**Global name:** `bbugyi200.apollo.research.9y.cdx` · **State:** active · **Source run:** `run-0705b996c448031ba502530d4a39bdec`
+**Global name:** `bbugyi200.apollo.research.9y.cdx` · **State:** completed · **Source run:** `run-0705b996c448031ba502530d4a39bdec`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research.9y
 
@@ -10,13 +10,13 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-21T14:11:14.192126+00:00
+- Timing: 2026-12-21T14:11:14.192126+00:00 → 2026-12-21T14:28:01.142681+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -42,7 +42,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [research.9y.cld](../bbugyi200.apollo.research.9y.cld/README.md) | research.9y hood | active |
 | [research.9y.final](../bbugyi200.apollo.research.9y.final/README.md) | research.9y hood | waiting |
-| [research.9y.gem](../bbugyi200.apollo.research.9y.gem/README.md) | research.9y hood | active |
+| [research.9y.gem](../bbugyi200.apollo.research.9y.gem/README.md) | research.9y hood | completed |
 | [research.9y.grk](../bbugyi200.apollo.research.9y.grk/README.md) | research.9y hood | completed |
 | [research.9y.image](../bbugyi200.apollo.research.9y.image/README.md) | research.9y hood | waiting |
 | [research.9y.linker](../bbugyi200.apollo.research.9y.linker/README.md) | research.9y hood | waiting |

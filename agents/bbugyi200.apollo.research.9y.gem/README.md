@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research.9y](../../users/bbugyi200/machines/apollo/hoods/research.9y/README.md) / research.9y.gem
 
-**Global name:** `bbugyi200.apollo.research.9y.gem` · **State:** active · **Source run:** `run-cb548edf7a32488553494b8d42e8334f`
+**Global name:** `bbugyi200.apollo.research.9y.gem` · **State:** completed · **Source run:** `run-cb548edf7a32488553494b8d42e8334f`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research.9y
 
@@ -10,13 +10,13 @@
 
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-21T14:12:13.651009+00:00
+- Timing: 2026-12-21T14:12:13.651009+00:00 → 2026-12-21T14:28:16.261612+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -40,7 +40,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.9y.cdx](../bbugyi200.apollo.research.9y.cdx/README.md) | research.9y hood | active |
+| [research.9y.cdx](../bbugyi200.apollo.research.9y.cdx/README.md) | research.9y hood | completed |
 | [research.9y.cld](../bbugyi200.apollo.research.9y.cld/README.md) | research.9y hood | active |
 | [research.9y.final](../bbugyi200.apollo.research.9y.final/README.md) | research.9y hood | waiting |
 | [research.9y.grk](../bbugyi200.apollo.research.9y.grk/README.md) | research.9y hood | completed |
