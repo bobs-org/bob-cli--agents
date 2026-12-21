@@ -1,0 +1,29 @@
+# Agent: bob-cli-11x.8--mon
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-11x](../../users/bbugyi200/machines/athena/hoods/bob-cli-11x/README.md) / [bob-cli-11x.8](../../sessions/bbugyi200.athena.bob-cli-11x.8.md) / bob-cli-11x.8--mon
+
+**Global name:** `bbugyi200.athena.bob-cli-11x.8--mon` · **State:** active · **Source run:** `run-9d391f1774c5d09f5ef49c37870f46fd`
+
+**Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-11x
+
+## Summary
+
+- Bead: [bob-cli-11x.8](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11x/bob-cli-11x.8.md)
+- Epic: [bob-cli-11x](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11x/README.md)
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 2026-12-21T23:48:21.492822+00:00
+- Commits: 0
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-11x.1](../bbugyi200.athena.bob-cli-11x.1/README.md) | bob-cli-11x hood | completed |
+| [bob-cli-11x.2](../bbugyi200.athena.bob-cli-11x.2/README.md) | bob-cli-11x hood | completed |
+| [bob-cli-11x.3](../bbugyi200.athena.bob-cli-11x.3/README.md) | bob-cli-11x hood | completed |
+| [bob-cli-11x.4](../bbugyi200.athena.bob-cli-11x.4/README.md) | bob-cli-11x hood | completed |
+| [bob-cli-11x.5](../bbugyi200.athena.bob-cli-11x.5/README.md) | bob-cli-11x hood | completed |
+| [bob-cli-11x.6](../../sessions/bbugyi200.athena.bob-cli-11x.6.md) (session · 3) | bob-cli-11x hood | completed 3 |
+| [bob-cli-11x.7](../bbugyi200.athena.bob-cli-11x.7/README.md) | bob-cli-11x hood | waiting |
+| [bob-cli-11x.land](../bbugyi200.athena.bob-cli-11x.land/README.md) | bob-cli-11x hood | waiting |
