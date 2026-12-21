@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research.9x](../../users/bbugyi200/machines/apollo/hoods/research.9x/README.md) / research.9x.cld
 
-**Global name:** `bbugyi200.apollo.research.9x.cld` · **State:** active · **Source run:** `run-3f9129d8eab3084dad05023b79cb52f3`
+**Global name:** `bbugyi200.apollo.research.9x.cld` · **State:** completed · **Source run:** `run-3f9129d8eab3084dad05023b79cb52f3`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research.9x
 
@@ -10,13 +10,13 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-21T13:23:35.924219+00:00
+- Timing: 2026-12-21T13:23:35.924219+00:00 → 2026-12-21T13:40:15.242213+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -40,7 +40,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.9x.cdx](../bbugyi200.apollo.research.9x.cdx/README.md) | research.9x hood | active |
+| [research.9x.cdx](../bbugyi200.apollo.research.9x.cdx/README.md) | research.9x hood | completed |
 | [research.9x.final](../bbugyi200.apollo.research.9x.final/README.md) | research.9x hood | waiting |
 | [research.9x.gem](../bbugyi200.apollo.research.9x.gem/README.md) | research.9x hood | completed |
 | [research.9x.grk](../bbugyi200.apollo.research.9x.grk/README.md) | research.9x hood | completed |
