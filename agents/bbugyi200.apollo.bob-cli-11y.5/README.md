@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-11y](../../users/bbugyi200/machines/apollo/hoods/bob-cli-11y/README.md) / bob-cli-11y.5
 
-**Global name:** `bbugyi200.apollo.bob-cli-11y.5` · **State:** waiting · **Source run:** `run-a7bd19bc24205d7f867ee3ef72509fa5`
+**Global name:** `bbugyi200.apollo.bob-cli-11y.5` · **State:** completed · **Source run:** `run-a7bd19bc24205d7f867ee3ef72509fa5`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-11y
 
@@ -12,12 +12,12 @@
 - Epic: [bob-cli-11y](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11y/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 20261221103703
+- Timing: 2026-12-21T16:27:37.209698+00:00 → 2026-12-21T17:12:39.355077+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
