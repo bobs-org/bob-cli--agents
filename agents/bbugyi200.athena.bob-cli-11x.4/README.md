@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-11x](../../users/bbugyi200/machines/athena/hoods/bob-cli-11x/README.md) / bob-cli-11x.4
 
-**Global name:** `bbugyi200.athena.bob-cli-11x.4` · **State:** waiting · **Source run:** `run-6d6bab8c0eb975c5399a29ce3bd66ba1`
+**Global name:** `bbugyi200.athena.bob-cli-11x.4` · **State:** completed · **Source run:** `run-6d6bab8c0eb975c5399a29ce3bd66ba1`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-11x
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-11x](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11x/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 20261221084109
-- Commits: 0
+- Timing: 2026-12-21T19:33:54.537516+00:00 → 2026-12-21T22:14:54.783637+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`9921b5d`](https://github.com/bobs-org/bob-cli/commit/9921b5d7e78fc8be30fb69a14c3bd0c73eb0ad86) | feat(capture)!: resolve backward draft edges in batch planner | 2026-12-21 17:13:18 EST |
 
 ## Neighbors
 

@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-6d6bab8c0eb975c5399a29ce3bd66ba1"}
+{"commits":[{"committed_at":1797891198,"sha":"9921b5d7e78fc8be30fb69a14c3bd0c73eb0ad86","subject":"feat(capture)!: resolve backward draft edges in batch planner"}],"schema_version":2,"source_run_id":"run-6d6bab8c0eb975c5399a29ce3bd66ba1"}
