@@ -10,8 +10,8 @@
 
 - Bead: [bob-cli-11x.7](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11x/bob-cli-11x.7.md)
 - Epic: [bob-cli-11x](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11x/README.md)
-- Model: muse-spark-1.3-contributor
-- Provider: muse
+- Model: opus
+- Provider: claude
 - Timing: 20261221084112
 - Commits: 0
 
@@ -28,6 +28,6 @@
 | [bob-cli-11x.3](../bbugyi200.athena.bob-cli-11x.3/README.md) | bob-cli-11x hood | completed |
 | [bob-cli-11x.4](../bbugyi200.athena.bob-cli-11x.4/README.md) | bob-cli-11x hood | completed |
 | [bob-cli-11x.5](../bbugyi200.athena.bob-cli-11x.5/README.md) | bob-cli-11x hood | completed |
-| [bob-cli-11x.6](../bbugyi200.athena.bob-cli-11x.6/README.md) | bob-cli-11x hood | waiting |
+| [bob-cli-11x.6](../../sessions/bbugyi200.athena.bob-cli-11x.6.md) (session · 3) | bob-cli-11x hood | completed 3 |
 | [bob-cli-11x.8](../bbugyi200.athena.bob-cli-11x.8/README.md) | bob-cli-11x hood | waiting |
 | [bob-cli-11x.land](../bbugyi200.athena.bob-cli-11x.land/README.md) | bob-cli-11x hood | waiting |
