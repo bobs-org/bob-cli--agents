@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-11x](../../users/bbugyi200/machines/athena/hoods/bob-cli-11x/README.md) / bob-cli-11x.5
 
-**Global name:** `bbugyi200.athena.bob-cli-11x.5` · **State:** waiting · **Source run:** `run-9a0eca2fd9c011ed18b7b671eaddd81a`
+**Global name:** `bbugyi200.athena.bob-cli-11x.5` · **State:** completed · **Source run:** `run-9a0eca2fd9c011ed18b7b671eaddd81a`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-11x
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-11x](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11x/README.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 20261221084110
-- Commits: 0
+- Timing: 2026-12-21T19:24:30.727774+00:00 → 2026-12-21T21:14:06.626669+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`f20b648`](https://github.com/bobs-org/bob-cli/commit/f20b648b08309465a0b4ccd6cdb90205c91dd3ef) | feat(capture): add draft-aware completion candidates | 2026-12-21 16:13:17 EST |
 
 ## Neighbors
 

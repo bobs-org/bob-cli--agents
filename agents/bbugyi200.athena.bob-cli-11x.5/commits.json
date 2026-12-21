@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-9a0eca2fd9c011ed18b7b671eaddd81a"}
+{"commits":[{"committed_at":1797887597,"sha":"f20b648b08309465a0b4ccd6cdb90205c91dd3ef","subject":"feat(capture): add draft-aware completion candidates"}],"schema_version":2,"source_run_id":"run-9a0eca2fd9c011ed18b7b671eaddd81a"}
