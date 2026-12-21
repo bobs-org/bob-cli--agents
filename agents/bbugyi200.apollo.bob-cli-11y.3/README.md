@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-11y](../../users/bbugyi200/machines/apollo/hoods/bob-cli-11y/README.md) / bob-cli-11y.3
 
-**Global name:** `bbugyi200.apollo.bob-cli-11y.3` · **State:** waiting · **Source run:** `run-ade6b1f94dc03bd5a66a52cb79d7e226`
+**Global name:** `bbugyi200.apollo.bob-cli-11y.3` · **State:** completed · **Source run:** `run-ade6b1f94dc03bd5a66a52cb79d7e226`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-11y
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-11y](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11y/README.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 20261221103704
-- Commits: 0
+- Timing: 2026-12-21T17:15:13.886242+00:00 → 2026-12-21T18:06:49.452253+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`10e312a`](https://github.com/bobs-org/bob-cli/commit/10e312a5a9b5a81de1d9b3b01b69eb61ed6d6f49) | docs: document Open and Closed relation picker scope | 2026-12-21 13:05:28 EST |
 
 ## Neighbors
 
@@ -27,7 +33,7 @@
 | [bob-cli-11y.2](../bbugyi200.apollo.bob-cli-11y.2/README.md) | bob-cli-11y hood | completed |
 | [bob-cli-11y.4](../bbugyi200.apollo.bob-cli-11y.4/README.md) | bob-cli-11y hood | waiting |
 | [bob-cli-11y.5](../bbugyi200.apollo.bob-cli-11y.5/README.md) | bob-cli-11y hood | completed |
-| [bob-cli-11y.6](../bbugyi200.apollo.bob-cli-11y.6/README.md) | bob-cli-11y hood | waiting |
+| [bob-cli-11y.6](../../sessions/bbugyi200.apollo.bob-cli-11y.6.md) (session · 2) | bob-cli-11y hood | active 2 |
 | [bob-cli-11y.7](../bbugyi200.apollo.bob-cli-11y.7/README.md) | bob-cli-11y hood | waiting |
 | [bob-cli-11y.8](../bbugyi200.apollo.bob-cli-11y.8/README.md) | bob-cli-11y hood | waiting |
 | [bob-cli-11y.land](../bbugyi200.apollo.bob-cli-11y.land/README.md) | bob-cli-11y hood | waiting |
