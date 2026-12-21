@@ -44,7 +44,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.9x.final](../bbugyi200.apollo.research.9x.final/README.md) | research.9x hood | completed |
 | [research.9x.gem](../bbugyi200.apollo.research.9x.gem/README.md) | research.9x hood | completed |
 | [research.9x.grk](../bbugyi200.apollo.research.9x.grk/README.md) | research.9x hood | completed |
-| [research.9x.image](../bbugyi200.apollo.research.9x.image/README.md) | research.9x hood | waiting |
+| [research.9x.image](../bbugyi200.apollo.research.9x.image/README.md) | research.9x hood | completed |
 | [research.9x.linker](../bbugyi200.apollo.research.9x.linker/README.md) | research.9x hood | waiting |
 | [research.9x.plan](../bbugyi200.apollo.research.9x.plan/README.md) | research.9x hood | waiting |
 | [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |
