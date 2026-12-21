@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-11y](../../users/bbugyi200/machines/apollo/hoods/bob-cli-11y/README.md) / bob-cli-11y.4
 
-**Global name:** `bbugyi200.apollo.bob-cli-11y.4` · **State:** waiting · **Source run:** `run-94da134819de000bf40ac08a26d2b74e`
+**Global name:** `bbugyi200.apollo.bob-cli-11y.4` · **State:** completed · **Source run:** `run-94da134819de000bf40ac08a26d2b74e`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-11y
 
@@ -12,12 +12,12 @@
 - Epic: [bob-cli-11y](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11y/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 20261221103706
+- Timing: 2026-12-21T18:07:51.824493+00:00 → 2026-12-21T18:29:54.280439+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
@@ -27,7 +27,7 @@
 | [bob-cli-11y.2](../bbugyi200.apollo.bob-cli-11y.2/README.md) | bob-cli-11y hood | completed |
 | [bob-cli-11y.3](../bbugyi200.apollo.bob-cli-11y.3/README.md) | bob-cli-11y hood | completed |
 | [bob-cli-11y.5](../bbugyi200.apollo.bob-cli-11y.5/README.md) | bob-cli-11y hood | completed |
-| [bob-cli-11y.6](../../sessions/bbugyi200.apollo.bob-cli-11y.6.md) (session · 2) | bob-cli-11y hood | active 2 |
+| [bob-cli-11y.6](../../sessions/bbugyi200.apollo.bob-cli-11y.6.md) (session · 2) | bob-cli-11y hood | active 1, completed 1 |
 | [bob-cli-11y.7](../bbugyi200.apollo.bob-cli-11y.7/README.md) | bob-cli-11y hood | waiting |
 | [bob-cli-11y.8](../bbugyi200.apollo.bob-cli-11y.8/README.md) | bob-cli-11y hood | waiting |
 | [bob-cli-11y.land](../bbugyi200.apollo.bob-cli-11y.land/README.md) | bob-cli-11y hood | waiting |
