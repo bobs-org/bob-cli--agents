@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-121](../../users/bbugyi200/machines/apollo/hoods/bob-cli-121/README.md) / [bob-cli-121.1](../../sessions/bbugyi200.apollo.bob-cli-121.1.md) / bob-cli-121.1--3
 
-**Global name:** `bbugyi200.apollo.bob-cli-121.1--3` · **State:** active · **Source run:** `run-6eaba79244fe62211b53c80bec67906d`
+**Global name:** `bbugyi200.apollo.bob-cli-121.1--3` · **State:** completed · **Source run:** `run-6eaba79244fe62211b53c80bec67906d`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-121
 
@@ -12,12 +12,12 @@
 - Epic: [bob-cli-121](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-121/README.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-21T21:50:15.119619+00:00
+- Timing: 2026-12-21T21:50:15.119619+00:00 → 2026-12-21T21:52:51.793804+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
