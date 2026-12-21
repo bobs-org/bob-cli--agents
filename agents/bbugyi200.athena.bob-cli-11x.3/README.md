@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-11x](../../users/bbugyi200/machines/athena/hoods/bob-cli-11x/README.md) / bob-cli-11x.3
 
-**Global name:** `bbugyi200.athena.bob-cli-11x.3` · **State:** waiting · **Source run:** `run-3eb1433022a604282971935c474fc2b2`
+**Global name:** `bbugyi200.athena.bob-cli-11x.3` · **State:** completed · **Source run:** `run-3eb1433022a604282971935c474fc2b2`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-11x
 
@@ -10,14 +10,20 @@
 
 - Bead: [bob-cli-11x.3](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11x/bob-cli-11x.3.md)
 - Epic: [bob-cli-11x](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11x/README.md)
-- Model: grok-4.6
-- Provider: grok
-- Timing: 20261221084108
-- Commits: 0
+- Model: muse-spark-1.3-contributor
+- Provider: muse
+- Timing: 2026-12-21T14:10:37.072724+00:00 → 2026-12-21T19:20:44.818991+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`3a27186`](https://github.com/bobs-org/bob-cli/commit/3a27186673ec27e73a64b63aafb8eff03806a7af) | feat(capture): add draft-grammar refs with DraftRef targets and local\_ref diagnostics | 2026-12-21 14:18:59 EST |
 
 ## Neighbors
 
