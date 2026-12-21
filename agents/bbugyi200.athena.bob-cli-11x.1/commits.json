@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-e832ac7873f9fca8dfc956bce92236f8"}
+{"commits":[{"committed_at":1797862150,"sha":"caaddf0b722c85177737bb80ddf8e276cbbf5c29","subject":"fix(capture): refuse unknown, unfinished, and repeated item directives on list bullets"}],"schema_version":2,"source_run_id":"run-e832ac7873f9fca8dfc956bce92236f8"}

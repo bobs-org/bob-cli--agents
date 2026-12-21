@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-11x](../../users/bbugyi200/machines/athena/hoods/bob-cli-11x/README.md) / bob-cli-11x.1
 
-**Global name:** `bbugyi200.athena.bob-cli-11x.1` · **State:** active · **Source run:** `run-e832ac7873f9fca8dfc956bce92236f8`
+**Global name:** `bbugyi200.athena.bob-cli-11x.1` · **State:** completed · **Source run:** `run-e832ac7873f9fca8dfc956bce92236f8`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-11x
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-11x](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11x/README.md)
 - Model: muse-spark-1.3-contributor
 - Provider: muse
-- Timing: 2026-12-21T13:42:03.588217+00:00
-- Commits: 0
+- Timing: 2026-12-21T13:42:03.588217+00:00 → 2026-12-21T14:09:46.178890+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`caaddf0`](https://github.com/bobs-org/bob-cli/commit/caaddf0b722c85177737bb80ddf8e276cbbf5c29) | fix(capture): refuse unknown, unfinished, and repeated item directives on list bullets | 2026-12-21 09:09:10 EST |
 
 ## Neighbors
 
