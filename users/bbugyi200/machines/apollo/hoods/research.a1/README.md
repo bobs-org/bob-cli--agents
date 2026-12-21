@@ -1,0 +1,16 @@
+# Hood: research.a1
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research.a1
+
+**Global hood:** `bbugyi200.apollo.research.a1` · **Runs:** 8 · **Sessions:** 0 · **States:** active 2, completed 2, waiting 4
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [research.a1.cld](../../../../../../agents/bbugyi200.apollo.research.a1.cld/README.md) | active | opus / claude | 2026-12-21T20:14:10.286842+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.cld/prompt.md) |
+| [research.a1.plan](../../../../../../agents/bbugyi200.apollo.research.a1.plan/README.md) | waiting | opus / claude | 20261221151319 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.plan/prompt.md) |
+| [research.a1.linker](../../../../../../agents/bbugyi200.apollo.research.a1.linker/README.md) | waiting | opus / claude | 20261221151318 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.linker/prompt.md) |
+| [research.a1.final](../../../../../../agents/bbugyi200.apollo.research.a1.final/README.md) | waiting | claude-fable-5 / claude | 20261221151316 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.final/prompt.md) |
+| [research.a1.image](../../../../../../agents/bbugyi200.apollo.research.a1.image/README.md) | waiting | gpt-6.3-astra / codex | 20261221151317 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.image/prompt.md) |
+| [research.a1.gem](../../../../../../agents/bbugyi200.apollo.research.a1.gem/README.md) | active | gemini-4-neon-xhigh / agy | 2026-12-21T20:14:58.918719+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.gem/prompt.md) |
+| [research.a1.grk](../../../../../../agents/bbugyi200.apollo.research.a1.grk/README.md) | completed | grok-4.7 / grok | 2026-12-21T20:14:51.031117+00:00 → 2026-12-21T20:30:32.915549+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.a1.grk/chat.md) |
+| [research.a1.cdx](../../../../../../agents/bbugyi200.apollo.research.a1.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-21T20:14:03.548483+00:00 → 2026-12-21T20:28:36.374082+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.a1.cdx/chat.md) |
