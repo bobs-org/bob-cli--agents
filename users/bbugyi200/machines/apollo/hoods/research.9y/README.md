@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research.9y
 
-**Global hood:** `bbugyi200.apollo.research.9y` · **Runs:** 8 · **Sessions:** 0 · **States:** active 1, completed 3, waiting 4
+**Global hood:** `bbugyi200.apollo.research.9y` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 4, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -13,4 +13,4 @@
 | [research.9y.plan](../../../../../../agents/bbugyi200.apollo.research.9y.plan/README.md) | waiting | opus / claude | 20261221091028 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9y.plan/prompt.md) |
 | [research.9y.linker](../../../../../../agents/bbugyi200.apollo.research.9y.linker/README.md) | waiting | opus / claude | 20261221091027 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9y.linker/prompt.md) |
 | [research.9y.gem](../../../../../../agents/bbugyi200.apollo.research.9y.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-21T14:12:13.651009+00:00 → 2026-12-21T14:28:16.261612+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9y.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.9y.gem/chat.md) |
-| [research.9y.cld](../../../../../../agents/bbugyi200.apollo.research.9y.cld/README.md) | active | opus / claude | 2026-12-21T14:11:20.148944+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9y.cld/prompt.md) |
+| [research.9y.cld](../../../../../../agents/bbugyi200.apollo.research.9y.cld/README.md) | completed | opus / claude | 2026-12-21T14:11:20.148944+00:00 → 2026-12-21T14:38:12.462403+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.9y.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.9y.cld/chat.md) |
