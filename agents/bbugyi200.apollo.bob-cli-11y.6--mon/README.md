@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-11y](../../users/bbugyi200/machines/apollo/hoods/bob-cli-11y/README.md) / [bob-cli-11y.6](../../sessions/bbugyi200.apollo.bob-cli-11y.6.md) / bob-cli-11y.6--mon
 
-**Global name:** `bbugyi200.apollo.bob-cli-11y.6--mon` · **State:** active · **Source run:** `run-5399b00325c71146b4e9ddb11c2e225b`
+**Global name:** `bbugyi200.apollo.bob-cli-11y.6--mon` · **State:** failed · **Source run:** `run-5399b00325c71146b4e9ddb11c2e225b`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-11y
 
@@ -12,8 +12,12 @@
 - Epic: [bob-cli-11y](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11y/README.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-21T18:06:51.446762+00:00
+- Timing: 2026-12-21T18:06:51.446762+00:00 → 2026-12-21T18:44:40.621250+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
