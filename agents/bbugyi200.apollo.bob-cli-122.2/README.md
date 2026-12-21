@@ -1,0 +1,36 @@
+# Agent: bob-cli-122.2
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-122](../../users/bbugyi200/machines/apollo/hoods/bob-cli-122/README.md) / bob-cli-122.2
+
+**Global name:** `bbugyi200.apollo.bob-cli-122.2` · **State:** active · **Source run:** `run-fd16b3454204bc59c1f52849fb35f01d`
+
+**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-122
+
+## Summary
+
+- Bead: [bob-cli-122.2](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-122/bob-cli-122.2.md)
+- Epic: [bob-cli-122](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-122/README.md)
+- Model: gpt-6-luna
+- Provider: codex
+- Timing: 2026-12-21T22:24:49.013748+00:00
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-122.1](../bbugyi200.apollo.bob-cli-122.1/README.md) | bob-cli-122 hood | completed |
+| [bob-cli-122.10](../bbugyi200.apollo.bob-cli-122.10/README.md) | bob-cli-122 hood | waiting |
+| [bob-cli-122.11](../bbugyi200.apollo.bob-cli-122.11/README.md) | bob-cli-122 hood | waiting |
+| [bob-cli-122.3](../bbugyi200.apollo.bob-cli-122.3/README.md) | bob-cli-122 hood | waiting |
+| [bob-cli-122.4](../bbugyi200.apollo.bob-cli-122.4/README.md) | bob-cli-122 hood | active |
+| [bob-cli-122.5](../bbugyi200.apollo.bob-cli-122.5/README.md) | bob-cli-122 hood | active |
+| [bob-cli-122.6](../bbugyi200.apollo.bob-cli-122.6/README.md) | bob-cli-122 hood | waiting |
+| [bob-cli-122.7](../bbugyi200.apollo.bob-cli-122.7/README.md) | bob-cli-122 hood | waiting |
+| [bob-cli-122.8](../bbugyi200.apollo.bob-cli-122.8/README.md) | bob-cli-122 hood | waiting |
+| [bob-cli-122.9](../bbugyi200.apollo.bob-cli-122.9/README.md) | bob-cli-122 hood | waiting |
+| [bob-cli-122.land](../bbugyi200.apollo.bob-cli-122.land/README.md) | bob-cli-122 hood | waiting |
