@@ -2,13 +2,14 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research.a1
 
-**Global hood:** `bbugyi200.apollo.research.a1` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 6, waiting 2
+**Global hood:** `bbugyi200.apollo.research.a1` · **Runs:** 9 · **Sessions:** 1 · **States:** active 1, completed 8
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [research.a1.cld](../../../../../../agents/bbugyi200.apollo.research.a1.cld/README.md) | completed | opus / claude | 2026-12-21T20:14:10.286842+00:00 → 2026-12-21T20:36:09.977282+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.a1.cld/chat.md) |
-| [research.a1.plan](../../../../../../agents/bbugyi200.apollo.research.a1.plan/README.md) | waiting | opus / claude | 20261221151319 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.plan/prompt.md) |
-| [research.a1.linker](../../../../../../agents/bbugyi200.apollo.research.a1.linker/README.md) | waiting | opus / claude | 20261221151318 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.linker/prompt.md) |
+| [research.a1.plan--gate](../../../../../../sessions/bbugyi200.apollo.research.a1.plan.md#member-gate) | active | opus / claude | 2026-12-21T21:05:23.291908+00:00 | 0 | — |
+| [research.a1.plan--plan](../../../../../../sessions/bbugyi200.apollo.research.a1.plan.md#member-plan) | completed | opus / claude | 2026-12-21T20:51:50.460159+00:00 → 2026-12-21T21:05:33.989221+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.plan--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.a1.plan--plan/chat.md) |
+| [research.a1.linker](../../../../../../agents/bbugyi200.apollo.research.a1.linker/README.md) | completed | opus / claude | 2026-12-21T21:00:13.457094+00:00 → 2026-12-21T21:05:36.099028+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.linker/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.a1.linker/chat.md) |
 | [research.a1.final](../../../../../../agents/bbugyi200.apollo.research.a1.final/README.md) | completed | claude-fable-5 / claude | 2026-12-21T20:36:48.604952+00:00 → 2026-12-21T20:51:25.204329+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.final/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.a1.final/chat.md) |
 | [research.a1.image](../../../../../../agents/bbugyi200.apollo.research.a1.image/README.md) | completed | gpt-6.3-astra / codex | 2026-12-21T20:51:58.734465+00:00 → 2026-12-21T20:59:52.655712+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.image/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.a1.image/chat.md) |
 | [research.a1.gem](../../../../../../agents/bbugyi200.apollo.research.a1.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-21T20:14:58.918719+00:00 → 2026-12-21T20:31:36.570489+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.a1.gem/chat.md) |
