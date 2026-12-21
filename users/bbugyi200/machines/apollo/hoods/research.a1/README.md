@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research.a1
 
-**Global hood:** `bbugyi200.apollo.research.a1` · **Runs:** 8 · **Sessions:** 0 · **States:** active 1, completed 3, waiting 4
+**Global hood:** `bbugyi200.apollo.research.a1` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 4, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [research.a1.cld](../../../../../../agents/bbugyi200.apollo.research.a1.cld/README.md) | active | opus / claude | 2026-12-21T20:14:10.286842+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.cld/prompt.md) |
+| [research.a1.cld](../../../../../../agents/bbugyi200.apollo.research.a1.cld/README.md) | completed | opus / claude | 2026-12-21T20:14:10.286842+00:00 → 2026-12-21T20:36:09.977282+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.a1.cld/chat.md) |
 | [research.a1.plan](../../../../../../agents/bbugyi200.apollo.research.a1.plan/README.md) | waiting | opus / claude | 20261221151319 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.plan/prompt.md) |
 | [research.a1.linker](../../../../../../agents/bbugyi200.apollo.research.a1.linker/README.md) | waiting | opus / claude | 20261221151318 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.linker/prompt.md) |
 | [research.a1.final](../../../../../../agents/bbugyi200.apollo.research.a1.final/README.md) | waiting | claude-fable-5 / claude | 20261221151316 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a1.final/prompt.md) |
