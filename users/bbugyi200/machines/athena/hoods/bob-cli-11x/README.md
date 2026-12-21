@@ -1,0 +1,17 @@
+# Hood: bob-cli-11x
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / bob-cli-11x
+
+**Global hood:** `bbugyi200.athena.bob-cli-11x` · **Runs:** 9 · **Sessions:** 0 · **States:** active 1, completed 1, waiting 7
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [bob-cli-11x.7](../../../../../../agents/bbugyi200.athena.bob-cli-11x.7/README.md) | waiting | muse-spark-1.3-contributor / muse | 20261221084112 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-11x.7/prompt.md) |
+| [bob-cli-11x.3](../../../../../../agents/bbugyi200.athena.bob-cli-11x.3/README.md) | waiting | grok-4.6 / grok | 20261221084108 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-11x.3/prompt.md) |
+| [bob-cli-11x.8](../../../../../../agents/bbugyi200.athena.bob-cli-11x.8/README.md) | waiting | gpt-6.3-astra / codex | 20261221084113 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-11x.8/prompt.md) |
+| [bob-cli-11x.4](../../../../../../agents/bbugyi200.athena.bob-cli-11x.4/README.md) | waiting | muse-spark-1.3-contributor / muse | 20261221084109 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-11x.4/prompt.md) |
+| [bob-cli-11x.6](../../../../../../agents/bbugyi200.athena.bob-cli-11x.6/README.md) | waiting | grok-4.6 / grok | 20261221084111 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-11x.6/prompt.md) |
+| [bob-cli-11x.2](../../../../../../agents/bbugyi200.athena.bob-cli-11x.2/README.md) | completed | gpt-6-luna / codex | 2026-12-21T13:41:55.826136+00:00 → 2026-12-21T13:56:25.571623+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-11x.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-11x.2/chat.md) |
+| [bob-cli-11x.5](../../../../../../agents/bbugyi200.athena.bob-cli-11x.5/README.md) | waiting | gpt-6-luna / codex | 20261221084110 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-11x.5/prompt.md) |
+| [bob-cli-11x.land](../../../../../../agents/bbugyi200.athena.bob-cli-11x.land/README.md) | waiting | opus / claude | 20261221084114 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-11x.land/prompt.md) |
+| [bob-cli-11x.1](../../../../../../agents/bbugyi200.athena.bob-cli-11x.1/README.md) | active | muse-spark-1.3-contributor / muse | 2026-12-21T13:42:03.588217+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-11x.1/prompt.md) |
