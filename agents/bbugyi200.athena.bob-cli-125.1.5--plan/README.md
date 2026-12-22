@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-125](../../users/bbugyi200/machines/athena/hoods/bob-cli-125/README.md) / [bob-cli-125.1.5](../../sessions/bbugyi200.athena.bob-cli-125.1.5.md) / bob-cli-125.1.5--plan
 
-**Global name:** `bbugyi200.athena.bob-cli-125.1.5--plan` · **State:** active · **Source run:** `run-247fe3b91747a228d836145c4b1fbf51`
+**Global name:** `bbugyi200.athena.bob-cli-125.1.5--plan` · **State:** completed · **Source run:** `run-247fe3b91747a228d836145c4b1fbf51`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-125
 
@@ -12,7 +12,7 @@
 - Epic: [bob-cli-125.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-125/bob-cli-125.1.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-22T02:31:01.395957+00:00
+- Timing: 2026-12-22T02:31:01.395957+00:00 → 2026-12-22T04:23:25.000764+00:00
 - Commits: 0
 
 ## Files
@@ -24,8 +24,8 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-125](../../sessions/bbugyi200.athena.bob-cli-125.md) (session · 4) | ancestor | completed 4 |
-| [bob-cli-125.1.1](../../sessions/bbugyi200.athena.bob-cli-125.1.1.md) (session · 2) | bob-cli-125.1 hood | active 1, completed 1 |
-| [bob-cli-125.1.2](../../sessions/bbugyi200.athena.bob-cli-125.1.2.md) (session · 2) | bob-cli-125.1 hood | active 1, completed 1 |
+| [bob-cli-125.1.1](../../sessions/bbugyi200.athena.bob-cli-125.1.1.md) (session · 3) | bob-cli-125.1 hood | active 1, completed 1, failed 1 |
+| [bob-cli-125.1.2](../../sessions/bbugyi200.athena.bob-cli-125.1.2.md) (session · 3) | bob-cli-125.1 hood | active 1, completed 1, failed 1 |
 | [bob-cli-125.1.3](../bbugyi200.athena.bob-cli-125.1.3/README.md) | bob-cli-125.1 hood | waiting |
 | [bob-cli-125.1.4](../bbugyi200.athena.bob-cli-125.1.4/README.md) | bob-cli-125.1 hood | waiting |
 | [bob-cli-125.1.6](../bbugyi200.athena.bob-cli-125.1.6/README.md) | bob-cli-125.1 hood | waiting |
