@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1797920781,"sha":"71bbc36b27a6feebc6663f7d2c423fce9b6b80c8","subject":"fix(capture-complete): keep draft tasks out of Closed task lists"}],"schema_version":2,"source_run_id":"run-2bc6fcb72f834f8890fdc422a74b8db7"}
