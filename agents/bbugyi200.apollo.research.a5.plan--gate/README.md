@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research.a5](../../users/bbugyi200/machines/apollo/hoods/research.a5/README.md) / [research.a5.plan](../../sessions/bbugyi200.apollo.research.a5.plan.md) / research.a5.plan--gate
 
-**Global name:** `bbugyi200.apollo.research.a5.plan--gate` · **State:** active · **Source run:** `run-6d9ff7a28d9be4c9ab583ff76e41d0a3`
+**Global name:** `bbugyi200.apollo.research.a5.plan--gate` · **State:** completed · **Source run:** `run-6d9ff7a28d9be4c9ab583ff76e41d0a3`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research.a5
 
@@ -10,8 +10,12 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-22T04:47:27.950737+00:00
+- Timing: 2026-12-22T11:06:18.296989+00:00 → 2026-12-22T11:06:49.789872+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
