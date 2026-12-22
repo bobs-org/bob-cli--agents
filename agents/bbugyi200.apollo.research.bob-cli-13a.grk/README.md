@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research.bob-cli-13a](../../users/bbugyi200/machines/apollo/hoods/research.bob-cli-13a/README.md) / research.bob-cli-13a.grk
 
-**Global name:** `bbugyi200.apollo.research.bob-cli-13a.grk` · **State:** active · **Source run:** `run-8ba54b6f0a50b26d2b0c29f60afef806`
+**Global name:** `bbugyi200.apollo.research.bob-cli-13a.grk` · **State:** completed · **Source run:** `run-8ba54b6f0a50b26d2b0c29f60afef806`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research.bob-cli-13a
 
@@ -10,13 +10,13 @@
 
 - Model: grok-4.7
 - Provider: grok
-- Timing: 2026-12-22T17:21:52.527951+00:00
+- Timing: 2026-12-22T17:21:52.527951+00:00 → 2026-12-22T17:39:19.347048+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -43,7 +43,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.bob-cli-13a.cdx](../bbugyi200.apollo.research.bob-cli-13a.cdx/README.md) | research.bob-cli-13a hood | completed |
 | [research.bob-cli-13a.cld](../bbugyi200.apollo.research.bob-cli-13a.cld/README.md) | research.bob-cli-13a hood | active |
 | [research.bob-cli-13a.final](../bbugyi200.apollo.research.bob-cli-13a.final/README.md) | research.bob-cli-13a hood | waiting |
-| [research.bob-cli-13a.gem](../bbugyi200.apollo.research.bob-cli-13a.gem/README.md) | research.bob-cli-13a hood | active |
+| [research.bob-cli-13a.gem](../bbugyi200.apollo.research.bob-cli-13a.gem/README.md) | research.bob-cli-13a hood | completed |
 | [research.bob-cli-13a.image](../bbugyi200.apollo.research.bob-cli-13a.image/README.md) | research.bob-cli-13a hood | waiting |
 | [research.bob-cli-13a.linker](../bbugyi200.apollo.research.bob-cli-13a.linker/README.md) | research.bob-cli-13a hood | waiting |
 | [research.bob-cli-13a.plan](../bbugyi200.apollo.research.bob-cli-13a.plan/README.md) | research.bob-cli-13a hood | waiting |
