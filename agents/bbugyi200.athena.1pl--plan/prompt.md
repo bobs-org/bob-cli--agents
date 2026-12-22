@@ -1,0 +1,1 @@
+#gh:gh_bobs-org__bob-cli Can you help me complete the work associated with the ^rm-agent-capacity-constrain task in the ~/bob/bob.md file? #plan %m:@xlarge %q(1.5x, w=0.1)
