@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research.a5
 
-**Global hood:** `bbugyi200.apollo.research.a5` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 4, waiting 4
+**Global hood:** `bbugyi200.apollo.research.a5` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 5, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -13,4 +13,4 @@
 | [research.a5.gem](../../../../../../agents/bbugyi200.apollo.research.a5.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-22T03:51:46.285854+00:00 → 2026-12-22T04:07:08.584291+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a5.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.a5.gem/chat.md) |
 | [research.a5.cdx](../../../../../../agents/bbugyi200.apollo.research.a5.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-22T03:49:23.503295+00:00 → 2026-12-22T04:05:11.368655+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a5.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.a5.cdx/chat.md) |
 | [research.a5.plan](../../../../../../agents/bbugyi200.apollo.research.a5.plan/README.md) | waiting | opus / claude | 20261221224800 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a5.plan/prompt.md) |
-| [research.a5.final](../../../../../../agents/bbugyi200.apollo.research.a5.final/README.md) | waiting | claude-fable-5 / claude | 20261221224757 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a5.final/prompt.md) |
+| [research.a5.final](../../../../../../agents/bbugyi200.apollo.research.a5.final/README.md) | completed | claude-fable-5 / claude | 2026-12-22T04:07:52.233008+00:00 → 2026-12-22T04:35:34.552382+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a5.final/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.a5.final/chat.md) |
