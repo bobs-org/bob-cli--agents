@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-ebf421886f232d213341cc3a7debe618"}
+{"commits":[{"committed_at":1797980065,"sha":"fe577bdf0a5766c478b8ed3aa52d36d62f92e1a6","subject":"feat(capture): file a saved clip with `%c:<name>`"}],"schema_version":2,"source_run_id":"run-ebf421886f232d213341cc3a7debe618"}
