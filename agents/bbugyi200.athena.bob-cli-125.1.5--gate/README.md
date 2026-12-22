@@ -26,8 +26,8 @@
 | [bob-cli-125](../../sessions/bbugyi200.athena.bob-cli-125.md) (session · 4) | ancestor | completed 4 |
 | [bob-cli-125.1.1](../../sessions/bbugyi200.athena.bob-cli-125.1.1.md) (session · 5) | bob-cli-125.1 hood | completed 3, failed 2 |
 | [bob-cli-125.1.2](../../sessions/bbugyi200.athena.bob-cli-125.1.2.md) (session · 5) | bob-cli-125.1 hood | completed 3, failed 2 |
-| [bob-cli-125.1.3](../bbugyi200.athena.bob-cli-125.1.3/README.md) | bob-cli-125.1 hood | waiting |
-| [bob-cli-125.1.4](../bbugyi200.athena.bob-cli-125.1.4/README.md) | bob-cli-125.1 hood | waiting |
+| [bob-cli-125.1.3](../../sessions/bbugyi200.athena.bob-cli-125.1.3.md) (session · 6) | bob-cli-125.1 hood | active 1, completed 3, failed 2 |
+| [bob-cli-125.1.4](../../sessions/bbugyi200.athena.bob-cli-125.1.4.md) (session · 7) | bob-cli-125.1 hood | completed 4, failed 3 |
 | [bob-cli-125.1.6](../bbugyi200.athena.bob-cli-125.1.6/README.md) | bob-cli-125.1 hood | waiting |
 | [bob-cli-125.1.land](../bbugyi200.athena.bob-cli-125.1.land/README.md) | bob-cli-125.1 hood | waiting |
 | [bob-cli-125.](../../users/bbugyi200/machines/athena/hoods/bob-cli-125/README.md) | ancestor hood | — |
