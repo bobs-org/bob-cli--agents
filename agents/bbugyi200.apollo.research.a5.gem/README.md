@@ -45,6 +45,6 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.a5.final](../bbugyi200.apollo.research.a5.final/README.md) | research.a5 hood | completed |
 | [research.a5.grk](../bbugyi200.apollo.research.a5.grk/README.md) | research.a5 hood | completed |
 | [research.a5.image](../bbugyi200.apollo.research.a5.image/README.md) | research.a5 hood | completed |
-| [research.a5.linker](../bbugyi200.apollo.research.a5.linker/README.md) | research.a5 hood | waiting |
+| [research.a5.linker](../bbugyi200.apollo.research.a5.linker/README.md) | research.a5 hood | completed |
 | [research.a5.plan](../../sessions/bbugyi200.apollo.research.a5.plan.md) (session · 2) | research.a5 hood | active 1, completed 1 |
 | [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |

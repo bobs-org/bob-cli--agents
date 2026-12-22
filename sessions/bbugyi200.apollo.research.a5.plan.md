@@ -30,5 +30,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [research.a5.gem](../agents/bbugyi200.apollo.research.a5.gem/README.md) | research.a5 hood | completed |
 | [research.a5.grk](../agents/bbugyi200.apollo.research.a5.grk/README.md) | research.a5 hood | completed |
 | [research.a5.image](../agents/bbugyi200.apollo.research.a5.image/README.md) | research.a5 hood | completed |
-| [research.a5.linker](../agents/bbugyi200.apollo.research.a5.linker/README.md) | research.a5 hood | waiting |
+| [research.a5.linker](../agents/bbugyi200.apollo.research.a5.linker/README.md) | research.a5 hood | completed |
 | [research.](../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |
