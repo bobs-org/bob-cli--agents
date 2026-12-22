@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / apollo
 
-**Project:** bob-cli · **Hoods:** 777 · **Runs:** 7205
+**Project:** bob-cli · **Hoods:** 777 · **Runs:** 7211
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
@@ -261,8 +261,8 @@
 | [bob-cli-11y](hoods/bob-cli-11y/README.md) | 38 | 3 | active 3, completed 28, failed 7 |
 | [bob-cli-12](hoods/bob-cli-12/README.md) | 2 | 0 | completed 2 |
 | [bob-cli-121](hoods/bob-cli-121/README.md) | 25 | 3 | active 2, completed 16, failed 6, waiting 1 |
-| [bob-cli-122](hoods/bob-cli-122/README.md) | 16 | 1 | completed 13, waiting 3 |
-| [bob-cli-12d](hoods/bob-cli-12d/README.md) | 10 | 1 | active 2, completed 5, waiting 3 |
+| [bob-cli-122](hoods/bob-cli-122/README.md) | 21 | 2 | active 1, completed 17, failed 1, waiting 2 |
+| [bob-cli-12d](hoods/bob-cli-12d/README.md) | 11 | 2 | active 1, completed 7, waiting 3 |
 | [bob-cli-13](hoods/bob-cli-13/README.md) | 3 | 0 | completed 3 |
 | [bob-cli-16](hoods/bob-cli-16/README.md) | 1 | 0 | completed 1 |
 | [bob-cli-1e](hoods/bob-cli-1e/README.md) | 1 | 0 | completed 1 |
