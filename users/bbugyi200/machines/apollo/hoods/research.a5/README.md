@@ -1,0 +1,16 @@
+# Hood: research.a5
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research.a5
+
+**Global hood:** `bbugyi200.apollo.research.a5` · **Runs:** 8 · **Sessions:** 0 · **States:** active 2, completed 2, waiting 4
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [research.a5.cld](../../../../../../agents/bbugyi200.apollo.research.a5.cld/README.md) | completed | opus / claude | 2026-12-22T03:49:30.877121+00:00 → 2026-12-22T04:02:16.128146+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a5.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.a5.cld/chat.md) |
+| [research.a5.grk](../../../../../../agents/bbugyi200.apollo.research.a5.grk/README.md) | completed | grok-4.7 / grok | 2026-12-22T03:50:27.933391+00:00 → 2026-12-22T04:03:11.688430+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a5.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.a5.grk/chat.md) |
+| [research.a5.image](../../../../../../agents/bbugyi200.apollo.research.a5.image/README.md) | waiting | gpt-6.3-astra / codex | 20261221224758 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a5.image/prompt.md) |
+| [research.a5.linker](../../../../../../agents/bbugyi200.apollo.research.a5.linker/README.md) | waiting | opus / claude | 20261221224759 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a5.linker/prompt.md) |
+| [research.a5.gem](../../../../../../agents/bbugyi200.apollo.research.a5.gem/README.md) | active | gemini-4-neon-xhigh / agy | 2026-12-22T03:51:46.285854+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a5.gem/prompt.md) |
+| [research.a5.cdx](../../../../../../agents/bbugyi200.apollo.research.a5.cdx/README.md) | active | gpt-6.3-astra / codex | 2026-12-22T03:49:23.503295+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a5.cdx/prompt.md) |
+| [research.a5.plan](../../../../../../agents/bbugyi200.apollo.research.a5.plan/README.md) | waiting | opus / claude | 20261221224800 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a5.plan/prompt.md) |
+| [research.a5.final](../../../../../../agents/bbugyi200.apollo.research.a5.final/README.md) | waiting | claude-fable-5 / claude | 20261221224757 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.a5.final/prompt.md) |
