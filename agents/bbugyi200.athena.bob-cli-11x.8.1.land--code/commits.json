@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-010af6c759064003c878f0a4c6fa744e"}
+{"commits":[{"committed_at":1797937763,"sha":"2bd48e365ecf257849a51ce817e213e47a4e6ee7","subject":"feat(capture): name the task on each relationship line of a project"}],"schema_version":2,"source_run_id":"run-010af6c759064003c878f0a4c6fa744e"}
