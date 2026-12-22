@@ -25,4 +25,4 @@
 |---|---|---|
 | [bob-cli-121.1](../../sessions/bbugyi200.apollo.bob-cli-121.1.md) (session · 14) | bob-cli-121 hood | active 1, completed 8, failed 5 |
 | [bob-cli-121.1](../bbugyi200.apollo.bob-cli-121.1/README.md) | bob-cli-121 hood | completed |
-| [bob-cli-121.land](../bbugyi200.apollo.bob-cli-121.land/README.md) | bob-cli-121 hood | waiting |
+| [bob-cli-121.land](../../sessions/bbugyi200.apollo.bob-cli-121.land.md) (session · 3) | bob-cli-121 hood | active 2, completed 1 |
