@@ -21,10 +21,10 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.bob-cli-13l.cdx](../bbugyi200.apollo.research.bob-cli-13l.cdx/README.md) | research.bob-cli-13l hood | active |
+| [research.bob-cli-13l.cdx](../bbugyi200.apollo.research.bob-cli-13l.cdx/README.md) | research.bob-cli-13l hood | completed |
 | [research.bob-cli-13l.cld](../bbugyi200.apollo.research.bob-cli-13l.cld/README.md) | research.bob-cli-13l hood | completed |
 | [research.bob-cli-13l.final](../bbugyi200.apollo.research.bob-cli-13l.final/README.md) | research.bob-cli-13l hood | waiting |
-| [research.bob-cli-13l.gem](../bbugyi200.apollo.research.bob-cli-13l.gem/README.md) | research.bob-cli-13l hood | active |
+| [research.bob-cli-13l.gem](../bbugyi200.apollo.research.bob-cli-13l.gem/README.md) | research.bob-cli-13l hood | completed |
 | [research.bob-cli-13l.grk](../bbugyi200.apollo.research.bob-cli-13l.grk/README.md) | research.bob-cli-13l hood | active |
 | [research.bob-cli-13l.linker](../bbugyi200.apollo.research.bob-cli-13l.linker/README.md) | research.bob-cli-13l hood | waiting |
 | [research.bob-cli-13l.plan](../bbugyi200.apollo.research.bob-cli-13l.plan/README.md) | research.bob-cli-13l hood | waiting |
