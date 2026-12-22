@@ -23,7 +23,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-134](../../sessions/bbugyi200.athena.bob-cli-134.md) (session · 4) | ancestor | completed 4 |
-| [bob-cli-134.1.1](../bbugyi200.athena.bob-cli-134.1.1/README.md) | bob-cli-134.1 hood | active |
+| [bob-cli-134.1.1](../bbugyi200.athena.bob-cli-134.1.1/README.md) | bob-cli-134.1 hood | completed |
 | [bob-cli-134.1.2](../bbugyi200.athena.bob-cli-134.1.2/README.md) | bob-cli-134.1 hood | completed |
 | [bob-cli-134.1.3](../bbugyi200.athena.bob-cli-134.1.3/README.md) | bob-cli-134.1 hood | waiting |
 | [bob-cli-134.](../../users/bbugyi200/machines/athena/hoods/bob-cli-134/README.md) | ancestor hood | — |

@@ -23,7 +23,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-134.1.1](../bbugyi200.athena.bob-cli-134.1.1/README.md) | descendant | active |
+| [bob-cli-134.1.1](../bbugyi200.athena.bob-cli-134.1.1/README.md) | descendant | completed |
 | [bob-cli-134.1.2](../bbugyi200.athena.bob-cli-134.1.2/README.md) | descendant | completed |
 | [bob-cli-134.1.3](../bbugyi200.athena.bob-cli-134.1.3/README.md) | descendant | waiting |
 | [bob-cli-134.1.land](../bbugyi200.athena.bob-cli-134.1.land/README.md) | descendant | waiting |
