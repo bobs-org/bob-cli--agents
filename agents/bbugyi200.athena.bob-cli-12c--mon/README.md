@@ -1,0 +1,28 @@
+# Agent: bob-cli-12c--mon
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-12c](../../users/bbugyi200/machines/athena/hoods/bob-cli-12c/README.md) / [bob-cli-12c](../../sessions/bbugyi200.athena.bob-cli-12c.md) / bob-cli-12c--mon
+
+**Global name:** `bbugyi200.athena.bob-cli-12c--mon` · **State:** completed · **Source run:** `run-a1dc7243eef01b0181b8814351a43f79`
+
+**Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-12c
+
+## Summary
+
+- Bead: [bob-cli-12c](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-12c/README.md)
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-22T03:15:37.667717+00:00 → 2026-12-22T03:22:26.485485+00:00
+- Commits: 0
+
+## Files
+
+[Chat](chat.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-12c.1.1](../bbugyi200.athena.bob-cli-12c.1.1/README.md) | descendant | completed |
+| [bob-cli-12c.1.2](../bbugyi200.athena.bob-cli-12c.1.2/README.md) | descendant | waiting |
+| [bob-cli-12c.1.3](../bbugyi200.athena.bob-cli-12c.1.3/README.md) | descendant | waiting |
+| [bob-cli-12c.1.land](../bbugyi200.athena.bob-cli-12c.1.land/README.md) | descendant | waiting |
