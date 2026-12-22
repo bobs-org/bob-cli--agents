@@ -40,5 +40,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-11x.4](../agents/bbugyi200.athena.bob-cli-11x.4/README.md) | bob-cli-11x hood | completed |
 | [bob-cli-11x.5](../agents/bbugyi200.athena.bob-cli-11x.5/README.md) | bob-cli-11x hood | completed |
 | [bob-cli-11x.6](bbugyi200.athena.bob-cli-11x.6.md) (session · 3) | bob-cli-11x hood | completed 3 |
-| [bob-cli-11x.7](bbugyi200.athena.bob-cli-11x.7.md) (session · 11) | bob-cli-11x hood | active 1, completed 7, failed 3 |
+| [bob-cli-11x.7](bbugyi200.athena.bob-cli-11x.7.md) (session · 14) | bob-cli-11x hood | active 1, completed 10, failed 3 |
 | [bob-cli-11x.land](../agents/bbugyi200.athena.bob-cli-11x.land/README.md) | bob-cli-11x hood | waiting |
