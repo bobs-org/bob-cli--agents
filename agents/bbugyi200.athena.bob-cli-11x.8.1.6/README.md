@@ -27,7 +27,7 @@
 | [bob-cli-11x.8.1.1](../bbugyi200.athena.bob-cli-11x.8.1.1/README.md) | bob-cli-11x.8.1 hood | completed |
 | [bob-cli-11x.8.1.2](../bbugyi200.athena.bob-cli-11x.8.1.2/README.md) | bob-cli-11x.8.1 hood | completed |
 | [bob-cli-11x.8.1.3](../bbugyi200.athena.bob-cli-11x.8.1.3/README.md) | bob-cli-11x.8.1 hood | completed |
-| [bob-cli-11x.8.1.4](../bbugyi200.athena.bob-cli-11x.8.1.4/README.md) | bob-cli-11x.8.1 hood | waiting |
+| [bob-cli-11x.8.1.4](../bbugyi200.athena.bob-cli-11x.8.1.4/README.md) | bob-cli-11x.8.1 hood | completed |
 | [bob-cli-11x.8.1.5](../bbugyi200.athena.bob-cli-11x.8.1.5/README.md) | bob-cli-11x.8.1 hood | waiting |
 | [bob-cli-11x.8.1.land](../bbugyi200.athena.bob-cli-11x.8.1.land/README.md) | bob-cli-11x.8.1 hood | waiting |
 | [bob-cli-11x.8.](../../users/bbugyi200/machines/athena/hoods/bob-cli-11x/README.md) (roster for bob-cli-11x) | ancestor hood | — |
