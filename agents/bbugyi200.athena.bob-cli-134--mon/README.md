@@ -1,0 +1,28 @@
+# Agent: bob-cli-134--mon
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-134](../../users/bbugyi200/machines/athena/hoods/bob-cli-134/README.md) / [bob-cli-134](../../sessions/bbugyi200.athena.bob-cli-134.md) / bob-cli-134--mon
+
+**Global name:** `bbugyi200.athena.bob-cli-134--mon` · **State:** completed · **Source run:** `run-0ed159f8e03d756bacbb9f670ef34848`
+
+**Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-134
+
+## Summary
+
+- Bead: [bob-cli-134](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-134/README.md)
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 2026-12-22T17:09:04.239276+00:00 → 2026-12-22T17:19:35.293268+00:00
+- Commits: 0
+
+## Files
+
+[Chat](chat.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-134.1.1](../bbugyi200.athena.bob-cli-134.1.1/README.md) | descendant | active |
+| [bob-cli-134.1.2](../bbugyi200.athena.bob-cli-134.1.2/README.md) | descendant | completed |
+| [bob-cli-134.1.3](../bbugyi200.athena.bob-cli-134.1.3/README.md) | descendant | waiting |
+| [bob-cli-134.1.land](../bbugyi200.athena.bob-cli-134.1.land/README.md) | descendant | waiting |
