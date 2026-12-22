@@ -35,5 +35,5 @@
 | [bob-cli-11x.8.1.3](../bbugyi200.athena.bob-cli-11x.8.1.3/README.md) | bob-cli-11x hood | completed |
 | [bob-cli-11x.8.1.4](../bbugyi200.athena.bob-cli-11x.8.1.4/README.md) | bob-cli-11x hood | completed |
 | [bob-cli-11x.8.1.5](../bbugyi200.athena.bob-cli-11x.8.1.5/README.md) | bob-cli-11x hood | completed |
-| [bob-cli-11x.8.1.6](../bbugyi200.athena.bob-cli-11x.8.1.6/README.md) | bob-cli-11x hood | waiting |
+| [bob-cli-11x.8.1.6](../bbugyi200.athena.bob-cli-11x.8.1.6/README.md) | bob-cli-11x hood | completed |
 | [bob-cli-11x.8.1.land](../bbugyi200.athena.bob-cli-11x.8.1.land/README.md) | bob-cli-11x hood | waiting |
