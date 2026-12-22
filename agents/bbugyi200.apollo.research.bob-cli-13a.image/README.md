@@ -12,10 +12,29 @@
 - Provider: codex
 - Timing: 20261222122120
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: image, label: image:202612/mac\_capture\_ci\_waits/mac\_capture\_ci\_waits\_infographic.png, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261222122120/mac\_capture\_ci\_waits\_infogra… |
+
+#### artifacts
+
+```yaml
+- kind: image
+  label: image:202612/mac_capture_ci_waits/mac_capture_ci_waits_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261222122120/mac_capture_ci_waits_infographic-cd31ba7204b3.png
+  ref: file:explicit:1c02fe63232bfbfa16b12784
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_14/sase/repos/research/202612/mac_capture_ci_waits/mac_capture_ci_waits_infographic.png
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
