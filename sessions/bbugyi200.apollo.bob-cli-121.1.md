@@ -60,5 +60,6 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Agent | Relation | State |
 |---|---|---|
+| [bob-cli-121.2](bbugyi200.apollo.bob-cli-121.2.md) (session · 2) | bob-cli-121 hood | active 1, completed 1 |
 | [bob-cli-121.2](../agents/bbugyi200.apollo.bob-cli-121.2/README.md) | bob-cli-121 hood | waiting |
 | [bob-cli-121.land](../agents/bbugyi200.apollo.bob-cli-121.land/README.md) | bob-cli-121 hood | waiting |
