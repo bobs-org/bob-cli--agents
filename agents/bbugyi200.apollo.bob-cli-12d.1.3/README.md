@@ -1,32 +1,6 @@
-# Agent: bob-cli-12d.1.3
+# Moved to sessions/bbugyi200.apollo.bob-cli-12d.1.3.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-12d](../../users/bbugyi200/machines/apollo/hoods/bob-cli-12d/README.md) / bob-cli-12d.1.3
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.apollo.bob-cli-12d.1.3` · **State:** waiting · **Source run:** `run-50d9fc4857ec63e55fd19e0326c0fc3c`
-
-**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-12d
-
-## Summary
-
-- Bead: [bob-cli-12d.1.3](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-12d/bob-cli-12d.1.3.md)
-- Epic: [bob-cli-12d.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-12d/bob-cli-12d.1.md)
-- Model: opus
-- Provider: claude
-- Timing: 20261222000816
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [bob-cli-12d](../../sessions/bbugyi200.apollo.bob-cli-12d.md) (session · 4) | ancestor | completed 4 |
-| [bob-cli-12d.1.1](../bbugyi200.apollo.bob-cli-12d.1.1/README.md) | bob-cli-12d.1 hood | completed |
-| [bob-cli-12d.1.2](../bbugyi200.apollo.bob-cli-12d.1.2/README.md) | bob-cli-12d.1 hood | completed |
-| [bob-cli-12d.1.4](../../sessions/bbugyi200.apollo.bob-cli-12d.1.4.md) (session · 2) | bob-cli-12d.1 hood | active 1, completed 1 |
-| [bob-cli-12d.1.5](../bbugyi200.apollo.bob-cli-12d.1.5/README.md) | bob-cli-12d.1 hood | waiting |
-| [bob-cli-12d.1.land](../bbugyi200.apollo.bob-cli-12d.1.land/README.md) | bob-cli-12d.1 hood | waiting |
-| [bob-cli-12d.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-12d/README.md) | ancestor hood | — |
+Session page: [`sessions/bbugyi200.apollo.bob-cli-12d.1.3.md`](../../sessions/bbugyi200.apollo.bob-cli-12d.1.3.md).
+First turn: [`agents/bbugyi200.apollo.bob-cli-12d.1.3--plan/README.md`](../bbugyi200.apollo.bob-cli-12d.1.3--plan/README.md).
