@@ -1,36 +1,6 @@
-# Agent: bob-cli-122.11
+# Moved to sessions/bbugyi200.apollo.bob-cli-122.11.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-122](../../users/bbugyi200/machines/apollo/hoods/bob-cli-122/README.md) / bob-cli-122.11
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.apollo.bob-cli-122.11` · **State:** waiting · **Source run:** `run-457df6803eb293a21829b417075a36df`
-
-**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-122
-
-## Summary
-
-- Bead: [bob-cli-122.11](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-122/bob-cli-122.11.md)
-- Epic: [bob-cli-122](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-122/README.md)
-- Model: opus
-- Provider: claude
-- Timing: 20261221182934
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [bob-cli-122.1](../bbugyi200.apollo.bob-cli-122.1/README.md) | bob-cli-122 hood | completed |
-| [bob-cli-122.10](../../sessions/bbugyi200.apollo.bob-cli-122.10.md) (session · 6) | bob-cli-122 hood | active 1, completed 4, failed 1 |
-| [bob-cli-122.2](../bbugyi200.apollo.bob-cli-122.2/README.md) | bob-cli-122 hood | completed |
-| [bob-cli-122.3](../bbugyi200.apollo.bob-cli-122.3/README.md) | bob-cli-122 hood | completed |
-| [bob-cli-122.4](../bbugyi200.apollo.bob-cli-122.4/README.md) | bob-cli-122 hood | completed |
-| [bob-cli-122.5](../bbugyi200.apollo.bob-cli-122.5/README.md) | bob-cli-122 hood | completed |
-| [bob-cli-122.6](../bbugyi200.apollo.bob-cli-122.6/README.md) | bob-cli-122 hood | completed |
-| [bob-cli-122.7](../bbugyi200.apollo.bob-cli-122.7/README.md) | bob-cli-122 hood | completed |
-| [bob-cli-122.8](../../sessions/bbugyi200.apollo.bob-cli-122.8.md) (session · 5) | bob-cli-122 hood | completed 5 |
-| [bob-cli-122.9](../bbugyi200.apollo.bob-cli-122.9/README.md) | bob-cli-122 hood | completed |
-| [bob-cli-122.land](../bbugyi200.apollo.bob-cli-122.land/README.md) | bob-cli-122 hood | waiting |
+Session page: [`sessions/bbugyi200.apollo.bob-cli-122.11.md`](../../sessions/bbugyi200.apollo.bob-cli-122.11.md).
+First turn: [`agents/bbugyi200.apollo.bob-cli-122.11--plan/README.md`](../bbugyi200.apollo.bob-cli-122.11--plan/README.md).
