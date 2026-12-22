@@ -42,7 +42,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [research.bob-cli-13n.cdx](../bbugyi200.athena.research.bob-cli-13n.cdx/README.md) | research.bob-cli-13n hood | completed |
 | [research.bob-cli-13n.cld](../bbugyi200.athena.research.bob-cli-13n.cld/README.md) | research.bob-cli-13n hood | completed |
-| [research.bob-cli-13n.final](../bbugyi200.athena.research.bob-cli-13n.final/README.md) | research.bob-cli-13n hood | waiting |
+| [research.bob-cli-13n.final](../bbugyi200.athena.research.bob-cli-13n.final/README.md) | research.bob-cli-13n hood | completed |
 | [research.bob-cli-13n.gem](../bbugyi200.athena.research.bob-cli-13n.gem/README.md) | research.bob-cli-13n hood | completed |
 | [research.bob-cli-13n.image](../bbugyi200.athena.research.bob-cli-13n.image/README.md) | research.bob-cli-13n hood | waiting |
 | [research.bob-cli-13n.linker](../bbugyi200.athena.research.bob-cli-13n.linker/README.md) | research.bob-cli-13n hood | waiting |
