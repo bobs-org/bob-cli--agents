@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-11x](../../users/bbugyi200/machines/athena/hoods/bob-cli-11x/README.md) / [bob-cli-11x.land](../../sessions/bbugyi200.athena.bob-cli-11x.land.md) / bob-cli-11x.land--code
 
-**Global name:** `bbugyi200.athena.bob-cli-11x.land--code` · **State:** active · **Source run:** `run-1fa8c1df530bc5e6f4aea8101451d9c9`
+**Global name:** `bbugyi200.athena.bob-cli-11x.land--code` · **State:** completed · **Source run:** `run-1fa8c1df530bc5e6f4aea8101451d9c9`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-11x
 
@@ -11,8 +11,18 @@
 - Bead: [bob-cli-11x](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11x/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-22T11:37:07.810241+00:00
-- Commits: 0
+- Timing: 2026-12-22T11:37:07.810241+00:00 → 2026-12-22T14:02:14.506304+00:00
+- Commits: [1](#commits)
+
+## Files
+
+[Chat](chat.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`684995b`](https://github.com/bobs-org/bob-cli/commit/684995b7835dffde2ccf8b892f8430c10bdc365b) | fix(capture): close the remaining same-capture dependency gaps | 2026-12-22 08:59:44 EST |
 
 ## Neighbors
 

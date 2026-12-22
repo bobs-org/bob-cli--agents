@@ -8,10 +8,10 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-11x` · Members: 3 · Bead: [bob-cli
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-11x.land--code [active]"]
+  n0["bob-cli-11x.land--code [completed]"]
   n1["bob-cli-11x.land--gate [completed]"]
   n0 --> n1
-  n2["bob-cli-11x.land--plan [active]"]
+  n2["bob-cli-11x.land--plan [completed]"]
   n0 --> n2
 ```
 
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-code"></a>code | bob-cli-11x.land--code | active | opus / claude | 2026-12-22T11:37:07.810241+00:00 | 0 | — | — |
+| <a id="member-code"></a>code | bob-cli-11x.land--code | completed | opus / claude | 2026-12-22T11:37:07.810241+00:00 → 2026-12-22T14:02:14.506304+00:00 | [1](../agents/bbugyi200.athena.bob-cli-11x.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.bob-cli-11x.land--code/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-11x.land--gate | completed | opus / claude | 2026-12-22T11:36:02.318196+00:00 → 2026-12-22T11:36:12.514830+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-11x.land--gate/chat.md) |
-| <a id="member-plan"></a>plan | bob-cli-11x.land--plan | active | opus / claude | 2026-12-22T11:08:49.157219+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-11x.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-11x.land--plan/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-11x.land--plan | completed | opus / claude | 2026-12-22T11:08:49.157219+00:00 → 2026-12-22T14:02:14.506304+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-11x.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-11x.land--plan/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | bob-cli | [`684995b`](https://github.com/bobs-org/bob-cli/commit/684995b7835dffde2ccf8b892f8430c10bdc365b) | fix(capture): close the remaining same-capture dependency gaps | 2026-12-22 08:59:44 EST |
 
 ## Neighbors
 
