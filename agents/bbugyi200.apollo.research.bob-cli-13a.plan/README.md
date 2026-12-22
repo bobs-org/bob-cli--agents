@@ -22,7 +22,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [research.bob-cli-13a.cdx](../bbugyi200.apollo.research.bob-cli-13a.cdx/README.md) | research.bob-cli-13a hood | completed |
-| [research.bob-cli-13a.cld](../bbugyi200.apollo.research.bob-cli-13a.cld/README.md) | research.bob-cli-13a hood | active |
+| [research.bob-cli-13a.cld](../bbugyi200.apollo.research.bob-cli-13a.cld/README.md) | research.bob-cli-13a hood | completed |
 | [research.bob-cli-13a.final](../bbugyi200.apollo.research.bob-cli-13a.final/README.md) | research.bob-cli-13a hood | waiting |
 | [research.bob-cli-13a.gem](../bbugyi200.apollo.research.bob-cli-13a.gem/README.md) | research.bob-cli-13a hood | completed |
 | [research.bob-cli-13a.grk](../bbugyi200.apollo.research.bob-cli-13a.grk/README.md) | research.bob-cli-13a hood | completed |
