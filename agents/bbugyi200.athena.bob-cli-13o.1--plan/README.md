@@ -23,7 +23,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-13o.2](../bbugyi200.athena.bob-cli-13o.2/README.md) | bob-cli-13o hood | waiting |
+| [bob-cli-13o.2](../../sessions/bbugyi200.athena.bob-cli-13o.2.md) (session · 2) | bob-cli-13o hood | active 1, completed 1 |
 | [bob-cli-13o.3](../bbugyi200.athena.bob-cli-13o.3/README.md) | bob-cli-13o hood | waiting |
 | [bob-cli-13o.4](../bbugyi200.athena.bob-cli-13o.4/README.md) | bob-cli-13o hood | waiting |
 | [bob-cli-13o.5](../bbugyi200.athena.bob-cli-13o.5/README.md) | bob-cli-13o hood | waiting |
