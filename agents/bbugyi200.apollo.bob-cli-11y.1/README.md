@@ -33,7 +33,7 @@
 | [bob-cli-11y.3](../bbugyi200.apollo.bob-cli-11y.3/README.md) | bob-cli-11y hood | completed |
 | [bob-cli-11y.4](../bbugyi200.apollo.bob-cli-11y.4/README.md) | bob-cli-11y hood | completed |
 | [bob-cli-11y.5](../bbugyi200.apollo.bob-cli-11y.5/README.md) | bob-cli-11y hood | completed |
-| [bob-cli-11y.6](../../sessions/bbugyi200.apollo.bob-cli-11y.6.md) (session · 6) | bob-cli-11y hood | active 1, completed 4, failed 1 |
-| [bob-cli-11y.7](../bbugyi200.apollo.bob-cli-11y.7/README.md) | bob-cli-11y hood | waiting |
+| [bob-cli-11y.6](../../sessions/bbugyi200.apollo.bob-cli-11y.6.md) (session · 11) | bob-cli-11y hood | completed 9, failed 2 |
+| [bob-cli-11y.7](../../sessions/bbugyi200.apollo.bob-cli-11y.7.md) (session · 15) | bob-cli-11y hood | active 2, completed 9, failed 4 |
 | [bob-cli-11y.8](../bbugyi200.apollo.bob-cli-11y.8/README.md) | bob-cli-11y hood | waiting |
 | [bob-cli-11y.land](../bbugyi200.apollo.bob-cli-11y.land/README.md) | bob-cli-11y hood | waiting |

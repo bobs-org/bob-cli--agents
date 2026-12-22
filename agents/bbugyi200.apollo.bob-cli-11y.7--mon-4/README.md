@@ -1,0 +1,28 @@
+# Agent: bob-cli-11y.7--mon-4
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-11y](../../users/bbugyi200/machines/apollo/hoods/bob-cli-11y/README.md) / [bob-cli-11y.7](../../sessions/bbugyi200.apollo.bob-cli-11y.7.md) / bob-cli-11y.7--mon-4
+
+**Global name:** `bbugyi200.apollo.bob-cli-11y.7--mon-4` · **State:** failed · **Source run:** `run-d487cbc0e43ecf78d3bf63eb1154492a`
+
+**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-11y
+
+## Summary
+
+- Bead: [bob-cli-11y.7](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11y/bob-cli-11y.7.md)
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 2026-12-22T01:16:06.207118+00:00 → 2026-12-22T01:16:07.198500+00:00
+- Commits: 0
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-11y.1](../bbugyi200.apollo.bob-cli-11y.1/README.md) | bob-cli-11y hood | completed |
+| [bob-cli-11y.2](../bbugyi200.apollo.bob-cli-11y.2/README.md) | bob-cli-11y hood | completed |
+| [bob-cli-11y.3](../bbugyi200.apollo.bob-cli-11y.3/README.md) | bob-cli-11y hood | completed |
+| [bob-cli-11y.4](../bbugyi200.apollo.bob-cli-11y.4/README.md) | bob-cli-11y hood | completed |
+| [bob-cli-11y.5](../bbugyi200.apollo.bob-cli-11y.5/README.md) | bob-cli-11y hood | completed |
+| [bob-cli-11y.6](../../sessions/bbugyi200.apollo.bob-cli-11y.6.md) (session · 11) | bob-cli-11y hood | completed 9, failed 2 |
+| [bob-cli-11y.8](../bbugyi200.apollo.bob-cli-11y.8/README.md) | bob-cli-11y hood | waiting |
+| [bob-cli-11y.land](../bbugyi200.apollo.bob-cli-11y.land/README.md) | bob-cli-11y hood | waiting |
