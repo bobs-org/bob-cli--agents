@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-11x](../../users/bbugyi200/machines/athena/hoods/bob-cli-11x/README.md) / bob-cli-11x.8.1.3
 
-**Global name:** `bbugyi200.athena.bob-cli-11x.8.1.3` · **State:** waiting · **Source run:** `run-ff43470f6cb233af9b7741cc4f11dd5b`
+**Global name:** `bbugyi200.athena.bob-cli-11x.8.1.3` · **State:** completed · **Source run:** `run-ff43470f6cb233af9b7741cc4f11dd5b`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-11x
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-11x.8.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11x/bob-cli-11x.8.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261221185205
-- Commits: 0
+- Timing: 2026-12-22T03:30:39.498001+00:00 → 2026-12-22T05:03:35.833705+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`9e69e91`](https://github.com/bobs-org/bob-cli/commit/9e69e910129d8934d9add11bb39b5d06537cda10) | feat(capture): write dependency edges for project task rows | 2026-12-22 00:02:51 EST |
 
 ## Neighbors
 

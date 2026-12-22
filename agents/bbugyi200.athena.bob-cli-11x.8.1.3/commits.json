@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-ff43470f6cb233af9b7741cc4f11dd5b"}
+{"commits":[{"committed_at":1797915771,"sha":"9e69e910129d8934d9add11bb39b5d06537cda10","subject":"feat(capture): write dependency edges for project task rows"}],"schema_version":2,"source_run_id":"run-ff43470f6cb233af9b7741cc4f11dd5b"}

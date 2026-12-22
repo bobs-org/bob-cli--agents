@@ -38,11 +38,11 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-11x.3](../agents/bbugyi200.athena.bob-cli-11x.3/README.md) | bob-cli-11x hood | completed |
 | [bob-cli-11x.4](../agents/bbugyi200.athena.bob-cli-11x.4/README.md) | bob-cli-11x hood | completed |
 | [bob-cli-11x.5](../agents/bbugyi200.athena.bob-cli-11x.5/README.md) | bob-cli-11x hood | completed |
-| [bob-cli-11x.7](bbugyi200.athena.bob-cli-11x.7.md) (session · 8) | bob-cli-11x hood | active 1, completed 5, failed 2 |
+| [bob-cli-11x.7](bbugyi200.athena.bob-cli-11x.7.md) (session · 11) | bob-cli-11x hood | active 1, completed 7, failed 3 |
 | [bob-cli-11x.8](bbugyi200.athena.bob-cli-11x.8.md) (session · 3) | bob-cli-11x hood | active 1, completed 2 |
 | [bob-cli-11x.8.1.1](../agents/bbugyi200.athena.bob-cli-11x.8.1.1/README.md) | bob-cli-11x hood | completed |
 | [bob-cli-11x.8.1.2](../agents/bbugyi200.athena.bob-cli-11x.8.1.2/README.md) | bob-cli-11x hood | completed |
-| [bob-cli-11x.8.1.3](../agents/bbugyi200.athena.bob-cli-11x.8.1.3/README.md) | bob-cli-11x hood | waiting |
+| [bob-cli-11x.8.1.3](../agents/bbugyi200.athena.bob-cli-11x.8.1.3/README.md) | bob-cli-11x hood | completed |
 | [bob-cli-11x.8.1.4](../agents/bbugyi200.athena.bob-cli-11x.8.1.4/README.md) | bob-cli-11x hood | waiting |
 | [bob-cli-11x.8.1.5](../agents/bbugyi200.athena.bob-cli-11x.8.1.5/README.md) | bob-cli-11x hood | waiting |
 | [bob-cli-11x.8.1.6](../agents/bbugyi200.athena.bob-cli-11x.8.1.6/README.md) | bob-cli-11x hood | waiting |
