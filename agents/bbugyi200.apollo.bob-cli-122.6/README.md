@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-122](../../users/bbugyi200/machines/apollo/hoods/bob-cli-122/README.md) / bob-cli-122.6
 
-**Global name:** `bbugyi200.apollo.bob-cli-122.6` · **State:** waiting · **Source run:** `run-3bd3cef7d49a4be91d86807457d5b887`
+**Global name:** `bbugyi200.apollo.bob-cli-122.6` · **State:** completed · **Source run:** `run-3bd3cef7d49a4be91d86807457d5b887`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-122
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-122](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-122/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261221182929
-- Commits: 0
+- Timing: 2026-12-22T01:35:17.628436+00:00 → 2026-12-22T04:28:40.554420+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`f466f6f`](https://github.com/bobs-org/bob-cli/commit/f466f6f7c65ebf1308b1077c20825c379abed1ad) | feat(capture)!: offer the machine menu while typing | 2026-12-21 23:27:49 EST |
 
 ## Neighbors
 
@@ -31,6 +37,6 @@
 | [bob-cli-122.4](../bbugyi200.apollo.bob-cli-122.4/README.md) | bob-cli-122 hood | completed |
 | [bob-cli-122.5](../bbugyi200.apollo.bob-cli-122.5/README.md) | bob-cli-122 hood | completed |
 | [bob-cli-122.7](../bbugyi200.apollo.bob-cli-122.7/README.md) | bob-cli-122 hood | completed |
-| [bob-cli-122.8](../../sessions/bbugyi200.apollo.bob-cli-122.8.md) (session · 4) | bob-cli-122 hood | active 1, completed 3 |
+| [bob-cli-122.8](../../sessions/bbugyi200.apollo.bob-cli-122.8.md) (session · 5) | bob-cli-122 hood | completed 5 |
 | [bob-cli-122.9](../bbugyi200.apollo.bob-cli-122.9/README.md) | bob-cli-122 hood | completed |
 | [bob-cli-122.land](../bbugyi200.apollo.bob-cli-122.land/README.md) | bob-cli-122 hood | waiting |
