@@ -85,4 +85,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-11y.5](../agents/bbugyi200.apollo.bob-cli-11y.5/README.md) | bob-cli-11y hood | completed |
 | [bob-cli-11y.6](bbugyi200.apollo.bob-cli-11y.6.md) (session · 11) | bob-cli-11y hood | completed 9, failed 2 |
 | [bob-cli-11y.8](../agents/bbugyi200.apollo.bob-cli-11y.8/README.md) | bob-cli-11y hood | completed |
-| [bob-cli-11y.land](../agents/bbugyi200.apollo.bob-cli-11y.land/README.md) | bob-cli-11y hood | waiting |
+| [bob-cli-11y.land](bbugyi200.apollo.bob-cli-11y.land.md) (session · 3) | bob-cli-11y hood | active 2, completed 1 |
