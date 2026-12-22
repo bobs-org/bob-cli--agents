@@ -25,9 +25,9 @@
 |---|---|---|
 | [bob-cli-133](../../sessions/bbugyi200.athena.bob-cli-133.md) (session · 4) | ancestor | completed 4 |
 | [bob-cli-133.1.2](../bbugyi200.athena.bob-cli-133.1.2/README.md) | bob-cli-133.1 hood | completed |
-| [bob-cli-133.1.3](../bbugyi200.athena.bob-cli-133.1.3/README.md) | bob-cli-133.1 hood | waiting |
+| [bob-cli-133.1.3](../bbugyi200.athena.bob-cli-133.1.3/README.md) | bob-cli-133.1 hood | completed |
 | [bob-cli-133.1.4](../bbugyi200.athena.bob-cli-133.1.4/README.md) | bob-cli-133.1 hood | waiting |
-| [bob-cli-133.1.5](../bbugyi200.athena.bob-cli-133.1.5/README.md) | bob-cli-133.1 hood | active |
+| [bob-cli-133.1.5](../../sessions/bbugyi200.athena.bob-cli-133.1.5.md) (session · 2) | bob-cli-133.1 hood | active 1, completed 1 |
 | [bob-cli-133.1.6](../bbugyi200.athena.bob-cli-133.1.6/README.md) | bob-cli-133.1 hood | waiting |
 | [bob-cli-133.1.7](../bbugyi200.athena.bob-cli-133.1.7/README.md) | bob-cli-133.1 hood | waiting |
 | [bob-cli-133.1.land](../bbugyi200.athena.bob-cli-133.1.land/README.md) | bob-cli-133.1 hood | waiting |
