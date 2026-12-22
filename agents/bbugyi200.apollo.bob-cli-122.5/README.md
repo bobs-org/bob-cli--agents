@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-122](../../users/bbugyi200/machines/apollo/hoods/bob-cli-122/README.md) / bob-cli-122.5
 
-**Global name:** `bbugyi200.apollo.bob-cli-122.5` · **State:** active · **Source run:** `run-50c2405fad2fd4f292c018b084bd5551`
+**Global name:** `bbugyi200.apollo.bob-cli-122.5` · **State:** completed · **Source run:** `run-50c2405fad2fd4f292c018b084bd5551`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-122
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-122](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-122/README.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-21T22:25:26.023736+00:00
-- Commits: 0
+- Timing: 2026-12-21T22:25:26.023736+00:00 → 2026-12-22T01:02:39.453113+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`3f8c093`](https://github.com/bobs-org/bob-cli/commit/3f8c0935b1fcc0a6e817149830512df6c33869af) | feat(capture)!: resolve forward draft-local edges in Pass 2 | 2026-12-21 18:40:04 EST |
 
 ## Neighbors
 
@@ -32,5 +38,5 @@
 | [bob-cli-122.6](../bbugyi200.apollo.bob-cli-122.6/README.md) | bob-cli-122 hood | waiting |
 | [bob-cli-122.7](../bbugyi200.apollo.bob-cli-122.7/README.md) | bob-cli-122 hood | waiting |
 | [bob-cli-122.8](../bbugyi200.apollo.bob-cli-122.8/README.md) | bob-cli-122 hood | waiting |
-| [bob-cli-122.9](../bbugyi200.apollo.bob-cli-122.9/README.md) | bob-cli-122 hood | waiting |
+| [bob-cli-122.9](../bbugyi200.apollo.bob-cli-122.9/README.md) | bob-cli-122 hood | completed |
 | [bob-cli-122.land](../bbugyi200.apollo.bob-cli-122.land/README.md) | bob-cli-122 hood | waiting |
