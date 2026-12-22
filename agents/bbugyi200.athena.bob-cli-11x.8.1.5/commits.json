@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-6ca875811ae0ab01a457094fbedced07"}
+{"commits":[{"committed_at":1797930172,"sha":"53dada3ff55fafaa6d352e2a9bb994482965ac88","subject":"feat(capture): apply relations of project task rows with their effects"}],"schema_version":2,"source_run_id":"run-6ca875811ae0ab01a457094fbedced07"}

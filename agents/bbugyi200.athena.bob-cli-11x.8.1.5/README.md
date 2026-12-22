@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-11x](../../users/bbugyi200/machines/athena/hoods/bob-cli-11x/README.md) / bob-cli-11x.8.1.5
 
-**Global name:** `bbugyi200.athena.bob-cli-11x.8.1.5` · **State:** waiting · **Source run:** `run-6ca875811ae0ab01a457094fbedced07`
+**Global name:** `bbugyi200.athena.bob-cli-11x.8.1.5` · **State:** completed · **Source run:** `run-6ca875811ae0ab01a457094fbedced07`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-11x
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-11x.8.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11x/bob-cli-11x.8.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261221185207
-- Commits: 0
+- Timing: 2026-12-22T06:34:28.029213+00:00 → 2026-12-22T09:03:31.529329+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`53dada3`](https://github.com/bobs-org/bob-cli/commit/53dada3ff55fafaa6d352e2a9bb994482965ac88) | feat(capture): apply relations of project task rows with their effects | 2026-12-22 04:02:52 EST |
 
 ## Neighbors
 
