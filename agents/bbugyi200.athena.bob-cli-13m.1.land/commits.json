@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-8532e6985961c5030a1ea09d13ea97b2"}
+{"commits":[{"committed_at":1798038730,"sha":"ac4fb25e2e14e89260ce2ac796e767caf50454fa","subject":"fix(capture): expand `%c*` as usual in a draft that answers a question"}],"schema_version":2,"source_run_id":"run-8532e6985961c5030a1ea09d13ea97b2"}

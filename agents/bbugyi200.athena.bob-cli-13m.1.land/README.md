@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-13m](../../users/bbugyi200/machines/athena/hoods/bob-cli-13m/README.md) / bob-cli-13m.1.land
 
-**Global name:** `bbugyi200.athena.bob-cli-13m.1.land` · **State:** waiting · **Source run:** `run-8532e6985961c5030a1ea09d13ea97b2`
+**Global name:** `bbugyi200.athena.bob-cli-13m.1.land` · **State:** completed · **Source run:** `run-8532e6985961c5030a1ea09d13ea97b2`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-13m
 
@@ -11,12 +11,18 @@
 - Bead: [bob-cli-13m.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-13m/bob-cli-13m.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261222145018
-- Commits: 0
+- Timing: 2026-12-23T13:51:38.371155+00:00 → 2026-12-23T15:13:17.661726+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`ac4fb25`](https://github.com/bobs-org/bob-cli/commit/ac4fb25e2e14e89260ce2ac796e767caf50454fa) | fix(capture): expand \`%c\*\` as usual in a draft that answers a question | 2026-12-23 10:12:10 EST |
 
 ## Neighbors
 
