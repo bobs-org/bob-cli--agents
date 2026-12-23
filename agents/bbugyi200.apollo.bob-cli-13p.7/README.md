@@ -32,5 +32,5 @@
 | [bob-cli-13p.5](../bbugyi200.apollo.bob-cli-13p.5/README.md) | bob-cli-13p hood | completed |
 | [bob-cli-13p.6](../bbugyi200.apollo.bob-cli-13p.6/README.md) | bob-cli-13p hood | completed |
 | [bob-cli-13p.8](../bbugyi200.apollo.bob-cli-13p.8/README.md) | bob-cli-13p hood | waiting |
-| [bob-cli-13p.9](../../sessions/bbugyi200.apollo.bob-cli-13p.9.md) (session · 2) | bob-cli-13p hood | active 1, completed 1 |
+| [bob-cli-13p.9](../../sessions/bbugyi200.apollo.bob-cli-13p.9.md) (session · 4) | bob-cli-13p hood | active 1, completed 3 |
 | [bob-cli-13p.land](../bbugyi200.apollo.bob-cli-13p.land/README.md) | bob-cli-13p hood | waiting |
