@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / bob-cli-133
 
-**Global hood:** `bbugyi200.athena.bob-cli-133` · **Runs:** 30 · **Sessions:** 3 · **States:** completed 25, failed 4, waiting 1
+**Global hood:** `bbugyi200.athena.bob-cli-133` · **Runs:** 30 · **Sessions:** 3 · **States:** completed 26, failed 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -25,7 +25,7 @@
 | [bob-cli-133.1.5--mon-0](../../../../../../sessions/bbugyi200.athena.bob-cli-133.1.5.md#member-mon-0) | failed | opus / claude | 2026-12-22T20:00:07.361851+00:00 → 2026-12-22T20:58:35.247612+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.athena.bob-cli-133.1.5--mon-0/chat.md) |
 | [bob-cli-133.1.4](../../../../../../agents/bbugyi200.athena.bob-cli-133.1.4/README.md) | completed | opus / claude | 2026-12-22T18:31:14.600817+00:00 → 2026-12-22T19:05:47.960358+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-133.1.4/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-133.1.4/chat.md) |
 | [bob-cli-133.1.6--1](../../../../../../sessions/bbugyi200.athena.bob-cli-133.1.6.md#member-1) | completed | opus / claude | 2026-12-23T10:56:33.283132+00:00 → 2026-12-23T11:27:46.053724+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-133.1.6--1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-133.1.6--1/chat.md) |
-| [bob-cli-133.1.land](../../../../../../agents/bbugyi200.athena.bob-cli-133.1.land/README.md) | waiting | opus / claude | 20261222121006 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-133.1.land/prompt.md) |
+| [bob-cli-133.1.land](../../../../../../agents/bbugyi200.athena.bob-cli-133.1.land/README.md) | completed | opus / claude | 2026-12-23T14:18:01.519263+00:00 → 2026-12-23T14:40:28.559935+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-133.1.land/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-133.1.land/chat.md) |
 | [bob-cli-133.1.5--5](../../../../../../sessions/bbugyi200.athena.bob-cli-133.1.5.md#member-5) | completed | opus / claude | 2026-12-23T07:28:39.219246+00:00 → 2026-12-23T07:30:37.469154+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-133.1.5--5/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-133.1.5--5/chat.md) |
 | [bob-cli-133--plan](../../../../../../sessions/bbugyi200.athena.bob-cli-133.md#member-plan) | completed | opus / claude | 2026-12-22T16:26:49.905994+00:00 → 2026-12-22T16:59:04.385443+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-133--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-133--plan/chat.md) |
 | [bob-cli-133.1.6--plan](../../../../../../sessions/bbugyi200.athena.bob-cli-133.1.6.md#member-plan) | completed | opus / claude | 2026-12-23T07:32:08.098744+00:00 → 2026-12-23T09:51:17.089733+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-133.1.6--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-133.1.6--plan/chat.md) |

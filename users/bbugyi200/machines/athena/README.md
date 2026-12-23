@@ -532,7 +532,7 @@
 | [bob-cli-12a](hoods/bob-cli-12a/README.md) | 7 | 1 | active 1, completed 5, failed 1 |
 | [bob-cli-12c](hoods/bob-cli-12c/README.md) | 30 | 2 | active 1, completed 21, failed 6, waiting 2 |
 | [bob-cli-13](hoods/bob-cli-13/README.md) | 4 | 0 | dismissed 4 |
-| [bob-cli-133](hoods/bob-cli-133/README.md) | 30 | 3 | completed 25, failed 4, waiting 1 |
+| [bob-cli-133](hoods/bob-cli-133/README.md) | 30 | 3 | completed 26, failed 4 |
 | [bob-cli-134](hoods/bob-cli-134/README.md) | 18 | 3 | completed 17, failed 1 |
 | [bob-cli-13e](hoods/bob-cli-13e/README.md) | 10 | 1 | active 1, completed 7, failed 2 |
 | [bob-cli-13m](hoods/bob-cli-13m/README.md) | 24 | 3 | completed 22, failed 1, waiting 1 |
