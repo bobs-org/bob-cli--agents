@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / bob-cli-13q
 
-**Global hood:** `bbugyi200.athena.bob-cli-13q` · **Runs:** 17 · **Sessions:** 1 · **States:** completed 9, waiting 8
+**Global hood:** `bbugyi200.athena.bob-cli-13q` · **Runs:** 17 · **Sessions:** 1 · **States:** completed 10, waiting 7
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -22,4 +22,4 @@
 | [bob-cli-13q--plan](../../../../../../sessions/bbugyi200.athena.bob-cli-13q.md#member-plan) | completed | opus / claude | 2026-12-22T23:06:59.864092+00:00 → 2026-12-22T23:29:24.304564+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-13q--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-13q--plan/chat.md) |
 | [bob-cli-13q.1.3](../../../../../../agents/bbugyi200.athena.bob-cli-13q.1.3/README.md) | completed | opus / claude | 2026-12-23T04:19:15.709544+00:00 → 2026-12-23T07:17:28.612999+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-13q.1.3/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-13q.1.3/chat.md) |
 | [bob-cli-13q.1.5](../../../../../../agents/bbugyi200.athena.bob-cli-13q.1.5/README.md) | completed | opus / claude | 2026-12-23T07:18:49.484017+00:00 → 2026-12-23T08:47:57.970313+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-13q.1.5/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-13q.1.5/chat.md) |
-| [bob-cli-13q.1.6](../../../../../../agents/bbugyi200.athena.bob-cli-13q.1.6/README.md) | waiting | opus / claude | 20261222183602 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-13q.1.6/prompt.md) |
+| [bob-cli-13q.1.6](../../../../../../agents/bbugyi200.athena.bob-cli-13q.1.6/README.md) | completed | opus / claude | 2026-12-23T09:04:53.282222+00:00 → 2026-12-23T09:47:02.260204+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-13q.1.6/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-13q.1.6/chat.md) |
