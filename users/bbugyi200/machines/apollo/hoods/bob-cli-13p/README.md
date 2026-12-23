@@ -2,14 +2,14 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / bob-cli-13p
 
-**Global hood:** `bbugyi200.apollo.bob-cli-13p` · **Runs:** 12 · **Sessions:** 0 · **States:** active 2, completed 2, waiting 8
+**Global hood:** `bbugyi200.apollo.bob-cli-13p` · **Runs:** 12 · **Sessions:** 0 · **States:** active 1, completed 3, waiting 8
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [bob-cli-13p.2](../../../../../../agents/bbugyi200.apollo.bob-cli-13p.2/README.md) | active | opus / claude | 2026-12-22T22:58:05.228370+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-13p.2/prompt.md) |
 | [bob-cli-13p.6](../../../../../../agents/bbugyi200.apollo.bob-cli-13p.6/README.md) | waiting | opus / claude | 20261222162728 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-13p.6/prompt.md) |
 | [bob-cli-13p.10](../../../../../../agents/bbugyi200.apollo.bob-cli-13p.10/README.md) | completed | opus / claude | 2026-12-22T22:58:20.083213+00:00 → 2026-12-23T00:11:58.178960+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-13p.10/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-13p.10/chat.md) |
-| [bob-cli-13p.4](../../../../../../agents/bbugyi200.apollo.bob-cli-13p.4/README.md) | active | opus / claude | 2026-12-22T22:57:59.813968+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-13p.4/prompt.md) |
+| [bob-cli-13p.4](../../../../../../agents/bbugyi200.apollo.bob-cli-13p.4/README.md) | completed | opus / claude | 2026-12-22T22:57:59.813968+00:00 → 2026-12-23T00:18:44.954216+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-13p.4/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-13p.4/chat.md) |
 | [bob-cli-13p.9](../../../../../../agents/bbugyi200.apollo.bob-cli-13p.9/README.md) | waiting | opus / claude | 20261222162729 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-13p.9/prompt.md) |
 | [bob-cli-13p.7](../../../../../../agents/bbugyi200.apollo.bob-cli-13p.7/README.md) | waiting | opus / claude | 20261222162730 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-13p.7/prompt.md) |
 | [bob-cli-13p.11](../../../../../../agents/bbugyi200.apollo.bob-cli-13p.11/README.md) | waiting | opus / claude | 20261222162732 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-13p.11/prompt.md) |
