@@ -35,7 +35,7 @@
 | [bob-cli-13r.1.12](../bbugyi200.athena.bob-cli-13r.1.12/README.md) | bob-cli-13r.1 hood | waiting |
 | [bob-cli-13r.1.13](../bbugyi200.athena.bob-cli-13r.1.13/README.md) | bob-cli-13r.1 hood | waiting |
 | [bob-cli-13r.1.14](../../sessions/bbugyi200.athena.bob-cli-13r.1.14.md) (session · 3) | bob-cli-13r.1 hood | completed 3 |
-| [bob-cli-13r.1.15](../bbugyi200.athena.bob-cli-13r.1.15/README.md) | bob-cli-13r.1 hood | waiting |
+| [bob-cli-13r.1.15](../bbugyi200.athena.bob-cli-13r.1.15/README.md) | bob-cli-13r.1 hood | completed |
 | [bob-cli-13r.1.3](../bbugyi200.athena.bob-cli-13r.1.3/README.md) | bob-cli-13r.1 hood | completed |
 | [bob-cli-13r.1.4](../bbugyi200.athena.bob-cli-13r.1.4/README.md) | bob-cli-13r.1 hood | completed |
 | [bob-cli-13r.1.5](../bbugyi200.athena.bob-cli-13r.1.5/README.md) | bob-cli-13r.1 hood | completed |
