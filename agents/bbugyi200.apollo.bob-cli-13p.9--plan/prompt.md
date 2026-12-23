@@ -1,7 +1,7 @@
+%auto
 #gh:gh_bobs-org__bob-cli
 %id(9, clan=bob-cli-13p, bead=bob-cli-13p.9)
 %model:@medium
-%auto
 %w(bob-cli-13p.2, for_epic=false)
 %w(bead=bob-cli-13p.2)
 #bd/work_phase_bead:bob-cli-13p.9

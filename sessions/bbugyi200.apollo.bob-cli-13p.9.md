@@ -1,0 +1,37 @@
+# Session: bob-cli-13p.9
+
+[Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [apollo](../users/bbugyi200/machines/apollo/README.md) / [bob-cli-13p](../users/bbugyi200/machines/apollo/hoods/bob-cli-13p/README.md) / bob-cli-13p.9
+
+Owner: `bbugyi200.apollo` · Hood: `bob-cli-13p` · Members: 2 · Bead: [bob-cli-13p.9](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-13p/bob-cli-13p.9.md)
+
+## Lineage
+
+```mermaid
+flowchart TD
+  n0["bob-cli-13p.9--mon [active]"]
+  n1["bob-cli-13p.9--plan [completed]"]
+  n0 --> n1
+```
+
+The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
+
+| Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
+|---|---|---|---|---|---:|---|---|
+| <a id="member-mon"></a>mon | bob-cli-13p.9--mon | active | opus / claude | 2026-12-23T04:36:20.139173+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | bob-cli-13p.9--plan | completed | opus / claude | 2026-12-23T03:34:45.846227+00:00 → 2026-12-23T04:37:42.909191+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-13p.9--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-13p.9--plan/chat.md) |
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-13p.1](../agents/bbugyi200.apollo.bob-cli-13p.1/README.md) | bob-cli-13p hood | completed |
+| [bob-cli-13p.10](../agents/bbugyi200.apollo.bob-cli-13p.10/README.md) | bob-cli-13p hood | completed |
+| [bob-cli-13p.11](../agents/bbugyi200.apollo.bob-cli-13p.11/README.md) | bob-cli-13p hood | waiting |
+| [bob-cli-13p.2](../agents/bbugyi200.apollo.bob-cli-13p.2/README.md) | bob-cli-13p hood | completed |
+| [bob-cli-13p.3](../agents/bbugyi200.apollo.bob-cli-13p.3/README.md) | bob-cli-13p hood | waiting |
+| [bob-cli-13p.4](../agents/bbugyi200.apollo.bob-cli-13p.4/README.md) | bob-cli-13p hood | completed |
+| [bob-cli-13p.5](../agents/bbugyi200.apollo.bob-cli-13p.5/README.md) | bob-cli-13p hood | completed |
+| [bob-cli-13p.6](../agents/bbugyi200.apollo.bob-cli-13p.6/README.md) | bob-cli-13p hood | completed |
+| [bob-cli-13p.7](../agents/bbugyi200.apollo.bob-cli-13p.7/README.md) | bob-cli-13p hood | waiting |
+| [bob-cli-13p.8](../agents/bbugyi200.apollo.bob-cli-13p.8/README.md) | bob-cli-13p hood | waiting |
+| [bob-cli-13p.land](../agents/bbugyi200.apollo.bob-cli-13p.land/README.md) | bob-cli-13p hood | waiting |

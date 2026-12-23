@@ -31,12 +31,12 @@
 |---|---|---|
 | [bob-cli-13p.10](../bbugyi200.apollo.bob-cli-13p.10/README.md) | bob-cli-13p hood | completed |
 | [bob-cli-13p.11](../bbugyi200.apollo.bob-cli-13p.11/README.md) | bob-cli-13p hood | waiting |
-| [bob-cli-13p.2](../bbugyi200.apollo.bob-cli-13p.2/README.md) | bob-cli-13p hood | active |
+| [bob-cli-13p.2](../bbugyi200.apollo.bob-cli-13p.2/README.md) | bob-cli-13p hood | completed |
 | [bob-cli-13p.3](../bbugyi200.apollo.bob-cli-13p.3/README.md) | bob-cli-13p hood | waiting |
 | [bob-cli-13p.4](../bbugyi200.apollo.bob-cli-13p.4/README.md) | bob-cli-13p hood | completed |
 | [bob-cli-13p.5](../bbugyi200.apollo.bob-cli-13p.5/README.md) | bob-cli-13p hood | completed |
-| [bob-cli-13p.6](../bbugyi200.apollo.bob-cli-13p.6/README.md) | bob-cli-13p hood | waiting |
+| [bob-cli-13p.6](../bbugyi200.apollo.bob-cli-13p.6/README.md) | bob-cli-13p hood | completed |
 | [bob-cli-13p.7](../bbugyi200.apollo.bob-cli-13p.7/README.md) | bob-cli-13p hood | waiting |
 | [bob-cli-13p.8](../bbugyi200.apollo.bob-cli-13p.8/README.md) | bob-cli-13p hood | waiting |
-| [bob-cli-13p.9](../bbugyi200.apollo.bob-cli-13p.9/README.md) | bob-cli-13p hood | waiting |
+| [bob-cli-13p.9](../../sessions/bbugyi200.apollo.bob-cli-13p.9.md) (session · 2) | bob-cli-13p hood | active 1, completed 1 |
 | [bob-cli-13p.land](../bbugyi200.apollo.bob-cli-13p.land/README.md) | bob-cli-13p hood | waiting |
