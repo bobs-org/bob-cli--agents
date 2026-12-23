@@ -13,11 +13,17 @@
 - Model: opus
 - Provider: claude
 - Timing: 20261222183559
-- Commits: 0
+- Commits: [1](#commits)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`37394e1`](https://github.com/bobs-org/bob-cli/commit/37394e1d73415e67ba072218af522c0d7cf42f75) | feat(questions): file an answer as a record linked to its task | 2026-12-23 01:30:44 EST |
 
 ## Neighbors
 
