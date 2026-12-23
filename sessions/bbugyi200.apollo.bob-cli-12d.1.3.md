@@ -32,5 +32,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-12d.1.2](../agents/bbugyi200.apollo.bob-cli-12d.1.2/README.md) | bob-cli-12d.1 hood | completed |
 | [bob-cli-12d.1.4](bbugyi200.apollo.bob-cli-12d.1.4.md) (session · 15) | bob-cli-12d.1 hood | completed 11, failed 4 |
 | [bob-cli-12d.1.5](../agents/bbugyi200.apollo.bob-cli-12d.1.5/README.md) | bob-cli-12d.1 hood | completed |
-| [bob-cli-12d.1.land](../agents/bbugyi200.apollo.bob-cli-12d.1.land/README.md) | bob-cli-12d.1 hood | waiting |
+| [bob-cli-12d.1.land](../agents/bbugyi200.apollo.bob-cli-12d.1.land/README.md) | bob-cli-12d.1 hood | completed |
 | [bob-cli-12d.](../users/bbugyi200/machines/apollo/hoods/bob-cli-12d/README.md) | ancestor hood | — |

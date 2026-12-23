@@ -35,4 +35,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-12d.1.3](bbugyi200.apollo.bob-cli-12d.1.3.md) (session · 3) | descendant | completed 3 |
 | [bob-cli-12d.1.4](bbugyi200.apollo.bob-cli-12d.1.4.md) (session · 15) | descendant | completed 11, failed 4 |
 | [bob-cli-12d.1.5](../agents/bbugyi200.apollo.bob-cli-12d.1.5/README.md) | descendant | completed |
-| [bob-cli-12d.1.land](../agents/bbugyi200.apollo.bob-cli-12d.1.land/README.md) | descendant | waiting |
+| [bob-cli-12d.1.land](../agents/bbugyi200.apollo.bob-cli-12d.1.land/README.md) | descendant | completed |
