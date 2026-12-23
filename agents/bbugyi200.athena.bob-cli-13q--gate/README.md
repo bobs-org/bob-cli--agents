@@ -1,0 +1,37 @@
+# Agent: bob-cli-13q--gate
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-13q](../../users/bbugyi200/machines/athena/hoods/bob-cli-13q/README.md) / [bob-cli-13q](../../sessions/bbugyi200.athena.bob-cli-13q.md) / bob-cli-13q--gate
+
+**Global name:** `bbugyi200.athena.bob-cli-13q--gate` · **State:** completed · **Source run:** `run-04bdbad89044702b01695770fb2c6e4e`
+
+**Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-13q
+
+## Summary
+
+- Bead: [bob-cli-13q](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-13q/README.md)
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 2026-12-22T23:33:10.843003+00:00 → 2026-12-22T23:33:36.829650+00:00
+- Commits: 0
+
+## Files
+
+[Chat](chat.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-13q.1.1](../bbugyi200.athena.bob-cli-13q.1.1/README.md) | descendant | completed |
+| [bob-cli-13q.1.10](../bbugyi200.athena.bob-cli-13q.1.10/README.md) | descendant | waiting |
+| [bob-cli-13q.1.11](../bbugyi200.athena.bob-cli-13q.1.11/README.md) | descendant | waiting |
+| [bob-cli-13q.1.12](../bbugyi200.athena.bob-cli-13q.1.12/README.md) | descendant | waiting |
+| [bob-cli-13q.1.2](../bbugyi200.athena.bob-cli-13q.1.2/README.md) | descendant | waiting |
+| [bob-cli-13q.1.3](../bbugyi200.athena.bob-cli-13q.1.3/README.md) | descendant | waiting |
+| [bob-cli-13q.1.4](../bbugyi200.athena.bob-cli-13q.1.4/README.md) | descendant | waiting |
+| [bob-cli-13q.1.5](../bbugyi200.athena.bob-cli-13q.1.5/README.md) | descendant | waiting |
+| [bob-cli-13q.1.6](../bbugyi200.athena.bob-cli-13q.1.6/README.md) | descendant | waiting |
+| [bob-cli-13q.1.7](../bbugyi200.athena.bob-cli-13q.1.7/README.md) | descendant | waiting |
+| [bob-cli-13q.1.8](../bbugyi200.athena.bob-cli-13q.1.8/README.md) | descendant | waiting |
+| [bob-cli-13q.1.9](../bbugyi200.athena.bob-cli-13q.1.9/README.md) | descendant | waiting |
+| [bob-cli-13q.1.land](../bbugyi200.athena.bob-cli-13q.1.land/README.md) | descendant | waiting |
