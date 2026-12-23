@@ -13,11 +13,17 @@
 - Model: opus
 - Provider: claude
 - Timing: 2026-12-22T22:58:05.228370+00:00
-- Commits: 0
+- Commits: [1](#commits)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`2633133`](https://github.com/bobs-org/bob-cli/commit/2633133b0a24b504ae54157dc3beef7778f82fd6) | feat(capture)!: ask before arming a task that has TODOs | 2026-12-22 21:45:58 EST |
 
 ## Neighbors
 
