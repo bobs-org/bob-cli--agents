@@ -1,0 +1,30 @@
+# Agent: bob-cli-13o.6--3
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-13o](../../users/bbugyi200/machines/athena/hoods/bob-cli-13o/README.md) / [bob-cli-13o.6](../../sessions/bbugyi200.athena.bob-cli-13o.6.md) / bob-cli-13o.6--3
+
+**Global name:** `bbugyi200.athena.bob-cli-13o.6--3` · **State:** active · **Source run:** `run-26dc5ebe48e2610c2601018082a4a71c`
+
+**Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-13o
+
+## Summary
+
+- Bead: [bob-cli-13o.6](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-13o/bob-cli-13o.6.md)
+- Model: opus
+- Provider: claude
+- Timing: 20261223152007
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-13o.1](../../sessions/bbugyi200.athena.bob-cli-13o.1.md) (session · 3) | bob-cli-13o hood | completed 3 |
+| [bob-cli-13o.2](../../sessions/bbugyi200.athena.bob-cli-13o.2.md) (session · 5) | bob-cli-13o hood | completed 4, failed 1 |
+| [bob-cli-13o.3](../bbugyi200.athena.bob-cli-13o.3/README.md) | bob-cli-13o hood | completed |
+| [bob-cli-13o.4](../../sessions/bbugyi200.athena.bob-cli-13o.4.md) (session · 9) | bob-cli-13o hood | completed 6, failed 3 |
+| [bob-cli-13o.5](../../sessions/bbugyi200.athena.bob-cli-13o.5.md) (session · 7) | bob-cli-13o hood | completed 7 |
+| [bob-cli-13o.land](../bbugyi200.athena.bob-cli-13o.land/README.md) | bob-cli-13o hood | waiting |
