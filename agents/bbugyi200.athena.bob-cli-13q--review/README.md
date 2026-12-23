@@ -36,4 +36,4 @@
 | [bob-cli-13q.1.7](../bbugyi200.athena.bob-cli-13q.1.7/README.md) | descendant | completed |
 | [bob-cli-13q.1.8](../../sessions/bbugyi200.athena.bob-cli-13q.1.8.md) (session · 5) | descendant | completed 5 |
 | [bob-cli-13q.1.9](../bbugyi200.athena.bob-cli-13q.1.9/README.md) | descendant | completed |
-| [bob-cli-13q.1.land](../../sessions/bbugyi200.athena.bob-cli-13q.1.land.md) (session · 3) | descendant | active 2, completed 1 |
+| [bob-cli-13q.1.land](../../sessions/bbugyi200.athena.bob-cli-13q.1.land.md) (session · 3) | descendant | completed 3 |

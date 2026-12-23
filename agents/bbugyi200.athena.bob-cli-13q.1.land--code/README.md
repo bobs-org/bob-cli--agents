@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-13q](../../users/bbugyi200/machines/athena/hoods/bob-cli-13q/README.md) / [bob-cli-13q.1.land](../../sessions/bbugyi200.athena.bob-cli-13q.1.land.md) / bob-cli-13q.1.land--code
 
-**Global name:** `bbugyi200.athena.bob-cli-13q.1.land--code` · **State:** active · **Source run:** `run-95ce950ef584e715e6bd4c9eee4a8ea6`
+**Global name:** `bbugyi200.athena.bob-cli-13q.1.land--code` · **State:** completed · **Source run:** `run-95ce950ef584e715e6bd4c9eee4a8ea6`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-13q
 
@@ -11,8 +11,18 @@
 - Bead: [bob-cli-13q.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-13q/bob-cli-13q.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-23T19:00:19.452225+00:00
-- Commits: 0
+- Timing: 2026-12-23T19:00:19.452225+00:00 → 2026-12-23T21:06:35.429548+00:00
+- Commits: [1](#commits)
+
+## Files
+
+[Chat](chat.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`13b4cd9`](https://github.com/bobs-org/bob-cli/commit/13b4cd9f40c55849d66fd4d20080394ee9164d35) | fix(vault-sync): keep text typed into an unfinished merge listed as a conflict | 2026-12-23 16:04:46 EST |
 
 ## Neighbors
 
