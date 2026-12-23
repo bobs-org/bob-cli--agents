@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / bob-cli-13b
 
-**Global hood:** `bbugyi200.apollo.bob-cli-13b` · **Runs:** 19 · **Sessions:** 4 · **States:** active 2, completed 12, failed 4, waiting 1
+**Global hood:** `bbugyi200.apollo.bob-cli-13b` · **Runs:** 21 · **Sessions:** 4 · **States:** active 2, completed 13, failed 5, waiting 1
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -14,6 +14,7 @@
 | [bob-cli-13b.2--mon-0](../../../../../../sessions/bbugyi200.apollo.bob-cli-13b.2.md#member-mon-0) | failed | opus / claude | 2026-12-23T00:02:09.240339+00:00 → 2026-12-23T03:42:38.096646+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-13b.2--mon-0/chat.md) |
 | [bob-cli-13b.1--mon-1](../../../../../../sessions/bbugyi200.apollo.bob-cli-13b.1.md#member-mon-1) | completed | opus / claude | 2026-12-23T04:23:38.796375+00:00 → 2026-12-23T07:27:06.385830+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-13b.1--mon-1/chat.md) |
 | [bob-cli-13b.1--plan](../../../../../../sessions/bbugyi200.apollo.bob-cli-13b.1.md#member-plan) | completed | opus / claude | 2026-12-22T18:28:09.608462+00:00 → 2026-12-22T18:44:24.971788+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-13b.1--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-13b.1--plan/chat.md) |
+| [bob-cli-13b.4--1](../../../../../../sessions/bbugyi200.apollo.bob-cli-13b.4.md#member-1) | completed | opus / claude | 2026-12-23T10:11:58.635532+00:00 → 2026-12-23T10:20:32.023422+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-13b.4--1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-13b.4--1/chat.md) |
 | [bob-cli-13b.3--1](../../../../../../sessions/bbugyi200.apollo.bob-cli-13b.3.md#member-1) | completed | opus / claude | 2026-12-23T09:45:36.342607+00:00 → 2026-12-23T09:57:14.121826+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-13b.3--1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-13b.3--1/chat.md) |
 | [bob-cli-13b.1--mon](../../../../../../sessions/bbugyi200.apollo.bob-cli-13b.1.md#member-mon) | failed | opus / claude | 2026-12-22T18:43:48.517978+00:00 → 2026-12-23T01:16:55.942754+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-13b.1--mon/chat.md) |
 | [bob-cli-13b.3--mon-0](../../../../../../sessions/bbugyi200.apollo.bob-cli-13b.3.md#member-mon-0) | active | opus / claude | 2026-12-23T09:55:33.617271+00:00 | 0 | — |
@@ -23,5 +24,6 @@
 | [bob-cli-13b.2--1](../../../../../../sessions/bbugyi200.apollo.bob-cli-13b.2.md#member-1) | completed | opus / claude | 2026-12-22T23:47:21.526698+00:00 → 2026-12-23T00:04:19.830042+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-13b.2--1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-13b.2--1/chat.md) |
 | [bob-cli-13b.1--2](../../../../../../sessions/bbugyi200.apollo.bob-cli-13b.1.md#member-2) | completed | opus / claude | 2026-12-23T04:21:18.521538+00:00 → 2026-12-23T04:24:13.829302+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-13b.1--2/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-13b.1--2/chat.md) |
 | [bob-cli-13b.1--mon-0](../../../../../../sessions/bbugyi200.apollo.bob-cli-13b.1.md#member-mon-0) | failed | opus / claude | 2026-12-23T01:45:16.657976+00:00 → 2026-12-23T04:17:43.507531+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-13b.1--mon-0/chat.md) |
+| [bob-cli-13b.4--mon-0](../../../../../../sessions/bbugyi200.apollo.bob-cli-13b.4.md#member-mon-0) | active | opus / claude | 2026-12-23T10:19:15.026300+00:00 | 0 | — |
 | [bob-cli-13b.1--3](../../../../../../sessions/bbugyi200.apollo.bob-cli-13b.1.md#member-3) | completed | opus / claude | 2026-12-23T07:27:24.180929+00:00 → 2026-12-23T07:29:01.785736+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-13b.1--3/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-13b.1--3/chat.md) |
-| [bob-cli-13b.4--mon](../../../../../../sessions/bbugyi200.apollo.bob-cli-13b.4.md#member-mon) | active | opus / claude | 2026-12-23T07:33:22.265917+00:00 | 0 | — |
+| [bob-cli-13b.4--mon](../../../../../../sessions/bbugyi200.apollo.bob-cli-13b.4.md#member-mon) | failed | opus / claude | 2026-12-23T07:33:22.265917+00:00 → 2026-12-23T10:11:46.595873+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-13b.4--mon/chat.md) |
