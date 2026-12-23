@@ -13,7 +13,7 @@
 - Model: opus
 - Provider: claude
 - Timing: 2026-12-23T04:19:15.709544+00:00 → 2026-12-23T07:17:28.612999+00:00
-- Commits: [1](#commits)
+- Commits: [2](#commits)
 
 ## Files
 
@@ -24,6 +24,7 @@
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
 | bob-cli | [`37394e1`](https://github.com/bobs-org/bob-cli/commit/37394e1d73415e67ba072218af522c0d7cf42f75) | feat(questions): file an answer as a record linked to its task | 2026-12-23 01:30:44 EST |
+| bob-cli | [`1870c87`](https://github.com/bobs-org/bob-cli/commit/1870c874791e10c481e158b65fbe8a538b08b4cc) | feat(conflicts): list what sync set aside until the vault has it again | 2026-12-23 02:00:45 EST |
 
 ## Neighbors
 
@@ -39,7 +40,7 @@
 | [bob-cli-13q.1.5](../bbugyi200.athena.bob-cli-13q.1.5/README.md) | bob-cli-13q.1 hood | completed |
 | [bob-cli-13q.1.6](../bbugyi200.athena.bob-cli-13q.1.6/README.md) | bob-cli-13q.1 hood | completed |
 | [bob-cli-13q.1.7](../bbugyi200.athena.bob-cli-13q.1.7/README.md) | bob-cli-13q.1 hood | completed |
-| [bob-cli-13q.1.8](../bbugyi200.athena.bob-cli-13q.1.8/README.md) | bob-cli-13q.1 hood | waiting |
+| [bob-cli-13q.1.8](../../sessions/bbugyi200.athena.bob-cli-13q.1.8.md) (session · 4) | bob-cli-13q.1 hood | active 1, completed 3 |
 | [bob-cli-13q.1.9](../bbugyi200.athena.bob-cli-13q.1.9/README.md) | bob-cli-13q.1 hood | completed |
 | [bob-cli-13q.1.land](../bbugyi200.athena.bob-cli-13q.1.land/README.md) | bob-cli-13q.1 hood | waiting |
 | [bob-cli-13q.](../../users/bbugyi200/machines/athena/hoods/bob-cli-13q/README.md) | ancestor hood | — |
