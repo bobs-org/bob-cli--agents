@@ -24,6 +24,6 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-12c.1.1](../bbugyi200.athena.bob-cli-12c.1.1/README.md) | descendant | completed |
-| [bob-cli-12c.1.2](../bbugyi200.athena.bob-cli-12c.1.2/README.md) | descendant | waiting |
+| [bob-cli-12c.1.2](../../sessions/bbugyi200.athena.bob-cli-12c.1.2.md) (session · 24) | descendant | active 1, completed 17, failed 6 |
 | [bob-cli-12c.1.3](../bbugyi200.athena.bob-cli-12c.1.3/README.md) | descendant | waiting |
 | [bob-cli-12c.1.land](../bbugyi200.athena.bob-cli-12c.1.land/README.md) | descendant | waiting |

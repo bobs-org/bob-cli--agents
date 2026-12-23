@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-13r](../../users/bbugyi200/machines/athena/hoods/bob-cli-13r/README.md) / bob-cli-13r.1.10
 
-**Global name:** `bbugyi200.athena.bob-cli-13r.1.10` · **State:** waiting · **Source run:** `run-f00f0a8e9d16c9adb5d6ec5b960dd86c`
+**Global name:** `bbugyi200.athena.bob-cli-13r.1.10` · **State:** completed · **Source run:** `run-f00f0a8e9d16c9adb5d6ec5b960dd86c`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-13r
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-13r.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-13r/bob-cli-13r.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261222203734
-- Commits: 0
+- Timing: 2026-12-23T08:58:13.497942+00:00 → 2026-12-23T10:04:51.645431+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`212b460`](https://github.com/bobs-org/bob-cli/commit/212b4600c06b32dedd4f702690a2823880deb52f) | docs(questions): describe how Obsidian closes a question | 2026-12-23 05:02:55 EST |
 
 ## Neighbors
 
