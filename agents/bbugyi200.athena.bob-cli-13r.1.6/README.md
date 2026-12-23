@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-13r](../../users/bbugyi200/machines/athena/hoods/bob-cli-13r/README.md) / bob-cli-13r.1.6
 
-**Global name:** `bbugyi200.athena.bob-cli-13r.1.6` · **State:** waiting · **Source run:** `run-6de2550aaf9e29ea2583faa159625e6c`
+**Global name:** `bbugyi200.athena.bob-cli-13r.1.6` · **State:** completed · **Source run:** `run-6de2550aaf9e29ea2583faa159625e6c`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-13r
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-13r.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-13r/bob-cli-13r.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261222203730
-- Commits: 0
+- Timing: 2026-12-23T06:36:12.968900+00:00 → 2026-12-23T08:25:11.118305+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`f526336`](https://github.com/bobs-org/bob-cli/commit/f526336386a44684aa3f0705c05899916bc7e2b2) | feat(questions): keep a question open until its answer is filed | 2026-12-23 03:23:57 EST |
 
 ## Neighbors
 
