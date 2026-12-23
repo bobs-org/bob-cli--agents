@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-13p](../../users/bbugyi200/machines/apollo/hoods/bob-cli-13p/README.md) / [bob-cli-13p.land](../../sessions/bbugyi200.apollo.bob-cli-13p.land.md) / bob-cli-13p.land--code
 
-**Global name:** `bbugyi200.apollo.bob-cli-13p.land--code` · **State:** active · **Source run:** `run-091ae532af12f52aa99b8a684bda79e2`
+**Global name:** `bbugyi200.apollo.bob-cli-13p.land--code` · **State:** completed · **Source run:** `run-091ae532af12f52aa99b8a684bda79e2`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-13p
 
@@ -11,8 +11,18 @@
 - Bead: [bob-cli-13p](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-13p/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-23T09:33:08.151468+00:00
-- Commits: 0
+- Timing: 2026-12-23T09:33:08.151468+00:00 → 2026-12-23T11:44:55.595710+00:00
+- Commits: [1](#commits)
+
+## Files
+
+[Chat](chat.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`2152ba1`](https://github.com/bobs-org/bob-cli/commit/2152ba17456fd284d10ee1f629d32815710e5cf8) | feat(bank)!: ask before a flag arms an agent task with TODOs | 2026-12-23 06:41:37 EST |
 
 ## Neighbors
 

@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-091ae532af12f52aa99b8a684bda79e2"}
+{"commits":[{"committed_at":1798026097,"sha":"2152ba17456fd284d10ee1f629d32815710e5cf8","subject":"feat(bank)!: ask before a flag arms an agent task with TODOs"}],"schema_version":2,"source_run_id":"run-091ae532af12f52aa99b8a684bda79e2"}
