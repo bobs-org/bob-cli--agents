@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-13r` · Members: 3 · Bead: [bob-cli
 ```mermaid
 flowchart TD
   n0["bob-cli-13r.1.14--plan [completed]"]
-  n1["bob-cli-13r.1.14--1 [active]"]
+  n1["bob-cli-13r.1.14--1 [completed]"]
   n0 --> n1
   n2["bob-cli-13r.1.14--mon [completed]"]
   n0 --> n2
@@ -20,7 +20,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | bob-cli-13r.1.14--plan | completed | opus / claude | 2026-12-23T01:41:36.968576+00:00 → 2026-12-23T06:23:22.134291+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-13r.1.14--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-13r.1.14--plan/chat.md) |
-| <a id="member-1"></a>1 | bob-cli-13r.1.14--1 | active | opus / claude | 2026-12-23T06:29:29.888853+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-13r.1.14--1/prompt.md) | — |
+| <a id="member-1"></a>1 | bob-cli-13r.1.14--1 | completed | opus / claude | 2026-12-23T06:29:29.888853+00:00 → 2026-12-23T07:45:58.300395+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-13r.1.14--1/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-13r.1.14--1/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-13r.1.14--mon | completed | opus / claude | 2026-12-23T06:21:21.505794+00:00 → 2026-12-23T06:26:46.915105+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-13r.1.14--mon/chat.md) |
 
 ## Neighbors
