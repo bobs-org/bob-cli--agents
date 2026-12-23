@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-13r](../../users/bbugyi200/machines/athena/hoods/bob-cli-13r/README.md) / bob-cli-13r.1.8
 
-**Global name:** `bbugyi200.athena.bob-cli-13r.1.8` · **State:** waiting · **Source run:** `run-2ac59f7c2516b5870e834ecba3ea3b1f`
+**Global name:** `bbugyi200.athena.bob-cli-13r.1.8` · **State:** completed · **Source run:** `run-2ac59f7c2516b5870e834ecba3ea3b1f`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-13r
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-13r.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-13r/bob-cli-13r.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261222203727
-- Commits: 0
+- Timing: 2026-12-23T03:22:27.236762+00:00 → 2026-12-23T04:18:00.671314+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`b1fe365`](https://github.com/bobs-org/bob-cli/commit/b1fe365020652af224ffa02de678096ef7ba8807) | docs(questions): say how Obsidian protects and marks questions | 2026-12-22 23:16:17 EST |
 
 ## Neighbors
 
