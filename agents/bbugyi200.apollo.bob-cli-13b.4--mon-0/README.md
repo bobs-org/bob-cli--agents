@@ -26,4 +26,4 @@
 | [bob-cli-13b.1](../../sessions/bbugyi200.apollo.bob-cli-13b.1.md) (session · 7) | bob-cli-13b hood | completed 5, failed 2 |
 | [bob-cli-13b.2](../../sessions/bbugyi200.apollo.bob-cli-13b.2.md) (session · 5) | bob-cli-13b hood | completed 3, failed 2 |
 | [bob-cli-13b.3](../../sessions/bbugyi200.apollo.bob-cli-13b.3.md) (session · 5) | bob-cli-13b hood | completed 5 |
-| [bob-cli-13b.land](../../sessions/bbugyi200.apollo.bob-cli-13b.land.md) (session · 3) | bob-cli-13b hood | active 2, completed 1 |
+| [bob-cli-13b.land](../../sessions/bbugyi200.apollo.bob-cli-13b.land.md) (session · 6) | bob-cli-13b hood | active 1, completed 5 |
