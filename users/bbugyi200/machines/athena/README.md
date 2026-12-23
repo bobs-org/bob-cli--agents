@@ -534,7 +534,7 @@
 | [bob-cli-13](hoods/bob-cli-13/README.md) | 4 | 0 | dismissed 4 |
 | [bob-cli-133](hoods/bob-cli-133/README.md) | 13 | 2 | active 1, completed 9, waiting 3 |
 | [bob-cli-134](hoods/bob-cli-134/README.md) | 8 | 1 | completed 6, waiting 2 |
-| [bob-cli-13m](hoods/bob-cli-13m/README.md) | 12 | 1 | completed 7, waiting 5 |
+| [bob-cli-13m](hoods/bob-cli-13m/README.md) | 12 | 1 | completed 8, waiting 4 |
 | [bob-cli-13o](hoods/bob-cli-13o/README.md) | 12 | 2 | active 1, completed 5, failed 1, waiting 5 |
 | [bob-cli-15](hoods/bob-cli-15/README.md) | 8 | 0 | completed 6, dismissed 2 |
 | [bob-cli-16](hoods/bob-cli-16/README.md) | 4 | 0 | dismissed 4 |
@@ -830,7 +830,7 @@
 | [research.7f](hoods/research.7f/README.md) | 10 | 1 | completed 10 |
 | [research.9](hoods/research.9/README.md) | 4 | 0 | completed 4 |
 | [research.bob-cli-13n](hoods/research.bob-cli-13n/README.md) | 10 | 1 | completed 10 |
-| [research.bob-cli-13r](hoods/research.bob-cli-13r/README.md) | 8 | 0 | completed 4, waiting 4 |
+| [research.bob-cli-13r](hoods/research.bob-cli-13r/README.md) | 8 | 0 | completed 5, waiting 3 |
 | [research.c](hoods/research.c/README.md) | 4 | 0 | completed 4 |
 | [research.cdx-10](hoods/research.cdx-10/README.md) | 1 | 0 | completed 1 |
 | [research.cdx-18](hoods/research.cdx-18/README.md) | 1 | 0 | completed 1 |
