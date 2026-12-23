@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-13r](../../users/bbugyi200/machines/athena/hoods/bob-cli-13r/README.md) / bob-cli-13r.1.5
 
-**Global name:** `bbugyi200.athena.bob-cli-13r.1.5` · **State:** waiting · **Source run:** `run-3d459b20b8b8a3cf8a63f319cfded8e6`
+**Global name:** `bbugyi200.athena.bob-cli-13r.1.5` · **State:** completed · **Source run:** `run-3d459b20b8b8a3cf8a63f319cfded8e6`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-13r
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-13r.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-13r/bob-cli-13r.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261222203728
-- Commits: 0
+- Timing: 2026-12-23T05:02:51.733705+00:00 → 2026-12-23T06:32:07.807353+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`37394e1`](https://github.com/bobs-org/bob-cli/commit/37394e1d73415e67ba072218af522c0d7cf42f75) | feat(questions): file an answer as a record linked to its task | 2026-12-23 01:30:44 EST |
 
 ## Neighbors
 
@@ -28,7 +34,7 @@
 | [bob-cli-13r.1.11](../bbugyi200.athena.bob-cli-13r.1.11/README.md) | bob-cli-13r.1 hood | completed |
 | [bob-cli-13r.1.12](../bbugyi200.athena.bob-cli-13r.1.12/README.md) | bob-cli-13r.1 hood | waiting |
 | [bob-cli-13r.1.13](../bbugyi200.athena.bob-cli-13r.1.13/README.md) | bob-cli-13r.1 hood | waiting |
-| [bob-cli-13r.1.14](../../sessions/bbugyi200.athena.bob-cli-13r.1.14.md) (session · 2) | bob-cli-13r.1 hood | active 1, completed 1 |
+| [bob-cli-13r.1.14](../../sessions/bbugyi200.athena.bob-cli-13r.1.14.md) (session · 3) | bob-cli-13r.1 hood | active 1, completed 2 |
 | [bob-cli-13r.1.15](../bbugyi200.athena.bob-cli-13r.1.15/README.md) | bob-cli-13r.1 hood | waiting |
 | [bob-cli-13r.1.2](../bbugyi200.athena.bob-cli-13r.1.2/README.md) | bob-cli-13r.1 hood | completed |
 | [bob-cli-13r.1.3](../bbugyi200.athena.bob-cli-13r.1.3/README.md) | bob-cli-13r.1 hood | completed |
