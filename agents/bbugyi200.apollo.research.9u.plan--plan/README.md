@@ -27,3 +27,4 @@
 | [research.9u.grk](../bbugyi200.apollo.research.9u.grk/README.md) | research.9u hood | completed |
 | [research.9u.image](../bbugyi200.apollo.research.9u.image/README.md) | research.9u hood | completed |
 | [research.9u.linker](../bbugyi200.apollo.research.9u.linker/README.md) | research.9u hood | completed |
+| [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |

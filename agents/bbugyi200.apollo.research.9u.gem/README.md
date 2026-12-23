@@ -45,4 +45,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.9u.grk](../bbugyi200.apollo.research.9u.grk/README.md) | research.9u hood | completed |
 | [research.9u.image](../bbugyi200.apollo.research.9u.image/README.md) | research.9u hood | completed |
 | [research.9u.linker](../bbugyi200.apollo.research.9u.linker/README.md) | research.9u hood | completed |
-| [research.9u.plan](../../sessions/bbugyi200.apollo.research.9u.plan.md) (session · 2) | research.9u hood | active 1, completed 1 |
+| [research.9u.plan](../../sessions/bbugyi200.apollo.research.9u.plan.md) (session · 2) | research.9u hood | completed 1, dismissed 1 |
+| [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |

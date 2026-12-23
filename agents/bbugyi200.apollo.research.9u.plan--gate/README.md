@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research.9u](../../users/bbugyi200/machines/apollo/hoods/research.9u/README.md) / [research.9u.plan](../../sessions/bbugyi200.apollo.research.9u.plan.md) / research.9u.plan--gate
 
-**Global name:** `bbugyi200.apollo.research.9u.plan--gate` · **State:** active · **Source run:** `run-1d1b182f52bc159b2ea71e298439f7be`
+**Global name:** `bbugyi200.apollo.research.9u.plan--gate` · **State:** dismissed · **Source run:** `run-1d1b182f52bc159b2ea71e298439f7be`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research.9u
 
@@ -10,7 +10,7 @@
 
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-19T03:01:26.192064+00:00
+- Timing: 2026-12-19T06:49:04.272592 → 2026-12-19T06:49:06
 - Commits: 0
 
 ## Neighbors
@@ -23,3 +23,4 @@
 | [research.9u.grk](../bbugyi200.apollo.research.9u.grk/README.md) | research.9u hood | completed |
 | [research.9u.image](../bbugyi200.apollo.research.9u.image/README.md) | research.9u hood | completed |
 | [research.9u.linker](../bbugyi200.apollo.research.9u.linker/README.md) | research.9u hood | completed |
+| [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |
