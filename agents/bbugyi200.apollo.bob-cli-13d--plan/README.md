@@ -28,4 +28,4 @@
 | [bob-cli-13d.1.3](../../sessions/bbugyi200.apollo.bob-cli-13d.1.3.md) (session · 11) | descendant | completed 8, failed 3 |
 | [bob-cli-13d.1.4](../bbugyi200.apollo.bob-cli-13d.1.4/README.md) | descendant | completed |
 | [bob-cli-13d.1.5](../bbugyi200.apollo.bob-cli-13d.1.5/README.md) | descendant | completed |
-| [bob-cli-13d.1.land](../bbugyi200.apollo.bob-cli-13d.1.land/README.md) | descendant | waiting |
+| [bob-cli-13d.1.land](../bbugyi200.apollo.bob-cli-13d.1.land/README.md) | descendant | completed |

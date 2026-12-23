@@ -34,5 +34,5 @@
 | [bob-cli-13d.1.2](../bbugyi200.apollo.bob-cli-13d.1.2/README.md) | bob-cli-13d.1 hood | completed |
 | [bob-cli-13d.1.3](../../sessions/bbugyi200.apollo.bob-cli-13d.1.3.md) (session · 11) | bob-cli-13d.1 hood | completed 8, failed 3 |
 | [bob-cli-13d.1.4](../bbugyi200.apollo.bob-cli-13d.1.4/README.md) | bob-cli-13d.1 hood | completed |
-| [bob-cli-13d.1.land](../bbugyi200.apollo.bob-cli-13d.1.land/README.md) | bob-cli-13d.1 hood | waiting |
+| [bob-cli-13d.1.land](../bbugyi200.apollo.bob-cli-13d.1.land/README.md) | bob-cli-13d.1 hood | completed |
 | [bob-cli-13d.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-13d/README.md) | ancestor hood | — |
