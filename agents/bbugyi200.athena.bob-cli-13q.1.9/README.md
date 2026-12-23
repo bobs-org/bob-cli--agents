@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-13q](../../users/bbugyi200/machines/athena/hoods/bob-cli-13q/README.md) / bob-cli-13q.1.9
 
-**Global name:** `bbugyi200.athena.bob-cli-13q.1.9` · **State:** waiting · **Source run:** `run-7e7214875ec6f85317b81ee49fe83b02`
+**Global name:** `bbugyi200.athena.bob-cli-13q.1.9` · **State:** completed · **Source run:** `run-7e7214875ec6f85317b81ee49fe83b02`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-13q
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-13q.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-13q/bob-cli-13q.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261222183603
-- Commits: 0
+- Timing: 2026-12-23T09:03:50.168477+00:00 → 2026-12-23T10:47:38.739258+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`c967074`](https://github.com/bobs-org/bob-cli/commit/c9670744865e8cf4354911e6aaa542d855d970fb) | feat(vault-sync): make note changes that servers queue on one enrolled machine | 2026-12-23 05:46:41 EST |
 
 ## Neighbors
 
@@ -33,7 +39,7 @@
 | [bob-cli-13q.1.4](../bbugyi200.athena.bob-cli-13q.1.4/README.md) | bob-cli-13q.1 hood | completed |
 | [bob-cli-13q.1.5](../bbugyi200.athena.bob-cli-13q.1.5/README.md) | bob-cli-13q.1 hood | completed |
 | [bob-cli-13q.1.6](../bbugyi200.athena.bob-cli-13q.1.6/README.md) | bob-cli-13q.1 hood | completed |
-| [bob-cli-13q.1.7](../bbugyi200.athena.bob-cli-13q.1.7/README.md) | bob-cli-13q.1 hood | waiting |
+| [bob-cli-13q.1.7](../bbugyi200.athena.bob-cli-13q.1.7/README.md) | bob-cli-13q.1 hood | completed |
 | [bob-cli-13q.1.8](../bbugyi200.athena.bob-cli-13q.1.8/README.md) | bob-cli-13q.1 hood | waiting |
 | [bob-cli-13q.1.land](../bbugyi200.athena.bob-cli-13q.1.land/README.md) | bob-cli-13q.1 hood | waiting |
 | [bob-cli-13q.](../../users/bbugyi200/machines/athena/hoods/bob-cli-13q/README.md) | ancestor hood | — |
