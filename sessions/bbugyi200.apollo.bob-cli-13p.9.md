@@ -43,4 +43,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-13p.6](../agents/bbugyi200.apollo.bob-cli-13p.6/README.md) | bob-cli-13p hood | completed |
 | [bob-cli-13p.7](../agents/bbugyi200.apollo.bob-cli-13p.7/README.md) | bob-cli-13p hood | completed |
 | [bob-cli-13p.8](../agents/bbugyi200.apollo.bob-cli-13p.8/README.md) | bob-cli-13p hood | completed |
-| [bob-cli-13p.land](../agents/bbugyi200.apollo.bob-cli-13p.land/README.md) | bob-cli-13p hood | waiting |
+| [bob-cli-13p.land](bbugyi200.apollo.bob-cli-13p.land.md) (session · 3) | bob-cli-13p hood | active 2, completed 1 |
