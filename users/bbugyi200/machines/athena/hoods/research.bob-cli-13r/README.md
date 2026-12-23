@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / research.bob-cli-13r
 
-**Global hood:** `bbugyi200.athena.research.bob-cli-13r` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 6, waiting 2
+**Global hood:** `bbugyi200.athena.research.bob-cli-13r` · **Runs:** 9 · **Sessions:** 1 · **States:** active 1, completed 8
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -10,7 +10,8 @@
 | [research.bob-cli-13r.final](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.final/README.md) | completed | opus / claude | 2026-12-23T00:28:55.245635+00:00 → 2026-12-23T00:41:41.359176+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.final/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.final/chat.md) |
 | [research.bob-cli-13r.cdx](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-23T00:13:43.777511+00:00 → 2026-12-23T00:28:23.373120+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.cdx/chat.md) |
 | [research.bob-cli-13r.grk](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.grk/README.md) | completed | grok-4.7 / grok | 2026-12-23T00:14:02.874951+00:00 → 2026-12-23T00:26:45.813618+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.grk/chat.md) |
-| [research.bob-cli-13r.linker](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.linker/README.md) | waiting | opus / claude | 20261222191218 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.linker/prompt.md) |
+| [research.bob-cli-13r.linker](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.linker/README.md) | completed | opus / claude | 2026-12-23T00:51:38.780146+00:00 → 2026-12-23T00:56:42.800490+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.linker/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.linker/chat.md) |
 | [research.bob-cli-13r.cld](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.cld/README.md) | completed | opus / claude | 2026-12-23T00:13:50.310876+00:00 → 2026-12-23T00:24:15.007580+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.cld/chat.md) |
-| [research.bob-cli-13r.plan](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.plan/README.md) | waiting | opus / claude | 20261222191219 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.plan/prompt.md) |
+| [research.bob-cli-13r.plan--gate](../../../../../../sessions/bbugyi200.athena.research.bob-cli-13r.plan.md#member-gate) | active | opus / claude | 2026-12-23T00:55:28.090744+00:00 | 0 | — |
+| [research.bob-cli-13r.plan--plan](../../../../../../sessions/bbugyi200.athena.research.bob-cli-13r.plan.md#member-plan) | completed | opus / claude | 2026-12-23T00:42:32.693406+00:00 → 2026-12-23T00:55:34.403271+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.plan--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.plan--plan/chat.md) |
 | [research.bob-cli-13r.image](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.image/README.md) | completed | gpt-6.3-astra / codex | 2026-12-23T00:42:24.099407+00:00 → 2026-12-23T00:50:35.361978+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.image/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.bob-cli-13r.image/chat.md) |
