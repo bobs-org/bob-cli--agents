@@ -26,6 +26,6 @@
 | [bob-cli-12d.1.1](../bbugyi200.apollo.bob-cli-12d.1.1/README.md) | bob-cli-12d.1 hood | completed |
 | [bob-cli-12d.1.2](../bbugyi200.apollo.bob-cli-12d.1.2/README.md) | bob-cli-12d.1 hood | completed |
 | [bob-cli-12d.1.3](../../sessions/bbugyi200.apollo.bob-cli-12d.1.3.md) (session · 3) | bob-cli-12d.1 hood | completed 3 |
-| [bob-cli-12d.1.4](../../sessions/bbugyi200.apollo.bob-cli-12d.1.4.md) (session · 10) | bob-cli-12d.1 hood | active 1, completed 7, failed 2 |
-| [bob-cli-12d.1.5](../bbugyi200.apollo.bob-cli-12d.1.5/README.md) | bob-cli-12d.1 hood | waiting |
+| [bob-cli-12d.1.4](../../sessions/bbugyi200.apollo.bob-cli-12d.1.4.md) (session · 15) | bob-cli-12d.1 hood | completed 11, failed 4 |
+| [bob-cli-12d.1.5](../bbugyi200.apollo.bob-cli-12d.1.5/README.md) | bob-cli-12d.1 hood | completed |
 | [bob-cli-12d.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-12d/README.md) | ancestor hood | — |
