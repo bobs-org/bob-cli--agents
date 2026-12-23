@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-438fcaccd5f11603c5277fdcb05137ea"}
+{"commits":[{"committed_at":1798017541,"sha":"8a504cafa8f7f2d5c1a230a9251b6c839afa9345","subject":"fix(capture): offer a draft task link only when it opens that one task"}],"schema_version":2,"source_run_id":"run-438fcaccd5f11603c5277fdcb05137ea"}
