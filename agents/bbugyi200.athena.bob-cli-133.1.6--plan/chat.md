@@ -1,0 +1,170 @@
+# Chat History - ace-run (bob-cli-133.1.6--plan)
+
+- **TIMESTAMP:** 2026-12-23 04:51:01 EST
+- **MODEL:** claude/opus
+- **AGENT:** bob-cli-133.1.6--plan
+
+# Monitor handoff
+
+This agent delegated the remaining work to a monitor turn.
+Monitor ID: 2v8w1p6f1qjp
+Inspect with: sase monitor show 2v8w1p6f1qjp
+Monitor turn: bob-cli-133.1.6--mon
+Directory: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_10/sase/repos/linked/bob-mac-capture
+
+Command:
+
+```sh
+Scripts/macos-ci-check
+```
+
+Reason:
+
+Run the pre-landing macOS CI gate on the uncommitted bob-mac-capture work for bob-cli-133.1.6
+
+Next action:
+
+Finish bead bob-cli-133.1.6. All of its work is uncommitted in the bob-mac-capture linked checkout of this workspace, and this command was the pre-landing macOS CI gate for exactly those files.
+
+IF THE GATE PASSED:
+1. Change no files. From the bob-mac-capture checkout run `git fetch` and look at `git log HEAD..origin/master`. New upstream commits are fine unless they touch the same files. The host rebases when it lands.
+2. Stage the post-push check first, from the bob-mac-capture checkout: `sase monitor start -w 0 --timeout 6h --start-status 'WATCHING CI' --stop-status 'WATCHED CI' --label 'bob-cli-133.1.6 landed CI' --reason 'Verify the landed macOS build' --next '<step 4 below, written out>' -- Scripts/macos-ci-check --landed`.
+3. Then submit /sase_final with a commit decision for bob-mac-capture, bead_action keep, and this message:
+feat(capture): open the SASE recipe menu while you type and keep it steady
+
+Typing in a recipe now asks for completions on every key that can have them,
+shows the rows at once, and holds them through refreshes and repaints. Only a
+row from the current reply can edit the draft. Return accepts a partial row,
+submits a finished one, and never waits on a menu nobody can see. Escape keeps
+one word quiet and Ctrl-Space always asks.
+
+The server starts a few seconds after launch, and the footer says so when a
+recipe has to wait for it. Rows are one line high with pinned help and keys.
+Bob's parse and the row request start before the panel redraws, and the footer
+buttons redraw only when they change.
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+4. The agent after the --landed check: only if it verified the landed macOS build, run `sase bead epic-symbols bob-cli-133.1.6` (none expected), then `sase bead close bob-cli-133.1.6 --note "<what was verified>"`. Never close the parent epic or an ancestor, and never run `sase bead open` on this bead. Delete /tmp/sasebench on this machine. On the Mac delete /tmp/sase-recipe-menu only if it exists again; /tmp/sase-503 there is not ours. Give the final report below and end through /sase_final.
+
+IF THE GATE FAILED: read every red step. A failure in a test unrelated to recipes may be a load flake: CaptureTypeExpansionHostedTests testHeldReturnLandsLeadAndNeverSubmits and testReturnInFlightActsAsTabAndNeverSubmitsTheTypedPrefix failed once under heavy load and then passed 64 of 64 alone and in a second full run. Fix real failures. `/tmp/sasebench/xct/go.sh "Class1 Class2" [filters]` runs hosted classes on the Mac (EXTRA="RenderFixtureWriter CapturePickerTestWaiters CaptureRewriteTestSupport" when a class needs those helpers) with opened URLs and the clipboard blocked. /tmp/sasebench/lint-changed.sh lints changed lines. Also run the repo's Scripts/typecheck-tests.sh in the Mac scratch copy. Then stage this same gate again.
+
+FINAL REPORT MUST SAY:
+- What now works, and that warm keystrokes to the menu are p95 25-49 ms (budget 50; before 109-225).
+- First open of the menu is p50 about 51 ms and p95 about 100 ms (before 121-194), at the edge of the 100 ms first-open budget and over 50 ms. About 6 in 100 opens are slow because sase lsp itself replies late. This is recorded on the bead as a PROPOSED FOLLOW-UP. Per-round detail is in the bead's first note.
+- Side effect to disclose: two early runs of a new hosted test sent up to four read-only obsidian://bob-open-notes links for the fake file cash.md to the Obsidian already running on the Mac. That may have left a stray tab or changed focus. Nothing was written, and the test now stubs the opener.
+- Also fixed on the way: SwiftUI's echo of an accepted row used to cancel the submit that Ctrl/Command-Return had queued, which could affect Bob's own menus too.
+
+
+## Prompt
+
+%auto
+#gh:gh_bobs-org__bob-cli
+%id(6, clan=bob-cli-133.1, bead=bob-cli-133.1.6)
+%model:@medium
+%w(bob-cli-133.1.5, for_epic=false)
+%w(bead=bob-cli-133.1.5)
+Can you complete the work for bead bob-cli-133.1.6? The bead is already reserved for you and assigned to your agent
+name: it was set to status=in_progress before you started reading this, either by the `sase bead work` launch
+checkpoint or by the runtime promoting an ad-hoc wait-time claim. Do not set the status by hand. If the host
+notice says the bead was already closed when this run started, the run is attached to the closed bead. Only the
+host notice tells you that; if `sase bead read` shows a closed bead and no host notice said so, you copied the
+wrong ID — re-copy `bob-cli-133.1.6` from this prompt before concluding anything. Check
+whether the earlier work landed before redoing anything. Only when the host notice said the bead was already
+closed and the work is genuinely unfinished, run `sase bead open bob-cli-133.1.6` first. Otherwise never run
+`sase bead open` on your own bead: it demotes an `in_progress` bead back to `open`. To view a bead, run
+`sase bead read bob-cli-133.1.6 -r "<why you need this bead>"`. Read its
+description and design file with `sase bead read bob-cli-133.1.6 -r "Need the phase scope and design file"`, do the work, and close only this bead with
+`sase bead close bob-cli-133.1.6 --note "<what you verified>"`. Honor the epic's DECISIONS shown by
+`sase bead read`; they are final, and only memory notes they authorize may be edited. Before closing, run
+`sase bead epic-symbols bob-cli-133.1.6`. If this phase still has `--epic-symbol` entries, resolve each symbol or
+re-key the Justfile line to a still-open bead (the parent epic or a later phase). `sase bead close` refuses while
+leftovers remain; they go stale the instant this phase closes and turn unrelated agents' `just check` red. Closing
+an assigned phase bead is unaffected by the parent-close descendant guard. Do NOT close the parent epic or any ancestor plan bead. Any instruction in a phase
+description or child plan to close an ancestor is preparation and evidence for that ancestor's land agent, not
+authorization for a phase worker. Do not create beads yourself: record discovered follow-up work as a
+`PROPOSED FOLLOW-UP:` entry via
+`sase bead note bob-cli-133.1.6 'PROPOSED FOLLOW-UP: <one-line summary — detail>'`; the epic's land agent triages
+these into task beads. A check failure that reproduces identically on the clean base tree does not keep this bead
+open: record it as a `PROPOSED FOLLOW-UP:` entry (citing any task bead that already tracks it) and close anyway;
+nothing relaunches a phase left open. Before planning, check the phase's notes: if an earlier agent already
+worked this phase and left it open with recorded remaining work, that remainder did not fit one agent, so author
+a child epic whose phases each fit one coding agent and whose land agent closes this phase instead of another
+single-agent tale unless one coder can clearly finish everything left.
+
+## Response
+
+Reading the Mac app's existing SASE completion code before connecting the panel to the new CaptureCore rules.
+
+Now every place the panel, controller, view and router touch SASE completion.
+
+I've read the panel, controller, router, view and store code. Next I'm checking whether the Mac is reachable and getting a clean local build, then I'll design the store rewrite.
+
+Machine is reachable and the clean build passes. A few more areas to read before writing: debounce, footer, expansion paths, and how the Obsidian side treats an "active" session after an empty reply.
+
+I'm starting with the portable core, so I'll re-read the pieces it builds on before writing it.
+
+Portable core passes its tests (18 new). Next I'm moving the store onto it, then the panel, keys and menu look.
+
+The model and store are rewired. Now I'm finishing the key routing and controller hooks, then the pinned menu view.
+
+Both builds are green. I'll adapt the bench to the new store and get the first real-panel numbers, building base and new release binaries together.
+
+The shim's completion block needs to be marked escaping. I'll fix that, rerun, and check the instrumented build at the same time.
+
+The scratch runner works: 16 existing hosted tests ran and passed on the Mac. Next I'm reading the test files I need to migrate.
+
+Now the `fake-bob` parse and capture handlers and the hosted harness I'll copy.
+
+Real Bob's spans are simple enough to synthesize. I'll add the recipe branch to `fake-bob` and a delayed start to the fake server.
+
+Now migrating `SaseLspStoreTests`. Typed cases will go through real `typed` edits, and loading will be shown to stay quiet.
+
+The profiling build finished too. I'll fix the caret in `load`, set the expectations to what the reply rules allow, and run the profile at the same time.
+
+Now I can see where the time goes: about 18 ms before the parse starts, 12 ms syncing, and 25 ms laying out the menu when it first opens. I'll reread the exact gate wording before optimizing.
+
+`ViewThatFits` alone takes about 2,000 of the 5,200 SwiftUI samples. Let me see whose it is.
+
+The footer's `ViewThatFits` measures every candidate row on every pass. That's likely the largest cut available.
+
+The two failures are the test helper: it moves the model's caret without telling the store, which the real editor always does. I'll fix that and start on the hosted test class.
+
+Only the copy chord is left; it needs a fake Bob that advertises copying. Those chords also open a note or write the pasteboard in the real app, so I'm checking the defaults before I run them again.
+
+All 28 hosted and design tests pass, including the panel's real SwiftUI editor. Rendering the menu now to look at it, and running the first-open profile if its build is done.
+
+The module cache records its path, so the clone needs one clean build first. That's my own scratch folder.
+
+Now a panel-only set, leaving out classes unrelated to this change (hotkeys, relaunch, highlights, settings, refs).
+
+1,976 of 1,978 panel tests pass. The two failures are in type expansion, so I'm checking whether they come from my change, from load, or were already there.
+
+That "pass" came from a stale binary: my new test didn't compile. I'm fixing the test and rerunning, this time stopping if the build fails.
+
+The app bundles. The test type-check caught one real problem before CI could: this repo's XCTest stub has no async `tearDown`. I'm switching to the pattern the other tests use.
+
+Everything passes locally, type-check included. A last read of the remaining diff before I hand it to macOS CI.
+
+Everything is ready for the macOS CI gate. I'm handing that wait to a monitor.
+
+The SASE recipe menu in Capture is finished and passes every check I can run without CI, but it hasn't landed. The macOS CI check is queued and starts when this turn ends. `bob-cli-133.1.6` stays open and nothing is committed yet; a follow-up agent lands the change if CI passes, then closes the bead once the landed build is verified.
+
+**What works now**
+- **Opening:** the menu opens as you type in a recipe and stays put while it refreshes. A bare `#` stays quiet until the next letter, and Ctrl-Space always asks.
+- **Return:** it accepts a partly typed row and submits a finished one.
+- **Escape:** it keeps the menu closed for that word.
+- **Startup:** the server starts a few seconds after launch. The footer says "Starting SASE…" if a recipe has to wait for it.
+- **Also fixed:** Control-Return and Command-Return could accept a recipe row and then silently drop the submit. The same bug could have affected Bob's own menus.
+
+**Checks:** 3,923 portable tests and 2,373 hosted Mac tests pass. The docs check, release bundle and test type-check pass too. Two type-expansion tests failed once while the Mac was heavily loaded, then passed 64 of 64 repeats and a second full run.
+
+**Speed on your Mac (p95)**
+
+| | Before | Now | Budget |
+|---|---|---|---|
+| Menu updates while typing | 109–225 ms | 25–49 ms | 50 ms |
+| First open | 121–194 ms | about 100 ms (73–113 ms per run) | 100 ms |
+
+First open is borderline: its median is about 51 ms, but roughly 6 in 100 opens are slow because `sase lsp` itself replies late. I counted it against the 100 ms first-open budget, not the 50 ms typing one. The late replies are recorded on the bead as a proposed follow-up for `sase`.
+
+**Side effect on your Mac:** two early runs of a new test sent up to four read-only links for a fake note, `cash.md`, to your open Obsidian. That may have left a stray tab or changed focus. Nothing was written, and the test no longer does this.
