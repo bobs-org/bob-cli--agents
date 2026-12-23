@@ -2,12 +2,12 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research.bob-cli-152
 
-**Global hood:** `bbugyi200.apollo.research.bob-cli-152` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 5, waiting 3
+**Global hood:** `bbugyi200.apollo.research.bob-cli-152` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 6, waiting 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [research.bob-cli-152.plan](../../../../../../agents/bbugyi200.apollo.research.bob-cli-152.plan/README.md) | waiting | opus / claude | 20261223132348 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-152.plan/prompt.md) |
-| [research.bob-cli-152.image](../../../../../../agents/bbugyi200.apollo.research.bob-cli-152.image/README.md) | waiting | gpt-6.3-astra / codex | 20261223132346 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-152.image/prompt.md) |
+| [research.bob-cli-152.image](../../../../../../agents/bbugyi200.apollo.research.bob-cli-152.image/README.md) | completed | gpt-6.3-astra / codex | 2026-12-23T19:23:20.097607+00:00 → 2026-12-23T19:33:18.644440+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-152.image/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.bob-cli-152.image/chat.md) |
 | [research.bob-cli-152.cdx](../../../../../../agents/bbugyi200.apollo.research.bob-cli-152.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-23T18:24:51.133689+00:00 → 2026-12-23T18:42:33.261779+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-152.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.bob-cli-152.cdx/chat.md) |
 | [research.bob-cli-152.cld](../../../../../../agents/bbugyi200.apollo.research.bob-cli-152.cld/README.md) | completed | opus / claude | 2026-12-23T18:25:08.451955+00:00 → 2026-12-23T18:35:25.490978+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-152.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.bob-cli-152.cld/chat.md) |
 | [research.bob-cli-152.grk](../../../../../../agents/bbugyi200.apollo.research.bob-cli-152.grk/README.md) | completed | grok-4.7 / grok | 2026-12-23T18:24:56.211195+00:00 → 2026-12-23T18:42:05.215167+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-152.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.bob-cli-152.grk/chat.md) |
