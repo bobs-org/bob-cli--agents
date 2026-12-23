@@ -2,22 +2,25 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [bob-cli-13r](../users/bbugyi200/machines/athena/hoods/bob-cli-13r/README.md) / bob-cli-13r.1.12
 
-Owner: `bbugyi200.athena` · Hood: `bob-cli-13r` · Members: 2 · Bead: [bob-cli-13r.1.12](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-13r/bob-cli-13r.1.12.md)
+Owner: `bbugyi200.athena` · Hood: `bob-cli-13r` · Members: 3 · Bead: [bob-cli-13r.1.12](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-13r/bob-cli-13r.1.12.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-13r.1.12--mon [active]"]
-  n1["bob-cli-13r.1.12--plan [completed]"]
+  n0["bob-cli-13r.1.12--mon [completed]"]
+  n1["bob-cli-13r.1.12--1 [completed]"]
   n0 --> n1
+  n2["bob-cli-13r.1.12--plan [completed]"]
+  n0 --> n2
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon"></a>mon | bob-cli-13r.1.12--mon | active | opus / claude | 2026-12-23T11:29:57.623295+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | bob-cli-13r.1.12--mon | completed | opus / claude | 2026-12-23T11:29:57.623295+00:00 → 2026-12-23T11:35:35.238764+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-13r.1.12--mon/chat.md) |
+| <a id="member-1"></a>1 | bob-cli-13r.1.12--1 | completed | opus / claude | 2026-12-23T11:41:21.345420+00:00 → 2026-12-23T11:44:37.955944+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-13r.1.12--1/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-13r.1.12--1/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-13r.1.12--plan | completed | opus / claude | 2026-12-23T10:54:46.340202+00:00 → 2026-12-23T11:32:34.185446+00:00 | [1](../agents/bbugyi200.athena.bob-cli-13r.1.12--plan/README.md#commits) | [Prompt](../agents/bbugyi200.athena.bob-cli-13r.1.12--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-13r.1.12--plan/chat.md) |
 
 ## Commits
@@ -33,7 +36,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-13r.1.1](../agents/bbugyi200.athena.bob-cli-13r.1.1/README.md) | bob-cli-13r.1 hood | completed |
 | [bob-cli-13r.1.10](../agents/bbugyi200.athena.bob-cli-13r.1.10/README.md) | bob-cli-13r.1 hood | completed |
 | [bob-cli-13r.1.11](../agents/bbugyi200.athena.bob-cli-13r.1.11/README.md) | bob-cli-13r.1 hood | completed |
-| [bob-cli-13r.1.13](../agents/bbugyi200.athena.bob-cli-13r.1.13/README.md) | bob-cli-13r.1 hood | waiting |
+| [bob-cli-13r.1.13](bbugyi200.athena.bob-cli-13r.1.13.md) (session · 6) | bob-cli-13r.1 hood | active 1, completed 4, failed 1 |
 | [bob-cli-13r.1.14](bbugyi200.athena.bob-cli-13r.1.14.md) (session · 3) | bob-cli-13r.1 hood | completed 3 |
 | [bob-cli-13r.1.15](../agents/bbugyi200.athena.bob-cli-13r.1.15/README.md) | bob-cli-13r.1 hood | completed |
 | [bob-cli-13r.1.2](../agents/bbugyi200.athena.bob-cli-13r.1.2/README.md) | bob-cli-13r.1 hood | completed |
