@@ -23,7 +23,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-13b.1](../../sessions/bbugyi200.apollo.bob-cli-13b.1.md) (session · 2) | bob-cli-13b hood | active 1, completed 1 |
+| [bob-cli-13b.1](../../sessions/bbugyi200.apollo.bob-cli-13b.1.md) (session · 4) | bob-cli-13b hood | active 1, completed 2, failed 1 |
 | [bob-cli-13b.2](../../sessions/bbugyi200.apollo.bob-cli-13b.2.md) (session · 4) | bob-cli-13b hood | active 1, completed 2, failed 1 |
 | [bob-cli-13b.3](../bbugyi200.apollo.bob-cli-13b.3/README.md) | bob-cli-13b hood | waiting |
 | [bob-cli-13b.land](../bbugyi200.apollo.bob-cli-13b.land/README.md) | bob-cli-13b hood | waiting |
