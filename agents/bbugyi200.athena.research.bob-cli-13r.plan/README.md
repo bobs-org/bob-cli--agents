@@ -22,11 +22,11 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.bob-cli-13r.cdx](../bbugyi200.athena.research.bob-cli-13r.cdx/README.md) | research.bob-cli-13r hood | active |
+| [research.bob-cli-13r.cdx](../bbugyi200.athena.research.bob-cli-13r.cdx/README.md) | research.bob-cli-13r hood | completed |
 | [research.bob-cli-13r.cld](../bbugyi200.athena.research.bob-cli-13r.cld/README.md) | research.bob-cli-13r hood | completed |
 | [research.bob-cli-13r.final](../bbugyi200.athena.research.bob-cli-13r.final/README.md) | research.bob-cli-13r hood | waiting |
-| [research.bob-cli-13r.gem](../bbugyi200.athena.research.bob-cli-13r.gem/README.md) | research.bob-cli-13r hood | active |
-| [research.bob-cli-13r.grk](../bbugyi200.athena.research.bob-cli-13r.grk/README.md) | research.bob-cli-13r hood | active |
+| [research.bob-cli-13r.gem](../bbugyi200.athena.research.bob-cli-13r.gem/README.md) | research.bob-cli-13r hood | completed |
+| [research.bob-cli-13r.grk](../bbugyi200.athena.research.bob-cli-13r.grk/README.md) | research.bob-cli-13r hood | completed |
 | [research.bob-cli-13r.image](../bbugyi200.athena.research.bob-cli-13r.image/README.md) | research.bob-cli-13r hood | waiting |
 | [research.bob-cli-13r.linker](../bbugyi200.athena.research.bob-cli-13r.linker/README.md) | research.bob-cli-13r hood | waiting |
 | [research.](../../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |

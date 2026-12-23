@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research.bob-cli-13r](../../users/bbugyi200/machines/athena/hoods/research.bob-cli-13r/README.md) / research.bob-cli-13r.grk
 
-**Global name:** `bbugyi200.athena.research.bob-cli-13r.grk` · **State:** active · **Source run:** `run-48281b30112239d62fab1b850b76c6b5`
+**Global name:** `bbugyi200.athena.research.bob-cli-13r.grk` · **State:** completed · **Source run:** `run-48281b30112239d62fab1b850b76c6b5`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** research.bob-cli-13r
 
@@ -10,13 +10,13 @@
 
 - Model: grok-4.7
 - Provider: grok
-- Timing: 2026-12-23T00:14:02.874951+00:00
+- Timing: 2026-12-23T00:14:02.874951+00:00 → 2026-12-23T00:26:45.813618+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -40,10 +40,10 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.bob-cli-13r.cdx](../bbugyi200.athena.research.bob-cli-13r.cdx/README.md) | research.bob-cli-13r hood | active |
+| [research.bob-cli-13r.cdx](../bbugyi200.athena.research.bob-cli-13r.cdx/README.md) | research.bob-cli-13r hood | completed |
 | [research.bob-cli-13r.cld](../bbugyi200.athena.research.bob-cli-13r.cld/README.md) | research.bob-cli-13r hood | completed |
 | [research.bob-cli-13r.final](../bbugyi200.athena.research.bob-cli-13r.final/README.md) | research.bob-cli-13r hood | waiting |
-| [research.bob-cli-13r.gem](../bbugyi200.athena.research.bob-cli-13r.gem/README.md) | research.bob-cli-13r hood | active |
+| [research.bob-cli-13r.gem](../bbugyi200.athena.research.bob-cli-13r.gem/README.md) | research.bob-cli-13r hood | completed |
 | [research.bob-cli-13r.image](../bbugyi200.athena.research.bob-cli-13r.image/README.md) | research.bob-cli-13r hood | waiting |
 | [research.bob-cli-13r.linker](../bbugyi200.athena.research.bob-cli-13r.linker/README.md) | research.bob-cli-13r hood | waiting |
 | [research.bob-cli-13r.plan](../bbugyi200.athena.research.bob-cli-13r.plan/README.md) | research.bob-cli-13r hood | waiting |
