@@ -36,7 +36,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-13q](bbugyi200.athena.bob-cli-13q.md) (session · 4) | ancestor | completed 4 |
 | [bob-cli-13q.1.1](../agents/bbugyi200.athena.bob-cli-13q.1.1/README.md) | bob-cli-13q.1 hood | completed |
 | [bob-cli-13q.1.10](../agents/bbugyi200.athena.bob-cli-13q.1.10/README.md) | bob-cli-13q.1 hood | completed |
-| [bob-cli-13q.1.11](../agents/bbugyi200.athena.bob-cli-13q.1.11/README.md) | bob-cli-13q.1 hood | waiting |
+| [bob-cli-13q.1.11](../agents/bbugyi200.athena.bob-cli-13q.1.11/README.md) | bob-cli-13q.1 hood | completed |
 | [bob-cli-13q.1.12](../agents/bbugyi200.athena.bob-cli-13q.1.12/README.md) | bob-cli-13q.1 hood | waiting |
 | [bob-cli-13q.1.2](../agents/bbugyi200.athena.bob-cli-13q.1.2/README.md) | bob-cli-13q.1 hood | completed |
 | [bob-cli-13q.1.3](../agents/bbugyi200.athena.bob-cli-13q.1.3/README.md) | bob-cli-13q.1 hood | completed |
