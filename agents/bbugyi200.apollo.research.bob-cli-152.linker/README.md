@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research.bob-cli-152](../../users/bbugyi200/machines/apollo/hoods/research.bob-cli-152/README.md) / research.bob-cli-152.linker
 
-**Global name:** `bbugyi200.apollo.research.bob-cli-152.linker` · **State:** waiting · **Source run:** `run-98d1b071d782dacf72c978a85d04a5e7`
+**Global name:** `bbugyi200.apollo.research.bob-cli-152.linker` · **State:** completed · **Source run:** `run-98d1b071d782dacf72c978a85d04a5e7`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research.bob-cli-152
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261223132347
+- Timing: 2026-12-23T19:34:41.312019+00:00 → 2026-12-23T19:40:31.910382+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/transfer\_tasks\_into\_notes/transfer\_tasks\_into\_notes.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261223132347/transfer\_tasks\_into\_notes… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/transfer_tasks_into_notes/transfer_tasks_into_notes.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261223132347/transfer_tasks_into_notes-6f534324085f.md
+  ref: file:explicit:1be3355dafcdea208cf578b9
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_12/sase/repos/research/202612/transfer_tasks_into_notes/transfer_tasks_into_notes.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -27,5 +46,5 @@
 | [research.bob-cli-152.gem](../bbugyi200.apollo.research.bob-cli-152.gem/README.md) | research.bob-cli-152 hood | completed |
 | [research.bob-cli-152.grk](../bbugyi200.apollo.research.bob-cli-152.grk/README.md) | research.bob-cli-152 hood | completed |
 | [research.bob-cli-152.image](../bbugyi200.apollo.research.bob-cli-152.image/README.md) | research.bob-cli-152 hood | completed |
-| [research.bob-cli-152.plan](../bbugyi200.apollo.research.bob-cli-152.plan/README.md) | research.bob-cli-152 hood | waiting |
+| [research.bob-cli-152.plan](../../sessions/bbugyi200.apollo.research.bob-cli-152.plan.md) (session · 1) | research.bob-cli-152 hood | active 1 |
 | [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |
