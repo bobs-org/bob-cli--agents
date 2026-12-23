@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-21e35aa72b37ff986779e4d41b92c87b"}
+{"commits":[{"committed_at":1798030253,"sha":"a9c365192ed6d62855a2cda156477230f1ac51ba","subject":"feat(agents): queue dispatch writes on servers for the enrolled machine"}],"schema_version":2,"source_run_id":"run-21e35aa72b37ff986779e4d41b92c87b"}
