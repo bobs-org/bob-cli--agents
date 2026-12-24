@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-fea49e05d4fb673b79debf8354286975"}
+{"commits":[{"committed_at":1798108141,"sha":"a34896292b41d0d81e4152ff3fa01350a503293b","subject":"feat(relations): show label descriptions in capture and warn without one"}],"schema_version":2,"source_run_id":"run-fea49e05d4fb673b79debf8354286975"}
