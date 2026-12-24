@@ -32,5 +32,5 @@
 | [bob-cli-12c](../../sessions/bbugyi200.athena.bob-cli-12c.md) (session · 3) | ancestor | completed 3 |
 | [bob-cli-12c.1.1](../bbugyi200.athena.bob-cli-12c.1.1/README.md) | bob-cli-12c.1 hood | completed |
 | [bob-cli-12c.1.2](../../sessions/bbugyi200.athena.bob-cli-12c.1.2.md) (session · 27) | bob-cli-12c.1 hood | completed 20, failed 7 |
-| [bob-cli-12c.1.land](../bbugyi200.athena.bob-cli-12c.1.land/README.md) | bob-cli-12c.1 hood | waiting |
+| [bob-cli-12c.1.land](../../sessions/bbugyi200.athena.bob-cli-12c.1.land.md) (session · 3) | bob-cli-12c.1 hood | active 2, completed 1 |
 | [bob-cli-12c.](../../users/bbugyi200/machines/athena/hoods/bob-cli-12c/README.md) | ancestor hood | — |

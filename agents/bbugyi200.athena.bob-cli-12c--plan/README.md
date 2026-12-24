@@ -25,5 +25,5 @@
 |---|---|---|
 | [bob-cli-12c.1.1](../bbugyi200.athena.bob-cli-12c.1.1/README.md) | descendant | completed |
 | [bob-cli-12c.1.2](../../sessions/bbugyi200.athena.bob-cli-12c.1.2.md) (session · 27) | descendant | completed 20, failed 7 |
-| [bob-cli-12c.1.3](../../sessions/bbugyi200.athena.bob-cli-12c.1.3.md) (session · 10) | descendant | active 1, completed 6, failed 2, stopped 1 |
-| [bob-cli-12c.1.land](../bbugyi200.athena.bob-cli-12c.1.land/README.md) | descendant | waiting |
+| [bob-cli-12c.1.3](../../sessions/bbugyi200.athena.bob-cli-12c.1.3.md) (session · 11) | descendant | completed 8, failed 2, stopped 1 |
+| [bob-cli-12c.1.land](../../sessions/bbugyi200.athena.bob-cli-12c.1.land.md) (session · 3) | descendant | active 2, completed 1 |
