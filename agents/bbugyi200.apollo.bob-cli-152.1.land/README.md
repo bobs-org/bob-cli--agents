@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-152](../../users/bbugyi200/machines/apollo/hoods/bob-cli-152/README.md) / bob-cli-152.1.land
 
-**Global name:** `bbugyi200.apollo.bob-cli-152.1.land` · **State:** waiting · **Source run:** `run-c6bebd1a0a4a9f2714f02ee91e2c6d93`
+**Global name:** `bbugyi200.apollo.bob-cli-152.1.land` · **State:** completed · **Source run:** `run-c6bebd1a0a4a9f2714f02ee91e2c6d93`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-152
 
@@ -11,12 +11,18 @@
 - Bead: [bob-cli-152.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-152/bob-cli-152.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261223145015
-- Commits: 0
+- Timing: 2026-12-24T18:22:56.536709+00:00 → 2026-12-24T22:20:51.063323+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`4ee816a`](https://github.com/bobs-org/bob-cli/commit/4ee816a061f3bcac06f4cbbbeb0f77c0ffa6dc13) | test(capture): pin the host name in the signed record merge test | 2026-12-24 17:19:18 EST |
 
 ## Neighbors
 
@@ -28,6 +34,6 @@
 | [bob-cli-152.1.4](../bbugyi200.apollo.bob-cli-152.1.4/README.md) | bob-cli-152.1 hood | completed |
 | [bob-cli-152.1.5](../bbugyi200.apollo.bob-cli-152.1.5/README.md) | bob-cli-152.1 hood | completed |
 | [bob-cli-152.1.6](../bbugyi200.apollo.bob-cli-152.1.6/README.md) | bob-cli-152.1 hood | completed |
-| [bob-cli-152.1.7](../../sessions/bbugyi200.apollo.bob-cli-152.1.7.md) (session · 6) | bob-cli-152.1 hood | active 1, completed 4, failed 1 |
+| [bob-cli-152.1.7](../../sessions/bbugyi200.apollo.bob-cli-152.1.7.md) (session · 7) | bob-cli-152.1 hood | completed 6, failed 1 |
 | [bob-cli-152.1.7](../bbugyi200.apollo.bob-cli-152.1.7/README.md) | bob-cli-152.1 hood | waiting |
 | [bob-cli-152.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-152/README.md) | ancestor hood | — |

@@ -1,7 +1,7 @@
+%auto
 #gh:gh_bobs-org__bob-cli
 %id(land, clan=bob-cli-152.1, bead=bob-cli-152.1)
 %model:@xlarge
-%auto
 %w(bob-cli-152.1.1,bob-cli-152.1.2,bob-cli-152.1.3,bob-cli-152.1.4,bob-cli-152.1.5,bob-cli-152.1.6,bob-cli-152.1.7, for_epic=false)
 %w(bead=bob-cli-152.1.1)
 %w(bead=bob-cli-152.1.2)
