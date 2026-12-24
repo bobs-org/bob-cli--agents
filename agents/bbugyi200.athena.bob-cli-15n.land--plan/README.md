@@ -9,6 +9,7 @@
 ## Summary
 
 - Bead: [bob-cli-15n](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-15n/README.md)
+- Epic: [bob-cli-15n.4](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-15n/bob-cli-15n.4.md)
 - Model: opus
 - Provider: claude
 - Timing: 2026-12-24T15:21:28.802232+00:00 → 2026-12-24T15:29:26.523399+00:00
@@ -25,3 +26,5 @@
 | [bob-cli-15n.1](../bbugyi200.athena.bob-cli-15n.1/README.md) | bob-cli-15n hood | completed |
 | [bob-cli-15n.2](../bbugyi200.athena.bob-cli-15n.2/README.md) | bob-cli-15n hood | completed |
 | [bob-cli-15n.3](../../sessions/bbugyi200.athena.bob-cli-15n.3.md) (session · 5) | bob-cli-15n hood | completed 5 |
+| [bob-cli-15n.4.1](../bbugyi200.athena.bob-cli-15n.4.1/README.md) | bob-cli-15n hood | completed |
+| [bob-cli-15n.4.2](../bbugyi200.athena.bob-cli-15n.4.2/README.md) | bob-cli-15n hood | waiting |

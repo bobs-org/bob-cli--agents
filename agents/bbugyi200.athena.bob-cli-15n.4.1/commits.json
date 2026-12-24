@@ -1,0 +1,1 @@
+{"commits":[{"committed_at":1798132788,"sha":"88ffba244c2e08604d7991bf19a2d12c064ae43a","subject":"perf(capture): read each note's structure once per task preview"}],"schema_version":2,"source_run_id":"run-6e0984eda051211e284a174975629c6e"}

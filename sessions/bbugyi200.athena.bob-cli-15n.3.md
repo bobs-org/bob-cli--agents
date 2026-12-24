@@ -35,5 +35,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [bob-cli-15n.1](../agents/bbugyi200.athena.bob-cli-15n.1/README.md) | bob-cli-15n hood | completed |
 | [bob-cli-15n.2](../agents/bbugyi200.athena.bob-cli-15n.2/README.md) | bob-cli-15n hood | completed |
+| [bob-cli-15n.4.1](../agents/bbugyi200.athena.bob-cli-15n.4.1/README.md) | bob-cli-15n hood | completed |
+| [bob-cli-15n.4.2](../agents/bbugyi200.athena.bob-cli-15n.4.2/README.md) | bob-cli-15n hood | waiting |
 | [bob-cli-15n.land](bbugyi200.athena.bob-cli-15n.land.md) (session · 3) | bob-cli-15n hood | active 2, completed 1 |
 | [bob-cli-15n.land](../agents/bbugyi200.athena.bob-cli-15n.land/README.md) | bob-cli-15n hood | waiting |
