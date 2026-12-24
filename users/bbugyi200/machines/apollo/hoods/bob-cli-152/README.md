@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / bob-cli-152
 
-**Global hood:** `bbugyi200.apollo.bob-cli-152` · **Runs:** 8 · **Sessions:** 0 · **States:** active 2, completed 1, waiting 5
+**Global hood:** `bbugyi200.apollo.bob-cli-152` · **Runs:** 8 · **Sessions:** 0 · **States:** active 1, completed 2, waiting 5
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -13,4 +13,4 @@
 | [bob-cli-152.1.5](../../../../../../agents/bbugyi200.apollo.bob-cli-152.1.5/README.md) | waiting | opus / claude | 20261223145012 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-152.1.5/prompt.md) |
 | [bob-cli-152.1.land](../../../../../../agents/bbugyi200.apollo.bob-cli-152.1.land/README.md) | waiting | opus / claude | 20261223145015 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-152.1.land/prompt.md) |
 | [bob-cli-152.1.1](../../../../../../agents/bbugyi200.apollo.bob-cli-152.1.1/README.md) | active | opus / claude | 2026-12-23T19:52:14.795607+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-152.1.1/prompt.md) |
-| [bob-cli-152.1.3](../../../../../../agents/bbugyi200.apollo.bob-cli-152.1.3/README.md) | active | opus / claude | 2026-12-23T23:50:49.208048+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-152.1.3/prompt.md) |
+| [bob-cli-152.1.3](../../../../../../agents/bbugyi200.apollo.bob-cli-152.1.3/README.md) | completed | opus / claude | 2026-12-23T23:50:49.208048+00:00 → 2026-12-24T01:42:50.853739+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-152.1.3/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-152.1.3/chat.md) |
