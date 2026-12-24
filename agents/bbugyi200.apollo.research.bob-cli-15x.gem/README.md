@@ -12,16 +12,35 @@
 - Provider: agy
 - Timing: 2026-12-24T17:29:35.309642+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
 
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/gkeep\_hash\_hash\_agent\_trigger\_\_gem.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261224122644/gkeep\_hash\_hash\_agent\_trigger\_\_gem-01ade81… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/gkeep_hash_hash_agent_trigger__gem.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261224122644/gkeep_hash_hash_agent_trigger__gem-01ade8199810.md
+  ref: file:explicit:dc232e663ba6029af0f9f885
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_17/sase/repos/research/202612/gkeep_hash_hash_agent_trigger__gem.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.bob-cli-15x.cdx](../bbugyi200.apollo.research.bob-cli-15x.cdx/README.md) | research.bob-cli-15x hood | active |
+| [research.bob-cli-15x.cdx](../bbugyi200.apollo.research.bob-cli-15x.cdx/README.md) | research.bob-cli-15x hood | completed |
 | [research.bob-cli-15x.cld](../bbugyi200.apollo.research.bob-cli-15x.cld/README.md) | research.bob-cli-15x hood | completed |
 | [research.bob-cli-15x.final](../bbugyi200.apollo.research.bob-cli-15x.final/README.md) | research.bob-cli-15x hood | waiting |
 | [research.bob-cli-15x.grk](../bbugyi200.apollo.research.bob-cli-15x.grk/README.md) | research.bob-cli-15x hood | completed |

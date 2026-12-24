@@ -753,7 +753,7 @@
 | [research.bob-cli-13l](hoods/research.bob-cli-13l/README.md) | 8 | 0 | completed 7, failed 1 |
 | [research.bob-cli-152](hoods/research.bob-cli-152/README.md) | 8 | 1 | completed 8 |
 | [research.bob-cli-15t](hoods/research.bob-cli-15t/README.md) | 8 | 0 | completed 7, waiting 1 |
-| [research.bob-cli-15x](hoods/research.bob-cli-15x/README.md) | 8 | 0 | active 2, completed 2, waiting 4 |
+| [research.bob-cli-15x](hoods/research.bob-cli-15x/README.md) | 8 | 0 | active 1, completed 3, waiting 4 |
 | [research.c](hoods/research.c/README.md) | 4 | 0 | completed 4 |
 | [research.cdx-10](hoods/research.cdx-10/README.md) | 1 | 0 | completed 1 |
 | [research.cdx-18](hoods/research.cdx-18/README.md) | 1 | 0 | completed 1 |
