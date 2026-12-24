@@ -31,4 +31,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-15n.2](../agents/bbugyi200.athena.bob-cli-15n.2/README.md) | bob-cli-15n hood | completed |
 | [bob-cli-15n.3](bbugyi200.athena.bob-cli-15n.3.md) (session · 5) | bob-cli-15n hood | completed 5 |
 | [bob-cli-15n.4.1](../agents/bbugyi200.athena.bob-cli-15n.4.1/README.md) | bob-cli-15n hood | completed |
-| [bob-cli-15n.4.2](../agents/bbugyi200.athena.bob-cli-15n.4.2/README.md) | bob-cli-15n hood | waiting |
+| [bob-cli-15n.4.2](bbugyi200.athena.bob-cli-15n.4.2.md) (session · 4) | bob-cli-15n hood | active 1, completed 3 |

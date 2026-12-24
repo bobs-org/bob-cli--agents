@@ -29,5 +29,5 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-15n.4.2](../bbugyi200.athena.bob-cli-15n.4.2/README.md) | bob-cli-15n.4 hood | waiting |
+| [bob-cli-15n.4.2](../../sessions/bbugyi200.athena.bob-cli-15n.4.2.md) (session · 4) | bob-cli-15n.4 hood | active 1, completed 3 |
 | [bob-cli-15n.](../../users/bbugyi200/machines/athena/hoods/bob-cli-15n/README.md) | ancestor hood | — |
