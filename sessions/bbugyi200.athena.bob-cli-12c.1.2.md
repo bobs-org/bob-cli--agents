@@ -102,5 +102,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-12c](bbugyi200.athena.bob-cli-12c.md) (session · 3) | ancestor | completed 3 |
 | [bob-cli-12c.1.1](../agents/bbugyi200.athena.bob-cli-12c.1.1/README.md) | bob-cli-12c.1 hood | completed |
 | [bob-cli-12c.1.3](bbugyi200.athena.bob-cli-12c.1.3.md) (session · 11) | bob-cli-12c.1 hood | completed 8, failed 2, stopped 1 |
-| [bob-cli-12c.1.land](bbugyi200.athena.bob-cli-12c.1.land.md) (session · 3) | bob-cli-12c.1 hood | active 2, completed 1 |
+| [bob-cli-12c.1.land](bbugyi200.athena.bob-cli-12c.1.land.md) (session · 3) | bob-cli-12c.1 hood | completed 3 |
 | [bob-cli-12c.](../users/bbugyi200/machines/athena/hoods/bob-cli-12c/README.md) | ancestor hood | — |

@@ -30,4 +30,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-12c.1.1](../agents/bbugyi200.athena.bob-cli-12c.1.1/README.md) | descendant | completed |
 | [bob-cli-12c.1.2](bbugyi200.athena.bob-cli-12c.1.2.md) (session · 27) | descendant | completed 20, failed 7 |
 | [bob-cli-12c.1.3](bbugyi200.athena.bob-cli-12c.1.3.md) (session · 11) | descendant | completed 8, failed 2, stopped 1 |
-| [bob-cli-12c.1.land](bbugyi200.athena.bob-cli-12c.1.land.md) (session · 3) | descendant | active 2, completed 1 |
+| [bob-cli-12c.1.land](bbugyi200.athena.bob-cli-12c.1.land.md) (session · 3) | descendant | completed 3 |

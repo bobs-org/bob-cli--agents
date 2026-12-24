@@ -8,10 +8,10 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-12c` · Members: 3 · Bead: [bob-cli
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-12c.1.land--plan [active]"]
+  n0["bob-cli-12c.1.land--plan [completed]"]
   n1["bob-cli-12c.1.land--gate [completed]"]
   n0 --> n1
-  n2["bob-cli-12c.1.land--code [active]"]
+  n2["bob-cli-12c.1.land--code [completed]"]
   n0 --> n2
 ```
 
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | bob-cli-12c.1.land--plan | active | gpt-6.3-astra / codex | 2026-12-24T01:24:36.867521+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-12c.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-12c.1.land--plan/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-12c.1.land--plan | completed | gpt-6.3-astra / codex | 2026-12-24T01:24:36.867521+00:00 → 2026-12-24T02:32:47.541227+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-12c.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-12c.1.land--plan/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-12c.1.land--gate | completed | gpt-6.3-astra / codex | 2026-12-24T01:45:26.679239+00:00 → 2026-12-24T01:45:36.221677+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-12c.1.land--gate/chat.md) |
-| <a id="member-code"></a>code | bob-cli-12c.1.land--code | active | opus / claude | 2026-12-24T01:46:38.882839+00:00 | 0 | — | — |
+| <a id="member-code"></a>code | bob-cli-12c.1.land--code | completed | opus / claude | 2026-12-24T01:46:38.882839+00:00 → 2026-12-24T02:32:47.541227+00:00 | [1](../agents/bbugyi200.athena.bob-cli-12c.1.land--code/README.md#commits) | — | [Chat](../agents/bbugyi200.athena.bob-cli-12c.1.land--code/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | bob-cli | [`5148ca1`](https://github.com/bobs-org/bob-cli/commit/5148ca1cc9a7ed0b40c2b6e186c2fc84e6dbe2e0) | fix(capture): keep single-slash words as text in record notes | 2026-12-23 21:31:08 EST |
 
 ## Neighbors
 

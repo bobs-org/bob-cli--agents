@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-9299663f9229cda5877601b9f4a45160"}
+{"commits":[{"committed_at":1798079468,"sha":"5148ca1cc9a7ed0b40c2b6e186c2fc84e6dbe2e0","subject":"fix(capture): keep single-slash words as text in record notes"}],"schema_version":2,"source_run_id":"run-9299663f9229cda5877601b9f4a45160"}
