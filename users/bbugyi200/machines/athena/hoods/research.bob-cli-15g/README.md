@@ -2,13 +2,13 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / research.bob-cli-15g
 
-**Global hood:** `bbugyi200.athena.research.bob-cli-15g` · **Runs:** 9 · **Sessions:** 1 · **States:** active 1, completed 7, waiting 1
+**Global hood:** `bbugyi200.athena.research.bob-cli-15g` · **Runs:** 9 · **Sessions:** 1 · **States:** active 1, completed 8
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
 | [research.bob-cli-15g.cld](../../../../../../agents/bbugyi200.athena.research.bob-cli-15g.cld/README.md) | completed | opus / claude | 2026-12-24T01:17:34.940195+00:00 → 2026-12-24T01:30:47.060607+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-15g.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.bob-cli-15g.cld/chat.md) |
 | [research.bob-cli-15g.gem](../../../../../../agents/bbugyi200.athena.research.bob-cli-15g.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-24T01:17:58.718151+00:00 → 2026-12-24T01:32:19.761226+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-15g.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.bob-cli-15g.gem/chat.md) |
-| [research.bob-cli-15g.linker](../../../../../../agents/bbugyi200.athena.research.bob-cli-15g.linker/README.md) | waiting | opus / claude | 20261223201443 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-15g.linker/prompt.md) |
+| [research.bob-cli-15g.linker](../../../../../../agents/bbugyi200.athena.research.bob-cli-15g.linker/README.md) | completed | opus / claude | 2026-12-24T01:55:21.493371+00:00 → 2026-12-24T02:00:34.845822+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-15g.linker/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.bob-cli-15g.linker/chat.md) |
 | [research.bob-cli-15g.plan--gate](../../../../../../sessions/bbugyi200.athena.research.bob-cli-15g.plan.md#member-gate) | active | opus / claude | 2026-12-24T01:57:35.538925+00:00 | 0 | — |
 | [research.bob-cli-15g.grk](../../../../../../agents/bbugyi200.athena.research.bob-cli-15g.grk/README.md) | completed | grok-4.7 / grok | 2026-12-24T01:17:46.373900+00:00 → 2026-12-24T01:33:30.911385+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-15g.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.bob-cli-15g.grk/chat.md) |
 | [research.bob-cli-15g.final](../../../../../../agents/bbugyi200.athena.research.bob-cli-15g.final/README.md) | completed | opus / claude | 2026-12-24T01:33:59.925289+00:00 → 2026-12-24T01:44:41.281742+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-15g.final/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.bob-cli-15g.final/chat.md) |

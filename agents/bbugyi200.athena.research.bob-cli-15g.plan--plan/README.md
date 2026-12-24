@@ -28,5 +28,5 @@
 | [research.bob-cli-15g.gem](../bbugyi200.athena.research.bob-cli-15g.gem/README.md) | research.bob-cli-15g hood | completed |
 | [research.bob-cli-15g.grk](../bbugyi200.athena.research.bob-cli-15g.grk/README.md) | research.bob-cli-15g hood | completed |
 | [research.bob-cli-15g.image](../bbugyi200.athena.research.bob-cli-15g.image/README.md) | research.bob-cli-15g hood | completed |
-| [research.bob-cli-15g.linker](../bbugyi200.athena.research.bob-cli-15g.linker/README.md) | research.bob-cli-15g hood | waiting |
+| [research.bob-cli-15g.linker](../bbugyi200.athena.research.bob-cli-15g.linker/README.md) | research.bob-cli-15g hood | completed |
 | [research.](../../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |
