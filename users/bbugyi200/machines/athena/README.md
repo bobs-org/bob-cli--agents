@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / athena
 
-**Project:** bob-cli · **Hoods:** 886 · **Runs:** 8557
+**Project:** bob-cli · **Hoods:** 887 · **Runs:** 8567
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
@@ -522,8 +522,8 @@
 | [bob-cli-115](hoods/bob-cli-115/README.md) | 3 | 1 | completed 3 |
 | [bob-cli-117](hoods/bob-cli-117/README.md) | 5 | 1 | completed 5 |
 | [bob-cli-11d](hoods/bob-cli-11d/README.md) | 11 | 1 | completed 11 |
-| [bob-cli-11x](hoods/bob-cli-11x/README.md) | 38 | 5 | active 1, completed 34, failed 3 |
-| [bob-cli-11z](hoods/bob-cli-11z/README.md) | 4 | 1 | active 1, completed 3 |
+| [bob-cli-11x](hoods/bob-cli-11x/README.md) | 38 | 5 | completed 34, dismissed 1, failed 3 |
+| [bob-cli-11z](hoods/bob-cli-11z/README.md) | 4 | 1 | completed 4 |
 | [bob-cli-12](hoods/bob-cli-12/README.md) | 3 | 0 | dismissed 3 |
 | [bob-cli-120](hoods/bob-cli-120/README.md) | 3 | 1 | completed 3 |
 | [bob-cli-124](hoods/bob-cli-124/README.md) | 4 | 1 | completed 4 |
@@ -541,6 +541,7 @@
 | [bob-cli-13r](hoods/bob-cli-13r/README.md) | 30 | 4 | completed 28, failed 2 |
 | [bob-cli-15](hoods/bob-cli-15/README.md) | 8 | 0 | completed 6, dismissed 2 |
 | [bob-cli-15e](hoods/bob-cli-15e/README.md) | 9 | 1 | active 1, completed 7, waiting 1 |
+| [bob-cli-15g](hoods/bob-cli-15g/README.md) | 10 | 0 | active 2, completed 1, waiting 7 |
 | [bob-cli-16](hoods/bob-cli-16/README.md) | 4 | 0 | dismissed 4 |
 | [bob-cli-1e](hoods/bob-cli-1e/README.md) | 10 | 3 | active 1, completed 3, dismissed 6 |
 | [bob-cli-1h](hoods/bob-cli-1h/README.md) | 1 | 0 | dismissed 1 |
