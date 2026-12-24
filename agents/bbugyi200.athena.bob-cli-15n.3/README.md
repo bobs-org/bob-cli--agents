@@ -1,28 +1,6 @@
-# Agent: bob-cli-15n.3
+# Moved to sessions/bbugyi200.athena.bob-cli-15n.3.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-15n](../../users/bbugyi200/machines/athena/hoods/bob-cli-15n/README.md) / bob-cli-15n.3
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.athena.bob-cli-15n.3` · **State:** waiting · **Source run:** `run-3ae31166e8c205b7bd652b2ca4f15d33`
-
-**Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-15n
-
-## Summary
-
-- Bead: [bob-cli-15n.3](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-15n/bob-cli-15n.3.md)
-- Epic: [bob-cli-15n](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-15n/README.md)
-- Model: opus
-- Provider: claude
-- Timing: 20261223223520
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [bob-cli-15n.1](../bbugyi200.athena.bob-cli-15n.1/README.md) | bob-cli-15n hood | completed |
-| [bob-cli-15n.2](../bbugyi200.athena.bob-cli-15n.2/README.md) | bob-cli-15n hood | completed |
-| [bob-cli-15n.land](../bbugyi200.athena.bob-cli-15n.land/README.md) | bob-cli-15n hood | waiting |
+Session page: [`sessions/bbugyi200.athena.bob-cli-15n.3.md`](../../sessions/bbugyi200.athena.bob-cli-15n.3.md).
+First turn: [`agents/bbugyi200.athena.bob-cli-15n.3--plan/README.md`](../bbugyi200.athena.bob-cli-15n.3--plan/README.md).

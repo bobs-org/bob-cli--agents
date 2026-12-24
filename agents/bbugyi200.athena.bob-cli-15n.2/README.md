@@ -30,5 +30,5 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-15n.1](../bbugyi200.athena.bob-cli-15n.1/README.md) | bob-cli-15n hood | completed |
-| [bob-cli-15n.3](../bbugyi200.athena.bob-cli-15n.3/README.md) | bob-cli-15n hood | waiting |
+| [bob-cli-15n.3](../../sessions/bbugyi200.athena.bob-cli-15n.3.md) (session · 4) | bob-cli-15n hood | active 1, completed 3 |
 | [bob-cli-15n.land](../bbugyi200.athena.bob-cli-15n.land/README.md) | bob-cli-15n hood | waiting |
