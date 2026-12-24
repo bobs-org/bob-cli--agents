@@ -21,10 +21,10 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.bob-cli-15m.cdx](../bbugyi200.athena.research.bob-cli-15m.cdx/README.md) | research.bob-cli-15m hood | active |
+| [research.bob-cli-15m.cdx](../bbugyi200.athena.research.bob-cli-15m.cdx/README.md) | research.bob-cli-15m hood | completed |
 | [research.bob-cli-15m.cld](../bbugyi200.athena.research.bob-cli-15m.cld/README.md) | research.bob-cli-15m hood | completed |
-| [research.bob-cli-15m.gem](../bbugyi200.athena.research.bob-cli-15m.gem/README.md) | research.bob-cli-15m hood | active |
-| [research.bob-cli-15m.grk](../bbugyi200.athena.research.bob-cli-15m.grk/README.md) | research.bob-cli-15m hood | active |
+| [research.bob-cli-15m.gem](../bbugyi200.athena.research.bob-cli-15m.gem/README.md) | research.bob-cli-15m hood | completed |
+| [research.bob-cli-15m.grk](../bbugyi200.athena.research.bob-cli-15m.grk/README.md) | research.bob-cli-15m hood | completed |
 | [research.bob-cli-15m.image](../bbugyi200.athena.research.bob-cli-15m.image/README.md) | research.bob-cli-15m hood | waiting |
 | [research.bob-cli-15m.linker](../bbugyi200.athena.research.bob-cli-15m.linker/README.md) | research.bob-cli-15m hood | waiting |
 | [research.bob-cli-15m.plan](../bbugyi200.athena.research.bob-cli-15m.plan/README.md) | research.bob-cli-15m hood | waiting |

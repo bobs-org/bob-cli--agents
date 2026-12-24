@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research.bob-cli-15m](../../users/bbugyi200/machines/athena/hoods/research.bob-cli-15m/README.md) / research.bob-cli-15m.cdx
 
-**Global name:** `bbugyi200.athena.research.bob-cli-15m.cdx` · **State:** active · **Source run:** `run-ede1588d720c20039ac4d23165c01073`
+**Global name:** `bbugyi200.athena.research.bob-cli-15m.cdx` · **State:** completed · **Source run:** `run-ede1588d720c20039ac4d23165c01073`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** research.bob-cli-15m
 
@@ -10,13 +10,13 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-24T03:06:24.468266+00:00
+- Timing: 2026-12-24T03:06:24.468266+00:00 → 2026-12-24T03:18:04.609300+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -42,8 +42,8 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [research.bob-cli-15m.cld](../bbugyi200.athena.research.bob-cli-15m.cld/README.md) | research.bob-cli-15m hood | completed |
 | [research.bob-cli-15m.final](../bbugyi200.athena.research.bob-cli-15m.final/README.md) | research.bob-cli-15m hood | waiting |
-| [research.bob-cli-15m.gem](../bbugyi200.athena.research.bob-cli-15m.gem/README.md) | research.bob-cli-15m hood | active |
-| [research.bob-cli-15m.grk](../bbugyi200.athena.research.bob-cli-15m.grk/README.md) | research.bob-cli-15m hood | active |
+| [research.bob-cli-15m.gem](../bbugyi200.athena.research.bob-cli-15m.gem/README.md) | research.bob-cli-15m hood | completed |
+| [research.bob-cli-15m.grk](../bbugyi200.athena.research.bob-cli-15m.grk/README.md) | research.bob-cli-15m hood | completed |
 | [research.bob-cli-15m.image](../bbugyi200.athena.research.bob-cli-15m.image/README.md) | research.bob-cli-15m hood | waiting |
 | [research.bob-cli-15m.linker](../bbugyi200.athena.research.bob-cli-15m.linker/README.md) | research.bob-cli-15m hood | waiting |
 | [research.bob-cli-15m.plan](../bbugyi200.athena.research.bob-cli-15m.plan/README.md) | research.bob-cli-15m hood | waiting |
