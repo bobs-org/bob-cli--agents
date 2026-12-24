@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-15t](../../users/bbugyi200/machines/apollo/hoods/bob-cli-15t/README.md) / bob-cli-15t.1.5
 
-**Global name:** `bbugyi200.apollo.bob-cli-15t.1.5` · **State:** waiting · **Source run:** `run-51ef3f158cefccb4bef05c1c167d66f7`
+**Global name:** `bbugyi200.apollo.bob-cli-15t.1.5` · **State:** completed · **Source run:** `run-51ef3f158cefccb4bef05c1c167d66f7`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-15t
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-15t.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-15t/bob-cli-15t.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261224111907
-- Commits: 0
+- Timing: 2026-12-24T20:19:45.435800+00:00 → 2026-12-24T21:26:10.227266+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`6eaea56`](https://github.com/bobs-org/bob-cli/commit/6eaea565c96f42b41ac2852336982c402b330cc4) | docs(plan): document the dash.md REVIEW edits and record the lane decision | 2026-12-24 16:23:03 EST |
 
 ## Neighbors
 
