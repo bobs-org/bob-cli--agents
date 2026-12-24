@@ -25,7 +25,7 @@ flowchart TD
   n0 --> n7
   n8["bob-cli-13e--mon-0 [failed]"]
   n0 --> n8
-  n9["bob-cli-13e--mon-2 [active]"]
+  n9["bob-cli-13e--mon-2 [completed]"]
   n0 --> n9
 ```
 
@@ -42,4 +42,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-2"></a>2 | bob-cli-13e--2 | completed | opus / claude | 2026-12-23T06:19:51.234504+00:00 → 2026-12-23T06:57:08.294028+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-13e--2/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-13e--2/chat.md) |
 | <a id="member-code"></a>code | bob-cli-13e--code | completed | opus / claude | 2026-12-22T19:22:18.249937+00:00 → 2026-12-22T19:54:57.499221+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-13e--code/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-13e--code/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | bob-cli-13e--mon-0 | failed | opus / claude | 2026-12-22T21:08:25.965327+00:00 → 2026-12-23T06:17:53.653609+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-13e--mon-0/chat.md) |
-| <a id="member-mon-2"></a>mon-2 | bob-cli-13e--mon-2 | active | opus / claude | 2026-12-23T08:29:39.934129+00:00 | 0 | — | — |
+| <a id="member-mon-2"></a>mon-2 | bob-cli-13e--mon-2 | completed | opus / claude | 2026-12-23T08:29:39.934129+00:00 → 2026-12-23T08:45:42.850740+00:00 | 0 | — | — |
