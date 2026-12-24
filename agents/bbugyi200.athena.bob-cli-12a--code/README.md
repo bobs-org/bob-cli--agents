@@ -22,4 +22,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`7195231`](https://github.com/bobs-org/bob-cli/commit/7195231df05a7171b3b90e52537e526ac7ec73a3) | feat(install): download CI-built bob on Apple silicon Macs | 2026-12-21 23:23:20 EST |
+| — | `7195231` | feat(install): download CI-built bob on Apple silicon Macs | 2026-12-21 23:23:20 EST |

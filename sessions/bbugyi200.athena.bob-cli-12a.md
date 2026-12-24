@@ -19,7 +19,7 @@ flowchart TD
   n0 --> n4
   n5["bob-cli-12a--mon [failed]"]
   n0 --> n5
-  n6["bob-cli-12a--mon-0 [active]"]
+  n6["bob-cli-12a--mon-0 [completed]"]
   n0 --> n6
 ```
 
@@ -33,11 +33,11 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-review"></a>review | bob-cli-12a--review | completed | gpt-6.3-astra / codex | 2026-12-22T03:11:00.878849+00:00 → 2026-12-22T03:19:02.412692+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-12a--review/chat.md) |
 | <a id="member-code"></a>code | bob-cli-12a--code | completed | opus / claude | 2026-12-22T03:28:55.276868+00:00 → 2026-12-22T04:23:50.793085+00:00 | [1](../agents/bbugyi200.athena.bob-cli-12a--code/README.md#commits) | [Prompt](../agents/bbugyi200.athena.bob-cli-12a--code/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-12a--code/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-12a--mon | failed | opus / claude | 2026-12-22T04:22:39.798691+00:00 → 2026-12-22T04:40:23.929624+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-12a--mon/chat.md) |
-| <a id="member-mon-0"></a>mon-0 | bob-cli-12a--mon-0 | active | opus / claude | 2026-12-22T04:57:52.454054+00:00 | 0 | — | — |
+| <a id="member-mon-0"></a>mon-0 | bob-cli-12a--mon-0 | completed | opus / claude | 2026-12-22T04:57:52.454054+00:00 → 2026-12-22T05:18:56.191644+00:00 | 0 | — | — |
 
 ## Commits
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | bob-cli | [`7195231`](https://github.com/bobs-org/bob-cli/commit/7195231df05a7171b3b90e52537e526ac7ec73a3) | feat(install): download CI-built bob on Apple silicon Macs | 2026-12-21 23:23:20 EST |
-| 1 | bob-cli | [`4a6ae8c`](https://github.com/bobs-org/bob-cli/commit/4a6ae8c52da0556dc6f7e489834ab7143601938d) | ci(mac-build): retry builds that never got a macOS runner | 2026-12-21 23:58:27 EST |
+| code | — | `7195231` | feat(install): download CI-built bob on Apple silicon Macs | 2026-12-21 23:23:20 EST |
+| 1 | — | `4a6ae8c` | ci(mac-build): retry builds that never got a macOS runner | 2026-12-21 23:58:27 EST |

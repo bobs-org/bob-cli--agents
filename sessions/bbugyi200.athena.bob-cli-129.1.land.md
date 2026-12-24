@@ -21,7 +21,7 @@ flowchart TD
   n0 --> n5
   n6["bob-cli-129.1.land--mon-0 [failed]"]
   n0 --> n6
-  n7["bob-cli-129.1.land--mon-2 [active]"]
+  n7["bob-cli-129.1.land--mon-2 [dismissed]"]
   n0 --> n7
   n8["bob-cli-129.1.land--1 [completed]"]
   n0 --> n8
@@ -44,7 +44,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-3"></a>3 | bob-cli-129.1.land--3 | completed | opus / claude | 2026-12-22T23:45:34.664099+00:00 → 2026-12-22T23:51:16.960545+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-129.1.land--3/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-129.1.land--3/chat.md) |
 | <a id="member-mon-1"></a>mon-1 | bob-cli-129.1.land--mon-1 | completed | opus / claude | 2026-12-22T18:13:07.881104+00:00 → 2026-12-22T23:45:34.714398+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-129.1.land--mon-1/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | bob-cli-129.1.land--mon-0 | failed | opus / claude | 2026-12-22T16:21:40.917524+00:00 → 2026-12-22T18:01:35.222926+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-129.1.land--mon-0/chat.md) |
-| <a id="member-mon-2"></a>mon-2 | bob-cli-129.1.land--mon-2 | active | opus / claude | 2026-12-23T00:01:21.621253+00:00 | 0 | — | — |
+| <a id="member-mon-2"></a>mon-2 | bob-cli-129.1.land--mon-2 | dismissed | opus / claude | 2026-12-22T19:01:21.621253 → 2026-12-22T22:29:02.046531 | 0 | — | — |
 | <a id="member-1"></a>1 | bob-cli-129.1.land--1 | completed | opus / claude | 2026-12-22T16:18:56.792696+00:00 → 2026-12-22T16:22:11.590925+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-129.1.land--1/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-129.1.land--1/chat.md) |
 | <a id="member-gate-0"></a>gate-0 | bob-cli-129.1.land--gate-0 | completed | opus / claude | 2026-12-22T23:53:32.582852+00:00 → 2026-12-22T23:53:57.676880+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-129.1.land--gate-0/chat.md) |
 | <a id="member-4"></a>4 | bob-cli-129.1.land--4 | completed | opus / claude | 2026-12-22T23:54:50.967503+00:00 → 2026-12-23T00:02:40.298062+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-129.1.land--4/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-129.1.land--4/chat.md) |

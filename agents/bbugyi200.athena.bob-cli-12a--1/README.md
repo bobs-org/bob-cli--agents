@@ -22,4 +22,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`4a6ae8c`](https://github.com/bobs-org/bob-cli/commit/4a6ae8c52da0556dc6f7e489834ab7143601938d) | ci(mac-build): retry builds that never got a macOS runner | 2026-12-21 23:58:27 EST |
+| — | `4a6ae8c` | ci(mac-build): retry builds that never got a macOS runner | 2026-12-21 23:58:27 EST |

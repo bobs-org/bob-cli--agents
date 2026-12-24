@@ -51,4 +51,4 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [bob-cli-129.1.2](../agents/bbugyi200.athena.bob-cli-129.1.2/README.md) | descendant | completed |
 | [bob-cli-129.1.3](bbugyi200.athena.bob-cli-129.1.3.md) (session · 15) | descendant | completed 10, failed 5 |
 | [bob-cli-129.1.4](../agents/bbugyi200.athena.bob-cli-129.1.4/README.md) | descendant | completed |
-| [bob-cli-129.1.land](bbugyi200.athena.bob-cli-129.1.land.md) (session · 12) | descendant | active 1, completed 9, failed 2 |
+| [bob-cli-129.1.land](bbugyi200.athena.bob-cli-129.1.land.md) (session · 12) | descendant | completed 9, dismissed 1, failed 2 |
