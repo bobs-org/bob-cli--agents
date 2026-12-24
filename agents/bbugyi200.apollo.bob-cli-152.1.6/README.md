@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-152](../../users/bbugyi200/machines/apollo/hoods/bob-cli-152/README.md) / bob-cli-152.1.6
 
-**Global name:** `bbugyi200.apollo.bob-cli-152.1.6` · **State:** waiting · **Source run:** `run-348834deb599b757ed70a9b9f67a02cd`
+**Global name:** `bbugyi200.apollo.bob-cli-152.1.6` · **State:** completed · **Source run:** `run-348834deb599b757ed70a9b9f67a02cd`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-152
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-152.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-152/bob-cli-152.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261223145013
-- Commits: 0
+- Timing: 2026-12-24T09:34:40.123444+00:00 → 2026-12-24T12:50:56.247263+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`72f190e`](https://github.com/bobs-org/bob-cli/commit/72f190ee6feca7acd74a15add30b579607f97456) | feat(capture): say in each \`\>\` completion row what choosing it will do | 2026-12-24 07:49:52 EST |
 
 ## Neighbors
 

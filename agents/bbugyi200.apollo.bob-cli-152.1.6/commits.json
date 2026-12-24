@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-348834deb599b757ed70a9b9f67a02cd"}
+{"commits":[{"committed_at":1798116592,"sha":"72f190ee6feca7acd74a15add30b579607f97456","subject":"feat(capture): say in each `>` completion row what choosing it will do"}],"schema_version":2,"source_run_id":"run-348834deb599b757ed70a9b9f67a02cd"}
