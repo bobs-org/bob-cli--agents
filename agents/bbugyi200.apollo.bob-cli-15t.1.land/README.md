@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-15t](../../users/bbugyi200/machines/apollo/hoods/bob-cli-15t/README.md) / bob-cli-15t.1.land
 
-**Global name:** `bbugyi200.apollo.bob-cli-15t.1.land` · **State:** waiting · **Source run:** `run-7b80d1bd8405be8d0d450539e55cf02c`
+**Global name:** `bbugyi200.apollo.bob-cli-15t.1.land` · **State:** completed · **Source run:** `run-7b80d1bd8405be8d0d450539e55cf02c`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-15t
 
@@ -11,12 +11,18 @@
 - Bead: [bob-cli-15t.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-15t/bob-cli-15t.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261224111908
-- Commits: 0
+- Timing: 2026-12-24T21:26:43.199775+00:00 → 2026-12-24T23:01:49.055424+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`317e400`](https://github.com/bobs-org/bob-cli/commit/317e400e5553c9346acdb5d173d2e2e87816ebb7) | fix(ready)!: split returned tasks out of pending in \`bob ready NOTE\` | 2026-12-24 18:00:26 EST |
 
 ## Neighbors
 

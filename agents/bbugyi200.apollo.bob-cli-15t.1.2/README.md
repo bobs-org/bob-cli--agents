@@ -27,5 +27,5 @@
 | [bob-cli-15t.1.3](../bbugyi200.apollo.bob-cli-15t.1.3/README.md) | bob-cli-15t.1 hood | completed |
 | [bob-cli-15t.1.4](../bbugyi200.apollo.bob-cli-15t.1.4/README.md) | bob-cli-15t.1 hood | completed |
 | [bob-cli-15t.1.5](../bbugyi200.apollo.bob-cli-15t.1.5/README.md) | bob-cli-15t.1 hood | completed |
-| [bob-cli-15t.1.land](../bbugyi200.apollo.bob-cli-15t.1.land/README.md) | bob-cli-15t.1 hood | waiting |
+| [bob-cli-15t.1.land](../bbugyi200.apollo.bob-cli-15t.1.land/README.md) | bob-cli-15t.1 hood | completed |
 | [bob-cli-15t.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-15t/README.md) | ancestor hood | — |
