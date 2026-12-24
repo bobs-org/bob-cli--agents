@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-15g](../../users/bbugyi200/machines/athena/hoods/bob-cli-15g/README.md) / bob-cli-15g.1.8
 
-**Global name:** `bbugyi200.athena.bob-cli-15g.1.8` · **State:** waiting · **Source run:** `run-ec692385e6db894770d2889ba50e73c9`
+**Global name:** `bbugyi200.athena.bob-cli-15g.1.8` · **State:** completed · **Source run:** `run-ec692385e6db894770d2889ba50e73c9`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-15g
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-15g.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-15g/bob-cli-15g.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261223211026
-- Commits: 0
+- Timing: 2026-12-24T11:21:52.476662+00:00 → 2026-12-24T12:04:38.644952+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`f354f4a`](https://github.com/bobs-org/bob-cli/commit/f354f4a1e5e3b8683892fdca67784612b07c38dc) | fix(vault-sync): settle Keep import records that two machines finished | 2026-12-24 07:03:58 EST |
 
 ## Neighbors
 
