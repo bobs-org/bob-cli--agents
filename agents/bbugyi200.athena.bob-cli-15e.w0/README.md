@@ -21,4 +21,4 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-15e](../../sessions/bbugyi200.athena.bob-cli-15e.md) (session · 8) | ancestor | active 1, completed 7 |
+| [bob-cli-15e](../../sessions/bbugyi200.athena.bob-cli-15e.md) (session · 8) | ancestor | completed 8 |
