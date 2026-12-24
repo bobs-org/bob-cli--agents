@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-152](../../users/bbugyi200/machines/apollo/hoods/bob-cli-152/README.md) / bob-cli-152.1.1
 
-**Global name:** `bbugyi200.apollo.bob-cli-152.1.1` · **State:** active · **Source run:** `run-d3edc95d56e151f171c4a840f87a708e`
+**Global name:** `bbugyi200.apollo.bob-cli-152.1.1` · **State:** completed · **Source run:** `run-d3edc95d56e151f171c4a840f87a708e`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-152
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-152.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-152/bob-cli-152.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-23T19:52:14.795607+00:00
-- Commits: 0
+- Timing: 2026-12-23T19:52:14.795607+00:00 → 2026-12-24T03:55:52.475678+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`12bc8bb`](https://github.com/bobs-org/bob-cli/commit/12bc8bb5aaa78bb0f9b14b64c8bed1b8c7717810) | fix(capture)!: treat every \`\>\` line as a transfer | 2026-12-23 22:55:07 EST |
 
 ## Neighbors
 
