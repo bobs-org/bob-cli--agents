@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-11z` · Members: 4 · Bead: [bob-cli
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-11z--esc_2288998b [active]"]
+  n0["bob-cli-11z--esc_2288998b [completed]"]
   n1["bob-cli-11z--code [completed]"]
   n0 --> n1
   n2["bob-cli-11z--plan [completed]"]
@@ -21,7 +21,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-esc_2288998b"></a>esc\_2288998b | bob-cli-11z--esc\_2288998b | active | opus / claude | 2026-12-21T18:00:54.740792+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-11z--esc_2288998b/prompt.md) | — |
+| <a id="member-esc_2288998b"></a>esc\_2288998b | bob-cli-11z--esc\_2288998b | completed | opus / claude | 2026-12-21T18:00:54.740792+00:00 → 2026-12-21T19:11:57.961956+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-11z--esc_2288998b/prompt.md) | — |
 | <a id="member-code"></a>code | bob-cli-11z--code | completed | muse-spark-1.3-contributor / muse | 2026-12-21T16:50:47.249669+00:00 → 2026-12-21T17:50:47.663010+00:00 | [1](../agents/bbugyi200.athena.bob-cli-11z--code/README.md#commits) | [Prompt](../agents/bbugyi200.athena.bob-cli-11z--code/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-11z--code/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-11z--plan | completed | gpt-6.3-astra / codex | 2026-12-21T16:44:06.784606+00:00 → 2026-12-21T16:47:45.776383+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-11z--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-11z--plan/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-11z--gate | completed | gpt-6.3-astra / codex | 2026-12-21T16:49:14.400851+00:00 → 2026-12-21T16:50:10.321634+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-11z--gate/chat.md) |
@@ -30,4 +30,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | bob-cli | [`8683af7`](https://github.com/bobs-org/bob-cli/commit/8683af735629652259a2c736228df129f64e32a3) | docs(refs): show Command-/? for Ref Panel shortcut | 2026-12-21 12:49:47 EST |
+| code | — | `8683af7` | docs(refs): show Command-/? for Ref Panel shortcut | 2026-12-21 12:49:47 EST |

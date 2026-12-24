@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 1 | bob-cli | [`3f8c093`](https://github.com/bobs-org/bob-cli/commit/3f8c0935b1fcc0a6e817149830512df6c33869af) | feat(capture)!: resolve forward draft-local edges in Pass 2 | 2026-12-21 18:40:04 EST |
+| 1 | — | `3f8c093` | feat(capture)!: resolve forward draft-local edges in Pass 2 | 2026-12-21 18:40:04 EST |
 
 ## Neighbors
 
@@ -39,7 +39,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-11x.4](../agents/bbugyi200.athena.bob-cli-11x.4/README.md) | bob-cli-11x hood | completed |
 | [bob-cli-11x.5](../agents/bbugyi200.athena.bob-cli-11x.5/README.md) | bob-cli-11x hood | completed |
 | [bob-cli-11x.7](bbugyi200.athena.bob-cli-11x.7.md) (session · 15) | bob-cli-11x hood | completed 12, failed 3 |
-| [bob-cli-11x.8](bbugyi200.athena.bob-cli-11x.8.md) (session · 3) | bob-cli-11x hood | active 1, completed 2 |
+| [bob-cli-11x.8](bbugyi200.athena.bob-cli-11x.8.md) (session · 3) | bob-cli-11x hood | completed 2, dismissed 1 |
 | [bob-cli-11x.8.1.1](../agents/bbugyi200.athena.bob-cli-11x.8.1.1/README.md) | bob-cli-11x hood | completed |
 | [bob-cli-11x.8.1.2](../agents/bbugyi200.athena.bob-cli-11x.8.1.2/README.md) | bob-cli-11x hood | completed |
 | [bob-cli-11x.8.1.3](../agents/bbugyi200.athena.bob-cli-11x.8.1.3/README.md) | bob-cli-11x hood | completed |

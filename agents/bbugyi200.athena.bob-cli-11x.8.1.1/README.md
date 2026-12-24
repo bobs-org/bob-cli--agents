@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`e94d406`](https://github.com/bobs-org/bob-cli/commit/e94d406ed2f66b0663afafe7bad1e626d27499a5) | feat(capture): give project task rows their own relationship modifiers | 2026-12-21 20:24:22 EST |
+| — | `e94d406` | feat(capture): give project task rows their own relationship modifiers | 2026-12-21 20:24:22 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-11x.8](../../sessions/bbugyi200.athena.bob-cli-11x.8.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-11x.8](../../sessions/bbugyi200.athena.bob-cli-11x.8.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [bob-cli-11x.8.1.2](../bbugyi200.athena.bob-cli-11x.8.1.2/README.md) | bob-cli-11x.8.1 hood | completed |
 | [bob-cli-11x.8.1.3](../bbugyi200.athena.bob-cli-11x.8.1.3/README.md) | bob-cli-11x.8.1 hood | completed |
 | [bob-cli-11x.8.1.4](../bbugyi200.athena.bob-cli-11x.8.1.4/README.md) | bob-cli-11x.8.1 hood | completed |

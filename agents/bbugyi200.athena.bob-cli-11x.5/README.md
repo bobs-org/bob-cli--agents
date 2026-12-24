@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`f20b648`](https://github.com/bobs-org/bob-cli/commit/f20b648b08309465a0b4ccd6cdb90205c91dd3ef) | feat(capture): add draft-aware completion candidates | 2026-12-21 16:13:17 EST |
+| — | `f20b648` | feat(capture): add draft-aware completion candidates | 2026-12-21 16:13:17 EST |
 
 ## Neighbors
 
@@ -35,7 +35,7 @@
 | [bob-cli-11x.4](../bbugyi200.athena.bob-cli-11x.4/README.md) | bob-cli-11x hood | completed |
 | [bob-cli-11x.6](../../sessions/bbugyi200.athena.bob-cli-11x.6.md) (session · 3) | bob-cli-11x hood | completed 3 |
 | [bob-cli-11x.7](../../sessions/bbugyi200.athena.bob-cli-11x.7.md) (session · 15) | bob-cli-11x hood | completed 12, failed 3 |
-| [bob-cli-11x.8](../../sessions/bbugyi200.athena.bob-cli-11x.8.md) (session · 3) | bob-cli-11x hood | active 1, completed 2 |
+| [bob-cli-11x.8](../../sessions/bbugyi200.athena.bob-cli-11x.8.md) (session · 3) | bob-cli-11x hood | completed 2, dismissed 1 |
 | [bob-cli-11x.8.1.1](../bbugyi200.athena.bob-cli-11x.8.1.1/README.md) | bob-cli-11x hood | completed |
 | [bob-cli-11x.8.1.2](../bbugyi200.athena.bob-cli-11x.8.1.2/README.md) | bob-cli-11x hood | completed |
 | [bob-cli-11x.8.1.3](../bbugyi200.athena.bob-cli-11x.8.1.3/README.md) | bob-cli-11x hood | completed |

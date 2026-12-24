@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`9e69e91`](https://github.com/bobs-org/bob-cli/commit/9e69e910129d8934d9add11bb39b5d06537cda10) | feat(capture): write dependency edges for project task rows | 2026-12-22 00:02:51 EST |
+| — | `9e69e91` | feat(capture): write dependency edges for project task rows | 2026-12-22 00:02:51 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-11x.8](../../sessions/bbugyi200.athena.bob-cli-11x.8.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-11x.8](../../sessions/bbugyi200.athena.bob-cli-11x.8.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [bob-cli-11x.8.1.1](../bbugyi200.athena.bob-cli-11x.8.1.1/README.md) | bob-cli-11x.8.1 hood | completed |
 | [bob-cli-11x.8.1.2](../bbugyi200.athena.bob-cli-11x.8.1.2/README.md) | bob-cli-11x.8.1 hood | completed |
 | [bob-cli-11x.8.1.4](../bbugyi200.athena.bob-cli-11x.8.1.4/README.md) | bob-cli-11x.8.1 hood | completed |

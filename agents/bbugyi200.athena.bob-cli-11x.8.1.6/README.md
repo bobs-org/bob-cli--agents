@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`70f7281`](https://github.com/bobs-org/bob-cli/commit/70f7281d697ea0ba910fc65c4ee3353d5a141842) | feat(capture): link the tasks of a new project from the pickers | 2026-12-22 05:08:16 EST |
+| — | `70f7281` | feat(capture): link the tasks of a new project from the pickers | 2026-12-22 05:08:16 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-11x.8](../../sessions/bbugyi200.athena.bob-cli-11x.8.md) (session · 3) | ancestor | active 1, completed 2 |
+| [bob-cli-11x.8](../../sessions/bbugyi200.athena.bob-cli-11x.8.md) (session · 3) | ancestor | completed 2, dismissed 1 |
 | [bob-cli-11x.8.1.1](../bbugyi200.athena.bob-cli-11x.8.1.1/README.md) | bob-cli-11x.8.1 hood | completed |
 | [bob-cli-11x.8.1.2](../bbugyi200.athena.bob-cli-11x.8.1.2/README.md) | bob-cli-11x.8.1 hood | completed |
 | [bob-cli-11x.8.1.3](../bbugyi200.athena.bob-cli-11x.8.1.3/README.md) | bob-cli-11x.8.1 hood | completed |

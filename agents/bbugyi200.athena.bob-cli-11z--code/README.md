@@ -22,4 +22,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`8683af7`](https://github.com/bobs-org/bob-cli/commit/8683af735629652259a2c736228df129f64e32a3) | docs(refs): show Command-/? for Ref Panel shortcut | 2026-12-21 12:49:47 EST |
+| — | `8683af7` | docs(refs): show Command-/? for Ref Panel shortcut | 2026-12-21 12:49:47 EST |
