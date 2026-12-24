@@ -45,6 +45,6 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.bob-cli-15x.final](../bbugyi200.apollo.research.bob-cli-15x.final/README.md) | research.bob-cli-15x hood | completed |
 | [research.bob-cli-15x.grk](../bbugyi200.apollo.research.bob-cli-15x.grk/README.md) | research.bob-cli-15x hood | completed |
 | [research.bob-cli-15x.image](../bbugyi200.apollo.research.bob-cli-15x.image/README.md) | research.bob-cli-15x hood | completed |
-| [research.bob-cli-15x.linker](../bbugyi200.apollo.research.bob-cli-15x.linker/README.md) | research.bob-cli-15x hood | waiting |
-| [research.bob-cli-15x.plan](../../sessions/bbugyi200.apollo.research.bob-cli-15x.plan.md) (session · 2) | research.bob-cli-15x hood | active 2 |
+| [research.bob-cli-15x.linker](../bbugyi200.apollo.research.bob-cli-15x.linker/README.md) | research.bob-cli-15x hood | completed |
+| [research.bob-cli-15x.plan](../../sessions/bbugyi200.apollo.research.bob-cli-15x.plan.md) (session · 2) | research.bob-cli-15x hood | active 1, completed 1 |
 | [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |

@@ -24,5 +24,5 @@
 | [research.bob-cli-15x.gem](../bbugyi200.apollo.research.bob-cli-15x.gem/README.md) | research.bob-cli-15x hood | completed |
 | [research.bob-cli-15x.grk](../bbugyi200.apollo.research.bob-cli-15x.grk/README.md) | research.bob-cli-15x hood | completed |
 | [research.bob-cli-15x.image](../bbugyi200.apollo.research.bob-cli-15x.image/README.md) | research.bob-cli-15x hood | completed |
-| [research.bob-cli-15x.linker](../bbugyi200.apollo.research.bob-cli-15x.linker/README.md) | research.bob-cli-15x hood | waiting |
+| [research.bob-cli-15x.linker](../bbugyi200.apollo.research.bob-cli-15x.linker/README.md) | research.bob-cli-15x hood | completed |
 | [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |
