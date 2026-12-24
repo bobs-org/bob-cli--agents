@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-ab8b8c8603ce3335b8f81a85eb37b6c5"}
+{"commits":[{"committed_at":1798104806,"sha":"2a46f5689a65c582ddfb79994c0bc879eeac2852","subject":"feat(capture)!: merge tasks into records, notebooks, and prose with `>`"}],"schema_version":2,"source_run_id":"run-ab8b8c8603ce3335b8f81a85eb37b6c5"}
