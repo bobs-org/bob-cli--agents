@@ -31,7 +31,7 @@
 |---|---|---|
 | [bob-cli-15g.1.2](../bbugyi200.athena.bob-cli-15g.1.2/README.md) | bob-cli-15g.1 hood | completed |
 | [bob-cli-15g.1.3](../bbugyi200.athena.bob-cli-15g.1.3/README.md) | bob-cli-15g.1 hood | completed |
-| [bob-cli-15g.1.4](../bbugyi200.athena.bob-cli-15g.1.4/README.md) | bob-cli-15g.1 hood | waiting |
+| [bob-cli-15g.1.4](../bbugyi200.athena.bob-cli-15g.1.4/README.md) | bob-cli-15g.1 hood | completed |
 | [bob-cli-15g.1.5](../bbugyi200.athena.bob-cli-15g.1.5/README.md) | bob-cli-15g.1 hood | waiting |
 | [bob-cli-15g.1.6](../bbugyi200.athena.bob-cli-15g.1.6/README.md) | bob-cli-15g.1 hood | waiting |
 | [bob-cli-15g.1.7](../bbugyi200.athena.bob-cli-15g.1.7/README.md) | bob-cli-15g.1 hood | waiting |
