@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research.bob-cli-15x
 
-**Global hood:** `bbugyi200.apollo.research.bob-cli-15x` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 4, waiting 4
+**Global hood:** `bbugyi200.apollo.research.bob-cli-15x` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 5, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [research.bob-cli-15x.final](../../../../../../agents/bbugyi200.apollo.research.bob-cli-15x.final/README.md) | waiting | opus / claude | 20261224122645 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-15x.final/prompt.md) |
+| [research.bob-cli-15x.final](../../../../../../agents/bbugyi200.apollo.research.bob-cli-15x.final/README.md) | completed | opus / claude | 2026-12-24T17:46:13.219276+00:00 → 2026-12-24T17:58:43.437411+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-15x.final/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.bob-cli-15x.final/chat.md) |
 | [research.bob-cli-15x.plan](../../../../../../agents/bbugyi200.apollo.research.bob-cli-15x.plan/README.md) | waiting | opus / claude | 20261224122648 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-15x.plan/prompt.md) |
 | [research.bob-cli-15x.image](../../../../../../agents/bbugyi200.apollo.research.bob-cli-15x.image/README.md) | waiting | gpt-6.3-astra / codex | 20261224122646 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-15x.image/prompt.md) |
 | [research.bob-cli-15x.linker](../../../../../../agents/bbugyi200.apollo.research.bob-cli-15x.linker/README.md) | waiting | opus / claude | 20261224122647 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-15x.linker/prompt.md) |
