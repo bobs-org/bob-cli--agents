@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-13o](../../users/bbugyi200/machines/athena/hoods/bob-cli-13o/README.md) / [bob-cli-13o.land](../../sessions/bbugyi200.athena.bob-cli-13o.land.md) / bob-cli-13o.land--mon-0
 
-**Global name:** `bbugyi200.athena.bob-cli-13o.land--mon-0` · **State:** active · **Source run:** `run-6b53c9139c7f97c64d31a7334119ecf6`
+**Global name:** `bbugyi200.athena.bob-cli-13o.land--mon-0` · **State:** completed · **Source run:** `run-6b53c9139c7f97c64d31a7334119ecf6`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-13o
 
@@ -11,7 +11,7 @@
 - Bead: [bob-cli-13o](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-13o/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-23T22:49:10.960686+00:00
+- Timing: 2026-12-23T22:49:10.960686+00:00 → 2026-12-23T22:52:46.496243+00:00
 - Commits: 0
 
 ## Neighbors
