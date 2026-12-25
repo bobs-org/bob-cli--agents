@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-16k](../../users/bbugyi200/machines/apollo/hoods/bob-cli-16k/README.md) / bob-cli-16k.1.7
 
-**Global name:** `bbugyi200.apollo.bob-cli-16k.1.7` · **State:** waiting · **Source run:** `run-4de5c096306faaf18577de9a922b81b9`
+**Global name:** `bbugyi200.apollo.bob-cli-16k.1.7` · **State:** completed · **Source run:** `run-4de5c096306faaf18577de9a922b81b9`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-16k
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-16k.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-16k/bob-cli-16k.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261225083017
-- Commits: 0
+- Timing: 2026-12-25T17:16:34.658301+00:00 → 2026-12-25T20:25:37.585739+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`263377a`](https://github.com/bobs-org/bob-cli/commit/263377a620b48e54c366006cb8189176a545327c) | feat(tasks)!: let writers split the lane sections and file waiting agents | 2026-12-25 15:24:43 EST |
 
 ## Neighbors
 
