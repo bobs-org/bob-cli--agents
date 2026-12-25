@@ -35,6 +35,6 @@
 | [bob-cli-16u.1.5](../bbugyi200.athena.bob-cli-16u.1.5/README.md) | bob-cli-16u.1 hood | completed |
 | [bob-cli-16u.1.6](../bbugyi200.athena.bob-cli-16u.1.6/README.md) | bob-cli-16u.1 hood | completed |
 | [bob-cli-16u.1.7](../bbugyi200.athena.bob-cli-16u.1.7/README.md) | bob-cli-16u.1 hood | completed |
-| [bob-cli-16u.1.8](../bbugyi200.athena.bob-cli-16u.1.8/README.md) | bob-cli-16u.1 hood | waiting |
+| [bob-cli-16u.1.8](../bbugyi200.athena.bob-cli-16u.1.8/README.md) | bob-cli-16u.1 hood | completed |
 | [bob-cli-16u.1.land](../bbugyi200.athena.bob-cli-16u.1.land/README.md) | bob-cli-16u.1 hood | waiting |
 | [bob-cli-16u.](../../users/bbugyi200/machines/athena/hoods/bob-cli-16u/README.md) | ancestor hood | — |
