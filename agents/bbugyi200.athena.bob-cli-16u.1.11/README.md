@@ -1,40 +1,6 @@
-# Agent: bob-cli-16u.1.11
+# Moved to sessions/bbugyi200.athena.bob-cli-16u.1.11.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-16u](../../users/bbugyi200/machines/athena/hoods/bob-cli-16u/README.md) / bob-cli-16u.1.11
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.athena.bob-cli-16u.1.11` · **State:** waiting · **Source run:** `run-f4cbcdaf409c752a666b57724c83fd73`
-
-**Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-16u
-
-## Summary
-
-- Bead: [bob-cli-16u.1.11](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-16u/bob-cli-16u.1.11.md)
-- Epic: [bob-cli-16u.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-16u/bob-cli-16u.1.md)
-- Model: opus
-- Provider: claude
-- Timing: 20261225101932
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [bob-cli-16u.1.1](../bbugyi200.athena.bob-cli-16u.1.1/README.md) | bob-cli-16u.1 hood | completed |
-| [bob-cli-16u.1.10](../bbugyi200.athena.bob-cli-16u.1.10/README.md) | bob-cli-16u.1 hood | completed |
-| [bob-cli-16u.1.12](../bbugyi200.athena.bob-cli-16u.1.12/README.md) | bob-cli-16u.1 hood | waiting |
-| [bob-cli-16u.1.13](../bbugyi200.athena.bob-cli-16u.1.13/README.md) | bob-cli-16u.1 hood | completed |
-| [bob-cli-16u.1.14](../bbugyi200.athena.bob-cli-16u.1.14/README.md) | bob-cli-16u.1 hood | waiting |
-| [bob-cli-16u.1.2](../../sessions/bbugyi200.athena.bob-cli-16u.1.2.md) (session · 3) | bob-cli-16u.1 hood | completed 3 |
-| [bob-cli-16u.1.3](../bbugyi200.athena.bob-cli-16u.1.3/README.md) | bob-cli-16u.1 hood | completed |
-| [bob-cli-16u.1.4](../bbugyi200.athena.bob-cli-16u.1.4/README.md) | bob-cli-16u.1 hood | completed |
-| [bob-cli-16u.1.5](../bbugyi200.athena.bob-cli-16u.1.5/README.md) | bob-cli-16u.1 hood | completed |
-| [bob-cli-16u.1.6](../bbugyi200.athena.bob-cli-16u.1.6/README.md) | bob-cli-16u.1 hood | completed |
-| [bob-cli-16u.1.7](../bbugyi200.athena.bob-cli-16u.1.7/README.md) | bob-cli-16u.1 hood | completed |
-| [bob-cli-16u.1.8](../bbugyi200.athena.bob-cli-16u.1.8/README.md) | bob-cli-16u.1 hood | completed |
-| [bob-cli-16u.1.9](../bbugyi200.athena.bob-cli-16u.1.9/README.md) | bob-cli-16u.1 hood | completed |
-| [bob-cli-16u.1.land](../bbugyi200.athena.bob-cli-16u.1.land/README.md) | bob-cli-16u.1 hood | waiting |
-| [bob-cli-16u.](../../users/bbugyi200/machines/athena/hoods/bob-cli-16u/README.md) | ancestor hood | — |
+Session page: [`sessions/bbugyi200.athena.bob-cli-16u.1.11.md`](../../sessions/bbugyi200.athena.bob-cli-16u.1.11.md).
+First turn: [`agents/bbugyi200.athena.bob-cli-16u.1.11--plan/README.md`](../bbugyi200.athena.bob-cli-16u.1.11--plan/README.md).
