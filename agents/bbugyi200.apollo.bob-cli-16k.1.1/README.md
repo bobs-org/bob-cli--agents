@@ -26,7 +26,7 @@
 | [bob-cli-16k](../../sessions/bbugyi200.apollo.bob-cli-16k.md) (session · 4) | ancestor | completed 4 |
 | [bob-cli-16k.1.2](../bbugyi200.apollo.bob-cli-16k.1.2/README.md) | bob-cli-16k.1 hood | completed |
 | [bob-cli-16k.1.3](../bbugyi200.apollo.bob-cli-16k.1.3/README.md) | bob-cli-16k.1 hood | completed |
-| [bob-cli-16k.1.4](../../sessions/bbugyi200.apollo.bob-cli-16k.1.4.md) (session · 2) | bob-cli-16k.1 hood | active 1, completed 1 |
+| [bob-cli-16k.1.4](../../sessions/bbugyi200.apollo.bob-cli-16k.1.4.md) (session · 4) | bob-cli-16k.1 hood | active 1, completed 3 |
 | [bob-cli-16k.1.5](../bbugyi200.apollo.bob-cli-16k.1.5/README.md) | bob-cli-16k.1 hood | waiting |
 | [bob-cli-16k.1.6](../bbugyi200.apollo.bob-cli-16k.1.6/README.md) | bob-cli-16k.1 hood | waiting |
 | [bob-cli-16k.1.7](../bbugyi200.apollo.bob-cli-16k.1.7/README.md) | bob-cli-16k.1 hood | waiting |
