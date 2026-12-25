@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-16u.1.1](../agents/bbugyi200.athena.bob-cli-16u.1.1/README.md) | bob-cli-16u.1 hood | active |
+| [bob-cli-16u.1.1](../agents/bbugyi200.athena.bob-cli-16u.1.1/README.md) | bob-cli-16u.1 hood | completed |
 | [bob-cli-16u.1.10](../agents/bbugyi200.athena.bob-cli-16u.1.10/README.md) | bob-cli-16u.1 hood | completed |
 | [bob-cli-16u.1.11](../agents/bbugyi200.athena.bob-cli-16u.1.11/README.md) | bob-cli-16u.1 hood | waiting |
 | [bob-cli-16u.1.12](../agents/bbugyi200.athena.bob-cli-16u.1.12/README.md) | bob-cli-16u.1 hood | waiting |
