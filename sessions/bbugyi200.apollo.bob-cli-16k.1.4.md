@@ -37,7 +37,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-16k.1.1](../agents/bbugyi200.apollo.bob-cli-16k.1.1/README.md) | bob-cli-16k.1 hood | completed |
 | [bob-cli-16k.1.2](../agents/bbugyi200.apollo.bob-cli-16k.1.2/README.md) | bob-cli-16k.1 hood | completed |
 | [bob-cli-16k.1.3](../agents/bbugyi200.apollo.bob-cli-16k.1.3/README.md) | bob-cli-16k.1 hood | completed |
-| [bob-cli-16k.1.5](../agents/bbugyi200.apollo.bob-cli-16k.1.5/README.md) | bob-cli-16k.1 hood | waiting |
+| [bob-cli-16k.1.5](../agents/bbugyi200.apollo.bob-cli-16k.1.5/README.md) | bob-cli-16k.1 hood | completed |
 | [bob-cli-16k.1.6](../agents/bbugyi200.apollo.bob-cli-16k.1.6/README.md) | bob-cli-16k.1 hood | completed |
 | [bob-cli-16k.1.7](../agents/bbugyi200.apollo.bob-cli-16k.1.7/README.md) | bob-cli-16k.1 hood | waiting |
 | [bob-cli-16k.1.8](../agents/bbugyi200.apollo.bob-cli-16k.1.8/README.md) | bob-cli-16k.1 hood | waiting |
