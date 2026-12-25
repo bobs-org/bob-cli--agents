@@ -64,6 +64,6 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [bob-cli-16k.1.5](../agents/bbugyi200.apollo.bob-cli-16k.1.5/README.md) | descendant | completed |
 | [bob-cli-16k.1.6](../agents/bbugyi200.apollo.bob-cli-16k.1.6/README.md) | descendant | completed |
 | [bob-cli-16k.1.7](../agents/bbugyi200.apollo.bob-cli-16k.1.7/README.md) | descendant | completed |
-| [bob-cli-16k.1.8](../agents/bbugyi200.apollo.bob-cli-16k.1.8/README.md) | descendant | waiting |
+| [bob-cli-16k.1.8](../agents/bbugyi200.apollo.bob-cli-16k.1.8/README.md) | descendant | completed |
 | [bob-cli-16k.1.9](../agents/bbugyi200.apollo.bob-cli-16k.1.9/README.md) | descendant | waiting |
 | [bob-cli-16k.1.land](../agents/bbugyi200.apollo.bob-cli-16k.1.land/README.md) | descendant | waiting |

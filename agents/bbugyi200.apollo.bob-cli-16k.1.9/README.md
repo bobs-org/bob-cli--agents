@@ -31,6 +31,6 @@
 | [bob-cli-16k.1.5](../bbugyi200.apollo.bob-cli-16k.1.5/README.md) | bob-cli-16k.1 hood | completed |
 | [bob-cli-16k.1.6](../bbugyi200.apollo.bob-cli-16k.1.6/README.md) | bob-cli-16k.1 hood | completed |
 | [bob-cli-16k.1.7](../bbugyi200.apollo.bob-cli-16k.1.7/README.md) | bob-cli-16k.1 hood | completed |
-| [bob-cli-16k.1.8](../bbugyi200.apollo.bob-cli-16k.1.8/README.md) | bob-cli-16k.1 hood | waiting |
+| [bob-cli-16k.1.8](../bbugyi200.apollo.bob-cli-16k.1.8/README.md) | bob-cli-16k.1 hood | completed |
 | [bob-cli-16k.1.land](../bbugyi200.apollo.bob-cli-16k.1.land/README.md) | bob-cli-16k.1 hood | waiting |
 | [bob-cli-16k.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-16k/README.md) | ancestor hood | — |
