@@ -280,7 +280,7 @@
 | [bob-cli-15y](hoods/bob-cli-15y/README.md) | 5 | 1 | active 1, completed 4 |
 | [bob-cli-16](hoods/bob-cli-16/README.md) | 1 | 0 | completed 1 |
 | [bob-cli-16i](hoods/bob-cli-16i/README.md) | 5 | 1 | active 1, completed 4 |
-| [bob-cli-16k](hoods/bob-cli-16k/README.md) | 14 | 1 | active 1, completed 5, waiting 8 |
+| [bob-cli-16k](hoods/bob-cli-16k/README.md) | 14 | 1 | completed 6, waiting 8 |
 | [bob-cli-1e](hoods/bob-cli-1e/README.md) | 1 | 0 | completed 1 |
 | [bob-cli-1n](hoods/bob-cli-1n/README.md) | 4 | 0 | completed 4 |
 | [bob-cli-1t](hoods/bob-cli-1t/README.md) | 4 | 0 | completed 4 |

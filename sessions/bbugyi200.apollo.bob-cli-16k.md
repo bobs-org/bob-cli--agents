@@ -58,7 +58,7 @@ Values are truncated for display; see each member's agent meta.json for the full
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-16k.1.1](../agents/bbugyi200.apollo.bob-cli-16k.1.1/README.md) | descendant | completed |
-| [bob-cli-16k.1.2](../agents/bbugyi200.apollo.bob-cli-16k.1.2/README.md) | descendant | active |
+| [bob-cli-16k.1.2](../agents/bbugyi200.apollo.bob-cli-16k.1.2/README.md) | descendant | completed |
 | [bob-cli-16k.1.3](../agents/bbugyi200.apollo.bob-cli-16k.1.3/README.md) | descendant | waiting |
 | [bob-cli-16k.1.4](../agents/bbugyi200.apollo.bob-cli-16k.1.4/README.md) | descendant | waiting |
 | [bob-cli-16k.1.5](../agents/bbugyi200.apollo.bob-cli-16k.1.5/README.md) | descendant | waiting |

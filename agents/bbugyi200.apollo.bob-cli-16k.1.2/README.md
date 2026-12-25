@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-16k](../../users/bbugyi200/machines/apollo/hoods/bob-cli-16k/README.md) / bob-cli-16k.1.2
 
-**Global name:** `bbugyi200.apollo.bob-cli-16k.1.2` · **State:** active · **Source run:** `run-40c752ec628091f58ead03d557bf83ec`
+**Global name:** `bbugyi200.apollo.bob-cli-16k.1.2` · **State:** completed · **Source run:** `run-40c752ec628091f58ead03d557bf83ec`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-16k
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-16k.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-16k/bob-cli-16k.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-25T13:31:22.835670+00:00
-- Commits: 0
+- Timing: 2026-12-25T13:31:22.835670+00:00 → 2026-12-25T14:52:45.927982+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`080a0ca`](https://github.com/bobs-org/bob-cli/commit/080a0cad1342191819e13c652c5bbbd683707465) | feat(freshness)!: walk returned tasks in a REVIEW group before PENDING | 2026-12-25 09:52:01 EST |
 
 ## Neighbors
 
