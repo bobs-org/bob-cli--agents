@@ -30,5 +30,5 @@
 | [bob-cli-15o.1.5](../bbugyi200.athena.bob-cli-15o.1.5/README.md) | bob-cli-15o.1 hood | completed |
 | [bob-cli-15o.1.6](../bbugyi200.athena.bob-cli-15o.1.6/README.md) | bob-cli-15o.1 hood | completed |
 | [bob-cli-15o.1.7](../../sessions/bbugyi200.athena.bob-cli-15o.1.7.md) (session · 5) | bob-cli-15o.1 hood | completed 5 |
-| [bob-cli-15o.1.land](../../sessions/bbugyi200.athena.bob-cli-15o.1.land.md) (session · 3) | bob-cli-15o.1 hood | active 2, completed 1 |
+| [bob-cli-15o.1.land](../../sessions/bbugyi200.athena.bob-cli-15o.1.land.md) (session · 15) | bob-cli-15o.1 hood | active 1, completed 10, failed 4 |
 | [bob-cli-15o.](../../users/bbugyi200/machines/athena/hoods/bob-cli-15o/README.md) | ancestor hood | — |
