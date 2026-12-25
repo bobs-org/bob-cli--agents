@@ -42,8 +42,8 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [research.bob-cli-16u.cdx](../bbugyi200.athena.research.bob-cli-16u.cdx/README.md) | research.bob-cli-16u hood | completed |
 | [research.bob-cli-16u.final](../bbugyi200.athena.research.bob-cli-16u.final/README.md) | research.bob-cli-16u hood | waiting |
-| [research.bob-cli-16u.gem](../bbugyi200.athena.research.bob-cli-16u.gem/README.md) | research.bob-cli-16u hood | active |
-| [research.bob-cli-16u.grk](../bbugyi200.athena.research.bob-cli-16u.grk/README.md) | research.bob-cli-16u hood | active |
+| [research.bob-cli-16u.gem](../bbugyi200.athena.research.bob-cli-16u.gem/README.md) | research.bob-cli-16u hood | completed |
+| [research.bob-cli-16u.grk](../bbugyi200.athena.research.bob-cli-16u.grk/README.md) | research.bob-cli-16u hood | completed |
 | [research.bob-cli-16u.image](../bbugyi200.athena.research.bob-cli-16u.image/README.md) | research.bob-cli-16u hood | waiting |
 | [research.bob-cli-16u.linker](../bbugyi200.athena.research.bob-cli-16u.linker/README.md) | research.bob-cli-16u hood | waiting |
 | [research.bob-cli-16u.plan](../bbugyi200.athena.research.bob-cli-16u.plan/README.md) | research.bob-cli-16u hood | waiting |
