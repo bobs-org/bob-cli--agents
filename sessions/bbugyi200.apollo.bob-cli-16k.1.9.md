@@ -1,0 +1,43 @@
+# Session: bob-cli-16k.1.9
+
+[Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [apollo](../users/bbugyi200/machines/apollo/README.md) / [bob-cli-16k](../users/bbugyi200/machines/apollo/hoods/bob-cli-16k/README.md) / bob-cli-16k.1.9
+
+Owner: `bbugyi200.apollo` · Hood: `bob-cli-16k` · Members: 2 · Bead: [bob-cli-16k.1.9](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-16k/bob-cli-16k.1.9.md)
+
+## Lineage
+
+```mermaid
+flowchart TD
+  n0["bob-cli-16k.1.9--mon [active]"]
+  n1["bob-cli-16k.1.9--plan [completed]"]
+  n0 --> n1
+```
+
+The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
+
+| Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
+|---|---|---|---|---|---:|---|---|
+| <a id="member-mon"></a>mon | bob-cli-16k.1.9--mon | active | opus / claude | 2026-12-25T22:11:43.088215+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | bob-cli-16k.1.9--plan | completed | opus / claude | 2026-12-25T20:35:17.227541+00:00 → 2026-12-25T22:13:06.060141+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-16k.1.9--plan/README.md#commits) | [Prompt](../agents/bbugyi200.apollo.bob-cli-16k.1.9--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-16k.1.9--plan/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| plan | bob-cli | [`9eb5d15`](https://github.com/bobs-org/bob-cli/commit/9eb5d15f2206e40c80217ea9125b79fd5178e934) | docs(memory): record the REVIEW walk group and the split lane sections | 2026-12-25 17:12:20 EST |
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-16k](bbugyi200.apollo.bob-cli-16k.md) (session · 4) | ancestor | completed 4 |
+| [bob-cli-16k.1.1](../agents/bbugyi200.apollo.bob-cli-16k.1.1/README.md) | bob-cli-16k.1 hood | completed |
+| [bob-cli-16k.1.2](../agents/bbugyi200.apollo.bob-cli-16k.1.2/README.md) | bob-cli-16k.1 hood | completed |
+| [bob-cli-16k.1.3](../agents/bbugyi200.apollo.bob-cli-16k.1.3/README.md) | bob-cli-16k.1 hood | completed |
+| [bob-cli-16k.1.4](bbugyi200.apollo.bob-cli-16k.1.4.md) (session · 5) | bob-cli-16k.1 hood | completed 5 |
+| [bob-cli-16k.1.5](../agents/bbugyi200.apollo.bob-cli-16k.1.5/README.md) | bob-cli-16k.1 hood | completed |
+| [bob-cli-16k.1.6](../agents/bbugyi200.apollo.bob-cli-16k.1.6/README.md) | bob-cli-16k.1 hood | completed |
+| [bob-cli-16k.1.7](../agents/bbugyi200.apollo.bob-cli-16k.1.7/README.md) | bob-cli-16k.1 hood | completed |
+| [bob-cli-16k.1.8](../agents/bbugyi200.apollo.bob-cli-16k.1.8/README.md) | bob-cli-16k.1 hood | completed |
+| [bob-cli-16k.1.land](../agents/bbugyi200.apollo.bob-cli-16k.1.land/README.md) | bob-cli-16k.1 hood | waiting |
+| [bob-cli-16k.](../users/bbugyi200/machines/apollo/hoods/bob-cli-16k/README.md) | ancestor hood | — |
