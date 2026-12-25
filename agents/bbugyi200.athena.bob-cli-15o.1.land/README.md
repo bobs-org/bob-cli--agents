@@ -1,33 +1,6 @@
-# Agent: bob-cli-15o.1.land
+# Moved to sessions/bbugyi200.athena.bob-cli-15o.1.land.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-15o](../../users/bbugyi200/machines/athena/hoods/bob-cli-15o/README.md) / bob-cli-15o.1.land
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.athena.bob-cli-15o.1.land` · **State:** waiting · **Source run:** `run-4ee6dfef20ed06305df44f9d53dc8fa9`
-
-**Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-15o
-
-## Summary
-
-- Bead: [bob-cli-15o.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-15o/bob-cli-15o.1.md)
-- Model: opus
-- Provider: claude
-- Timing: 20261224084511
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [bob-cli-15o.1.1](../bbugyi200.athena.bob-cli-15o.1.1/README.md) | bob-cli-15o.1 hood | completed |
-| [bob-cli-15o.1.2](../bbugyi200.athena.bob-cli-15o.1.2/README.md) | bob-cli-15o.1 hood | completed |
-| [bob-cli-15o.1.3](../../sessions/bbugyi200.athena.bob-cli-15o.1.3.md) (session · 3) | bob-cli-15o.1 hood | completed 3 |
-| [bob-cli-15o.1.4](../bbugyi200.athena.bob-cli-15o.1.4/README.md) | bob-cli-15o.1 hood | completed |
-| [bob-cli-15o.1.5](../bbugyi200.athena.bob-cli-15o.1.5/README.md) | bob-cli-15o.1 hood | completed |
-| [bob-cli-15o.1.6](../bbugyi200.athena.bob-cli-15o.1.6/README.md) | bob-cli-15o.1 hood | completed |
-| [bob-cli-15o.1.7](../../sessions/bbugyi200.athena.bob-cli-15o.1.7.md) (session · 5) | bob-cli-15o.1 hood | completed 5 |
-| [bob-cli-15o.1.8](../bbugyi200.athena.bob-cli-15o.1.8/README.md) | bob-cli-15o.1 hood | waiting |
-| [bob-cli-15o.](../../users/bbugyi200/machines/athena/hoods/bob-cli-15o/README.md) | ancestor hood | — |
+Session page: [`sessions/bbugyi200.athena.bob-cli-15o.1.land.md`](../../sessions/bbugyi200.athena.bob-cli-15o.1.land.md).
+First turn: [`agents/bbugyi200.athena.bob-cli-15o.1.land--plan/README.md`](../bbugyi200.athena.bob-cli-15o.1.land--plan/README.md).
