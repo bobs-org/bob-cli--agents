@@ -24,7 +24,7 @@
 |---|---|---|
 | [research.bob-cli-16m.cdx](../bbugyi200.apollo.research.bob-cli-16m.cdx/README.md) | research.bob-cli-16m hood | completed |
 | [research.bob-cli-16m.cld](../bbugyi200.apollo.research.bob-cli-16m.cld/README.md) | research.bob-cli-16m hood | completed |
-| [research.bob-cli-16m.final](../bbugyi200.apollo.research.bob-cli-16m.final/README.md) | research.bob-cli-16m hood | waiting |
+| [research.bob-cli-16m.final](../bbugyi200.apollo.research.bob-cli-16m.final/README.md) | research.bob-cli-16m hood | completed |
 | [research.bob-cli-16m.gem](../bbugyi200.apollo.research.bob-cli-16m.gem/README.md) | research.bob-cli-16m hood | completed |
 | [research.bob-cli-16m.grk](../bbugyi200.apollo.research.bob-cli-16m.grk/README.md) | research.bob-cli-16m hood | completed |
 | [research.bob-cli-16m.image](../bbugyi200.apollo.research.bob-cli-16m.image/README.md) | research.bob-cli-16m hood | waiting |
