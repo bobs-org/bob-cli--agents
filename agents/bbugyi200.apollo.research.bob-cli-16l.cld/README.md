@@ -41,7 +41,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [research.bob-cli-16l.cdx](../bbugyi200.apollo.research.bob-cli-16l.cdx/README.md) | research.bob-cli-16l hood | completed |
-| [research.bob-cli-16l.final](../bbugyi200.apollo.research.bob-cli-16l.final/README.md) | research.bob-cli-16l hood | waiting |
+| [research.bob-cli-16l.final](../bbugyi200.apollo.research.bob-cli-16l.final/README.md) | research.bob-cli-16l hood | completed |
 | [research.bob-cli-16l.gem](../bbugyi200.apollo.research.bob-cli-16l.gem/README.md) | research.bob-cli-16l hood | completed |
 | [research.bob-cli-16l.grk](../bbugyi200.apollo.research.bob-cli-16l.grk/README.md) | research.bob-cli-16l hood | completed |
 | [research.bob-cli-16l.image](../bbugyi200.apollo.research.bob-cli-16l.image/README.md) | research.bob-cli-16l hood | waiting |

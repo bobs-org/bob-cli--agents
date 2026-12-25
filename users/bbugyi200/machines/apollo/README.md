@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / apollo
 
-**Project:** bob-cli · **Hoods:** 799 · **Runs:** 7472
+**Project:** bob-cli · **Hoods:** 801 · **Runs:** 7485
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
@@ -279,6 +279,7 @@
 | [bob-cli-15v](hoods/bob-cli-15v/README.md) | 6 | 1 | active 1, completed 5 |
 | [bob-cli-15y](hoods/bob-cli-15y/README.md) | 5 | 1 | active 1, completed 4 |
 | [bob-cli-16](hoods/bob-cli-16/README.md) | 1 | 0 | completed 1 |
+| [bob-cli-16i](hoods/bob-cli-16i/README.md) | 5 | 1 | active 1, completed 4 |
 | [bob-cli-16k](hoods/bob-cli-16k/README.md) | 14 | 1 | active 1, completed 5, waiting 8 |
 | [bob-cli-1e](hoods/bob-cli-1e/README.md) | 1 | 0 | completed 1 |
 | [bob-cli-1n](hoods/bob-cli-1n/README.md) | 4 | 0 | completed 4 |
@@ -758,7 +759,8 @@
 | [research.bob-cli-152](hoods/research.bob-cli-152/README.md) | 8 | 1 | completed 8 |
 | [research.bob-cli-15t](hoods/research.bob-cli-15t/README.md) | 8 | 0 | completed 7, waiting 1 |
 | [research.bob-cli-15x](hoods/research.bob-cli-15x/README.md) | 10 | 1 | completed 10 |
-| [research.bob-cli-16l](hoods/research.bob-cli-16l/README.md) | 8 | 0 | completed 4, waiting 4 |
+| [research.bob-cli-16l](hoods/research.bob-cli-16l/README.md) | 8 | 0 | completed 5, waiting 3 |
+| [research.bob-cli-16m](hoods/research.bob-cli-16m/README.md) | 8 | 0 | completed 4, waiting 4 |
 | [research.c](hoods/research.c/README.md) | 4 | 0 | completed 4 |
 | [research.cdx-10](hoods/research.cdx-10/README.md) | 1 | 0 | completed 1 |
 | [research.cdx-18](hoods/research.cdx-18/README.md) | 1 | 0 | completed 1 |
