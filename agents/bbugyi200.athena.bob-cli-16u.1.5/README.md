@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-16u](../../users/bbugyi200/machines/athena/hoods/bob-cli-16u/README.md) / bob-cli-16u.1.5
 
-**Global name:** `bbugyi200.athena.bob-cli-16u.1.5` · **State:** active · **Source run:** `run-c18a0cc236ecd72f4f8aaabc0d5be2e8`
+**Global name:** `bbugyi200.athena.bob-cli-16u.1.5` · **State:** completed · **Source run:** `run-c18a0cc236ecd72f4f8aaabc0d5be2e8`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-16u
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-16u.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-16u/bob-cli-16u.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-25T15:24:01.996720+00:00
-- Commits: 0
+- Timing: 2026-12-25T15:24:01.996720+00:00 → 2026-12-25T16:46:18.575128+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`6dead4f`](https://github.com/bobs-org/bob-cli/commit/6dead4faf1a20b594c57f31717924e3266a31a79) | feat(agents): let a queued claim land on an edited task | 2026-12-25 11:45:20 EST |
 
 ## Neighbors
 
