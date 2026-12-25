@@ -30,7 +30,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-16l.1.2](../bbugyi200.apollo.bob-cli-16l.1.2/README.md) | bob-cli-16l.1 hood | completed |
-| [bob-cli-16l.1.3](../bbugyi200.apollo.bob-cli-16l.1.3/README.md) | bob-cli-16l.1 hood | waiting |
+| [bob-cli-16l.1.3](../bbugyi200.apollo.bob-cli-16l.1.3/README.md) | bob-cli-16l.1 hood | completed |
 | [bob-cli-16l.1.4](../bbugyi200.apollo.bob-cli-16l.1.4/README.md) | bob-cli-16l.1 hood | waiting |
 | [bob-cli-16l.1.5](../bbugyi200.apollo.bob-cli-16l.1.5/README.md) | bob-cli-16l.1 hood | waiting |
 | [bob-cli-16l.1.6](../bbugyi200.apollo.bob-cli-16l.1.6/README.md) | bob-cli-16l.1 hood | waiting |
