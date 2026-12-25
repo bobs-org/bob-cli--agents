@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-16u](../../users/bbugyi200/machines/athena/hoods/bob-cli-16u/README.md) / bob-cli-16u.1.10
 
-**Global name:** `bbugyi200.athena.bob-cli-16u.1.10` · **State:** waiting · **Source run:** `run-4745176b20e034ef14fd0e9e2eb5e30f`
+**Global name:** `bbugyi200.athena.bob-cli-16u.1.10` · **State:** completed · **Source run:** `run-4745176b20e034ef14fd0e9e2eb5e30f`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-16u
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-16u.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-16u/bob-cli-16u.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261225101930
-- Commits: 0
+- Timing: 2026-12-25T18:21:10.099822+00:00 → 2026-12-25T19:17:38.201147+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`11578c9`](https://github.com/bobs-org/bob-cli/commit/11578c97cc0a46bd47856f2193ee0802f54230e4) | docs(agents): describe the task-change marks and the 25-minute Checking rule | 2026-12-25 14:08:49 EST |
 
 ## Neighbors
 
