@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-7bbc5246351ac2877b1d7f9c4ee2672c"}
+{"commits":[{"committed_at":1798217826,"sha":"787df3594577d80b7c91c4cdc53c45f07e9386a5","subject":"feat(relations)!: require a description for new relation labels"}],"schema_version":2,"source_run_id":"run-7bbc5246351ac2877b1d7f9c4ee2672c"}
