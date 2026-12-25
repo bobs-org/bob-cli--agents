@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-16l](../../users/bbugyi200/machines/apollo/hoods/bob-cli-16l/README.md) / bob-cli-16l.1.8
 
-**Global name:** `bbugyi200.apollo.bob-cli-16l.1.8` · **State:** waiting · **Source run:** `run-30b90198fb0776e31d13ddb77dcc2b37`
+**Global name:** `bbugyi200.apollo.bob-cli-16l.1.8` · **State:** completed · **Source run:** `run-30b90198fb0776e31d13ddb77dcc2b37`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-16l
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-16l.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-16l/bob-cli-16l.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261225094238
-- Commits: 0
+- Timing: 2026-12-25T23:08:12.279893+00:00 → 2026-12-25T23:56:50.425305+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`96d30e7`](https://github.com/bobs-org/bob-cli/commit/96d30e761c11ea99e361827bb7b037ea48ab6304) | docs(guides): explain how to move or file a task with Ctrl+Shift+M | 2026-12-25 18:56:07 EST |
 
 ## Neighbors
 
