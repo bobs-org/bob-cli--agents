@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-16u](../../users/bbugyi200/machines/athena/hoods/bob-cli-16u/README.md) / bob-cli-16u.1.6
 
-**Global name:** `bbugyi200.athena.bob-cli-16u.1.6` · **State:** active · **Source run:** `run-79e4a56000f2f7df8af046842709deb7`
+**Global name:** `bbugyi200.athena.bob-cli-16u.1.6` · **State:** completed · **Source run:** `run-79e4a56000f2f7df8af046842709deb7`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-16u
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-16u.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-16u/bob-cli-16u.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-25T15:24:31.406632+00:00
-- Commits: 0
+- Timing: 2026-12-25T15:24:31.406632+00:00 → 2026-12-25T18:20:49.333516+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`ba39a3b`](https://github.com/bobs-org/bob-cli/commit/ba39a3ba3dae0dcebd28bdf8d2af15ac2ee03851) | feat(agents): signal task changes from vault sync and record them on agent notes | 2026-12-25 13:20:07 EST |
 
 ## Neighbors
 
