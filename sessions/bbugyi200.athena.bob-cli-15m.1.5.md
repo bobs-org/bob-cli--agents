@@ -42,5 +42,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-15m.1.4](../agents/bbugyi200.athena.bob-cli-15m.1.4/README.md) | bob-cli-15m.1 hood | completed |
 | [bob-cli-15m.1.6](../agents/bbugyi200.athena.bob-cli-15m.1.6/README.md) | bob-cli-15m.1 hood | completed |
 | [bob-cli-15m.1.7](../agents/bbugyi200.athena.bob-cli-15m.1.7/README.md) | bob-cli-15m.1 hood | completed |
-| [bob-cli-15m.1.land](bbugyi200.athena.bob-cli-15m.1.land.md) (session · 4) | bob-cli-15m.1 hood | active 1, completed 3 |
+| [bob-cli-15m.1.land](bbugyi200.athena.bob-cli-15m.1.land.md) (session · 15) | bob-cli-15m.1 hood | active 1, completed 10, failed 4 |
 | [bob-cli-15m.](../users/bbugyi200/machines/athena/hoods/bob-cli-15m/README.md) | ancestor hood | — |
