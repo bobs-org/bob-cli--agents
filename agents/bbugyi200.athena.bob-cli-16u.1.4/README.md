@@ -29,8 +29,8 @@
 | [bob-cli-16u.1.12](../bbugyi200.athena.bob-cli-16u.1.12/README.md) | bob-cli-16u.1 hood | waiting |
 | [bob-cli-16u.1.13](../bbugyi200.athena.bob-cli-16u.1.13/README.md) | bob-cli-16u.1 hood | waiting |
 | [bob-cli-16u.1.14](../bbugyi200.athena.bob-cli-16u.1.14/README.md) | bob-cli-16u.1 hood | waiting |
-| [bob-cli-16u.1.2](../../sessions/bbugyi200.athena.bob-cli-16u.1.2.md) (session · 2) | bob-cli-16u.1 hood | active 1, completed 1 |
-| [bob-cli-16u.1.3](../bbugyi200.athena.bob-cli-16u.1.3/README.md) | bob-cli-16u.1 hood | active |
+| [bob-cli-16u.1.2](../../sessions/bbugyi200.athena.bob-cli-16u.1.2.md) (session · 3) | bob-cli-16u.1 hood | completed 3 |
+| [bob-cli-16u.1.3](../bbugyi200.athena.bob-cli-16u.1.3/README.md) | bob-cli-16u.1 hood | completed |
 | [bob-cli-16u.1.5](../bbugyi200.athena.bob-cli-16u.1.5/README.md) | bob-cli-16u.1 hood | active |
 | [bob-cli-16u.1.6](../bbugyi200.athena.bob-cli-16u.1.6/README.md) | bob-cli-16u.1 hood | active |
 | [bob-cli-16u.1.7](../bbugyi200.athena.bob-cli-16u.1.7/README.md) | bob-cli-16u.1 hood | active |
