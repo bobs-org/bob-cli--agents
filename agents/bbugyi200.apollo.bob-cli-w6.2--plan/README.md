@@ -25,4 +25,4 @@
 |---|---|---|
 | [bob-cli-w6.1](../bbugyi200.apollo.bob-cli-w6.1/README.md) | bob-cli-w6 hood | active |
 | [bob-cli-w6.3](../bbugyi200.apollo.bob-cli-w6.3/README.md) | bob-cli-w6 hood | active |
-| [bob-cli-w6.land](../../sessions/bbugyi200.apollo.bob-cli-w6.land.md) (session · 3) | bob-cli-w6 hood | active 2, completed 1 |
+| [bob-cli-w6.land](../../sessions/bbugyi200.apollo.bob-cli-w6.land.md) (session · 6) | bob-cli-w6 hood | active 1, completed 5 |
