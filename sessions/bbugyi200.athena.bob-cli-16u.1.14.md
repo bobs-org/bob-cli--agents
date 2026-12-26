@@ -2,19 +2,23 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [bob-cli-16u](../users/bbugyi200/machines/athena/hoods/bob-cli-16u/README.md) / bob-cli-16u.1.14
 
-Owner: `bbugyi200.athena` · Hood: `bob-cli-16u` · Members: 4 · Bead: [bob-cli-16u.1.14](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-16u/bob-cli-16u.1.14.md)
+Owner: `bbugyi200.athena` · Hood: `bob-cli-16u` · Members: 6 · Bead: [bob-cli-16u.1.14](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-16u/bob-cli-16u.1.14.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
   n0["bob-cli-16u.1.14--plan [completed]"]
-  n1["bob-cli-16u.1.14--mon [active]"]
+  n1["bob-cli-16u.1.14--mon [completed]"]
   n0 --> n1
   n2["bob-cli-16u.1.14--gate [completed]"]
   n0 --> n2
-  n3["bob-cli-16u.1.14--1 [completed]"]
+  n3["bob-cli-16u.1.14--2 [completed]"]
   n0 --> n3
+  n4["bob-cli-16u.1.14--1 [completed]"]
+  n0 --> n4
+  n5["bob-cli-16u.1.14--mon-0 [active]"]
+  n0 --> n5
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
@@ -22,9 +26,11 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | bob-cli-16u.1.14--plan | completed | opus / claude | 2026-12-26T00:11:28.806949+00:00 → 2026-12-26T01:35:17.604788+00:00 | [1](../agents/bbugyi200.athena.bob-cli-16u.1.14--plan/README.md#commits) | [Prompt](../agents/bbugyi200.athena.bob-cli-16u.1.14--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-16u.1.14--plan/chat.md) |
-| <a id="member-mon"></a>mon | bob-cli-16u.1.14--mon | active | opus / claude | 2026-12-26T08:28:55.527578+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | bob-cli-16u.1.14--mon | completed | opus / claude | 2026-12-26T08:28:55.527578+00:00 → 2026-12-26T08:35:20.492579+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-16u.1.14--mon/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-16u.1.14--gate | completed | opus / claude | 2026-12-26T08:25:12.014474+00:00 → 2026-12-26T08:26:17.492551+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-16u.1.14--gate/chat.md) |
+| <a id="member-2"></a>2 | bob-cli-16u.1.14--2 | completed | opus / claude | 2026-12-26T08:35:20.080568+00:00 → 2026-12-26T08:42:17.157396+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-16u.1.14--2/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-16u.1.14--2/chat.md) |
 | <a id="member-1"></a>1 | bob-cli-16u.1.14--1 | completed | opus / claude | 2026-12-26T08:27:20.045389+00:00 → 2026-12-26T08:30:14.197921+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-16u.1.14--1/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-16u.1.14--1/chat.md) |
+| <a id="member-mon-0"></a>mon-0 | bob-cli-16u.1.14--mon-0 | active | opus / claude | 2026-12-26T08:40:50.773272+00:00 | 0 | — | — |
 
 ## Commits
 
