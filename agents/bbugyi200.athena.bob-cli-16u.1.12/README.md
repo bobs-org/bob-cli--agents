@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-16u](../../users/bbugyi200/machines/athena/hoods/bob-cli-16u/README.md) / bob-cli-16u.1.12
 
-**Global name:** `bbugyi200.athena.bob-cli-16u.1.12` · **State:** waiting · **Source run:** `run-1f3f8a25ec82608ae400a9a96dab97ef`
+**Global name:** `bbugyi200.athena.bob-cli-16u.1.12` · **State:** completed · **Source run:** `run-1f3f8a25ec82608ae400a9a96dab97ef`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-16u
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-16u.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-16u/bob-cli-16u.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261225101934
-- Commits: 0
+- Timing: 2026-12-25T23:29:55.799618+00:00 → 2026-12-26T00:11:09.293777+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`8433e3b`](https://github.com/bobs-org/bob-cli/commit/8433e3b297f0cb0146b456f816cbacd3b6cf0a2f) | docs(vault-sync): describe the early sync from Obsidian | 2026-12-25 19:09:55 EST |
 
 ## Neighbors
 
@@ -25,7 +31,7 @@
 |---|---|---|
 | [bob-cli-16u.1.1](../bbugyi200.athena.bob-cli-16u.1.1/README.md) | bob-cli-16u.1 hood | completed |
 | [bob-cli-16u.1.10](../bbugyi200.athena.bob-cli-16u.1.10/README.md) | bob-cli-16u.1 hood | completed |
-| [bob-cli-16u.1.11](../../sessions/bbugyi200.athena.bob-cli-16u.1.11.md) (session · 2) | bob-cli-16u.1 hood | active 1, completed 1 |
+| [bob-cli-16u.1.11](../../sessions/bbugyi200.athena.bob-cli-16u.1.11.md) (session · 2) | bob-cli-16u.1 hood | completed 2 |
 | [bob-cli-16u.1.13](../bbugyi200.athena.bob-cli-16u.1.13/README.md) | bob-cli-16u.1 hood | completed |
 | [bob-cli-16u.1.14](../bbugyi200.athena.bob-cli-16u.1.14/README.md) | bob-cli-16u.1 hood | waiting |
 | [bob-cli-16u.1.2](../../sessions/bbugyi200.athena.bob-cli-16u.1.2.md) (session · 3) | bob-cli-16u.1 hood | completed 3 |

@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-16u](../../users/bbugyi200/machines/athena/hoods/bob-cli-16u/README.md) / [bob-cli-16u.1.11](../../sessions/bbugyi200.athena.bob-cli-16u.1.11.md) / bob-cli-16u.1.11--gate
 
-**Global name:** `bbugyi200.athena.bob-cli-16u.1.11--gate` · **State:** active · **Source run:** `run-a6eb76d18824cb9f6a4b1d7dcdcc325f`
+**Global name:** `bbugyi200.athena.bob-cli-16u.1.11--gate` · **State:** completed · **Source run:** `run-a6eb76d18824cb9f6a4b1d7dcdcc325f`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-16u
 
@@ -12,8 +12,12 @@
 - Epic: [bob-cli-16u.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-16u/bob-cli-16u.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-25T23:03:20.162332+00:00
+- Timing: 2026-12-25T23:29:35.611166+00:00 → 2026-12-25T23:29:44.731848+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -21,7 +25,7 @@
 |---|---|---|
 | [bob-cli-16u.1.1](../bbugyi200.athena.bob-cli-16u.1.1/README.md) | bob-cli-16u.1 hood | completed |
 | [bob-cli-16u.1.10](../bbugyi200.athena.bob-cli-16u.1.10/README.md) | bob-cli-16u.1 hood | completed |
-| [bob-cli-16u.1.12](../bbugyi200.athena.bob-cli-16u.1.12/README.md) | bob-cli-16u.1 hood | waiting |
+| [bob-cli-16u.1.12](../bbugyi200.athena.bob-cli-16u.1.12/README.md) | bob-cli-16u.1 hood | completed |
 | [bob-cli-16u.1.13](../bbugyi200.athena.bob-cli-16u.1.13/README.md) | bob-cli-16u.1 hood | completed |
 | [bob-cli-16u.1.14](../bbugyi200.athena.bob-cli-16u.1.14/README.md) | bob-cli-16u.1 hood | waiting |
 | [bob-cli-16u.1.2](../../sessions/bbugyi200.athena.bob-cli-16u.1.2.md) (session · 3) | bob-cli-16u.1 hood | completed 3 |

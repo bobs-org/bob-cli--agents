@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `bob-cli-16u` · Members: 2 · Bead: [bob-cli
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-16u.1.11--gate [active]"]
+  n0["bob-cli-16u.1.11--gate [completed]"]
   n1["bob-cli-16u.1.11--plan [completed]"]
   n0 --> n1
 ```
@@ -17,7 +17,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-gate"></a>gate | bob-cli-16u.1.11--gate | active | opus / claude | 2026-12-25T23:03:20.162332+00:00 | 0 | — | — |
+| <a id="member-gate"></a>gate | bob-cli-16u.1.11--gate | completed | opus / claude | 2026-12-25T23:29:35.611166+00:00 → 2026-12-25T23:29:44.731848+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-16u.1.11--gate/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-16u.1.11--plan | completed | opus / claude | 2026-12-25T21:44:30.194530+00:00 → 2026-12-25T23:03:26.037989+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-16u.1.11--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-16u.1.11--plan/chat.md) |
 
 ## Neighbors
@@ -26,7 +26,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [bob-cli-16u.1.1](../agents/bbugyi200.athena.bob-cli-16u.1.1/README.md) | bob-cli-16u.1 hood | completed |
 | [bob-cli-16u.1.10](../agents/bbugyi200.athena.bob-cli-16u.1.10/README.md) | bob-cli-16u.1 hood | completed |
-| [bob-cli-16u.1.12](../agents/bbugyi200.athena.bob-cli-16u.1.12/README.md) | bob-cli-16u.1 hood | waiting |
+| [bob-cli-16u.1.12](../agents/bbugyi200.athena.bob-cli-16u.1.12/README.md) | bob-cli-16u.1 hood | completed |
 | [bob-cli-16u.1.13](../agents/bbugyi200.athena.bob-cli-16u.1.13/README.md) | bob-cli-16u.1 hood | completed |
 | [bob-cli-16u.1.14](../agents/bbugyi200.athena.bob-cli-16u.1.14/README.md) | bob-cli-16u.1 hood | waiting |
 | [bob-cli-16u.1.2](bbugyi200.athena.bob-cli-16u.1.2.md) (session · 3) | bob-cli-16u.1 hood | completed 3 |
