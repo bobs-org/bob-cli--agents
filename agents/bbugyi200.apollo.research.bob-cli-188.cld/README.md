@@ -44,7 +44,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.bob-cli-188.final](../bbugyi200.apollo.research.bob-cli-188.final/README.md) | research.bob-cli-188 hood | completed |
 | [research.bob-cli-188.gem](../bbugyi200.apollo.research.bob-cli-188.gem/README.md) | research.bob-cli-188 hood | completed |
 | [research.bob-cli-188.grk](../bbugyi200.apollo.research.bob-cli-188.grk/README.md) | research.bob-cli-188 hood | completed |
-| [research.bob-cli-188.image](../bbugyi200.apollo.research.bob-cli-188.image/README.md) | research.bob-cli-188 hood | waiting |
+| [research.bob-cli-188.image](../bbugyi200.apollo.research.bob-cli-188.image/README.md) | research.bob-cli-188 hood | completed |
 | [research.bob-cli-188.linker](../bbugyi200.apollo.research.bob-cli-188.linker/README.md) | research.bob-cli-188 hood | waiting |
 | [research.bob-cli-188.plan](../bbugyi200.apollo.research.bob-cli-188.plan/README.md) | research.bob-cli-188 hood | waiting |
 | [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |
