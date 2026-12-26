@@ -17,7 +17,7 @@ flowchart TD
   n0 --> n3
   n4["bob-cli-121.land--gate [completed]"]
   n0 --> n4
-  n5["bob-cli-121.land--mon-0 [active]"]
+  n5["bob-cli-121.land--mon-0 [dismissed]"]
   n0 --> n5
 ```
 
@@ -30,7 +30,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-mon"></a>mon | bob-cli-121.land--mon | failed | opus / claude | 2026-12-22T06:17:49.418059+00:00 → 2026-12-22T07:21:37.088926+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-121.land--mon/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-121.land--plan | completed | gpt-6.3-astra / codex | 2026-12-22T04:12:55.114202+00:00 → 2026-12-22T06:18:57.590240+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-121.land--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-121.land--plan/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-121.land--gate | completed | gpt-6.3-astra / codex | 2026-12-22T04:40:05.114761+00:00 → 2026-12-22T04:40:15.667008+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-121.land--gate/chat.md) |
-| <a id="member-mon-0"></a>mon-0 | bob-cli-121.land--mon-0 | active | opus / claude | 2026-12-22T07:26:53.752113+00:00 | 0 | — | — |
+| <a id="member-mon-0"></a>mon-0 | bob-cli-121.land--mon-0 | dismissed | opus / claude | 2026-12-22T02:26:53.752113 → 2026-12-22T03:38:26.038672 | 0 | — | — |
 
 ## Neighbors
 
