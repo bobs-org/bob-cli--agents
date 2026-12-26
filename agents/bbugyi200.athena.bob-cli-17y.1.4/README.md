@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-17y](../../users/bbugyi200/machines/athena/hoods/bob-cli-17y/README.md) / bob-cli-17y.1.4
 
-**Global name:** `bbugyi200.athena.bob-cli-17y.1.4` · **State:** waiting · **Source run:** `run-92ad01821d02ce9eba0feb8654260e39`
+**Global name:** `bbugyi200.athena.bob-cli-17y.1.4` · **State:** completed · **Source run:** `run-92ad01821d02ce9eba0feb8654260e39`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-17y
 
@@ -12,12 +12,12 @@
 - Epic: [bob-cli-17y.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-17y/bob-cli-17y.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261226132517
+- Timing: 2026-12-26T19:40:28.118013+00:00 → 2026-12-26T20:34:19.349510+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 

@@ -60,7 +60,7 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [bob-cli-17y.1.1](../agents/bbugyi200.athena.bob-cli-17y.1.1/README.md) | descendant | completed |
 | [bob-cli-17y.1.2](../agents/bbugyi200.athena.bob-cli-17y.1.2/README.md) | descendant | completed |
 | [bob-cli-17y.1.3](bbugyi200.athena.bob-cli-17y.1.3.md) (session · 3) | descendant | completed 3 |
-| [bob-cli-17y.1.4](../agents/bbugyi200.athena.bob-cli-17y.1.4/README.md) | descendant | waiting |
+| [bob-cli-17y.1.4](../agents/bbugyi200.athena.bob-cli-17y.1.4/README.md) | descendant | completed |
 | [bob-cli-17y.1.5](../agents/bbugyi200.athena.bob-cli-17y.1.5/README.md) | descendant | waiting |
 | [bob-cli-17y.1.6](../agents/bbugyi200.athena.bob-cli-17y.1.6/README.md) | descendant | waiting |
 | [bob-cli-17y.1.7](../agents/bbugyi200.athena.bob-cli-17y.1.7/README.md) | descendant | waiting |
