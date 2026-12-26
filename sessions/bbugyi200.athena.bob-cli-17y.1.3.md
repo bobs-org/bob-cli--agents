@@ -29,7 +29,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [bob-cli-17y](bbugyi200.athena.bob-cli-17y.md) (session · 4) | ancestor | completed 4 |
 | [bob-cli-17y.1.1](../agents/bbugyi200.athena.bob-cli-17y.1.1/README.md) | bob-cli-17y.1 hood | completed |
-| [bob-cli-17y.1.2](../agents/bbugyi200.athena.bob-cli-17y.1.2/README.md) | bob-cli-17y.1 hood | active |
+| [bob-cli-17y.1.2](../agents/bbugyi200.athena.bob-cli-17y.1.2/README.md) | bob-cli-17y.1 hood | completed |
 | [bob-cli-17y.1.4](../agents/bbugyi200.athena.bob-cli-17y.1.4/README.md) | bob-cli-17y.1 hood | waiting |
 | [bob-cli-17y.1.5](../agents/bbugyi200.athena.bob-cli-17y.1.5/README.md) | bob-cli-17y.1 hood | waiting |
 | [bob-cli-17y.1.6](../agents/bbugyi200.athena.bob-cli-17y.1.6/README.md) | bob-cli-17y.1 hood | waiting |
