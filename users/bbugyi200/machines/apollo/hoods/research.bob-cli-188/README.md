@@ -1,0 +1,16 @@
+# Hood: research.bob-cli-188
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research.bob-cli-188
+
+**Global hood:** `bbugyi200.apollo.research.bob-cli-188` · **Runs:** 8 · **Sessions:** 0 · **States:** active 3, completed 1, waiting 4
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [research.bob-cli-188.gem](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.gem/README.md) | active | gemini-4-neon-xhigh / agy | 2026-12-26T21:14:38.808598+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.gem/prompt.md) |
+| [research.bob-cli-188.plan](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.plan/README.md) | waiting | opus / claude | 20261226161146 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.plan/prompt.md) |
+| [research.bob-cli-188.grk](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.grk/README.md) | active | grok-4.7 / grok | 2026-12-26T21:13:54.459130+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.grk/prompt.md) |
+| [research.bob-cli-188.cld](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.cld/README.md) | completed | opus / claude | 2026-12-26T21:13:12.310636+00:00 → 2026-12-26T21:25:32.885538+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.cld/chat.md) |
+| [research.bob-cli-188.image](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.image/README.md) | waiting | gpt-6.3-astra / codex | 20261226161144 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.image/prompt.md) |
+| [research.bob-cli-188.linker](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.linker/README.md) | waiting | opus / claude | 20261226161145 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.linker/prompt.md) |
+| [research.bob-cli-188.final](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.final/README.md) | waiting | opus / claude | 20261226161143 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.final/prompt.md) |
+| [research.bob-cli-188.cdx](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.cdx/README.md) | active | gpt-6.3-astra / codex | 2026-12-26T21:13:07.714369+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.cdx/prompt.md) |
