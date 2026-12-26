@@ -22,4 +22,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`e5b7ee5`](https://github.com/bobs-org/bob-cli/commit/e5b7ee521ebdfbbed07e9939f9b96416108a91c1) | test(docs): stub the capture page in the compatibility fixture | 2026-12-23 18:07:10 EST |
+| — | `e5b7ee5` | test(docs): stub the capture page in the compatibility fixture | 2026-12-23 18:07:10 EST |

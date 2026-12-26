@@ -15,7 +15,7 @@ flowchart TD
   n0 --> n2
   n3["bob-cli-153--mon [completed]"]
   n0 --> n3
-  n4["bob-cli-153--mon-0 [active]"]
+  n4["bob-cli-153--mon-0 [completed]"]
   n0 --> n4
   n5["bob-cli-153--1 [completed]"]
   n0 --> n5
@@ -31,7 +31,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-review"></a>review | bob-cli-153--review | completed | gpt-6.3-astra / codex | 2026-12-23T18:41:30.617522+00:00 → 2026-12-23T18:53:18.234722+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-153--review/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-153--gate | completed | gpt-6.3-astra / codex | 2026-12-23T19:12:11.994578+00:00 → 2026-12-23T19:13:04.199797+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-153--gate/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-153--mon | completed | opus / claude | 2026-12-23T21:25:36.823003+00:00 → 2026-12-23T22:19:38.499256+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-153--mon/chat.md) |
-| <a id="member-mon-0"></a>mon-0 | bob-cli-153--mon-0 | active | opus / claude | 2026-12-23T23:06:10.562914+00:00 | 0 | — | — |
+| <a id="member-mon-0"></a>mon-0 | bob-cli-153--mon-0 | completed | opus / claude | 2026-12-23T23:06:10.562914+00:00 → 2026-12-24T00:10:15.092857+00:00 | 0 | — | — |
 | <a id="member-1"></a>1 | bob-cli-153--1 | completed | opus / claude | 2026-12-23T22:39:52.667169+00:00 → 2026-12-23T23:09:29.940804+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-153--1/README.md#commits) | [Prompt](../agents/bbugyi200.apollo.bob-cli-153--1/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-153--1/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-153--plan | completed | opus / claude | 2026-12-23T18:30:39.919766+00:00 → 2026-12-23T18:53:18.234722+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-153--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-153--plan/chat.md) |
 
@@ -39,8 +39,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | bob-cli | [`07f8130`](https://github.com/bobs-org/bob-cli/commit/07f81305169f978f619eb85b7fd66160d6290a16) | feat(capture)!: let notes share an item with a tag or recipe edit | 2026-12-23 16:26:45 EST |
-| 1 | bob-cli | [`e5b7ee5`](https://github.com/bobs-org/bob-cli/commit/e5b7ee521ebdfbbed07e9939f9b96416108a91c1) | test(docs): stub the capture page in the compatibility fixture | 2026-12-23 18:07:10 EST |
+| code | — | `07f8130` | feat(capture)!: let notes share an item with a tag or recipe edit | 2026-12-23 16:26:45 EST |
+| 1 | — | `e5b7ee5` | test(docs): stub the capture page in the compatibility fixture | 2026-12-23 18:07:10 EST |
 
 ## Variables
 

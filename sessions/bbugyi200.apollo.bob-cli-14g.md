@@ -17,7 +17,7 @@ flowchart TD
   n0 --> n3
   n4["bob-cli-14g--mon [failed]"]
   n0 --> n4
-  n5["bob-cli-14g--mon-1 [active]"]
+  n5["bob-cli-14g--mon-1 [completed]"]
   n0 --> n5
   n6["bob-cli-14g--mon-0 [completed]"]
   n0 --> n6
@@ -36,7 +36,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-2"></a>2 | bob-cli-14g--2 | completed | opus / claude | 2026-12-23T18:07:18.151302+00:00 → 2026-12-23T18:28:05.849684+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-14g--2/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-14g--2/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-14g--plan | completed | opus / claude | 2026-12-23T13:49:50.466589+00:00 → 2026-12-23T14:05:21.044802+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-14g--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-14g--plan/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-14g--mon | failed | opus / claude | 2026-12-23T15:25:03.527366+00:00 → 2026-12-23T16:16:19.385087+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-14g--mon/chat.md) |
-| <a id="member-mon-1"></a>mon-1 | bob-cli-14g--mon-1 | active | opus / claude | 2026-12-23T18:26:24.924691+00:00 | 0 | — | — |
+| <a id="member-mon-1"></a>mon-1 | bob-cli-14g--mon-1 | completed | opus / claude | 2026-12-23T18:26:24.924691+00:00 → 2026-12-23T20:10:16.855270+00:00 | 0 | — | — |
 | <a id="member-mon-0"></a>mon-0 | bob-cli-14g--mon-0 | completed | opus / claude | 2026-12-23T16:38:20.886147+00:00 → 2026-12-23T18:07:18.129257+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-14g--mon-0/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-14g--gate | completed | gpt-6.3-astra / codex | 2026-12-23T14:06:03.172761+00:00 → 2026-12-23T14:06:37.169012+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-14g--gate/chat.md) |
 | <a id="member-review"></a>review | bob-cli-14g--review | completed | gpt-6.3-astra / codex | 2026-12-23T13:55:58.724959+00:00 → 2026-12-23T14:05:21.044802+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-14g--review/chat.md) |
@@ -45,7 +45,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | bob-cli | [`ef2a412`](https://github.com/bobs-org/bob-cli/commit/ef2a412b5c0d2673197acb732f5813fed5fcee47) | feat(walks): report the Gmail envelope counts Obsidian shows | 2026-12-23 10:26:00 EST |
+| code | — | `ef2a412` | feat(walks): report the Gmail envelope counts Obsidian shows | 2026-12-23 10:26:00 EST |
 
 ## Variables
 

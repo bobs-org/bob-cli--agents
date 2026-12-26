@@ -22,4 +22,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`ef2a412`](https://github.com/bobs-org/bob-cli/commit/ef2a412b5c0d2673197acb732f5813fed5fcee47) | feat(walks): report the Gmail envelope counts Obsidian shows | 2026-12-23 10:26:00 EST |
+| — | `ef2a412` | feat(walks): report the Gmail envelope counts Obsidian shows | 2026-12-23 10:26:00 EST |

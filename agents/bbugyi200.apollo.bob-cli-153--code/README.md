@@ -22,4 +22,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`07f8130`](https://github.com/bobs-org/bob-cli/commit/07f81305169f978f619eb85b7fd66160d6290a16) | feat(capture)!: let notes share an item with a tag or recipe edit | 2026-12-23 16:26:45 EST |
+| — | `07f8130` | feat(capture)!: let notes share an item with a tag or recipe edit | 2026-12-23 16:26:45 EST |

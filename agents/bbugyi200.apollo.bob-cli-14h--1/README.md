@@ -22,4 +22,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`0ad02d1`](https://github.com/bobs-org/bob-cli/commit/0ad02d1579d435f4c48159a521b1d9ee8b423e3a) | docs(memory): name the new Go To keys in the Capture Panel strand | 2026-12-23 11:53:03 EST |
+| — | `0ad02d1` | docs(memory): name the new Go To keys in the Capture Panel strand | 2026-12-23 11:53:03 EST |
