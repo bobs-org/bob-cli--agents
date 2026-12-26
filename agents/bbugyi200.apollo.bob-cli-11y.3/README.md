@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`10e312a`](https://github.com/bobs-org/bob-cli/commit/10e312a5a9b5a81de1d9b3b01b69eb61ed6d6f49) | docs: document Open and Closed relation picker scope | 2026-12-21 13:05:28 EST |
+| — | `10e312a` | docs: document Open and Closed relation picker scope | 2026-12-21 13:05:28 EST |
 
 ## Neighbors
 
@@ -34,7 +34,7 @@
 | [bob-cli-11y.4](../bbugyi200.apollo.bob-cli-11y.4/README.md) | bob-cli-11y hood | completed |
 | [bob-cli-11y.5](../bbugyi200.apollo.bob-cli-11y.5/README.md) | bob-cli-11y hood | completed |
 | [bob-cli-11y.6](../../sessions/bbugyi200.apollo.bob-cli-11y.6.md) (session · 11) | bob-cli-11y hood | completed 9, failed 2 |
-| [bob-cli-11y.7](../../sessions/bbugyi200.apollo.bob-cli-11y.7.md) (session · 18) | bob-cli-11y hood | active 1, completed 12, failed 5 |
+| [bob-cli-11y.7](../../sessions/bbugyi200.apollo.bob-cli-11y.7.md) (session · 18) | bob-cli-11y hood | completed 12, dismissed 1, failed 5 |
 | [bob-cli-11y.8](../bbugyi200.apollo.bob-cli-11y.8/README.md) | bob-cli-11y hood | completed |
 | [bob-cli-11y.land](../../sessions/bbugyi200.apollo.bob-cli-11y.land.md) (session · 17) | bob-cli-11y hood | completed 13, failed 4 |
 | [bob-cli-11y.land](../bbugyi200.apollo.bob-cli-11y.land/README.md) | bob-cli-11y hood | completed |

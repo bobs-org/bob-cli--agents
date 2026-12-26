@@ -28,7 +28,7 @@
 | [bob-cli-11y.3](../bbugyi200.apollo.bob-cli-11y.3/README.md) | bob-cli-11y hood | completed |
 | [bob-cli-11y.4](../bbugyi200.apollo.bob-cli-11y.4/README.md) | bob-cli-11y hood | completed |
 | [bob-cli-11y.5](../bbugyi200.apollo.bob-cli-11y.5/README.md) | bob-cli-11y hood | completed |
-| [bob-cli-11y.7](../../sessions/bbugyi200.apollo.bob-cli-11y.7.md) (session · 18) | bob-cli-11y hood | active 1, completed 12, failed 5 |
+| [bob-cli-11y.7](../../sessions/bbugyi200.apollo.bob-cli-11y.7.md) (session · 18) | bob-cli-11y hood | completed 12, dismissed 1, failed 5 |
 | [bob-cli-11y.8](../bbugyi200.apollo.bob-cli-11y.8/README.md) | bob-cli-11y hood | completed |
 | [bob-cli-11y.land](../../sessions/bbugyi200.apollo.bob-cli-11y.land.md) (session · 17) | bob-cli-11y hood | completed 13, failed 4 |
 | [bob-cli-11y.land](../bbugyi200.apollo.bob-cli-11y.land/README.md) | bob-cli-11y hood | completed |

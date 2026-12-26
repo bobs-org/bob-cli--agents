@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-11y](../../users/bbugyi200/machines/apollo/hoods/bob-cli-11y/README.md) / [bob-cli-11y.7](../../sessions/bbugyi200.apollo.bob-cli-11y.7.md) / bob-cli-11y.7--plan
 
-**Global name:** `bbugyi200.apollo.bob-cli-11y.7--plan` · **State:** active · **Source run:** `run-91a25653b3ba8a6493899cf1b38463cf`
+**Global name:** `bbugyi200.apollo.bob-cli-11y.7--plan` · **State:** dismissed · **Source run:** `run-91a25653b3ba8a6493899cf1b38463cf`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-11y
 
@@ -12,7 +12,7 @@
 - Epic: [bob-cli-11y](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-11y/README.md)
 - Model: gpt-6-luna
 - Provider: codex
-- Timing: 2026-12-21T22:05:34.437402+00:00 → 2026-12-21T22:08:14.557201+00:00
+- Timing: 2026-12-21T17:05:34.437402 → 2026-12-21T17:08:22.608072
 - Commits: 0
 - Variables: [1](#variables)
 

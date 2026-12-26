@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`9edcd7e`](https://github.com/bobs-org/bob-cli/commit/9edcd7e5e5bd79e7d06f8970afc630461db4ce65) | docs(capture): reconcile the task picker scope contract | 2026-12-21 23:39:11 EST |
+| — | `9edcd7e` | docs(capture): reconcile the task picker scope contract | 2026-12-21 23:39:11 EST |
 
 ## Neighbors
 
@@ -35,6 +35,6 @@
 | [bob-cli-11y.4](../bbugyi200.apollo.bob-cli-11y.4/README.md) | bob-cli-11y hood | completed |
 | [bob-cli-11y.5](../bbugyi200.apollo.bob-cli-11y.5/README.md) | bob-cli-11y hood | completed |
 | [bob-cli-11y.6](../../sessions/bbugyi200.apollo.bob-cli-11y.6.md) (session · 11) | bob-cli-11y hood | completed 9, failed 2 |
-| [bob-cli-11y.7](../../sessions/bbugyi200.apollo.bob-cli-11y.7.md) (session · 18) | bob-cli-11y hood | active 1, completed 12, failed 5 |
+| [bob-cli-11y.7](../../sessions/bbugyi200.apollo.bob-cli-11y.7.md) (session · 18) | bob-cli-11y hood | completed 12, dismissed 1, failed 5 |
 | [bob-cli-11y.land](../../sessions/bbugyi200.apollo.bob-cli-11y.land.md) (session · 17) | bob-cli-11y hood | completed 13, failed 4 |
 | [bob-cli-11y.land](../bbugyi200.apollo.bob-cli-11y.land/README.md) | bob-cli-11y hood | completed |

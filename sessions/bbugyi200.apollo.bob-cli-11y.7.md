@@ -27,7 +27,7 @@ flowchart TD
   n0 --> n8
   n9["bob-cli-11y.7--1 [completed]"]
   n0 --> n9
-  n10["bob-cli-11y.7--plan [active]"]
+  n10["bob-cli-11y.7--plan [dismissed]"]
   n0 --> n10
   n11["bob-cli-11y.7--esc_03fa1e28 [completed]"]
   n0 --> n11
@@ -59,7 +59,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-4"></a>4 | bob-cli-11y.7--4 | completed | gpt-6.3-astra / codex | 2026-12-22T01:02:41.040409+00:00 → 2026-12-22T01:17:54.738984+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-11y.7--4/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-11y.7--4/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | bob-cli-11y.7--mon-0 | failed | gpt-6.3-astra / codex | 2026-12-21T22:47:28.387772+00:00 → 2026-12-21T22:51:35.965460+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-11y.7--mon-0/chat.md) |
 | <a id="member-1"></a>1 | bob-cli-11y.7--1 | completed | gpt-6.3-astra / codex | 2026-12-21T22:31:49.493643+00:00 → 2026-12-21T22:48:06.359555+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-11y.7--1/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-11y.7--1/chat.md) |
-| <a id="member-plan"></a>plan | bob-cli-11y.7--plan | active | gpt-6-luna / codex | 2026-12-21T22:05:34.437402+00:00 → 2026-12-21T22:08:14.557201+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-11y.7--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-11y.7--plan/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-11y.7--plan | dismissed | gpt-6-luna / codex | 2026-12-21T17:05:34.437402 → 2026-12-21T17:08:22.608072 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-11y.7--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-11y.7--plan/chat.md) |
 | <a id="member-esc_03fa1e28"></a>esc\_03fa1e28 | bob-cli-11y.7--esc\_03fa1e28 | completed | gpt-6.3-astra / codex | 2026-12-21T22:14:20.041238+00:00 → 2026-12-21T22:21:47.456988+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-11y.7--esc_03fa1e28/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-11y.7--esc_03fa1e28/chat.md) |
 | <a id="member-mon-2"></a>mon-2 | bob-cli-11y.7--mon-2 | failed | gpt-6.3-astra / codex | 2026-12-21T23:53:42.781604+00:00 → 2026-12-21T23:53:44.911007+00:00 | 0 | — | — |
 | <a id="member-mon-3"></a>mon-3 | bob-cli-11y.7--mon-3 | completed | gpt-6.3-astra / codex | 2026-12-21T23:55:19.594242+00:00 → 2026-12-22T00:20:31.858758+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-11y.7--mon-3/chat.md) |
