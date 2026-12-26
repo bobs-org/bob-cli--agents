@@ -28,7 +28,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-16u.1.10](../agents/bbugyi200.athena.bob-cli-16u.1.10/README.md) | bob-cli-16u.1 hood | completed |
 | [bob-cli-16u.1.12](../agents/bbugyi200.athena.bob-cli-16u.1.12/README.md) | bob-cli-16u.1 hood | completed |
 | [bob-cli-16u.1.13](../agents/bbugyi200.athena.bob-cli-16u.1.13/README.md) | bob-cli-16u.1 hood | completed |
-| [bob-cli-16u.1.14](bbugyi200.athena.bob-cli-16u.1.14.md) (session · 2) | bob-cli-16u.1 hood | active 1, completed 1 |
+| [bob-cli-16u.1.14](bbugyi200.athena.bob-cli-16u.1.14.md) (session · 4) | bob-cli-16u.1 hood | active 1, completed 3 |
 | [bob-cli-16u.1.2](bbugyi200.athena.bob-cli-16u.1.2.md) (session · 3) | bob-cli-16u.1 hood | completed 3 |
 | [bob-cli-16u.1.3](../agents/bbugyi200.athena.bob-cli-16u.1.3/README.md) | bob-cli-16u.1 hood | completed |
 | [bob-cli-16u.1.4](../agents/bbugyi200.athena.bob-cli-16u.1.4/README.md) | bob-cli-16u.1 hood | completed |
