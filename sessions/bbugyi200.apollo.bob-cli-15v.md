@@ -17,7 +17,7 @@ flowchart TD
   n0 --> n3
   n4["bob-cli-15v--code [completed]"]
   n0 --> n4
-  n5["bob-cli-15v--1 [active]"]
+  n5["bob-cli-15v--1 [completed]"]
   n0 --> n5
 ```
 
@@ -30,7 +30,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-plan"></a>plan | bob-cli-15v--plan | completed | opus / claude | 2026-12-24T16:45:53.041152+00:00 → 2026-12-24T17:10:54.725264+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-15v--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-15v--plan/chat.md) |
 | <a id="member-review"></a>review | bob-cli-15v--review | completed | gpt-6.3-astra / codex | 2026-12-24T17:04:03.885485+00:00 → 2026-12-24T17:10:54.725264+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-15v--review/chat.md) |
 | <a id="member-code"></a>code | bob-cli-15v--code | completed | opus / claude | 2026-12-24T17:53:45.412786+00:00 → 2026-12-24T18:40:12.716131+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-15v--code/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-15v--code/chat.md) |
-| <a id="member-1"></a>1 | bob-cli-15v--1 | active | opus / claude | 2026-12-24T18:43:52.419526+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-15v--1/prompt.md) | — |
+| <a id="member-1"></a>1 | bob-cli-15v--1 | completed | opus / claude | 2026-12-24T18:43:52.419526+00:00 → 2026-12-24T18:45:38.834705+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-15v--1/prompt.md) | — |
 
 ## Variables
 

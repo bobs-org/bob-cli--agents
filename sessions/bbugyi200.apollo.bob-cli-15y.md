@@ -13,7 +13,7 @@ flowchart TD
   n0 --> n1
   n2["bob-cli-15y--plan [completed]"]
   n0 --> n2
-  n3["bob-cli-15y--mon [active]"]
+  n3["bob-cli-15y--mon [failed]"]
   n0 --> n3
   n4["bob-cli-15y--code [completed]"]
   n0 --> n4
@@ -26,7 +26,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-gate"></a>gate | bob-cli-15y--gate | completed | gpt-6.3-astra / codex | 2026-12-25T01:35:29.745929+00:00 → 2026-12-25T01:36:01.446122+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-15y--gate/chat.md) |
 | <a id="member-review"></a>review | bob-cli-15y--review | completed | gpt-6.3-astra / codex | 2026-12-24T19:01:10.216440+00:00 → 2026-12-24T19:09:26.989532+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-15y--review/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-15y--plan | completed | opus / claude | 2026-12-24T18:51:01.139201+00:00 → 2026-12-24T19:09:26.989532+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-15y--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-15y--plan/chat.md) |
-| <a id="member-mon"></a>mon | bob-cli-15y--mon | active | muse-spark-1.3-contributor / muse | 2026-12-25T02:33:49.351998+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | bob-cli-15y--mon | failed | muse-spark-1.3-contributor / muse | 2026-12-25T02:33:49.351998+00:00 → 2026-12-25T02:58:15.927523+00:00 | 0 | — | — |
 | <a id="member-code"></a>code | bob-cli-15y--code | completed | muse-spark-1.3-contributor / muse | 2026-12-25T01:36:54.722973+00:00 → 2026-12-25T02:49:42.166091+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-15y--code/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-15y--code/chat.md) |
 
 ## Variables

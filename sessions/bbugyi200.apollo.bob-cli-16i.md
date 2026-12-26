@@ -11,7 +11,7 @@ flowchart TD
   n0["bob-cli-16i--plan [completed]"]
   n1["bob-cli-16i--gate [completed]"]
   n0 --> n1
-  n2["bob-cli-16i--mon [active]"]
+  n2["bob-cli-16i--mon [failed]"]
   n0 --> n2
   n3["bob-cli-16i--code [completed]"]
   n0 --> n3
@@ -25,7 +25,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | bob-cli-16i--plan | completed | opus / claude | 2026-12-25T12:48:04.675492+00:00 → 2026-12-25T13:05:05.894434+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-16i--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-16i--plan/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-16i--gate | completed | gpt-6.3-astra / codex | 2026-12-25T13:05:31.218188+00:00 → 2026-12-25T13:06:29.407790+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-16i--gate/chat.md) |
-| <a id="member-mon"></a>mon | bob-cli-16i--mon | active | gpt-6-luna / codex | 2026-12-25T13:44:41.530952+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | bob-cli-16i--mon | failed | gpt-6-luna / codex | 2026-12-25T13:44:41.530952+00:00 → 2026-12-25T14:03:15.761215+00:00 | 0 | — | — |
 | <a id="member-code"></a>code | bob-cli-16i--code | completed | gpt-6-luna / codex | 2026-12-25T13:07:04.072534+00:00 → 2026-12-25T13:47:34.387486+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-16i--code/README.md#commits) | [Prompt](../agents/bbugyi200.apollo.bob-cli-16i--code/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-16i--code/chat.md) |
 | <a id="member-review"></a>review | bob-cli-16i--review | completed | gpt-6.3-astra / codex | 2026-12-25T12:56:20.517865+00:00 → 2026-12-25T13:05:05.894434+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-16i--review/chat.md) |
 
@@ -33,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| code | bob-cli | [`919c2e0`](https://github.com/bobs-org/bob-cli/commit/919c2e0fb1e0732cafa54fba759e9487f1a08bd4) | docs(conflicts): specify task link copy behavior | 2026-12-25 08:46:02 EST |
+| code | — | `919c2e0` | docs(conflicts): specify task link copy behavior | 2026-12-25 08:46:02 EST |
 
 ## Variables
 
