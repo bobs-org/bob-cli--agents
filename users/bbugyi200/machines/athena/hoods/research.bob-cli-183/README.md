@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / research.bob-cli-183
 
-**Global hood:** `bbugyi200.athena.research.bob-cli-183` · **Runs:** 8 · **Sessions:** 0 · **States:** active 3, completed 1, waiting 4
+**Global hood:** `bbugyi200.athena.research.bob-cli-183` · **Runs:** 8 · **Sessions:** 0 · **States:** active 2, completed 2, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -10,7 +10,7 @@
 | [research.bob-cli-183.plan](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.plan/README.md) | waiting | opus / claude | 20261226152651 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.plan/prompt.md) |
 | [research.bob-cli-183.grk](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.grk/README.md) | completed | grok-4.7 / grok | 2026-12-26T20:30:07.765832+00:00 → 2026-12-26T20:42:22.338934+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.grk/chat.md) |
 | [research.bob-cli-183.final](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.final/README.md) | waiting | opus / claude | 20261226152648 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.final/prompt.md) |
-| [research.bob-cli-183.cld](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.cld/README.md) | active | opus / claude | 2026-12-26T20:29:49.723771+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.cld/prompt.md) |
+| [research.bob-cli-183.cld](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.cld/README.md) | completed | opus / claude | 2026-12-26T20:29:49.723771+00:00 → 2026-12-26T20:44:40.554761+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.cld/chat.md) |
 | [research.bob-cli-183.gem](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.gem/README.md) | active | gemini-4-neon-xhigh / agy | 2026-12-26T20:30:00.397949+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.gem/prompt.md) |
 | [research.bob-cli-183.image](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.image/README.md) | waiting | gpt-6.3-astra / codex | 20261226152649 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.image/prompt.md) |
 | [research.bob-cli-183.linker](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.linker/README.md) | waiting | opus / claude | 20261226152650 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.linker/prompt.md) |
