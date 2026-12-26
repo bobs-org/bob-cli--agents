@@ -22,7 +22,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`b4d68bf`](https://github.com/bobs-org/bob-cli/commit/b4d68bf2f2d0985c9271df6cb67113a7080a7055) | fix(ci): keep looking for a new Mac check's runs before deleting its branch | 2026-12-23 10:53:04 EST |
+| — | `b4d68bf` | fix(ci): keep looking for a new Mac check's runs before deleting its branch | 2026-12-23 10:53:04 EST |
 
 ## Neighbors
 

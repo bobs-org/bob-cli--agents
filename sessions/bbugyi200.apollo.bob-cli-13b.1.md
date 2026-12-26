@@ -42,4 +42,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-13b.2](bbugyi200.apollo.bob-cli-13b.2.md) (session · 5) | bob-cli-13b hood | completed 3, failed 2 |
 | [bob-cli-13b.3](bbugyi200.apollo.bob-cli-13b.3.md) (session · 5) | bob-cli-13b hood | completed 5 |
 | [bob-cli-13b.4](bbugyi200.apollo.bob-cli-13b.4.md) (session · 5) | bob-cli-13b hood | completed 4, failed 1 |
-| [bob-cli-13b.land](bbugyi200.apollo.bob-cli-13b.land.md) (session · 6) | bob-cli-13b hood | active 1, completed 5 |
+| [bob-cli-13b.land](bbugyi200.apollo.bob-cli-13b.land.md) (session · 6) | bob-cli-13b hood | completed 5, dismissed 1 |

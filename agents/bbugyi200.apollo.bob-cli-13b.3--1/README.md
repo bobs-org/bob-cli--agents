@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`a826568`](https://github.com/bobs-org/bob-cli/commit/a8265681106b72d31c7b3d0983acd8c1531c330a) | feat(ci): reuse finished, running, and rebased Mac checks | 2026-12-23 04:56:05 EST |
+| — | `a826568` | feat(ci): reuse finished, running, and rebased Mac checks | 2026-12-23 04:56:05 EST |
 
 ## Neighbors
 
@@ -32,4 +32,4 @@
 | [bob-cli-13b.1](../../sessions/bbugyi200.apollo.bob-cli-13b.1.md) (session · 7) | bob-cli-13b hood | completed 5, failed 2 |
 | [bob-cli-13b.2](../../sessions/bbugyi200.apollo.bob-cli-13b.2.md) (session · 5) | bob-cli-13b hood | completed 3, failed 2 |
 | [bob-cli-13b.4](../../sessions/bbugyi200.apollo.bob-cli-13b.4.md) (session · 5) | bob-cli-13b hood | completed 4, failed 1 |
-| [bob-cli-13b.land](../../sessions/bbugyi200.apollo.bob-cli-13b.land.md) (session · 6) | bob-cli-13b hood | active 1, completed 5 |
+| [bob-cli-13b.land](../../sessions/bbugyi200.apollo.bob-cli-13b.land.md) (session · 6) | bob-cli-13b hood | completed 5, dismissed 1 |
