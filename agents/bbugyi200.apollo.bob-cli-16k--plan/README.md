@@ -30,5 +30,5 @@
 | [bob-cli-16k.1.6](../bbugyi200.apollo.bob-cli-16k.1.6/README.md) | descendant | completed |
 | [bob-cli-16k.1.7](../bbugyi200.apollo.bob-cli-16k.1.7/README.md) | descendant | completed |
 | [bob-cli-16k.1.8](../bbugyi200.apollo.bob-cli-16k.1.8/README.md) | descendant | completed |
-| [bob-cli-16k.1.9](../../sessions/bbugyi200.apollo.bob-cli-16k.1.9.md) (session · 2) | descendant | active 1, completed 1 |
+| [bob-cli-16k.1.9](../../sessions/bbugyi200.apollo.bob-cli-16k.1.9.md) (session · 4) | descendant | active 1, completed 3 |
 | [bob-cli-16k.1.land](../bbugyi200.apollo.bob-cli-16k.1.land/README.md) | descendant | waiting |
