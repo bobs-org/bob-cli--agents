@@ -27,6 +27,6 @@
 | [research.bob-cli-17u.final](../bbugyi200.apollo.research.bob-cli-17u.final/README.md) | research.bob-cli-17u hood | completed |
 | [research.bob-cli-17u.gem](../bbugyi200.apollo.research.bob-cli-17u.gem/README.md) | research.bob-cli-17u hood | completed |
 | [research.bob-cli-17u.grk](../bbugyi200.apollo.research.bob-cli-17u.grk/README.md) | research.bob-cli-17u hood | completed |
-| [research.bob-cli-17u.image](../bbugyi200.apollo.research.bob-cli-17u.image/README.md) | research.bob-cli-17u hood | waiting |
+| [research.bob-cli-17u.image](../bbugyi200.apollo.research.bob-cli-17u.image/README.md) | research.bob-cli-17u hood | completed |
 | [research.bob-cli-17u.linker](../bbugyi200.apollo.research.bob-cli-17u.linker/README.md) | research.bob-cli-17u hood | waiting |
 | [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |
