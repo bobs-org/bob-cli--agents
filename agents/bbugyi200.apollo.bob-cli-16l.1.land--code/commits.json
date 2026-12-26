@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-dda4e38129cf6a391abdaffda038f5fd"}
+{"commits":[{"committed_at":1798249977,"sha":"25c268ba109efc9ad276a78a226e8e40e9335e0f","subject":"fix(capture): keep a filed bullet apart from the text beside it"}],"schema_version":2,"source_run_id":"run-dda4e38129cf6a391abdaffda038f5fd"}

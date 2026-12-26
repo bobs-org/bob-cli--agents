@@ -260,15 +260,15 @@
 | [bob-cli-11c](hoods/bob-cli-11c/README.md) | 15 | 2 | completed 14, failed 1 |
 | [bob-cli-11y](hoods/bob-cli-11y/README.md) | 53 | 3 | completed 41, dismissed 1, failed 11 |
 | [bob-cli-12](hoods/bob-cli-12/README.md) | 2 | 0 | completed 2 |
-| [bob-cli-121](hoods/bob-cli-121/README.md) | 25 | 3 | active 2, completed 16, failed 6, waiting 1 |
+| [bob-cli-121](hoods/bob-cli-121/README.md) | 25 | 3 | active 1, completed 16, dismissed 1, failed 6, waiting 1 |
 | [bob-cli-122](hoods/bob-cli-122/README.md) | 31 | 4 | completed 29, failed 2 |
 | [bob-cli-12d](hoods/bob-cli-12d/README.md) | 26 | 3 | completed 22, failed 4 |
 | [bob-cli-12t](hoods/bob-cli-12t/README.md) | 4 | 1 | completed 4 |
-| [bob-cli-12v](hoods/bob-cli-12v/README.md) | 13 | 1 | active 1, completed 9, failed 3 |
+| [bob-cli-12v](hoods/bob-cli-12v/README.md) | 13 | 1 | completed 10, failed 3 |
 | [bob-cli-13](hoods/bob-cli-13/README.md) | 3 | 0 | completed 3 |
-| [bob-cli-13b](hoods/bob-cli-13b/README.md) | 28 | 5 | active 1, completed 22, failed 5 |
+| [bob-cli-13b](hoods/bob-cli-13b/README.md) | 28 | 5 | completed 22, dismissed 1, failed 5 |
 | [bob-cli-13d](hoods/bob-cli-13d/README.md) | 19 | 2 | completed 16, failed 3 |
-| [bob-cli-13k](hoods/bob-cli-13k/README.md) | 10 | 1 | active 1, completed 7, failed 2 |
+| [bob-cli-13k](hoods/bob-cli-13k/README.md) | 10 | 1 | completed 7, failed 3 |
 | [bob-cli-13p](hoods/bob-cli-13p/README.md) | 18 | 2 | completed 18 |
 | [bob-cli-14g](hoods/bob-cli-14g/README.md) | 9 | 1 | active 1, completed 7, failed 1 |
 | [bob-cli-14h](hoods/bob-cli-14h/README.md) | 7 | 1 | active 1, completed 6 |
@@ -281,7 +281,7 @@
 | [bob-cli-16](hoods/bob-cli-16/README.md) | 1 | 0 | completed 1 |
 | [bob-cli-16i](hoods/bob-cli-16i/README.md) | 5 | 1 | active 1, completed 4 |
 | [bob-cli-16k](hoods/bob-cli-16k/README.md) | 19 | 3 | active 1, completed 17, waiting 1 |
-| [bob-cli-16l](hoods/bob-cli-16l/README.md) | 11 | 1 | active 2, completed 9 |
+| [bob-cli-16l](hoods/bob-cli-16l/README.md) | 11 | 1 | completed 11 |
 | [bob-cli-1e](hoods/bob-cli-1e/README.md) | 1 | 0 | completed 1 |
 | [bob-cli-1n](hoods/bob-cli-1n/README.md) | 4 | 0 | completed 4 |
 | [bob-cli-1t](hoods/bob-cli-1t/README.md) | 4 | 0 | completed 4 |
