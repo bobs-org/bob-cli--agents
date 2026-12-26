@@ -23,7 +23,7 @@
 |---|---|---|
 | [research.bob-cli-17u.cdx](../bbugyi200.apollo.research.bob-cli-17u.cdx/README.md) | research.bob-cli-17u hood | completed |
 | [research.bob-cli-17u.cld](../bbugyi200.apollo.research.bob-cli-17u.cld/README.md) | research.bob-cli-17u hood | completed |
-| [research.bob-cli-17u.final](../bbugyi200.apollo.research.bob-cli-17u.final/README.md) | research.bob-cli-17u hood | active |
+| [research.bob-cli-17u.final](../bbugyi200.apollo.research.bob-cli-17u.final/README.md) | research.bob-cli-17u hood | completed |
 | [research.bob-cli-17u.gem](../bbugyi200.apollo.research.bob-cli-17u.gem/README.md) | research.bob-cli-17u hood | completed |
 | [research.bob-cli-17u.grk](../bbugyi200.apollo.research.bob-cli-17u.grk/README.md) | research.bob-cli-17u hood | completed |
 | [research.bob-cli-17u.linker](../bbugyi200.apollo.research.bob-cli-17u.linker/README.md) | research.bob-cli-17u hood | waiting |
