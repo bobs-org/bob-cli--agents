@@ -56,6 +56,6 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.bob-cli-183.final](../bbugyi200.athena.research.bob-cli-183.final/README.md) | research.bob-cli-183 hood | completed |
 | [research.bob-cli-183.gem](../bbugyi200.athena.research.bob-cli-183.gem/README.md) | research.bob-cli-183 hood | completed |
 | [research.bob-cli-183.grk](../bbugyi200.athena.research.bob-cli-183.grk/README.md) | research.bob-cli-183 hood | completed |
-| [research.bob-cli-183.linker](../bbugyi200.athena.research.bob-cli-183.linker/README.md) | research.bob-cli-183 hood | waiting |
-| [research.bob-cli-183.plan](../bbugyi200.athena.research.bob-cli-183.plan/README.md) | research.bob-cli-183 hood | waiting |
+| [research.bob-cli-183.linker](../bbugyi200.athena.research.bob-cli-183.linker/README.md) | research.bob-cli-183 hood | completed |
+| [research.bob-cli-183.plan](../../sessions/bbugyi200.athena.research.bob-cli-183.plan.md) (session · 3) | research.bob-cli-183 hood | active 1, completed 2 |
 | [research.](../../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |
