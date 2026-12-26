@@ -23,7 +23,7 @@
 |---|---|---|
 | [research.bob-cli-183.cdx](../bbugyi200.athena.research.bob-cli-183.cdx/README.md) | research.bob-cli-183 hood | completed |
 | [research.bob-cli-183.cld](../bbugyi200.athena.research.bob-cli-183.cld/README.md) | research.bob-cli-183 hood | completed |
-| [research.bob-cli-183.final](../bbugyi200.athena.research.bob-cli-183.final/README.md) | research.bob-cli-183 hood | waiting |
+| [research.bob-cli-183.final](../bbugyi200.athena.research.bob-cli-183.final/README.md) | research.bob-cli-183 hood | completed |
 | [research.bob-cli-183.gem](../bbugyi200.athena.research.bob-cli-183.gem/README.md) | research.bob-cli-183 hood | completed |
 | [research.bob-cli-183.grk](../bbugyi200.athena.research.bob-cli-183.grk/README.md) | research.bob-cli-183 hood | completed |
 | [research.bob-cli-183.image](../bbugyi200.athena.research.bob-cli-183.image/README.md) | research.bob-cli-183 hood | waiting |
