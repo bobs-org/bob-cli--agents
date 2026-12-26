@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-16k](../../users/bbugyi200/machines/apollo/hoods/bob-cli-16k/README.md) / bob-cli-16k.1.land
 
-**Global name:** `bbugyi200.apollo.bob-cli-16k.1.land` · **State:** waiting · **Source run:** `run-6f87f27e7d0bf5b9646c48a6f4fed98f`
+**Global name:** `bbugyi200.apollo.bob-cli-16k.1.land` · **State:** completed · **Source run:** `run-6f87f27e7d0bf5b9646c48a6f4fed98f`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-16k
 
@@ -11,12 +11,18 @@
 - Bead: [bob-cli-16k.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-16k/bob-cli-16k.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261225083020
-- Commits: 0
+- Timing: 2026-12-26T20:48:52.871037+00:00 → 2026-12-26T22:59:19.261762+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`9fbb8fc`](https://github.com/bobs-org/bob-cli/commit/9fbb8fc7bc948f4f5f4ff4c8785730e1e0a61c11) | fix(package): leave the REVIEW test vault out of the published crate | 2026-12-26 17:57:51 EST |
 
 ## Neighbors
 
@@ -31,5 +37,5 @@
 | [bob-cli-16k.1.6](../bbugyi200.apollo.bob-cli-16k.1.6/README.md) | bob-cli-16k.1 hood | completed |
 | [bob-cli-16k.1.7](../bbugyi200.apollo.bob-cli-16k.1.7/README.md) | bob-cli-16k.1 hood | completed |
 | [bob-cli-16k.1.8](../bbugyi200.apollo.bob-cli-16k.1.8/README.md) | bob-cli-16k.1 hood | completed |
-| [bob-cli-16k.1.9](../../sessions/bbugyi200.apollo.bob-cli-16k.1.9.md) (session · 4) | bob-cli-16k.1 hood | active 1, completed 3 |
+| [bob-cli-16k.1.9](../../sessions/bbugyi200.apollo.bob-cli-16k.1.9.md) (session · 5) | bob-cli-16k.1 hood | completed 5 |
 | [bob-cli-16k.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-16k/README.md) | ancestor hood | — |
