@@ -1,0 +1,15 @@
+# Hood: bob-cli-17p
+
+[Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / bob-cli-17p
+
+**Global hood:** `bbugyi200.apollo.bob-cli-17p` · **Runs:** 7 · **Sessions:** 0 · **States:** active 2, completed 1, waiting 4
+
+| Agent | State | Model / provider | Timing | Commits | Files |
+|---|---|---|---|---:|---|
+| [bob-cli-17p.1.4](../../../../../../agents/bbugyi200.apollo.bob-cli-17p.1.4/README.md) | active | opus / claude | 2026-12-26T13:08:07.411480+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-17p.1.4/prompt.md) |
+| [bob-cli-17p.1.land](../../../../../../agents/bbugyi200.apollo.bob-cli-17p.1.land/README.md) | waiting | opus / claude | 20261226080634 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-17p.1.land/prompt.md) |
+| [bob-cli-17p.1.6](../../../../../../agents/bbugyi200.apollo.bob-cli-17p.1.6/README.md) | waiting | opus / claude | 20261226080633 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-17p.1.6/prompt.md) |
+| [bob-cli-17p.1.2](../../../../../../agents/bbugyi200.apollo.bob-cli-17p.1.2/README.md) | active | opus / claude | 2026-12-26T13:07:21.401309+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-17p.1.2/prompt.md) |
+| [bob-cli-17p.1.1](../../../../../../agents/bbugyi200.apollo.bob-cli-17p.1.1/README.md) | completed | opus / claude | 2026-12-26T13:07:27.558491+00:00 → 2026-12-26T13:44:30.010669+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-17p.1.1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-17p.1.1/chat.md) |
+| [bob-cli-17p.1.5](../../../../../../agents/bbugyi200.apollo.bob-cli-17p.1.5/README.md) | waiting | opus / claude | 20261226080632 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-17p.1.5/prompt.md) |
+| [bob-cli-17p.1.3](../../../../../../agents/bbugyi200.apollo.bob-cli-17p.1.3/README.md) | waiting | opus / claude | 20261226080631 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-17p.1.3/prompt.md) |
