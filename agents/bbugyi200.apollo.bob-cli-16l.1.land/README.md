@@ -1,33 +1,6 @@
-# Agent: bob-cli-16l.1.land
+# Moved to sessions/bbugyi200.apollo.bob-cli-16l.1.land.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-16l](../../users/bbugyi200/machines/apollo/hoods/bob-cli-16l/README.md) / bob-cli-16l.1.land
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.apollo.bob-cli-16l.1.land` · **State:** waiting · **Source run:** `run-eba9fe27e2008f430ffa17b64729ab08`
-
-**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-16l
-
-## Summary
-
-- Bead: [bob-cli-16l.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-16l/bob-cli-16l.1.md)
-- Model: opus
-- Provider: claude
-- Timing: 20261225094239
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [bob-cli-16l.1.1](../bbugyi200.apollo.bob-cli-16l.1.1/README.md) | bob-cli-16l.1 hood | completed |
-| [bob-cli-16l.1.2](../bbugyi200.apollo.bob-cli-16l.1.2/README.md) | bob-cli-16l.1 hood | completed |
-| [bob-cli-16l.1.3](../bbugyi200.apollo.bob-cli-16l.1.3/README.md) | bob-cli-16l.1 hood | completed |
-| [bob-cli-16l.1.4](../bbugyi200.apollo.bob-cli-16l.1.4/README.md) | bob-cli-16l.1 hood | completed |
-| [bob-cli-16l.1.5](../bbugyi200.apollo.bob-cli-16l.1.5/README.md) | bob-cli-16l.1 hood | completed |
-| [bob-cli-16l.1.6](../bbugyi200.apollo.bob-cli-16l.1.6/README.md) | bob-cli-16l.1 hood | completed |
-| [bob-cli-16l.1.7](../bbugyi200.apollo.bob-cli-16l.1.7/README.md) | bob-cli-16l.1 hood | completed |
-| [bob-cli-16l.1.8](../bbugyi200.apollo.bob-cli-16l.1.8/README.md) | bob-cli-16l.1 hood | completed |
-| [bob-cli-16l.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-16l/README.md) | ancestor hood | — |
+Session page: [`sessions/bbugyi200.apollo.bob-cli-16l.1.land.md`](../../sessions/bbugyi200.apollo.bob-cli-16l.1.land.md).
+First turn: [`agents/bbugyi200.apollo.bob-cli-16l.1.land--plan/README.md`](../bbugyi200.apollo.bob-cli-16l.1.land--plan/README.md).
