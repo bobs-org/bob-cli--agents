@@ -1,32 +1,6 @@
-# Agent: research.bob-cli-188.plan
+# Moved to sessions/bbugyi200.apollo.research.bob-cli-188.plan.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research.bob-cli-188](../../users/bbugyi200/machines/apollo/hoods/research.bob-cli-188/README.md) / research.bob-cli-188.plan
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.apollo.research.bob-cli-188.plan` · **State:** waiting · **Source run:** `run-052c210ed58733723ccf2f5cbf8b809f`
-
-**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research.bob-cli-188
-
-## Summary
-
-- Bead: [bob-cli-188](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-188/README.md)
-- Model: opus
-- Provider: claude
-- Timing: 20261226161146
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [research.bob-cli-188.cdx](../bbugyi200.apollo.research.bob-cli-188.cdx/README.md) | research.bob-cli-188 hood | completed |
-| [research.bob-cli-188.cld](../bbugyi200.apollo.research.bob-cli-188.cld/README.md) | research.bob-cli-188 hood | completed |
-| [research.bob-cli-188.final](../bbugyi200.apollo.research.bob-cli-188.final/README.md) | research.bob-cli-188 hood | completed |
-| [research.bob-cli-188.gem](../bbugyi200.apollo.research.bob-cli-188.gem/README.md) | research.bob-cli-188 hood | completed |
-| [research.bob-cli-188.grk](../bbugyi200.apollo.research.bob-cli-188.grk/README.md) | research.bob-cli-188 hood | completed |
-| [research.bob-cli-188.image](../bbugyi200.apollo.research.bob-cli-188.image/README.md) | research.bob-cli-188 hood | completed |
-| [research.bob-cli-188.linker](../bbugyi200.apollo.research.bob-cli-188.linker/README.md) | research.bob-cli-188 hood | waiting |
-| [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |
+Session page: [`sessions/bbugyi200.apollo.research.bob-cli-188.plan.md`](../../sessions/bbugyi200.apollo.research.bob-cli-188.plan.md).
+First turn: [`agents/bbugyi200.apollo.research.bob-cli-188.plan--plan/README.md`](../bbugyi200.apollo.research.bob-cli-188.plan--plan/README.md).
