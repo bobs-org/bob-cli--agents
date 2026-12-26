@@ -41,9 +41,9 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [research.bob-cli-188.cdx](../bbugyi200.apollo.research.bob-cli-188.cdx/README.md) | research.bob-cli-188 hood | completed |
-| [research.bob-cli-188.final](../bbugyi200.apollo.research.bob-cli-188.final/README.md) | research.bob-cli-188 hood | waiting |
+| [research.bob-cli-188.final](../bbugyi200.apollo.research.bob-cli-188.final/README.md) | research.bob-cli-188 hood | completed |
 | [research.bob-cli-188.gem](../bbugyi200.apollo.research.bob-cli-188.gem/README.md) | research.bob-cli-188 hood | completed |
-| [research.bob-cli-188.grk](../bbugyi200.apollo.research.bob-cli-188.grk/README.md) | research.bob-cli-188 hood | active |
+| [research.bob-cli-188.grk](../bbugyi200.apollo.research.bob-cli-188.grk/README.md) | research.bob-cli-188 hood | completed |
 | [research.bob-cli-188.image](../bbugyi200.apollo.research.bob-cli-188.image/README.md) | research.bob-cli-188 hood | waiting |
 | [research.bob-cli-188.linker](../bbugyi200.apollo.research.bob-cli-188.linker/README.md) | research.bob-cli-188 hood | waiting |
 | [research.bob-cli-188.plan](../bbugyi200.apollo.research.bob-cli-188.plan/README.md) | research.bob-cli-188 hood | waiting |
