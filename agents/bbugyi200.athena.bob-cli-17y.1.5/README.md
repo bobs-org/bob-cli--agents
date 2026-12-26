@@ -28,7 +28,7 @@
 | [bob-cli-17y.1.2](../bbugyi200.athena.bob-cli-17y.1.2/README.md) | bob-cli-17y.1 hood | completed |
 | [bob-cli-17y.1.3](../../sessions/bbugyi200.athena.bob-cli-17y.1.3.md) (session · 3) | bob-cli-17y.1 hood | completed 3 |
 | [bob-cli-17y.1.4](../bbugyi200.athena.bob-cli-17y.1.4/README.md) | bob-cli-17y.1 hood | completed |
-| [bob-cli-17y.1.6](../bbugyi200.athena.bob-cli-17y.1.6/README.md) | bob-cli-17y.1 hood | waiting |
+| [bob-cli-17y.1.6](../bbugyi200.athena.bob-cli-17y.1.6/README.md) | bob-cli-17y.1 hood | completed |
 | [bob-cli-17y.1.7](../bbugyi200.athena.bob-cli-17y.1.7/README.md) | bob-cli-17y.1 hood | waiting |
 | [bob-cli-17y.1.land](../bbugyi200.athena.bob-cli-17y.1.land/README.md) | bob-cli-17y.1 hood | waiting |
 | [bob-cli-17y.](../../users/bbugyi200/machines/athena/hoods/bob-cli-17y/README.md) | ancestor hood | — |

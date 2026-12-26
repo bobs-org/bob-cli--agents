@@ -54,6 +54,6 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [bob-cli-17y.1.3](../../sessions/bbugyi200.athena.bob-cli-17y.1.3.md) (session · 3) | descendant | completed 3 |
 | [bob-cli-17y.1.4](../bbugyi200.athena.bob-cli-17y.1.4/README.md) | descendant | completed |
 | [bob-cli-17y.1.5](../bbugyi200.athena.bob-cli-17y.1.5/README.md) | descendant | completed |
-| [bob-cli-17y.1.6](../bbugyi200.athena.bob-cli-17y.1.6/README.md) | descendant | waiting |
+| [bob-cli-17y.1.6](../bbugyi200.athena.bob-cli-17y.1.6/README.md) | descendant | completed |
 | [bob-cli-17y.1.7](../bbugyi200.athena.bob-cli-17y.1.7/README.md) | descendant | waiting |
 | [bob-cli-17y.1.land](../bbugyi200.athena.bob-cli-17y.1.land/README.md) | descendant | waiting |
