@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / research.bob-cli-183
 
-**Global hood:** `bbugyi200.athena.research.bob-cli-183` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 5, waiting 3
+**Global hood:** `bbugyi200.athena.research.bob-cli-183` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 6, waiting 2
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -12,5 +12,5 @@
 | [research.bob-cli-183.final](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.final/README.md) | completed | opus / claude | 2026-12-26T20:49:17.633458+00:00 → 2026-12-26T21:02:17.655766+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.final/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.final/chat.md) |
 | [research.bob-cli-183.cld](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.cld/README.md) | completed | opus / claude | 2026-12-26T20:29:49.723771+00:00 → 2026-12-26T20:44:40.554761+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.cld/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.cld/chat.md) |
 | [research.bob-cli-183.gem](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-26T20:30:00.397949+00:00 → 2026-12-26T20:48:52.429555+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.gem/chat.md) |
-| [research.bob-cli-183.image](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.image/README.md) | waiting | gpt-6.3-astra / codex | 20261226152649 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.image/prompt.md) |
+| [research.bob-cli-183.image](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.image/README.md) | completed | gpt-6.3-astra / codex | 2026-12-26T21:02:51.127863+00:00 → 2026-12-26T21:11:01.444230+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.image/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.image/chat.md) |
 | [research.bob-cli-183.linker](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.linker/README.md) | waiting | opus / claude | 20261226152650 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.research.bob-cli-183.linker/prompt.md) |
