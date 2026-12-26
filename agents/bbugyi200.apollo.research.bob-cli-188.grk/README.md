@@ -12,19 +12,38 @@
 - Provider: grok
 - Timing: 2026-12-26T21:13:54.459130+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
 
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/link-ref-tasks-to-agent-tasks\_\_grk.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261226161141/link-ref-tasks-to-agent-tasks\_\_grk-5e6b122… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/link-ref-tasks-to-agent-tasks__grk.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261226161141/link-ref-tasks-to-agent-tasks__grk-5e6b122bf0f0.md
+  ref: file:explicit:016b9925eb29872ac290befe
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_17/sase/repos/research/202612/link-ref-tasks-to-agent-tasks__grk.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [research.bob-cli-188.cdx](../bbugyi200.apollo.research.bob-cli-188.cdx/README.md) | research.bob-cli-188 hood | active |
+| [research.bob-cli-188.cdx](../bbugyi200.apollo.research.bob-cli-188.cdx/README.md) | research.bob-cli-188 hood | completed |
 | [research.bob-cli-188.cld](../bbugyi200.apollo.research.bob-cli-188.cld/README.md) | research.bob-cli-188 hood | completed |
 | [research.bob-cli-188.final](../bbugyi200.apollo.research.bob-cli-188.final/README.md) | research.bob-cli-188 hood | waiting |
-| [research.bob-cli-188.gem](../bbugyi200.apollo.research.bob-cli-188.gem/README.md) | research.bob-cli-188 hood | active |
+| [research.bob-cli-188.gem](../bbugyi200.apollo.research.bob-cli-188.gem/README.md) | research.bob-cli-188 hood | completed |
 | [research.bob-cli-188.image](../bbugyi200.apollo.research.bob-cli-188.image/README.md) | research.bob-cli-188 hood | waiting |
 | [research.bob-cli-188.linker](../bbugyi200.apollo.research.bob-cli-188.linker/README.md) | research.bob-cli-188 hood | waiting |
 | [research.bob-cli-188.plan](../bbugyi200.apollo.research.bob-cli-188.plan/README.md) | research.bob-cli-188 hood | waiting |
