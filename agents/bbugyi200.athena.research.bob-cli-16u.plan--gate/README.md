@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research.bob-cli-16u](../../users/bbugyi200/machines/athena/hoods/research.bob-cli-16u/README.md) / [research.bob-cli-16u.plan](../../sessions/bbugyi200.athena.research.bob-cli-16u.plan.md) / research.bob-cli-16u.plan--gate
 
-**Global name:** `bbugyi200.athena.research.bob-cli-16u.plan--gate` · **State:** active · **Source run:** `run-0a3bc14429cf2db77ce8a10a74d61012`
+**Global name:** `bbugyi200.athena.research.bob-cli-16u.plan--gate` · **State:** dismissed · **Source run:** `run-0a3bc14429cf2db77ce8a10a74d61012`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** research.bob-cli-16u
 
@@ -11,7 +11,7 @@
 - Bead: [bob-cli-16u](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-16u/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-25T15:09:35.071236+00:00
+- Timing: 2026-12-25T10:13:53.416136 → 2026-12-25T10:14:19
 - Commits: 0
 
 ## Neighbors

@@ -8,14 +8,14 @@ Owner: `bbugyi200.athena` · Hood: `research.bob-cli-15o` · Members: 1 · Bead:
 
 ```mermaid
 flowchart TD
-  n0["research.bob-cli-15o.plan--plan [active]"]
+  n0["research.bob-cli-15o.plan--plan [dismissed]"]
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | research.bob-cli-15o.plan--plan | active | opus / claude | 2026-12-24T13:24:14.739540+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.research.bob-cli-15o.plan--plan/prompt.md) | — |
+| <a id="member-plan"></a>plan | research.bob-cli-15o.plan--plan | dismissed | opus / claude | 2026-12-24T08:24:14.739540 → 2026-12-24T08:39:20.767176 | 0 | [Prompt](../agents/bbugyi200.athena.research.bob-cli-15o.plan--plan/prompt.md) | — |
 
 ## Neighbors
 

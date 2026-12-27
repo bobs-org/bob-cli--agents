@@ -46,5 +46,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.bob-cli-15m.gem](../bbugyi200.athena.research.bob-cli-15m.gem/README.md) | research.bob-cli-15m hood | completed |
 | [research.bob-cli-15m.image](../bbugyi200.athena.research.bob-cli-15m.image/README.md) | research.bob-cli-15m hood | completed |
 | [research.bob-cli-15m.linker](../bbugyi200.athena.research.bob-cli-15m.linker/README.md) | research.bob-cli-15m hood | completed |
-| [research.bob-cli-15m.plan](../../sessions/bbugyi200.athena.research.bob-cli-15m.plan.md) (session · 2) | research.bob-cli-15m hood | active 1, completed 1 |
+| [research.bob-cli-15m.plan](../../sessions/bbugyi200.athena.research.bob-cli-15m.plan.md) (session · 2) | research.bob-cli-15m hood | completed 1, dismissed 1 |
 | [research.](../../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |

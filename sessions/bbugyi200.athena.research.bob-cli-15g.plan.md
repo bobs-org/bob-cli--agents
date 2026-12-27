@@ -8,7 +8,7 @@ Owner: `bbugyi200.athena` · Hood: `research.bob-cli-15g` · Members: 2 · Bead:
 
 ```mermaid
 flowchart TD
-  n0["research.bob-cli-15g.plan--gate [active]"]
+  n0["research.bob-cli-15g.plan--gate [dismissed]"]
   n1["research.bob-cli-15g.plan--plan [completed]"]
   n0 --> n1
 ```
@@ -17,7 +17,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-gate"></a>gate | research.bob-cli-15g.plan--gate | active | opus / claude | 2026-12-24T01:57:35.538925+00:00 | 0 | — | — |
+| <a id="member-gate"></a>gate | research.bob-cli-15g.plan--gate | dismissed | opus / claude | 2026-12-23T21:06:52.298825 → 2026-12-23T21:06:56 | 0 | — | — |
 | <a id="member-plan"></a>plan | research.bob-cli-15g.plan--plan | completed | opus / claude | 2026-12-24T01:46:19.634490+00:00 → 2026-12-24T01:57:42.822381+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.research.bob-cli-15g.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.research.bob-cli-15g.plan--plan/chat.md) |
 
 ## Neighbors
