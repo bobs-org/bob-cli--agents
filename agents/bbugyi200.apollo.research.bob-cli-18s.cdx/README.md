@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [research.bob-cli-18s](../../users/bbugyi200/machines/apollo/hoods/research.bob-cli-18s/README.md) / research.bob-cli-18s.cdx
 
-**Global name:** `bbugyi200.apollo.research.bob-cli-18s.cdx` · **State:** active · **Source run:** `run-004870c893e517f68019a8ac03602876`
+**Global name:** `bbugyi200.apollo.research.bob-cli-18s.cdx` · **State:** completed · **Source run:** `run-004870c893e517f68019a8ac03602876`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** research.bob-cli-18s
 
@@ -10,13 +10,13 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-27T13:24:38.821226+00:00
+- Timing: 2026-12-27T13:24:38.821226+00:00 → 2026-12-27T13:42:26.203509+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
