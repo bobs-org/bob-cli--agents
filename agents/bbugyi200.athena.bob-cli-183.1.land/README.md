@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-183](../../users/bbugyi200/machines/athena/hoods/bob-cli-183/README.md) / bob-cli-183.1.land
 
-**Global name:** `bbugyi200.athena.bob-cli-183.1.land` · **State:** waiting · **Source run:** `run-ad86ab72a798b6e5c8ab350409446830`
+**Global name:** `bbugyi200.athena.bob-cli-183.1.land` · **State:** completed · **Source run:** `run-ad86ab72a798b6e5c8ab350409446830`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-183
 
@@ -11,12 +11,18 @@
 - Bead: [bob-cli-183.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-183/bob-cli-183.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261226162015
-- Commits: 0
+- Timing: 2026-12-27T11:03:20.226963+00:00 → 2026-12-27T11:40:15.897764+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`fd85b2e`](https://github.com/bobs-org/bob-cli/commit/fd85b2ec5431660fe32c6c73883d1763cbb99dd5) | test(capture): cover tagging a task whose agent waits for another | 2026-12-27 06:39:13 EST |
 
 ## Neighbors
 
