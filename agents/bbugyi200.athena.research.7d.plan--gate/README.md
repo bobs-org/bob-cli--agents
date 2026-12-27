@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [research.7d](../../users/bbugyi200/machines/athena/hoods/research.7d/README.md) / [research.7d.plan](../../sessions/bbugyi200.athena.research.7d.plan.md) / research.7d.plan--gate
 
-**Global name:** `bbugyi200.athena.research.7d.plan--gate` · **State:** active · **Source run:** `run-bb97af89bed02b12cb572d402f1478ab`
+**Global name:** `bbugyi200.athena.research.7d.plan--gate` · **State:** dismissed · **Source run:** `run-bb97af89bed02b12cb572d402f1478ab`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** research.7d
 
@@ -10,7 +10,7 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-20T15:55:19.451390+00:00
+- Timing: 2026-12-20T11:01:13.664854 → 2026-12-20T11:01:16
 - Commits: 0
 
 ## Neighbors

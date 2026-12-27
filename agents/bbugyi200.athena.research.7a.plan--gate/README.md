@@ -27,3 +27,4 @@
 | [research.7a.grk](../bbugyi200.athena.research.7a.grk/README.md) | research.7a hood | completed |
 | [research.7a.image](../bbugyi200.athena.research.7a.image/README.md) | research.7a hood | completed |
 | [research.7a.linker](../bbugyi200.athena.research.7a.linker/README.md) | research.7a hood | completed |
+| [research.](../../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |

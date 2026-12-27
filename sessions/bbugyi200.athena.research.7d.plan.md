@@ -9,7 +9,7 @@ Owner: `bbugyi200.athena` · Hood: `research.7d` · Members: 2
 ```mermaid
 flowchart TD
   n0["research.7d.plan--plan [completed]"]
-  n1["research.7d.plan--gate [active]"]
+  n1["research.7d.plan--gate [dismissed]"]
   n0 --> n1
 ```
 
@@ -18,7 +18,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | research.7d.plan--plan | completed | opus / claude | 2026-12-20T15:39:19.072017+00:00 → 2026-12-20T15:55:25.494195+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.research.7d.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.research.7d.plan--plan/chat.md) |
-| <a id="member-gate"></a>gate | research.7d.plan--gate | active | opus / claude | 2026-12-20T15:55:19.451390+00:00 | 0 | — | — |
+| <a id="member-gate"></a>gate | research.7d.plan--gate | dismissed | opus / claude | 2026-12-20T11:01:13.664854 → 2026-12-20T11:01:16 | 0 | — | — |
 
 ## Neighbors
 
