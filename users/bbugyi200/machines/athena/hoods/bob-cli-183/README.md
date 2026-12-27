@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / bob-cli-183
 
-**Global hood:** `bbugyi200.athena.bob-cli-183` · **Runs:** 8 · **Sessions:** 0 · **States:** active 3, completed 1, waiting 4
+**Global hood:** `bbugyi200.athena.bob-cli-183` · **Runs:** 8 · **Sessions:** 0 · **States:** active 2, completed 2, waiting 4
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -12,5 +12,5 @@
 | [bob-cli-183.1.land](../../../../../../agents/bbugyi200.athena.bob-cli-183.1.land/README.md) | waiting | opus / claude | 20261226162015 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-183.1.land/prompt.md) |
 | [bob-cli-183.1.4](../../../../../../agents/bbugyi200.athena.bob-cli-183.1.4/README.md) | waiting | opus / claude | 20261226162012 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-183.1.4/prompt.md) |
 | [bob-cli-183.1.1](../../../../../../agents/bbugyi200.athena.bob-cli-183.1.1/README.md) | completed | opus / claude | 2026-12-26T21:22:13.618538+00:00 → 2026-12-27T03:34:31.657843+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-183.1.1/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-183.1.1/chat.md) |
-| [bob-cli-183.1.2](../../../../../../agents/bbugyi200.athena.bob-cli-183.1.2/README.md) | active | opus / claude | 2026-12-27T03:35:04.165428+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-183.1.2/prompt.md) |
+| [bob-cli-183.1.2](../../../../../../agents/bbugyi200.athena.bob-cli-183.1.2/README.md) | completed | opus / claude | 2026-12-27T03:35:04.165428+00:00 → 2026-12-27T05:03:05.857572+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-183.1.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-183.1.2/chat.md) |
 | [bob-cli-183.1.7](../../../../../../agents/bbugyi200.athena.bob-cli-183.1.7/README.md) | waiting | opus / claude | 20261226162014 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-183.1.7/prompt.md) |

@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-183](../../users/bbugyi200/machines/athena/hoods/bob-cli-183/README.md) / bob-cli-183.1.2
 
-**Global name:** `bbugyi200.athena.bob-cli-183.1.2` · **State:** active · **Source run:** `run-f79474336d419f230ca3bb595be1d904`
+**Global name:** `bbugyi200.athena.bob-cli-183.1.2` · **State:** completed · **Source run:** `run-f79474336d419f230ca3bb595be1d904`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-183
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-183.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-183/bob-cli-183.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-27T03:35:04.165428+00:00
-- Commits: 0
+- Timing: 2026-12-27T03:35:04.165428+00:00 → 2026-12-27T05:03:05.857572+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`2e8afc6`](https://github.com/bobs-org/bob-cli/commit/2e8afc695cb47a10ec5856e182a741b71fe71ee3) | feat(tick): link the tasks agents picked up every five minutes | 2026-12-27 00:02:26 EST |
 
 ## Neighbors
 
