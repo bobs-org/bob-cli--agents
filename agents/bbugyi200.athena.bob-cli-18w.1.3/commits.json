@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-ca8b7e05dab05c4ec1e5a15478b0a6c4"}
+{"commits":[{"committed_at":1798414074,"sha":"f227f55760b84df7bfe59a2469ee24a933919e67","subject":"feat(capture)!: let a trailing ^id name any requirement or nested note"}],"schema_version":2,"source_run_id":"run-ca8b7e05dab05c4ec1e5a15478b0a6c4"}
