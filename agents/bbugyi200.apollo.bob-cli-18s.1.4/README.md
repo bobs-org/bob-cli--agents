@@ -1,34 +1,6 @@
-# Agent: bob-cli-18s.1.4
+# Moved to sessions/bbugyi200.apollo.bob-cli-18s.1.4.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-18s](../../users/bbugyi200/machines/apollo/hoods/bob-cli-18s/README.md) / bob-cli-18s.1.4
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.apollo.bob-cli-18s.1.4` · **State:** waiting · **Source run:** `run-b2417114647e9290f3e9db1658d84962`
-
-**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-18s
-
-## Summary
-
-- Bead: [bob-cli-18s.1.4](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-18s/bob-cli-18s.1.4.md)
-- Epic: [bob-cli-18s.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-18s/bob-cli-18s.1.md)
-- Model: opus
-- Provider: claude
-- Timing: 20261227091356
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [bob-cli-18s.1.1](../../sessions/bbugyi200.apollo.bob-cli-18s.1.1.md) (session · 8) | bob-cli-18s.1 hood | completed 8 |
-| [bob-cli-18s.1.2](../bbugyi200.apollo.bob-cli-18s.1.2/README.md) | bob-cli-18s.1 hood | completed |
-| [bob-cli-18s.1.3](../bbugyi200.apollo.bob-cli-18s.1.3/README.md) | bob-cli-18s.1 hood | waiting |
-| [bob-cli-18s.1.5](../bbugyi200.apollo.bob-cli-18s.1.5/README.md) | bob-cli-18s.1 hood | waiting |
-| [bob-cli-18s.1.6](../bbugyi200.apollo.bob-cli-18s.1.6/README.md) | bob-cli-18s.1 hood | waiting |
-| [bob-cli-18s.1.7](../bbugyi200.apollo.bob-cli-18s.1.7/README.md) | bob-cli-18s.1 hood | waiting |
-| [bob-cli-18s.1.8](../bbugyi200.apollo.bob-cli-18s.1.8/README.md) | bob-cli-18s.1 hood | waiting |
-| [bob-cli-18s.1.land](../bbugyi200.apollo.bob-cli-18s.1.land/README.md) | bob-cli-18s.1 hood | waiting |
-| [bob-cli-18s.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-18s/README.md) | ancestor hood | — |
+Session page: [`sessions/bbugyi200.apollo.bob-cli-18s.1.4.md`](../../sessions/bbugyi200.apollo.bob-cli-18s.1.4.md).
+First turn: [`agents/bbugyi200.apollo.bob-cli-18s.1.4--plan/README.md`](../bbugyi200.apollo.bob-cli-18s.1.4--plan/README.md).
