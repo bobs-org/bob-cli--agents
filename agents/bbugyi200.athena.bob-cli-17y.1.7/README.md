@@ -95,5 +95,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [bob-cli-17y.1.4](../bbugyi200.athena.bob-cli-17y.1.4/README.md) | bob-cli-17y.1 hood | completed |
 | [bob-cli-17y.1.5](../bbugyi200.athena.bob-cli-17y.1.5/README.md) | bob-cli-17y.1 hood | completed |
 | [bob-cli-17y.1.6](../bbugyi200.athena.bob-cli-17y.1.6/README.md) | bob-cli-17y.1 hood | completed |
-| [bob-cli-17y.1.land](../bbugyi200.athena.bob-cli-17y.1.land/README.md) | bob-cli-17y.1 hood | waiting |
+| [bob-cli-17y.1.land](../../sessions/bbugyi200.athena.bob-cli-17y.1.land.md) (session · 3) | bob-cli-17y.1 hood | active 2, completed 1 |
 | [bob-cli-17y.](../../users/bbugyi200/machines/athena/hoods/bob-cli-17y/README.md) | ancestor hood | — |
