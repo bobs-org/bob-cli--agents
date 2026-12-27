@@ -64,4 +64,4 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [bob-cli-17y.1.5](../agents/bbugyi200.athena.bob-cli-17y.1.5/README.md) | descendant | completed |
 | [bob-cli-17y.1.6](../agents/bbugyi200.athena.bob-cli-17y.1.6/README.md) | descendant | completed |
 | [bob-cli-17y.1.7](../agents/bbugyi200.athena.bob-cli-17y.1.7/README.md) | descendant | completed |
-| [bob-cli-17y.1.land](bbugyi200.athena.bob-cli-17y.1.land.md) (session · 3) | descendant | active 2, completed 1 |
+| [bob-cli-17y.1.land](bbugyi200.athena.bob-cli-17y.1.land.md) (session · 3) | descendant | completed 3 |
