@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-97f794cc4b23bc9706e2526308cebc3b"}
+{"commits":[{"committed_at":1798410763,"sha":"b74eb4582db703caee354774202bcac91f437508","subject":"feat(templates): say which tasks of a template start an agent"}],"schema_version":2,"source_run_id":"run-97f794cc4b23bc9706e2526308cebc3b"}
