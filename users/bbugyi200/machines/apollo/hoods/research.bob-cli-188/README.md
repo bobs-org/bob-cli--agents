@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / research.bob-cli-188
 
-**Global hood:** `bbugyi200.apollo.research.bob-cli-188` · **Runs:** 10 · **Sessions:** 1 · **States:** active 1, completed 9
+**Global hood:** `bbugyi200.apollo.research.bob-cli-188` · **Runs:** 10 · **Sessions:** 1 · **States:** completed 10
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -15,4 +15,4 @@
 | [research.bob-cli-188.linker](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.linker/README.md) | completed | opus / claude | 2026-12-26T21:56:38.598786+00:00 → 2026-12-26T22:04:23.503889+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.linker/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.linker/chat.md) |
 | [research.bob-cli-188.final](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.final/README.md) | completed | opus / claude | 2026-12-26T21:33:25.844753+00:00 → 2026-12-26T21:44:47.966074+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.final/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.final/chat.md) |
 | [research.bob-cli-188.cdx](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-26T21:13:07.714369+00:00 → 2026-12-26T21:29:25.659381+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.cdx/chat.md) |
-| [research.bob-cli-188.plan--code](../../../../../../sessions/bbugyi200.apollo.research.bob-cli-188.plan.md#member-code) | active | opus / claude | 2026-12-26T22:03:45.282204+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.plan--code/prompt.md) |
+| [research.bob-cli-188.plan--code](../../../../../../sessions/bbugyi200.apollo.research.bob-cli-188.plan.md#member-code) | completed | opus / claude | 2026-12-26T22:03:45.282204+00:00 → 2026-12-27T01:47:24.914478+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.plan--code/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.research.bob-cli-188.plan--code/chat.md) |
