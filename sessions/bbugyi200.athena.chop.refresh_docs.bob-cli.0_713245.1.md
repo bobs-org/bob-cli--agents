@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 1 | — | `a8a8f2e` | docs(reference): refresh command outputs and import requirements | 2026-11-23 05:35:08 EST |
+| 1 | bob-cli | [`a8a8f2e`](https://github.com/bobs-org/bob-cli/commit/a8a8f2ee96f0e6223d5a4803b50a37ab60020033) | docs(reference): refresh command outputs and import requirements | 2026-11-23 05:35:08 EST |
 
 ## Neighbors
 

@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 1 | — | `2652b79` | docs: clarify reviewed import and JSON contracts | 2026-11-23 06:22:05 EST |
+| 1 | bob-cli | [`2652b79`](https://github.com/bobs-org/bob-cli/commit/2652b7945678363c77e9b1c5b8c88fabf51d0ec7) | docs: clarify reviewed import and JSON contracts | 2026-11-23 06:22:05 EST |
 
 ## Neighbors
 

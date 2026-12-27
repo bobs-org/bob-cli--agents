@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `005f56e` | docs: refresh reference workflows and setup examples | 2026-10-18 08:23:14 EDT |
+| bob-cli | [`005f56e`](https://github.com/bobs-org/bob-cli/commit/005f56ef4da902a1b46dcead67b2dae319e4972b) | docs: refresh reference workflows and setup examples | 2026-10-18 08:23:14 EDT |
 
 ## Neighbors
 

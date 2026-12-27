@@ -21,14 +21,14 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `ab4bafb` | docs: clarify capture and project workflows (sase-6v.9) | 2026-07-18 22:28:59 EDT |
+| bob-cli | [`ab4bafb`](https://github.com/bobs-org/bob-cli/commit/ab4bafba81368ace74a5e02629e23c5575a76e56) | docs: clarify capture and project workflows (sase-6v.9) | 2026-07-18 22:28:59 EDT |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
 | [chop.refresh\_docs.bob-cli.0\_234410.1](../bbugyi200.athena.chop.refresh_docs.bob-cli.0_234410.1/README.md) | chop.refresh\_docs.bob-cli hood | completed |
-| [chop.refresh\_docs.bob-cli.0\_234410.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.0_234410.2/README.md) | chop.refresh\_docs.bob-cli hood | waiting |
+| [chop.refresh\_docs.bob-cli.0\_234410.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.0_234410.2/README.md) | chop.refresh\_docs.bob-cli hood | completed |
 | [chop.refresh\_docs.bob-cli.0\_587608.1](../../sessions/bbugyi200.athena.chop.refresh_docs.bob-cli.0_587608.1.md) (session · 5) | chop.refresh\_docs.bob-cli hood | completed 2, dismissed 1, failed 2 |
 | [chop.refresh\_docs.bob-cli.0\_587608.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.0_587608.2/README.md) | chop.refresh\_docs.bob-cli hood | dismissed |
 | [chop.refresh\_docs.bob-cli.0\_713245.1](../../sessions/bbugyi200.athena.chop.refresh_docs.bob-cli.0_713245.1.md) (session · 3) | chop.refresh\_docs.bob-cli hood | completed 2, failed 1 |

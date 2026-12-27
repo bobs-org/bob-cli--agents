@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `4a6d82e` | docs: refresh onboarding and reference workflow guides | 2026-10-08 03:18:28 EDT |
+| bob-cli | [`4a6d82e`](https://github.com/bobs-org/bob-cli/commit/4a6d82e10f50e0d8ef6c62520e6c2712a48716e8) | docs: refresh onboarding and reference workflow guides | 2026-10-08 03:18:28 EDT |
 
 ## Neighbors
 

@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `d1d0db6` | docs: correct capture aliases and clarify record workflows | 2026-11-12 05:25:40 EST |
+| bob-cli | [`d1d0db6`](https://github.com/bobs-org/bob-cli/commit/d1d0db6ffef41c878d5bf1175fa04fe66e9ae350) | docs: correct capture aliases and clarify record workflows | 2026-11-12 05:25:40 EST |
 
 ## Neighbors
 

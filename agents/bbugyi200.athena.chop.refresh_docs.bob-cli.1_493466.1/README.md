@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `0523ef4` | docs: refresh capture, recurrence, and reference workflows | 2026-12-17 19:28:06 EST |
+| bob-cli | [`0523ef4`](https://github.com/bobs-org/bob-cli/commit/0523ef4958bad7190b477ff44a96cf2e8eb61490) | docs: refresh capture, recurrence, and reference workflows | 2026-12-17 19:28:06 EST |
 
 ## Neighbors
 

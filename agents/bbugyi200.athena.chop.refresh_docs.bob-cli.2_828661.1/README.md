@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `33f81c2` | docs: refresh capture, task review, and import references | 2026-12-24 19:00:35 EST |
+| bob-cli | [`33f81c2`](https://github.com/bobs-org/bob-cli/commit/33f81c2d8e6027fd7de32cd72387f19458fb86eb) | docs: refresh capture, task review, and import references | 2026-12-24 19:00:35 EST |
 
 ## Neighbors
 

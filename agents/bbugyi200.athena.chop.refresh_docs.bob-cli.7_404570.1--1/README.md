@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `bb24471` | docs: refresh onboarding and current workflow contracts | 2026-10-04 03:19:00 EDT |
+| bob-cli | [`bb24471`](https://github.com/bobs-org/bob-cli/commit/bb244716c74c29dbf23a1f5caacf80ad9702b834) | docs: refresh onboarding and current workflow contracts | 2026-10-04 03:19:00 EDT |
 
 ## Neighbors
 

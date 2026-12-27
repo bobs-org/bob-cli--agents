@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `8f8f0df` | docs: refresh capture output and reference lookups after birth minutes | 2026-12-15 04:44:15 EST |
+| bob-cli | [`8f8f0df`](https://github.com/bobs-org/bob-cli/commit/8f8f0dfc136ca79932315e0583d4b0b0b480ac42) | docs: refresh capture output and reference lookups after birth minutes | 2026-12-15 04:44:15 EST |
 
 ## Neighbors
 

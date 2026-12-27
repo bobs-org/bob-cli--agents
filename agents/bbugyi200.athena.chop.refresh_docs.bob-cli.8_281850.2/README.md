@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `192e38b` | docs: clarify verified album and capture behavior | 2026-12-05 20:15:30 EST |
+| bob-cli | [`192e38b`](https://github.com/bobs-org/bob-cli/commit/192e38be8657e23084cecde3c6ac630997cfe3f5) | docs: clarify verified album and capture behavior | 2026-12-05 20:15:30 EST |
 
 ## Neighbors
 

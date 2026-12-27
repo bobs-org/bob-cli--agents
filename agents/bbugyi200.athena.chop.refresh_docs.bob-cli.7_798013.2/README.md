@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `2a10fd6` | docs: correct the type echo and clarify review-stamp wording after birth minutes | 2026-12-15 06:18:54 EST |
+| bob-cli | [`2a10fd6`](https://github.com/bobs-org/bob-cli/commit/2a10fd6b29e4b7e01ef846300f86986fd9521d6e) | docs: correct the type echo and clarify review-stamp wording after birth minutes | 2026-12-15 06:18:54 EST |
 
 ## Neighbors
 

@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `8911be8` | docs: clarify verified capture and reference behavior | 2026-10-22 08:03:25 EDT |
+| bob-cli | [`8911be8`](https://github.com/bobs-org/bob-cli/commit/8911be85a8677b21af8f853333e4ea2c62618dc2) | docs: clarify verified capture and reference behavior | 2026-10-22 08:03:25 EDT |
 
 ## Neighbors
 

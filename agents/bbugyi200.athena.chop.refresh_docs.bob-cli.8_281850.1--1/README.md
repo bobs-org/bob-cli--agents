@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `0a873cc` | docs: refresh album and capture references | 2026-12-05 20:05:06 EST |
+| bob-cli | [`0a873cc`](https://github.com/bobs-org/bob-cli/commit/0a873cca36ca85207d68ef53b44f20da0874dd9c) | docs: refresh album and capture references | 2026-12-05 20:05:06 EST |
 
 ## Neighbors
 

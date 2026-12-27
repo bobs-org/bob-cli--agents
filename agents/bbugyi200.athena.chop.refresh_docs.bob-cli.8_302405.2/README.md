@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `3f80b3f` | docs: clarify reference capture, scan, and dry-run behavior | 2026-10-08 04:14:57 EDT |
+| bob-cli | [`3f80b3f`](https://github.com/bobs-org/bob-cli/commit/3f80b3f34fd72fb76d2691e1fc2e5464151cd0aa) | docs: clarify reference capture, scan, and dry-run behavior | 2026-10-08 04:14:57 EDT |
 
 ## Neighbors
 

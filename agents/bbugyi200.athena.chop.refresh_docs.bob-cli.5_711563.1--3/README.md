@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `42dd945` | docs: refresh capture syntax and JSON contracts | 2026-11-01 23:17:12 EST |
+| bob-cli | [`42dd945`](https://github.com/bobs-org/bob-cli/commit/42dd94533957ae22991531d32f9c2dc7d5ead7be) | docs: refresh capture syntax and JSON contracts | 2026-11-01 23:17:12 EST |
 
 ## Neighbors
 

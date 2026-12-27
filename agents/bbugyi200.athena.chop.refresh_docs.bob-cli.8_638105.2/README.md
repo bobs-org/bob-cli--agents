@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `b2a73b6` | docs(ref): clarify verified import and reading-task workflows | 2026-10-18 09:05:33 EDT |
+| bob-cli | [`b2a73b6`](https://github.com/bobs-org/bob-cli/commit/b2a73b68628d5b6adf941e58140dbdb22ff19a8d) | docs(ref): clarify verified import and reading-task workflows | 2026-10-18 09:05:33 EDT |
 
 ## Neighbors
 

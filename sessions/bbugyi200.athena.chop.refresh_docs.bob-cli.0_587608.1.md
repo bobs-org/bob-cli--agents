@@ -33,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 2 | — | `1786153` | docs: refresh capture and reference contracts | 2026-10-25 07:08:21 EDT |
+| 2 | bob-cli | [`1786153`](https://github.com/bobs-org/bob-cli/commit/17861536fd1b7a7bb783dc1604bfce57e52377c7) | docs: refresh capture and reference contracts | 2026-10-25 07:08:21 EDT |
 
 ## Neighbors
 

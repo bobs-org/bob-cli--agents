@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `2013dbf` | docs(reference): refresh capture syntax and JSON behavior | 2026-11-30 15:43:22 EST |
+| bob-cli | [`2013dbf`](https://github.com/bobs-org/bob-cli/commit/2013dbfd088d9f270a3538e0884310bff8d29163) | docs(reference): refresh capture syntax and JSON behavior | 2026-11-30 15:43:22 EST |
 
 ## Neighbors
 

@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `1fdef9b` | docs: verify refreshed references against current behavior | 2026-12-10 14:43:49 EST |
+| bob-cli | [`1fdef9b`](https://github.com/bobs-org/bob-cli/commit/1fdef9b165a028a7d752ace19cc6ee6921dddfa9) | docs: verify refreshed references against current behavior | 2026-12-10 14:43:49 EST |
 
 ## Neighbors
 

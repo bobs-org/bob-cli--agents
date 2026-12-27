@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `b4c2d35` | docs(reference): clarify capture effects and output contracts | 2026-11-28 12:35:05 EST |
+| bob-cli | [`b4c2d35`](https://github.com/bobs-org/bob-cli/commit/b4c2d353c687cf6ee87cd64e408e95b3080166c0) | docs(reference): clarify capture effects and output contracts | 2026-11-28 12:35:05 EST |
 
 ## Neighbors
 

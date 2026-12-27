@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `527f30a` | docs: refresh capture, record, and archive references | 2026-11-10 00:16:30 EST |
+| bob-cli | [`527f30a`](https://github.com/bobs-org/bob-cli/commit/527f30ad5a46e5faa03c0febaf162bc9611fce68) | docs: refresh capture, record, and archive references | 2026-11-10 00:16:30 EST |
 
 ## Neighbors
 

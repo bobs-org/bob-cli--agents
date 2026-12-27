@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [chop](../../users/bbugyi200/machines/athena/hoods/chop/README.md) / chop.refresh\_docs.bob-cli.0\_234410.2
 
-**Global name:** `bbugyi200.athena.chop.refresh_docs.bob-cli.0_234410.2` · **State:** waiting · **Source run:** `run-197ee2503e77932ee17671331006cf79`
+**Global name:** `bbugyi200.athena.chop.refresh_docs.bob-cli.0_234410.2` · **State:** completed · **Source run:** `run-197ee2503e77932ee17671331006cf79`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** chop
 
@@ -10,12 +10,18 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261226105826
-- Commits: 0
+- Timing: 2026-12-27T09:46:57.005302+00:00 → 2026-12-27T10:11:31.040888+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`32af21d`](https://github.com/bobs-org/bob-cli/commit/32af21da71cc7311d50bf8f85713604894afdd88) | docs: clarify task transfers, relation labels and review reports | 2026-12-27 05:11:15 EST |
 
 ## Neighbors
 

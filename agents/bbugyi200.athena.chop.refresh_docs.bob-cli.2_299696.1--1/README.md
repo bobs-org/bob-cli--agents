@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `1194779` | docs: clarify reference URL identity and Medium aliases | 2026-10-25 09:03:26 EDT |
+| bob-cli | [`1194779`](https://github.com/bobs-org/bob-cli/commit/1194779f26923c2a4664e5b894c9a9ff9ec73f08) | docs: clarify reference URL identity and Medium aliases | 2026-10-25 09:03:26 EDT |
 
 ## Neighbors
 

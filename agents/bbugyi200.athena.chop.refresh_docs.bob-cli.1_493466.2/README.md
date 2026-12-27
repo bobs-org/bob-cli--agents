@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `8665403` | docs: correct reference filing, task completion, and capture previews | 2026-12-18 01:44:00 EST |
+| bob-cli | [`8665403`](https://github.com/bobs-org/bob-cli/commit/866540339ca62bc630e491918bc59275f8e27cfa) | docs: correct reference filing, task completion, and capture previews | 2026-12-18 01:44:00 EST |
 
 ## Neighbors
 

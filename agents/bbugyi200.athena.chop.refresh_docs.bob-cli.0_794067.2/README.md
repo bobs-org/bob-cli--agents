@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| — | `cd355e6` | docs: align plan, capture, and hooks guides with current behavior | 2026-09-30 00:52:44 EDT |
+| bob-cli | [`cd355e6`](https://github.com/bobs-org/bob-cli/commit/cd355e6e34ec369a7754f1e04f312139050a51e2) | docs: align plan, capture, and hooks guides with current behavior | 2026-09-30 00:52:44 EDT |
 
 ## Neighbors
 

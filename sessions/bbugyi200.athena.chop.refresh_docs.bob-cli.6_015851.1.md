@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 1 | — | `e8b8ce7` | docs: refresh capture, Gmail, and period references | 2026-11-06 20:22:41 EST |
+| 1 | bob-cli | [`e8b8ce7`](https://github.com/bobs-org/bob-cli/commit/e8b8ce7369d3e8c09a3b2f6e17f7967af48fef3c) | docs: refresh capture, Gmail, and period references | 2026-11-06 20:22:41 EST |
 
 ## Neighbors
 
