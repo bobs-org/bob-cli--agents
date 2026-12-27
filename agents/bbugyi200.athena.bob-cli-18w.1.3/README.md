@@ -30,7 +30,7 @@
 | [bob-cli-18w.1.2](../bbugyi200.athena.bob-cli-18w.1.2/README.md) | bob-cli-18w.1 hood | completed |
 | [bob-cli-18w.1.4](../bbugyi200.athena.bob-cli-18w.1.4/README.md) | bob-cli-18w.1 hood | waiting |
 | [bob-cli-18w.1.5](../bbugyi200.athena.bob-cli-18w.1.5/README.md) | bob-cli-18w.1 hood | completed |
-| [bob-cli-18w.1.6](../bbugyi200.athena.bob-cli-18w.1.6/README.md) | bob-cli-18w.1 hood | waiting |
+| [bob-cli-18w.1.6](../bbugyi200.athena.bob-cli-18w.1.6/README.md) | bob-cli-18w.1 hood | completed |
 | [bob-cli-18w.1.7](../bbugyi200.athena.bob-cli-18w.1.7/README.md) | bob-cli-18w.1 hood | waiting |
 | [bob-cli-18w.1.8](../bbugyi200.athena.bob-cli-18w.1.8/README.md) | bob-cli-18w.1 hood | waiting |
 | [bob-cli-18w.1.9](../bbugyi200.athena.bob-cli-18w.1.9/README.md) | bob-cli-18w.1 hood | waiting |

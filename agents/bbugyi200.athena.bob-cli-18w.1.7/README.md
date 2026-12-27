@@ -10,8 +10,8 @@
 
 - Bead: [bob-cli-18w.1.7](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-18w/bob-cli-18w.1.7.md)
 - Epic: [bob-cli-18w.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-18w/bob-cli-18w.1.md)
-- Model: opus
-- Provider: claude
+- Model: gpt-6.3-astra
+- Provider: codex
 - Timing: 20261227135111
 - Commits: 0
 
@@ -31,7 +31,7 @@
 | [bob-cli-18w.1.3](../bbugyi200.athena.bob-cli-18w.1.3/README.md) | bob-cli-18w.1 hood | active |
 | [bob-cli-18w.1.4](../bbugyi200.athena.bob-cli-18w.1.4/README.md) | bob-cli-18w.1 hood | waiting |
 | [bob-cli-18w.1.5](../bbugyi200.athena.bob-cli-18w.1.5/README.md) | bob-cli-18w.1 hood | completed |
-| [bob-cli-18w.1.6](../bbugyi200.athena.bob-cli-18w.1.6/README.md) | bob-cli-18w.1 hood | waiting |
+| [bob-cli-18w.1.6](../bbugyi200.athena.bob-cli-18w.1.6/README.md) | bob-cli-18w.1 hood | completed |
 | [bob-cli-18w.1.8](../bbugyi200.athena.bob-cli-18w.1.8/README.md) | bob-cli-18w.1 hood | waiting |
 | [bob-cli-18w.1.9](../bbugyi200.athena.bob-cli-18w.1.9/README.md) | bob-cli-18w.1 hood | waiting |
 | [bob-cli-18w.1.land](../bbugyi200.athena.bob-cli-18w.1.land/README.md) | bob-cli-18w.1 hood | waiting |

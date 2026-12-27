@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-18w](../../users/bbugyi200/machines/athena/hoods/bob-cli-18w/README.md) / bob-cli-18w.1.6
 
-**Global name:** `bbugyi200.athena.bob-cli-18w.1.6` · **State:** waiting · **Source run:** `run-f9f4e696ffb309ad965915cd2178d847`
+**Global name:** `bbugyi200.athena.bob-cli-18w.1.6` · **State:** completed · **Source run:** `run-f9f4e696ffb309ad965915cd2178d847`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-18w
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-18w.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-18w/bob-cli-18w.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261227135108
-- Commits: 0
+- Timing: 2026-12-27T20:12:07.714523+00:00 → 2026-12-27T22:07:20.471471+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`97863ca`](https://github.com/bobs-org/bob-cli/commit/97863cafccac805a0bf2fbeda3a9f8c51535b0f9) | feat(tasks): plan turning a task back into a requirement or note | 2026-12-27 17:06:34 EST |
 
 ## Neighbors
 
