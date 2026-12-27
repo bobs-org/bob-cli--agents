@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`ab4bafb`](https://github.com/bobs-org/bob-cli/commit/ab4bafba81368ace74a5e02629e23c5575a76e56) | docs: clarify capture and project workflows (sase-6v.9) | 2026-07-18 22:28:59 EDT |
+| — | `ab4bafb` | docs: clarify capture and project workflows (sase-6v.9) | 2026-07-18 22:28:59 EDT |
 
 ## Neighbors
 
@@ -40,8 +40,8 @@
 | [chop.refresh\_docs.bob-cli.1\_039411.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.1_039411.2/README.md) | chop.refresh\_docs.bob-cli hood | dismissed |
 | [chop.refresh\_docs.bob-cli.1\_097262.1](../bbugyi200.athena.chop.refresh_docs.bob-cli.1_097262.1/README.md) | chop.refresh\_docs.bob-cli hood | dismissed |
 | [chop.refresh\_docs.bob-cli.1\_097262.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.1_097262.2/README.md) | chop.refresh\_docs.bob-cli hood | dismissed |
-| [chop.refresh\_docs.bob-cli.1\_493466.1](../bbugyi200.athena.chop.refresh_docs.bob-cli.1_493466.1/README.md) | chop.refresh\_docs.bob-cli hood | active |
-| [chop.refresh\_docs.bob-cli.1\_493466.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.1_493466.2/README.md) | chop.refresh\_docs.bob-cli hood | active |
+| [chop.refresh\_docs.bob-cli.1\_493466.1](../bbugyi200.athena.chop.refresh_docs.bob-cli.1_493466.1/README.md) | chop.refresh\_docs.bob-cli hood | dismissed |
+| [chop.refresh\_docs.bob-cli.1\_493466.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.1_493466.2/README.md) | chop.refresh\_docs.bob-cli hood | dismissed |
 | [chop.refresh\_docs.bob-cli.1\_706810.1](../bbugyi200.athena.chop.refresh_docs.bob-cli.1_706810.1/README.md) | chop.refresh\_docs.bob-cli hood | dismissed |
 | [chop.refresh\_docs.bob-cli.1\_706810.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.1_706810.2/README.md) | chop.refresh\_docs.bob-cli hood | dismissed |
 | [chop.refresh\_docs.bob-cli.2\_299696.1](../../sessions/bbugyi200.athena.chop.refresh_docs.bob-cli.2_299696.1.md) (session · 3) | chop.refresh\_docs.bob-cli hood | completed 1, dismissed 1, failed 1 |
@@ -64,7 +64,7 @@
 | [chop.refresh\_docs.bob-cli.5\_331912.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.5_331912.2/README.md) | chop.refresh\_docs.bob-cli hood | dismissed |
 | [chop.refresh\_docs.bob-cli.5\_332836.1](../bbugyi200.athena.chop.refresh_docs.bob-cli.5_332836.1/README.md) | chop.refresh\_docs.bob-cli hood | dismissed |
 | [chop.refresh\_docs.bob-cli.5\_332836.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.5_332836.2/README.md) | chop.refresh\_docs.bob-cli hood | dismissed |
-| [chop.refresh\_docs.bob-cli.5\_434360.1](../../sessions/bbugyi200.athena.chop.refresh_docs.bob-cli.5_434360.1.md) (session · 3) | chop.refresh\_docs.bob-cli hood | active 1, completed 2 |
+| [chop.refresh\_docs.bob-cli.5\_434360.1](../../sessions/bbugyi200.athena.chop.refresh_docs.bob-cli.5_434360.1.md) (session · 3) | chop.refresh\_docs.bob-cli hood | completed 2, dismissed 1 |
 | [chop.refresh\_docs.bob-cli.5\_434360.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.5_434360.2/README.md) | chop.refresh\_docs.bob-cli hood | active |
 | [chop.refresh\_docs.bob-cli.5\_555411.1](../../sessions/bbugyi200.athena.chop.refresh_docs.bob-cli.5_555411.1.md) (session · 3) | chop.refresh\_docs.bob-cli hood | completed 2, failed 1 |
 | [chop.refresh\_docs.bob-cli.5\_555411.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.5_555411.2/README.md) | chop.refresh\_docs.bob-cli hood | dismissed |

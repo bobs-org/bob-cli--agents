@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`b246aed`](https://github.com/bobs-org/bob-cli/commit/b246aedf6605d4f830195874d769a1cb289360d9) | docs: refresh capture references and first-day setup | 2026-12-03 04:15:42 EST |
+| — | `b246aed` | docs: refresh capture references and first-day setup | 2026-12-03 04:15:42 EST |
 
 ## Neighbors
 

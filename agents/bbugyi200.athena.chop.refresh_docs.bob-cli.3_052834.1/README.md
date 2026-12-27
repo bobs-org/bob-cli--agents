@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`0d300f7`](https://github.com/bobs-org/bob-cli/commit/0d300f7750b5c5f8ae6c515da1f8b0224e10cc0f) | docs: refresh installation, capture, and reference lookups | 2026-10-22 06:32:27 EDT |
+| — | `0d300f7` | docs: refresh installation, capture, and reference lookups | 2026-10-22 06:32:27 EDT |
 
 ## Neighbors
 

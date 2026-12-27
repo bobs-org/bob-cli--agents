@@ -21,7 +21,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [chop.refresh\_docs.bob-cli.8\_281850.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.8_281850.2/README.md) | chop.refresh\_docs.bob-cli.8\_281850 hood | active |
+| [chop.refresh\_docs.bob-cli.8\_281850.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.8_281850.2/README.md) | chop.refresh\_docs.bob-cli.8\_281850 hood | dismissed |
 | [chop.refresh\_docs.bob-cli.](../../users/bbugyi200/machines/athena/hoods/chop/README.md) (roster for chop) | ancestor hood | — |
 | [chop.refresh\_docs.](../../users/bbugyi200/machines/athena/hoods/chop/README.md) (roster for chop) | ancestor hood | — |
 | [chop.](../../users/bbugyi200/machines/athena/hoods/chop/README.md) | ancestor hood | — |

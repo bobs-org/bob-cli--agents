@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`6c3a26d`](https://github.com/bobs-org/bob-cli/commit/6c3a26d850f1a43af875b238fe6139a7db24a47f) | docs: refresh capture and review behavior references | 2026-11-03 02:43:18 EST |
+| — | `6c3a26d` | docs: refresh capture and review behavior references | 2026-11-03 02:43:18 EST |
 
 ## Neighbors
 

@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`12cbc8d`](https://github.com/bobs-org/bob-cli/commit/12cbc8d1e537eff062f5d9030a55de63586b96a8) | docs: refresh user guides for current CLI behavior | 2026-09-29 15:16:31 EDT |
+| — | `12cbc8d` | docs: refresh user guides for current CLI behavior | 2026-09-29 15:16:31 EDT |
 
 ## Neighbors
 

@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`50b015b`](https://github.com/bobs-org/bob-cli/commit/50b015b1ac85ae07a660b30f4808a96bf91097b2) | docs: verify refreshed references and clarify workflow semantics | 2026-11-14 08:21:10 EST |
+| — | `50b015b` | docs: verify refreshed references and clarify workflow semantics | 2026-11-14 08:21:10 EST |
 
 ## Neighbors
 

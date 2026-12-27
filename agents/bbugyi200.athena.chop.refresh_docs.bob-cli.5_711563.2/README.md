@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`8c0dce8`](https://github.com/bobs-org/bob-cli/commit/8c0dce818da7205a3cfadd16c68d603cb53907fe) | docs: clarify capture behavior against current implementation | 2026-11-01 23:29:41 EST |
+| — | `8c0dce8` | docs: clarify capture behavior against current implementation | 2026-11-01 23:29:41 EST |
 
 ## Neighbors
 

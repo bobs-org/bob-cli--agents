@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`74a5db1`](https://github.com/bobs-org/bob-cli/commit/74a5db163e74c1a98f1a9f17509b10e40f1138e1) | docs: refresh Gmail, project catalogs, and setup references | 2026-11-14 07:53:53 EST |
+| — | `74a5db1` | docs: refresh Gmail, project catalogs, and setup references | 2026-11-14 07:53:53 EST |
 
 ## Neighbors
 

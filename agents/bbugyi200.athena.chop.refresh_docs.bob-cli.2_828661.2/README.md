@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`8996147`](https://github.com/bobs-org/bob-cli/commit/8996147f32017e02e1fccbd407847436f1c6a5dd) | docs: clarify capture, task review and Keep import behavior | 2026-12-24 19:51:54 EST |
+| — | `8996147` | docs: clarify capture, task review and Keep import behavior | 2026-12-24 19:51:54 EST |
 
 ## Neighbors
 

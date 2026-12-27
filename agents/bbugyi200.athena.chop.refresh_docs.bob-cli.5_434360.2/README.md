@@ -21,13 +21,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`1fdef9b`](https://github.com/bobs-org/bob-cli/commit/1fdef9b165a028a7d752ace19cc6ee6921dddfa9) | docs: verify refreshed references against current behavior | 2026-12-10 14:43:49 EST |
+| — | `1fdef9b` | docs: verify refreshed references against current behavior | 2026-12-10 14:43:49 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [chop.refresh\_docs.bob-cli.5\_434360.1](../../sessions/bbugyi200.athena.chop.refresh_docs.bob-cli.5_434360.1.md) (session · 3) | chop.refresh\_docs.bob-cli.5\_434360 hood | active 1, completed 2 |
+| [chop.refresh\_docs.bob-cli.5\_434360.1](../../sessions/bbugyi200.athena.chop.refresh_docs.bob-cli.5_434360.1.md) (session · 3) | chop.refresh\_docs.bob-cli.5\_434360 hood | completed 2, dismissed 1 |
 | [chop.refresh\_docs.bob-cli.](../../users/bbugyi200/machines/athena/hoods/chop/README.md) (roster for chop) | ancestor hood | — |
 | [chop.refresh\_docs.](../../users/bbugyi200/machines/athena/hoods/chop/README.md) (roster for chop) | ancestor hood | — |
 | [chop.](../../users/bbugyi200/machines/athena/hoods/chop/README.md) | ancestor hood | — |

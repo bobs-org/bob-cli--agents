@@ -21,13 +21,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`0a873cc`](https://github.com/bobs-org/bob-cli/commit/0a873cca36ca85207d68ef53b44f20da0874dd9c) | docs: refresh album and capture references | 2026-12-05 20:05:06 EST |
+| — | `0a873cc` | docs: refresh album and capture references | 2026-12-05 20:05:06 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [chop.refresh\_docs.bob-cli.8\_281850.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.8_281850.2/README.md) | chop.refresh\_docs.bob-cli.8\_281850 hood | active |
+| [chop.refresh\_docs.bob-cli.8\_281850.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.8_281850.2/README.md) | chop.refresh\_docs.bob-cli.8\_281850 hood | dismissed |
 | [chop.refresh\_docs.bob-cli.](../../users/bbugyi200/machines/athena/hoods/chop/README.md) (roster for chop) | ancestor hood | — |
 | [chop.refresh\_docs.](../../users/bbugyi200/machines/athena/hoods/chop/README.md) (roster for chop) | ancestor hood | — |
 | [chop.](../../users/bbugyi200/machines/athena/hoods/chop/README.md) | ancestor hood | — |

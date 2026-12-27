@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 1 | bob-cli | [`9662ce5`](https://github.com/bobs-org/bob-cli/commit/9662ce54e332a52e491f64fcdc2c5b99fc912839) | docs: refresh album, bank, capture, and deployment references | 2026-11-12 04:04:41 EST |
+| 1 | — | `9662ce5` | docs: refresh album, bank, capture, and deployment references | 2026-11-12 04:04:41 EST |
 
 ## Neighbors
 

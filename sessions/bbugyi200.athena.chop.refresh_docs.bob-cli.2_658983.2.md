@@ -27,7 +27,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 1 | bob-cli | [`b4c2d35`](https://github.com/bobs-org/bob-cli/commit/b4c2d353c687cf6ee87cd64e408e95b3080166c0) | docs(reference): clarify capture effects and output contracts | 2026-11-28 12:35:05 EST |
+| 1 | — | `b4c2d35` | docs(reference): clarify capture effects and output contracts | 2026-11-28 12:35:05 EST |
 
 ## Neighbors
 

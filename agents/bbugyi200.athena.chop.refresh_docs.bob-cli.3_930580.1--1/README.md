@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`3fb865e`](https://github.com/bobs-org/bob-cli/commit/3fb865e2a266f474bf5180a61f8408148be5591b) | docs: verify refreshed capture and scheduler references | 2026-11-18 22:59:57 EST |
+| — | `3fb865e` | docs: verify refreshed capture and scheduler references | 2026-11-18 22:59:57 EST |
 
 ## Neighbors
 

@@ -33,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 2 | bob-cli | [`dc96ef4`](https://github.com/bobs-org/bob-cli/commit/dc96ef4c97cddad858e3a1c3e980f20d4c9b9229) | docs(reference): refresh capture and output lookups | 2026-11-27 03:37:58 EST |
+| 2 | — | `dc96ef4` | docs(reference): refresh capture and output lookups | 2026-11-27 03:37:58 EST |
 
 ## Neighbors
 

@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`4a0206e`](https://github.com/bobs-org/bob-cli/commit/4a0206ece427ef8398dec6bf7f94cf2a1867865d) | docs: verify refreshed capture and archive descriptions | 2026-11-10 00:51:39 EST |
+| — | `4a0206e` | docs: verify refreshed capture and archive descriptions | 2026-11-10 00:51:39 EST |
 
 ## Neighbors
 

@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`fd0fc2e`](https://github.com/bobs-org/bob-cli/commit/fd0fc2e53327eccb823f0e1d1446bf9229c257c3) | docs: verify refreshed contracts and clarify capture workflows | 2026-10-25 10:16:51 EDT |
+| — | `fd0fc2e` | docs: verify refreshed contracts and clarify capture workflows | 2026-10-25 10:16:51 EDT |
 
 ## Neighbors
 

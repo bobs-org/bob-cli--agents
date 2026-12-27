@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`af291b8`](https://github.com/bobs-org/bob-cli/commit/af291b860c043b1230bcab417b9bc95834eb0ff1) | docs: refresh task filing, relation labels and review references | 2026-12-26 11:30:23 EST |
+| — | `af291b8` | docs: refresh task filing, relation labels and review references | 2026-12-26 11:30:23 EST |
 
 ## Neighbors
 

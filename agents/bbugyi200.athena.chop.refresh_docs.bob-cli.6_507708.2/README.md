@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`f44863a`](https://github.com/bobs-org/bob-cli/commit/f44863a002a9ae93011371389ea008caf2576451) | docs(reference): clarify verified capture and JSON behavior | 2026-11-30 15:51:21 EST |
+| — | `f44863a` | docs(reference): clarify verified capture and JSON behavior | 2026-11-30 15:51:21 EST |
 
 ## Neighbors
 

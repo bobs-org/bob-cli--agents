@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`39edfa2`](https://github.com/bobs-org/bob-cli/commit/39edfa25d297871269b1b0bea5e525556a5936f3) | docs: clarify verified review and reference workflows | 2026-10-13 08:27:01 EDT |
+| — | `39edfa2` | docs: clarify verified review and reference workflows | 2026-10-13 08:27:01 EDT |
 
 ## Neighbors
 

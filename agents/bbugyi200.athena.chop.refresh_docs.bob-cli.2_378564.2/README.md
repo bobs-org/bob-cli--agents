@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`05e355e`](https://github.com/bobs-org/bob-cli/commit/05e355eec8132f20e9da787a4adf34d12e5f5c09) | docs: clarify reviewed capture and decay contracts | 2026-11-03 02:53:14 EST |
+| — | `05e355e` | docs: clarify reviewed capture and decay contracts | 2026-11-03 02:53:14 EST |
 
 ## Neighbors
 

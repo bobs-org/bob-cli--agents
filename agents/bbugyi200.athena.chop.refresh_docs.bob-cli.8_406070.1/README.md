@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`c32143e`](https://github.com/bobs-org/bob-cli/commit/c32143ea398ac3012ae5bce9609f256958aee632) | docs: align onboarding with schema 14, project blocking, and flags | 2026-10-13 08:09:09 EDT |
+| — | `c32143e` | docs: align onboarding with schema 14, project blocking, and flags | 2026-10-13 08:09:09 EDT |
 
 ## Neighbors
 

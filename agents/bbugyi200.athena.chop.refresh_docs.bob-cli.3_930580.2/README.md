@@ -21,7 +21,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`e6395f2`](https://github.com/bobs-org/bob-cli/commit/e6395f2e52f08fce2807f2c1ca86363e3615d51b) | docs: clarify capture and scheduler behavior after source review | 2026-11-18 23:24:09 EST |
+| — | `e6395f2` | docs: clarify capture and scheduler behavior after source review | 2026-11-18 23:24:09 EST |
 
 ## Neighbors
 
