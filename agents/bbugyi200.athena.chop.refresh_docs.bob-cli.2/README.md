@@ -65,7 +65,7 @@
 | [chop.refresh\_docs.bob-cli.5\_332836.1](../bbugyi200.athena.chop.refresh_docs.bob-cli.5_332836.1/README.md) | chop.refresh\_docs.bob-cli hood | dismissed |
 | [chop.refresh\_docs.bob-cli.5\_332836.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.5_332836.2/README.md) | chop.refresh\_docs.bob-cli hood | dismissed |
 | [chop.refresh\_docs.bob-cli.5\_434360.1](../../sessions/bbugyi200.athena.chop.refresh_docs.bob-cli.5_434360.1.md) (session · 3) | chop.refresh\_docs.bob-cli hood | completed 2, dismissed 1 |
-| [chop.refresh\_docs.bob-cli.5\_434360.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.5_434360.2/README.md) | chop.refresh\_docs.bob-cli hood | active |
+| [chop.refresh\_docs.bob-cli.5\_434360.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.5_434360.2/README.md) | chop.refresh\_docs.bob-cli hood | dismissed |
 | [chop.refresh\_docs.bob-cli.5\_555411.1](../../sessions/bbugyi200.athena.chop.refresh_docs.bob-cli.5_555411.1.md) (session · 3) | chop.refresh\_docs.bob-cli hood | completed 2, failed 1 |
 | [chop.refresh\_docs.bob-cli.5\_555411.2](../bbugyi200.athena.chop.refresh_docs.bob-cli.5_555411.2/README.md) | chop.refresh\_docs.bob-cli hood | dismissed |
 | [chop.refresh\_docs.bob-cli.5\_682475.1](../bbugyi200.athena.chop.refresh_docs.bob-cli.5_682475.1/README.md) | chop.refresh\_docs.bob-cli hood | completed |

@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [chop](../../users/bbugyi200/machines/athena/hoods/chop/README.md) / chop.refresh\_docs.bob-cli.5\_434360.2
 
-**Global name:** `bbugyi200.athena.chop.refresh_docs.bob-cli.5_434360.2` · **State:** active · **Source run:** `run-d8b38657c63937395e9e2e4409bcfa22`
+**Global name:** `bbugyi200.athena.chop.refresh_docs.bob-cli.5_434360.2` · **State:** dismissed · **Source run:** `run-d8b38657c63937395e9e2e4409bcfa22`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** chop
 
@@ -10,7 +10,7 @@
 
 - Model: gpt-6-astra
 - Provider: codex
-- Timing: 2026-12-10T19:29:15.108575+00:00
+- Timing: 2026-12-10T14:29:15.108575 → 2026-12-10T14:44:15.125004
 - Commits: [1](#commits)
 
 ## Files
