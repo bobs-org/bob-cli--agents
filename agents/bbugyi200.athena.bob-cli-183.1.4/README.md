@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-183](../../users/bbugyi200/machines/athena/hoods/bob-cli-183/README.md) / bob-cli-183.1.4
 
-**Global name:** `bbugyi200.athena.bob-cli-183.1.4` · **State:** waiting · **Source run:** `run-c57bea16deff451e41b14a1903b22a86`
+**Global name:** `bbugyi200.athena.bob-cli-183.1.4` · **State:** completed · **Source run:** `run-c57bea16deff451e41b14a1903b22a86`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-183
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-183.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-183/bob-cli-183.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261226162012
-- Commits: 0
+- Timing: 2026-12-27T05:29:00.295193+00:00 → 2026-12-27T07:23:05.252205+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`ecb4316`](https://github.com/bobs-org/bob-cli/commit/ecb4316d5c2ed0a3b03c43307c6f6513fe970781) | feat(capture)!: ask for a home and a block ID before tagging #agent | 2026-12-27 02:22:16 EST |
 
 ## Neighbors
 
