@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-a7c22db85ea7e3b74c032e0d26458fbc"}
+{"commits":[{"committed_at":1798349244,"sha":"d536b97c1725dffa338b5f4d6febf8c8ca66dbeb","subject":"feat(capture): link a task into today when you tag it #agent"}],"schema_version":2,"source_run_id":"run-a7c22db85ea7e3b74c032e0d26458fbc"}
