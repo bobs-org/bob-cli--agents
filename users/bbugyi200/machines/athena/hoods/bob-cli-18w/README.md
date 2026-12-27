@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [athena](../../README.md) / bob-cli-18w
 
-**Global hood:** `bbugyi200.athena.bob-cli-18w` · **Runs:** 13 · **Sessions:** 0 · **States:** active 2, completed 2, waiting 9
+**Global hood:** `bbugyi200.athena.bob-cli-18w` · **Runs:** 13 · **Sessions:** 0 · **States:** active 1, completed 3, waiting 9
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [bob-cli-18w.1.2](../../../../../../agents/bbugyi200.athena.bob-cli-18w.1.2/README.md) | active | opus / claude | 2026-12-27T20:10:28.879855+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-18w.1.2/prompt.md) |
+| [bob-cli-18w.1.2](../../../../../../agents/bbugyi200.athena.bob-cli-18w.1.2/README.md) | completed | opus / claude | 2026-12-27T20:10:28.879855+00:00 → 2026-12-27T21:08:31.430608+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-18w.1.2/prompt.md), [chat](../../../../../../agents/bbugyi200.athena.bob-cli-18w.1.2/chat.md) |
 | [bob-cli-18w.1.4](../../../../../../agents/bbugyi200.athena.bob-cli-18w.1.4/README.md) | waiting | opus / claude | 20261227135109 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-18w.1.4/prompt.md) |
 | [bob-cli-18w.1.12](../../../../../../agents/bbugyi200.athena.bob-cli-18w.1.12/README.md) | waiting | opus / claude | 20261227135115 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-18w.1.12/prompt.md) |
 | [bob-cli-18w.1.land](../../../../../../agents/bbugyi200.athena.bob-cli-18w.1.land/README.md) | waiting | opus / claude | 20261227135116 | 0 | [prompt](../../../../../../agents/bbugyi200.athena.bob-cli-18w.1.land/prompt.md) |
