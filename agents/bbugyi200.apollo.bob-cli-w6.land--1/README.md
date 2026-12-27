@@ -22,12 +22,12 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`1e4e7f7`](https://github.com/bobs-org/bob-cli/commit/1e4e7f7025339526a7ddae2e902512ace53ab8e5) | fix(capture): accept a parent on each row of a pasted URL list | 2026-12-26 16:19:49 EST |
+| — | `1e4e7f7` | fix(capture): accept a parent on each row of a pasted URL list | 2026-12-26 16:19:49 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-w6.1](../bbugyi200.apollo.bob-cli-w6.1/README.md) | bob-cli-w6 hood | active |
-| [bob-cli-w6.2](../../sessions/bbugyi200.apollo.bob-cli-w6.2.md) (session · 23) | bob-cli-w6 hood | active 23 |
-| [bob-cli-w6.3](../bbugyi200.apollo.bob-cli-w6.3/README.md) | bob-cli-w6 hood | active |
+| [bob-cli-w6.1](../bbugyi200.apollo.bob-cli-w6.1/README.md) | bob-cli-w6 hood | dismissed |
+| [bob-cli-w6.2](../../sessions/bbugyi200.apollo.bob-cli-w6.2.md) (session · 23) | bob-cli-w6 hood | dismissed 23 |
+| [bob-cli-w6.3](../bbugyi200.apollo.bob-cli-w6.3/README.md) | bob-cli-w6 hood | dismissed |

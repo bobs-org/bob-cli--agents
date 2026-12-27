@@ -22,12 +22,12 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`4b1e443`](https://github.com/bobs-org/bob-cli/commit/4b1e443c8a7a315c85d8e78ead680b81ef1766d3) | docs(capture): clarify inbox detection and when a reference needs a parent | 2026-12-26 10:39:56 EST |
+| — | `4b1e443` | docs(capture): clarify inbox detection and when a reference needs a parent | 2026-12-26 10:39:56 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-w6.1](../bbugyi200.apollo.bob-cli-w6.1/README.md) | bob-cli-w6 hood | active |
-| [bob-cli-w6.2](../../sessions/bbugyi200.apollo.bob-cli-w6.2.md) (session · 23) | bob-cli-w6 hood | active 23 |
-| [bob-cli-w6.3](../bbugyi200.apollo.bob-cli-w6.3/README.md) | bob-cli-w6 hood | active |
+| [bob-cli-w6.1](../bbugyi200.apollo.bob-cli-w6.1/README.md) | bob-cli-w6 hood | dismissed |
+| [bob-cli-w6.2](../../sessions/bbugyi200.apollo.bob-cli-w6.2.md) (session · 23) | bob-cli-w6 hood | dismissed 23 |
+| [bob-cli-w6.3](../bbugyi200.apollo.bob-cli-w6.3/README.md) | bob-cli-w6 hood | dismissed |

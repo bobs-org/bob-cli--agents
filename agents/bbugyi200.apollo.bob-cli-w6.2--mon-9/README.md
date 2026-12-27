@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-w6](../../users/bbugyi200/machines/apollo/hoods/bob-cli-w6/README.md) / [bob-cli-w6.2](../../sessions/bbugyi200.apollo.bob-cli-w6.2.md) / bob-cli-w6.2--mon-9
 
-**Global name:** `bbugyi200.apollo.bob-cli-w6.2--mon-9` · **State:** active · **Source run:** `run-b9db833dd2bbc7f2419e81afad9b3603`
+**Global name:** `bbugyi200.apollo.bob-cli-w6.2--mon-9` · **State:** dismissed · **Source run:** `run-b9db833dd2bbc7f2419e81afad9b3603`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-w6
 
@@ -11,13 +11,13 @@
 - Bead: [bob-cli-w6.2](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-w6/bob-cli-w6.2.md)
 - Model: grok-4.6
 - Provider: grok
-- Timing: 2026-12-09T21:44:02.959308+00:00
+- Timing: 2026-12-09T16:44:02.959308 → 2026-12-09T17:21:18.250312
 - Commits: 0
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-w6.1](../bbugyi200.apollo.bob-cli-w6.1/README.md) | bob-cli-w6 hood | active |
-| [bob-cli-w6.3](../bbugyi200.apollo.bob-cli-w6.3/README.md) | bob-cli-w6 hood | active |
-| [bob-cli-w6.land](../../sessions/bbugyi200.apollo.bob-cli-w6.land.md) (session · 6) | bob-cli-w6 hood | active 1, completed 5 |
+| [bob-cli-w6.1](../bbugyi200.apollo.bob-cli-w6.1/README.md) | bob-cli-w6 hood | dismissed |
+| [bob-cli-w6.3](../bbugyi200.apollo.bob-cli-w6.3/README.md) | bob-cli-w6 hood | dismissed |
+| [bob-cli-w6.land](../../sessions/bbugyi200.apollo.bob-cli-w6.land.md) (session · 6) | bob-cli-w6 hood | completed 6 |

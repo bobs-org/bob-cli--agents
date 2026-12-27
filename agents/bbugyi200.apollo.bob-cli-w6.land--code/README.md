@@ -22,6 +22,6 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-w6.1](../bbugyi200.apollo.bob-cli-w6.1/README.md) | bob-cli-w6 hood | active |
-| [bob-cli-w6.2](../../sessions/bbugyi200.apollo.bob-cli-w6.2.md) (session · 23) | bob-cli-w6 hood | active 23 |
-| [bob-cli-w6.3](../bbugyi200.apollo.bob-cli-w6.3/README.md) | bob-cli-w6 hood | active |
+| [bob-cli-w6.1](../bbugyi200.apollo.bob-cli-w6.1/README.md) | bob-cli-w6 hood | dismissed |
+| [bob-cli-w6.2](../../sessions/bbugyi200.apollo.bob-cli-w6.2.md) (session · 23) | bob-cli-w6 hood | dismissed 23 |
+| [bob-cli-w6.3](../bbugyi200.apollo.bob-cli-w6.3/README.md) | bob-cli-w6 hood | dismissed |
