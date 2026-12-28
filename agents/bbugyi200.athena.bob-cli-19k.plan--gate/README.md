@@ -1,0 +1,27 @@
+# Agent: bob-cli-19k.plan--gate
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-19k](../../users/bbugyi200/machines/athena/hoods/bob-cli-19k/README.md) / [bob-cli-19k.plan](../../sessions/bbugyi200.athena.bob-cli-19k.plan.md) / bob-cli-19k.plan--gate
+
+**Global name:** `bbugyi200.athena.bob-cli-19k.plan--gate` · **State:** active · **Source run:** `run-aa3603b2263d1cfd321b6392153ce27a`
+
+**Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-19k
+
+## Summary
+
+- Bead: [bob-cli-19k](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19k/README.md)
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-28T16:31:27.191727+00:00
+- Commits: 0
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-19k.cdx](../bbugyi200.athena.bob-cli-19k.cdx/README.md) | bob-cli-19k hood | completed |
+| [bob-cli-19k.cld](../bbugyi200.athena.bob-cli-19k.cld/README.md) | bob-cli-19k hood | completed |
+| [bob-cli-19k.final](../bbugyi200.athena.bob-cli-19k.final/README.md) | bob-cli-19k hood | completed |
+| [bob-cli-19k.gem](../bbugyi200.athena.bob-cli-19k.gem/README.md) | bob-cli-19k hood | completed |
+| [bob-cli-19k.grk](../bbugyi200.athena.bob-cli-19k.grk/README.md) | bob-cli-19k hood | completed |
+| [bob-cli-19k.image](../bbugyi200.athena.bob-cli-19k.image/README.md) | bob-cli-19k hood | completed |
+| [bob-cli-19k.linker](../bbugyi200.athena.bob-cli-19k.linker/README.md) | bob-cli-19k hood | waiting |
