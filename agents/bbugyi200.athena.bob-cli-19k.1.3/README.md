@@ -1,32 +1,6 @@
-# Agent: bob-cli-19k.1.3
+# Moved to sessions/bbugyi200.athena.bob-cli-19k.1.3.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-19k](../../users/bbugyi200/machines/athena/hoods/bob-cli-19k/README.md) / bob-cli-19k.1.3
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.athena.bob-cli-19k.1.3` · **State:** active · **Source run:** `run-81aa66ecc189df92827b99e664128e14`
-
-**Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-19k
-
-## Summary
-
-- Bead: [bob-cli-19k.1.3](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19k/bob-cli-19k.1.3.md)
-- Epic: [bob-cli-19k.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19k/bob-cli-19k.1.md)
-- Model: gemini-4-neon-xhigh
-- Provider: agy
-- Timing: 2026-12-28T18:19:45.140422+00:00
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [bob-cli-19k.1.1](../../sessions/bbugyi200.athena.bob-cli-19k.1.1.md) (session · 4) | bob-cli-19k.1 hood | active 1, completed 2, failed 1 |
-| [bob-cli-19k.1.2](../bbugyi200.athena.bob-cli-19k.1.2/README.md) | bob-cli-19k.1 hood | completed |
-| [bob-cli-19k.1.4](../bbugyi200.athena.bob-cli-19k.1.4/README.md) | bob-cli-19k.1 hood | waiting |
-| [bob-cli-19k.1.5](../bbugyi200.athena.bob-cli-19k.1.5/README.md) | bob-cli-19k.1 hood | waiting |
-| [bob-cli-19k.1.6](../bbugyi200.athena.bob-cli-19k.1.6/README.md) | bob-cli-19k.1 hood | waiting |
-| [bob-cli-19k.1.land](../bbugyi200.athena.bob-cli-19k.1.land/README.md) | bob-cli-19k.1 hood | waiting |
-| [bob-cli-19k.](../../users/bbugyi200/machines/athena/hoods/bob-cli-19k/README.md) | ancestor hood | — |
+Session page: [`sessions/bbugyi200.athena.bob-cli-19k.1.3.md`](../../sessions/bbugyi200.athena.bob-cli-19k.1.3.md).
+First turn: [`agents/bbugyi200.athena.bob-cli-19k.1.3--plan/README.md`](../bbugyi200.athena.bob-cli-19k.1.3--plan/README.md).
