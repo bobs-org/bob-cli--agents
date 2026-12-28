@@ -9,6 +9,7 @@
 ## Summary
 
 - Bead: [bob-cli-195](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-195/README.md)
+- Epic: [bob-cli-195.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-195/bob-cli-195.1.md)
 - Model: opus
 - Provider: claude
 - Timing: 2026-12-28T03:44:18.826396+00:00 → 2026-12-28T03:59:23.447685+00:00
@@ -22,6 +23,15 @@
 
 | Agent | Relation | State |
 |---|---|---|
+| [bob-cli-195.1.1](../bbugyi200.apollo.bob-cli-195.1.1/README.md) | bob-cli-195 hood | completed |
+| [bob-cli-195.1.2](../bbugyi200.apollo.bob-cli-195.1.2/README.md) | bob-cli-195 hood | active |
+| [bob-cli-195.1.3](../bbugyi200.apollo.bob-cli-195.1.3/README.md) | bob-cli-195 hood | active |
+| [bob-cli-195.1.4](../bbugyi200.apollo.bob-cli-195.1.4/README.md) | bob-cli-195 hood | active |
+| [bob-cli-195.1.5](../bbugyi200.apollo.bob-cli-195.1.5/README.md) | bob-cli-195 hood | waiting |
+| [bob-cli-195.1.6](../bbugyi200.apollo.bob-cli-195.1.6/README.md) | bob-cli-195 hood | waiting |
+| [bob-cli-195.1.7](../bbugyi200.apollo.bob-cli-195.1.7/README.md) | bob-cli-195 hood | waiting |
+| [bob-cli-195.1.8](../bbugyi200.apollo.bob-cli-195.1.8/README.md) | bob-cli-195 hood | waiting |
+| [bob-cli-195.1.land](../bbugyi200.apollo.bob-cli-195.1.land/README.md) | bob-cli-195 hood | waiting |
 | [bob-cli-195.cdx](../bbugyi200.apollo.bob-cli-195.cdx/README.md) | bob-cli-195 hood | completed |
 | [bob-cli-195.cld](../bbugyi200.apollo.bob-cli-195.cld/README.md) | bob-cli-195 hood | completed |
 | [bob-cli-195.final](../bbugyi200.apollo.bob-cli-195.final/README.md) | bob-cli-195 hood | completed |

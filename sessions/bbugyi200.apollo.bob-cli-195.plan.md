@@ -11,7 +11,7 @@ flowchart TD
   n0["bob-cli-195.plan--gate [completed]"]
   n1["bob-cli-195.plan--plan [completed]"]
   n0 --> n1
-  n2["bob-cli-195.plan--mon [active]"]
+  n2["bob-cli-195.plan--mon [completed]"]
   n0 --> n2
 ```
 
@@ -21,12 +21,21 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-gate"></a>gate | bob-cli-195.plan--gate | completed | opus / claude | 2026-12-28T04:03:26.278370+00:00 → 2026-12-28T04:03:57.715482+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-195.plan--gate/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-195.plan--plan | completed | opus / claude | 2026-12-28T03:44:18.826396+00:00 → 2026-12-28T03:59:23.447685+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-195.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-195.plan--plan/chat.md) |
-| <a id="member-mon"></a>mon | bob-cli-195.plan--mon | active | opus / claude | 2026-12-28T04:03:44.793023+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | bob-cli-195.plan--mon | completed | opus / claude | 2026-12-28T04:03:44.793023+00:00 → 2026-12-28T04:07:24.115225+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-195.plan--mon/chat.md) |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
+| [bob-cli-195.1.1](../agents/bbugyi200.apollo.bob-cli-195.1.1/README.md) | bob-cli-195 hood | completed |
+| [bob-cli-195.1.2](../agents/bbugyi200.apollo.bob-cli-195.1.2/README.md) | bob-cli-195 hood | active |
+| [bob-cli-195.1.3](../agents/bbugyi200.apollo.bob-cli-195.1.3/README.md) | bob-cli-195 hood | active |
+| [bob-cli-195.1.4](../agents/bbugyi200.apollo.bob-cli-195.1.4/README.md) | bob-cli-195 hood | active |
+| [bob-cli-195.1.5](../agents/bbugyi200.apollo.bob-cli-195.1.5/README.md) | bob-cli-195 hood | waiting |
+| [bob-cli-195.1.6](../agents/bbugyi200.apollo.bob-cli-195.1.6/README.md) | bob-cli-195 hood | waiting |
+| [bob-cli-195.1.7](../agents/bbugyi200.apollo.bob-cli-195.1.7/README.md) | bob-cli-195 hood | waiting |
+| [bob-cli-195.1.8](../agents/bbugyi200.apollo.bob-cli-195.1.8/README.md) | bob-cli-195 hood | waiting |
+| [bob-cli-195.1.land](../agents/bbugyi200.apollo.bob-cli-195.1.land/README.md) | bob-cli-195 hood | waiting |
 | [bob-cli-195.cdx](../agents/bbugyi200.apollo.bob-cli-195.cdx/README.md) | bob-cli-195 hood | completed |
 | [bob-cli-195.cld](../agents/bbugyi200.apollo.bob-cli-195.cld/README.md) | bob-cli-195 hood | completed |
 | [bob-cli-195.final](../agents/bbugyi200.apollo.bob-cli-195.final/README.md) | bob-cli-195 hood | completed |

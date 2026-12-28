@@ -1,0 +1,34 @@
+# Agent: bob-cli-195.1.2
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-195](../../users/bbugyi200/machines/apollo/hoods/bob-cli-195/README.md) / bob-cli-195.1.2
+
+**Global name:** `bbugyi200.apollo.bob-cli-195.1.2` · **State:** active · **Source run:** `run-50bab6d6b45b835265ee869fae0703d7`
+
+**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-195
+
+## Summary
+
+- Bead: [bob-cli-195.1.2](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-195/bob-cli-195.1.2.md)
+- Epic: [bob-cli-195.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-195/bob-cli-195.1.md)
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 2026-12-28T05:56:11.062891+00:00
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-195.1.1](../bbugyi200.apollo.bob-cli-195.1.1/README.md) | bob-cli-195.1 hood | completed |
+| [bob-cli-195.1.3](../bbugyi200.apollo.bob-cli-195.1.3/README.md) | bob-cli-195.1 hood | active |
+| [bob-cli-195.1.4](../bbugyi200.apollo.bob-cli-195.1.4/README.md) | bob-cli-195.1 hood | active |
+| [bob-cli-195.1.5](../bbugyi200.apollo.bob-cli-195.1.5/README.md) | bob-cli-195.1 hood | waiting |
+| [bob-cli-195.1.6](../bbugyi200.apollo.bob-cli-195.1.6/README.md) | bob-cli-195.1 hood | waiting |
+| [bob-cli-195.1.7](../bbugyi200.apollo.bob-cli-195.1.7/README.md) | bob-cli-195.1 hood | waiting |
+| [bob-cli-195.1.8](../bbugyi200.apollo.bob-cli-195.1.8/README.md) | bob-cli-195.1 hood | waiting |
+| [bob-cli-195.1.land](../bbugyi200.apollo.bob-cli-195.1.land/README.md) | bob-cli-195.1 hood | waiting |
+| [bob-cli-195.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-195/README.md) | ancestor hood | — |

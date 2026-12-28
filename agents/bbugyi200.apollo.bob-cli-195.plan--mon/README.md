@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-195](../../users/bbugyi200/machines/apollo/hoods/bob-cli-195/README.md) / [bob-cli-195.plan](../../sessions/bbugyi200.apollo.bob-cli-195.plan.md) / bob-cli-195.plan--mon
 
-**Global name:** `bbugyi200.apollo.bob-cli-195.plan--mon` · **State:** active · **Source run:** `run-fafcd9014812563c722364e844174296`
+**Global name:** `bbugyi200.apollo.bob-cli-195.plan--mon` · **State:** completed · **Source run:** `run-fafcd9014812563c722364e844174296`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-195
 
@@ -11,13 +11,26 @@
 - Bead: [bob-cli-195](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-195/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-28T04:03:44.793023+00:00
+- Timing: 2026-12-28T04:03:44.793023+00:00 → 2026-12-28T04:07:24.115225+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
+| [bob-cli-195.1.1](../bbugyi200.apollo.bob-cli-195.1.1/README.md) | bob-cli-195 hood | completed |
+| [bob-cli-195.1.2](../bbugyi200.apollo.bob-cli-195.1.2/README.md) | bob-cli-195 hood | active |
+| [bob-cli-195.1.3](../bbugyi200.apollo.bob-cli-195.1.3/README.md) | bob-cli-195 hood | active |
+| [bob-cli-195.1.4](../bbugyi200.apollo.bob-cli-195.1.4/README.md) | bob-cli-195 hood | active |
+| [bob-cli-195.1.5](../bbugyi200.apollo.bob-cli-195.1.5/README.md) | bob-cli-195 hood | waiting |
+| [bob-cli-195.1.6](../bbugyi200.apollo.bob-cli-195.1.6/README.md) | bob-cli-195 hood | waiting |
+| [bob-cli-195.1.7](../bbugyi200.apollo.bob-cli-195.1.7/README.md) | bob-cli-195 hood | waiting |
+| [bob-cli-195.1.8](../bbugyi200.apollo.bob-cli-195.1.8/README.md) | bob-cli-195 hood | waiting |
+| [bob-cli-195.1.land](../bbugyi200.apollo.bob-cli-195.1.land/README.md) | bob-cli-195 hood | waiting |
 | [bob-cli-195.cdx](../bbugyi200.apollo.bob-cli-195.cdx/README.md) | bob-cli-195 hood | completed |
 | [bob-cli-195.cld](../bbugyi200.apollo.bob-cli-195.cld/README.md) | bob-cli-195 hood | completed |
 | [bob-cli-195.final](../bbugyi200.apollo.bob-cli-195.final/README.md) | bob-cli-195 hood | completed |
