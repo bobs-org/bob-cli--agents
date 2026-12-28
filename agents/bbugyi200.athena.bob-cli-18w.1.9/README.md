@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-18w](../../users/bbugyi200/machines/athena/hoods/bob-cli-18w/README.md) / bob-cli-18w.1.9
 
-**Global name:** `bbugyi200.athena.bob-cli-18w.1.9` · **State:** waiting · **Source run:** `run-9609009dbd18ed17f8d52c97381cc6ef`
+**Global name:** `bbugyi200.athena.bob-cli-18w.1.9` · **State:** completed · **Source run:** `run-9609009dbd18ed17f8d52c97381cc6ef`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-18w
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-18w.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-18w/bob-cli-18w.1.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 20261227135113
-- Commits: 0
+- Timing: 2026-12-28T01:07:01.815993+00:00 → 2026-12-28T02:38:26.295609+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`7475673`](https://github.com/bobs-org/bob-cli/commit/74756731720ac0de9f80b5db054b547463b9425e) | docs(tasks): explain how to choose a requirement owner in the Send card | 2026-12-27 21:36:39 EST |
 
 ## Neighbors
 
