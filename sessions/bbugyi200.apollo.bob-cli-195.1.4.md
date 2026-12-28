@@ -36,9 +36,9 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-195.1.1](../agents/bbugyi200.apollo.bob-cli-195.1.1/README.md) | bob-cli-195.1 hood | completed |
 | [bob-cli-195.1.2](../agents/bbugyi200.apollo.bob-cli-195.1.2/README.md) | bob-cli-195.1 hood | completed |
 | [bob-cli-195.1.3](../agents/bbugyi200.apollo.bob-cli-195.1.3/README.md) | bob-cli-195.1 hood | completed |
-| [bob-cli-195.1.5](../agents/bbugyi200.apollo.bob-cli-195.1.5/README.md) | bob-cli-195.1 hood | waiting |
+| [bob-cli-195.1.5](../agents/bbugyi200.apollo.bob-cli-195.1.5/README.md) | bob-cli-195.1 hood | completed |
 | [bob-cli-195.1.6](../agents/bbugyi200.apollo.bob-cli-195.1.6/README.md) | bob-cli-195.1 hood | waiting |
-| [bob-cli-195.1.7](../agents/bbugyi200.apollo.bob-cli-195.1.7/README.md) | bob-cli-195.1 hood | waiting |
+| [bob-cli-195.1.7](bbugyi200.apollo.bob-cli-195.1.7.md) (session · 4) | bob-cli-195.1 hood | active 1, completed 2, failed 1 |
 | [bob-cli-195.1.8](../agents/bbugyi200.apollo.bob-cli-195.1.8/README.md) | bob-cli-195.1 hood | waiting |
 | [bob-cli-195.1.land](../agents/bbugyi200.apollo.bob-cli-195.1.land/README.md) | bob-cli-195.1 hood | waiting |
 | [bob-cli-195.](../users/bbugyi200/machines/apollo/hoods/bob-cli-195/README.md) | ancestor hood | — |
