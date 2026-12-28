@@ -1,0 +1,49 @@
+# Agent: bob-cli-19n.cdx
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-19n](../../users/bbugyi200/machines/apollo/hoods/bob-cli-19n/README.md) / bob-cli-19n.cdx
+
+**Global name:** `bbugyi200.apollo.bob-cli-19n.cdx` · **State:** completed · **Source run:** `run-351011af78956d133a5fd05f60e0d9ef`
+
+**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-19n
+
+## Summary
+
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 2026-12-28T19:49:12.056199+00:00 → 2026-12-28T20:11:14.071205+00:00
+- Commits: 0
+- Variables: [1](#variables)
+
+## Files
+
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/runner\_capacity\_at\_a\_glance\_\_cdx.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261228144527/runner\_capacity\_at\_a\_glance\_\_cdx-ceda8366546… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/runner_capacity_at_a_glance__cdx.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261228144527/runner_capacity_at_a_glance__cdx-ceda83665460.md
+  ref: file:explicit:c8294bd955bbad1f57dc5c83
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_13/sase/repos/research/202612/runner_capacity_at_a_glance__cdx.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-19n.cld](../bbugyi200.apollo.bob-cli-19n.cld/README.md) | bob-cli-19n hood | completed |
+| [bob-cli-19n.final](../bbugyi200.apollo.bob-cli-19n.final/README.md) | bob-cli-19n hood | active |
+| [bob-cli-19n.gem](../bbugyi200.apollo.bob-cli-19n.gem/README.md) | bob-cli-19n hood | completed |
+| [bob-cli-19n.grk](../bbugyi200.apollo.bob-cli-19n.grk/README.md) | bob-cli-19n hood | completed |
+| [bob-cli-19n.image](../bbugyi200.apollo.bob-cli-19n.image/README.md) | bob-cli-19n hood | waiting |
+| [bob-cli-19n.linker](../bbugyi200.apollo.bob-cli-19n.linker/README.md) | bob-cli-19n hood | waiting |
+| [bob-cli-19n.plan](../bbugyi200.apollo.bob-cli-19n.plan/README.md) | bob-cli-19n hood | waiting |

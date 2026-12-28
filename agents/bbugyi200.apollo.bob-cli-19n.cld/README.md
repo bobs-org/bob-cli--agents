@@ -1,0 +1,49 @@
+# Agent: bob-cli-19n.cld
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-19n](../../users/bbugyi200/machines/apollo/hoods/bob-cli-19n/README.md) / bob-cli-19n.cld
+
+**Global name:** `bbugyi200.apollo.bob-cli-19n.cld` · **State:** completed · **Source run:** `run-80c14deabd5041d4401a386b372d5365`
+
+**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-19n
+
+## Summary
+
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-28T19:49:27.020089+00:00 → 2026-12-28T20:06:16.649492+00:00
+- Commits: 0
+- Variables: [1](#variables)
+
+## Files
+
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/machine\_capacity\_indicators\_\_cld.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261228144528/machine\_capacity\_indicators\_\_cld-c052114b91c… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/machine_capacity_indicators__cld.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261228144528/machine_capacity_indicators__cld-c052114b91c8.md
+  ref: file:explicit:11e5e463c859b824ef965e14
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_14/sase/repos/research/202612/machine_capacity_indicators__cld.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-19n.cdx](../bbugyi200.apollo.bob-cli-19n.cdx/README.md) | bob-cli-19n hood | completed |
+| [bob-cli-19n.final](../bbugyi200.apollo.bob-cli-19n.final/README.md) | bob-cli-19n hood | active |
+| [bob-cli-19n.gem](../bbugyi200.apollo.bob-cli-19n.gem/README.md) | bob-cli-19n hood | completed |
+| [bob-cli-19n.grk](../bbugyi200.apollo.bob-cli-19n.grk/README.md) | bob-cli-19n hood | completed |
+| [bob-cli-19n.image](../bbugyi200.apollo.bob-cli-19n.image/README.md) | bob-cli-19n hood | waiting |
+| [bob-cli-19n.linker](../bbugyi200.apollo.bob-cli-19n.linker/README.md) | bob-cli-19n hood | waiting |
+| [bob-cli-19n.plan](../bbugyi200.apollo.bob-cli-19n.plan/README.md) | bob-cli-19n hood | waiting |
