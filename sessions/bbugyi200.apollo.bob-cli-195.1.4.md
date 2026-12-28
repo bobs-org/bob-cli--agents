@@ -11,7 +11,7 @@ flowchart TD
   n0["bob-cli-195.1.4--plan [completed]"]
   n1["bob-cli-195.1.4--mon [completed]"]
   n0 --> n1
-  n2["bob-cli-195.1.4--1 [active]"]
+  n2["bob-cli-195.1.4--1 [completed]"]
   n0 --> n2
 ```
 
@@ -21,7 +21,13 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | bob-cli-195.1.4--plan | completed | gpt-6.3-astra / codex | 2026-12-28T05:56:15.698049+00:00 → 2026-12-28T06:22:06.466837+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-195.1.4--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-195.1.4--plan/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-195.1.4--mon | completed | gpt-6.3-astra / codex | 2026-12-28T06:21:06.558825+00:00 → 2026-12-28T07:05:58.140473+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-195.1.4--mon/chat.md) |
-| <a id="member-1"></a>1 | bob-cli-195.1.4--1 | active | gpt-6.3-astra / codex | 2026-12-28T07:06:35.369422+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-195.1.4--1/prompt.md) | — |
+| <a id="member-1"></a>1 | bob-cli-195.1.4--1 | completed | gpt-6.3-astra / codex | 2026-12-28T07:06:35.369422+00:00 → 2026-12-28T08:46:16.017064+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-195.1.4--1/README.md#commits) | [Prompt](../agents/bbugyi200.apollo.bob-cli-195.1.4--1/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-195.1.4--1/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| 1 | bob-cli | [`7b36150`](https://github.com/bobs-org/bob-cli/commit/7b361508f99dc1bbeff6f3f61f00bbf269ac4055) | feat(relations): explain close-after labels in pickers and previews | 2026-12-28 03:45:17 EST |
 
 ## Neighbors
 

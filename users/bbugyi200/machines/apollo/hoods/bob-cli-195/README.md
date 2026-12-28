@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / bob-cli-195
 
-**Global hood:** `bbugyi200.apollo.bob-cli-195` · **Runs:** 21 · **Sessions:** 2 · **States:** active 2, completed 14, waiting 5
+**Global hood:** `bbugyi200.apollo.bob-cli-195` · **Runs:** 21 · **Sessions:** 2 · **States:** active 1, completed 15, waiting 5
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -25,5 +25,5 @@
 | [bob-cli-195.linker](../../../../../../agents/bbugyi200.apollo.bob-cli-195.linker/README.md) | completed | opus / claude | 2026-12-28T03:55:02.804688+00:00 → 2026-12-28T04:00:20.765384+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-195.linker/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-195.linker/chat.md) |
 | [bob-cli-195.1.6](../../../../../../agents/bbugyi200.apollo.bob-cli-195.1.6/README.md) | waiting | gpt-6.3-astra / codex | 20261227230515 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-195.1.6/prompt.md) |
 | [bob-cli-195.gem](../../../../../../agents/bbugyi200.apollo.bob-cli-195.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-28T03:10:50.998714+00:00 → 2026-12-28T03:30:33.599922+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-195.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-195.gem/chat.md) |
-| [bob-cli-195.1.4--1](../../../../../../sessions/bbugyi200.apollo.bob-cli-195.1.4.md#member-1) | active | gpt-6.3-astra / codex | 2026-12-28T07:06:35.369422+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-195.1.4--1/prompt.md) |
+| [bob-cli-195.1.4--1](../../../../../../sessions/bbugyi200.apollo.bob-cli-195.1.4.md#member-1) | completed | gpt-6.3-astra / codex | 2026-12-28T07:06:35.369422+00:00 → 2026-12-28T08:46:16.017064+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-195.1.4--1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-195.1.4--1/chat.md) |
 | [bob-cli-195.plan--mon](../../../../../../sessions/bbugyi200.apollo.bob-cli-195.plan.md#member-mon) | completed | opus / claude | 2026-12-28T04:03:44.793023+00:00 → 2026-12-28T04:07:24.115225+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-195.plan--mon/chat.md) |

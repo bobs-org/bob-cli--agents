@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-195](../../users/bbugyi200/machines/apollo/hoods/bob-cli-195/README.md) / [bob-cli-195.1.4](../../sessions/bbugyi200.apollo.bob-cli-195.1.4.md) / bob-cli-195.1.4--1
 
-**Global name:** `bbugyi200.apollo.bob-cli-195.1.4--1` · **State:** active · **Source run:** `run-f355792bbd489b3a3f476fbc47ab1b54`
+**Global name:** `bbugyi200.apollo.bob-cli-195.1.4--1` · **State:** completed · **Source run:** `run-f355792bbd489b3a3f476fbc47ab1b54`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-195
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-195.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-195/bob-cli-195.1.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-28T07:06:35.369422+00:00
-- Commits: 0
+- Timing: 2026-12-28T07:06:35.369422+00:00 → 2026-12-28T08:46:16.017064+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`7b36150`](https://github.com/bobs-org/bob-cli/commit/7b361508f99dc1bbeff6f3f61f00bbf269ac4055) | feat(relations): explain close-after labels in pickers and previews | 2026-12-28 03:45:17 EST |
 
 ## Neighbors
 
