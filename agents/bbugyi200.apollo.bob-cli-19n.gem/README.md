@@ -42,7 +42,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [bob-cli-19n.cdx](../bbugyi200.apollo.bob-cli-19n.cdx/README.md) | bob-cli-19n hood | completed |
 | [bob-cli-19n.cld](../bbugyi200.apollo.bob-cli-19n.cld/README.md) | bob-cli-19n hood | completed |
-| [bob-cli-19n.final](../bbugyi200.apollo.bob-cli-19n.final/README.md) | bob-cli-19n hood | active |
+| [bob-cli-19n.final](../bbugyi200.apollo.bob-cli-19n.final/README.md) | bob-cli-19n hood | completed |
 | [bob-cli-19n.grk](../bbugyi200.apollo.bob-cli-19n.grk/README.md) | bob-cli-19n hood | completed |
 | [bob-cli-19n.image](../bbugyi200.apollo.bob-cli-19n.image/README.md) | bob-cli-19n hood | waiting |
 | [bob-cli-19n.linker](../bbugyi200.apollo.bob-cli-19n.linker/README.md) | bob-cli-19n hood | waiting |

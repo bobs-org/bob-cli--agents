@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-19n](../../users/bbugyi200/machines/apollo/hoods/bob-cli-19n/README.md) / bob-cli-19n.final
 
-**Global name:** `bbugyi200.apollo.bob-cli-19n.final` · **State:** active · **Source run:** `run-571444ed4f25fc7e3488d843130c4bf1`
+**Global name:** `bbugyi200.apollo.bob-cli-19n.final` · **State:** completed · **Source run:** `run-571444ed4f25fc7e3488d843130c4bf1`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-19n
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-28T20:11:58.993342+00:00
+- Timing: 2026-12-28T20:11:58.993342+00:00 → 2026-12-28T20:25:29.151605+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/machine\_capacity\_at\_a\_glance/machine\_capacity\_at\_a\_glance\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261228144531/machine\_capa… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/machine_capacity_at_a_glance/machine_capacity_at_a_glance__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261228144531/machine_capacity_at_a_glance__final-26a12cf8fab1.md
+  ref: file:explicit:7af8c605b0524333eb37af0e
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_10/sase/repos/research/202612/machine_capacity_at_a_glance/machine_capacity_at_a_glance__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
