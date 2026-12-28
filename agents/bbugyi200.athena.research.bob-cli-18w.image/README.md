@@ -57,5 +57,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.bob-cli-18w.gem](../bbugyi200.athena.research.bob-cli-18w.gem/README.md) | research.bob-cli-18w hood | completed |
 | [research.bob-cli-18w.grk](../bbugyi200.athena.research.bob-cli-18w.grk/README.md) | research.bob-cli-18w hood | completed |
 | [research.bob-cli-18w.linker](../bbugyi200.athena.research.bob-cli-18w.linker/README.md) | research.bob-cli-18w hood | completed |
-| [research.bob-cli-18w.plan](../../sessions/bbugyi200.athena.research.bob-cli-18w.plan.md) (session · 2) | research.bob-cli-18w hood | active 1, completed 1 |
+| [research.bob-cli-18w.plan](../../sessions/bbugyi200.athena.research.bob-cli-18w.plan.md) (session · 2) | research.bob-cli-18w hood | completed 2 |
 | [research.](../../users/bbugyi200/machines/athena/README.md) (machine hood index) | ancestor hood | — |
