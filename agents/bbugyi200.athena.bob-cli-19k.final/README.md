@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-19k](../../users/bbugyi200/machines/athena/hoods/bob-cli-19k/README.md) / bob-cli-19k.final
 
-**Global name:** `bbugyi200.athena.bob-cli-19k.final` · **State:** waiting · **Source run:** `run-c899c23fb9d5441a76a0d39e214698b4`
+**Global name:** `bbugyi200.athena.bob-cli-19k.final` · **State:** completed · **Source run:** `run-c899c23fb9d5441a76a0d39e214698b4`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-19k
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261228105244
+- Timing: 2026-12-28T16:10:10.498115+00:00 → 2026-12-28T16:21:40.298456+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/capture\_panel\_spellcheck\_design/capture\_panel\_spellcheck\_design\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261228105244/captur… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/capture_panel_spellcheck_design/capture_panel_spellcheck_design__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261228105244/capture_panel_spellcheck_design__final-5d193714cfd7.md
+  ref: file:explicit:5728401980aee67097949557
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_10/sase/repos/research/202612/capture_panel_spellcheck_design/capture_panel_spellcheck_design__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 

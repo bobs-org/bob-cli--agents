@@ -41,7 +41,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-19k.cdx](../bbugyi200.athena.bob-cli-19k.cdx/README.md) | bob-cli-19k hood | completed |
-| [bob-cli-19k.final](../bbugyi200.athena.bob-cli-19k.final/README.md) | bob-cli-19k hood | waiting |
+| [bob-cli-19k.final](../bbugyi200.athena.bob-cli-19k.final/README.md) | bob-cli-19k hood | completed |
 | [bob-cli-19k.gem](../bbugyi200.athena.bob-cli-19k.gem/README.md) | bob-cli-19k hood | completed |
 | [bob-cli-19k.grk](../bbugyi200.athena.bob-cli-19k.grk/README.md) | bob-cli-19k hood | completed |
 | [bob-cli-19k.image](../bbugyi200.athena.bob-cli-19k.image/README.md) | bob-cli-19k hood | waiting |
