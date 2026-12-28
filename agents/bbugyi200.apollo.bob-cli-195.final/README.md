@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-195](../../users/bbugyi200/machines/apollo/hoods/bob-cli-195/README.md) / bob-cli-195.final
 
-**Global name:** `bbugyi200.apollo.bob-cli-195.final` · **State:** waiting · **Source run:** `run-4caa635167608e488741ede3b3afe13b`
+**Global name:** `bbugyi200.apollo.bob-cli-195.final` · **State:** completed · **Source run:** `run-4caa635167608e488741ede3b3afe13b`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-195
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20261227220932
+- Timing: 2026-12-28T03:30:59.148548+00:00 → 2026-12-28T03:43:23.815562+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/closed\_after\_links/closed\_after\_links\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261227220932/closed\_after\_links\_\_final-d761ac… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/closed_after_links/closed_after_links__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261227220932/closed_after_links__final-d761accbfa55.md
+  ref: file:explicit:8560d4bff57fb4c94a5e8e6a
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_11/sase/repos/research/202612/closed_after_links/closed_after_links__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
