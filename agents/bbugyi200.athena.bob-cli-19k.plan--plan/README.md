@@ -9,6 +9,7 @@
 ## Summary
 
 - Bead: [bob-cli-19k](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19k/README.md)
+- Epic: [bob-cli-19k.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19k/bob-cli-19k.1.md)
 - Model: opus
 - Provider: claude
 - Timing: 2026-12-28T16:22:29.819525+00:00 → 2026-12-28T16:31:33.070072+00:00
@@ -22,6 +23,13 @@
 
 | Agent | Relation | State |
 |---|---|---|
+| [bob-cli-19k.1.1](../../sessions/bbugyi200.athena.bob-cli-19k.1.1.md) (session · 2) | bob-cli-19k hood | active 1, completed 1 |
+| [bob-cli-19k.1.2](../bbugyi200.athena.bob-cli-19k.1.2/README.md) | bob-cli-19k hood | completed |
+| [bob-cli-19k.1.3](../bbugyi200.athena.bob-cli-19k.1.3/README.md) | bob-cli-19k hood | active |
+| [bob-cli-19k.1.4](../bbugyi200.athena.bob-cli-19k.1.4/README.md) | bob-cli-19k hood | waiting |
+| [bob-cli-19k.1.5](../bbugyi200.athena.bob-cli-19k.1.5/README.md) | bob-cli-19k hood | waiting |
+| [bob-cli-19k.1.6](../bbugyi200.athena.bob-cli-19k.1.6/README.md) | bob-cli-19k hood | waiting |
+| [bob-cli-19k.1.land](../bbugyi200.athena.bob-cli-19k.1.land/README.md) | bob-cli-19k hood | waiting |
 | [bob-cli-19k.cdx](../bbugyi200.athena.bob-cli-19k.cdx/README.md) | bob-cli-19k hood | completed |
 | [bob-cli-19k.cld](../bbugyi200.athena.bob-cli-19k.cld/README.md) | bob-cli-19k hood | completed |
 | [bob-cli-19k.final](../bbugyi200.athena.bob-cli-19k.final/README.md) | bob-cli-19k hood | completed |
