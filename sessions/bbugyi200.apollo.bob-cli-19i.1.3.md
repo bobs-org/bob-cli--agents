@@ -8,7 +8,7 @@ Owner: `bbugyi200.apollo` · Hood: `bob-cli-19i` · Members: 4 · Bead: [bob-cli
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-19i.1.3--1 [active]"]
+  n0["bob-cli-19i.1.3--1 [completed]"]
   n1["bob-cli-19i.1.3--plan [completed]"]
   n0 --> n1
   n2["bob-cli-19i.1.3--mon-0 [active]"]
@@ -21,7 +21,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-1"></a>1 | bob-cli-19i.1.3--1 | active | gemini-4-neon-xhigh / agy | 2026-12-28T17:39:44.590195+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-19i.1.3--1/prompt.md) | — |
+| <a id="member-1"></a>1 | bob-cli-19i.1.3--1 | completed | gemini-4-neon-xhigh / agy | 2026-12-28T17:39:44.590195+00:00 → 2026-12-28T17:44:49.560412+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-19i.1.3--1/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-19i.1.3--1/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-19i.1.3--plan | completed | gemini-4-neon-xhigh / agy | 2026-12-28T16:33:20.845386+00:00 → 2026-12-28T16:51:54.072145+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-19i.1.3--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-19i.1.3--plan/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | bob-cli-19i.1.3--mon-0 | active | gemini-4-neon-xhigh / agy | 2026-12-28T17:42:18.949377+00:00 | 0 | — | — |
 | <a id="member-mon"></a>mon | bob-cli-19i.1.3--mon | completed | gemini-4-neon-xhigh / agy | 2026-12-28T16:50:49.940500+00:00 → 2026-12-28T17:38:13.978671+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-19i.1.3--mon/chat.md) |

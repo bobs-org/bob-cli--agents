@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / bob-cli-19i
 
-**Global hood:** `bbugyi200.apollo.bob-cli-19i` · **Runs:** 13 · **Sessions:** 2 · **States:** active 3, completed 7, waiting 3
+**Global hood:** `bbugyi200.apollo.bob-cli-19i` · **Runs:** 13 · **Sessions:** 2 · **States:** active 2, completed 8, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [bob-cli-19i.1.3--1](../../../../../../sessions/bbugyi200.apollo.bob-cli-19i.1.3.md#member-1) | active | gemini-4-neon-xhigh / agy | 2026-12-28T17:39:44.590195+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-19i.1.3--1/prompt.md) |
+| [bob-cli-19i.1.3--1](../../../../../../sessions/bbugyi200.apollo.bob-cli-19i.1.3.md#member-1) | completed | gemini-4-neon-xhigh / agy | 2026-12-28T17:39:44.590195+00:00 → 2026-12-28T17:44:49.560412+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-19i.1.3--1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-19i.1.3--1/chat.md) |
 | [bob-cli-19i.1.1](../../../../../../agents/bbugyi200.apollo.bob-cli-19i.1.1/README.md) | active | opus / claude | 2026-12-28T16:16:53.431719+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-19i.1.1/prompt.md) |
 | [bob-cli-19i.1.3--plan](../../../../../../sessions/bbugyi200.apollo.bob-cli-19i.1.3.md#member-plan) | completed | gemini-4-neon-xhigh / agy | 2026-12-28T16:33:20.845386+00:00 → 2026-12-28T16:51:54.072145+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-19i.1.3--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-19i.1.3--plan/chat.md) |
 | [bob-cli-19i--plan](../../../../../../sessions/bbugyi200.apollo.bob-cli-19i.md#member-plan) | completed | opus / claude | 2026-12-28T15:23:49.029916+00:00 → 2026-12-28T15:51:46.034802+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-19i--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-19i--plan/chat.md) |
