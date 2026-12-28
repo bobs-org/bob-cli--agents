@@ -34,11 +34,11 @@
 | [bob-cli-18w.1.11](../bbugyi200.athena.bob-cli-18w.1.11/README.md) | bob-cli-18w.1 hood | waiting |
 | [bob-cli-18w.1.12](../bbugyi200.athena.bob-cli-18w.1.12/README.md) | bob-cli-18w.1 hood | waiting |
 | [bob-cli-18w.1.3](../bbugyi200.athena.bob-cli-18w.1.3/README.md) | bob-cli-18w.1 hood | completed |
-| [bob-cli-18w.1.4](../../sessions/bbugyi200.athena.bob-cli-18w.1.4.md) (session · 5) | bob-cli-18w.1 hood | active 1, completed 4 |
+| [bob-cli-18w.1.4](../../sessions/bbugyi200.athena.bob-cli-18w.1.4.md) (session · 5) | bob-cli-18w.1 hood | completed 5 |
 | [bob-cli-18w.1.5](../bbugyi200.athena.bob-cli-18w.1.5/README.md) | bob-cli-18w.1 hood | completed |
 | [bob-cli-18w.1.6](../bbugyi200.athena.bob-cli-18w.1.6/README.md) | bob-cli-18w.1 hood | completed |
 | [bob-cli-18w.1.7](../bbugyi200.athena.bob-cli-18w.1.7/README.md) | bob-cli-18w.1 hood | completed |
-| [bob-cli-18w.1.8](../bbugyi200.athena.bob-cli-18w.1.8/README.md) | bob-cli-18w.1 hood | waiting |
+| [bob-cli-18w.1.8](../bbugyi200.athena.bob-cli-18w.1.8/README.md) | bob-cli-18w.1 hood | completed |
 | [bob-cli-18w.1.9](../bbugyi200.athena.bob-cli-18w.1.9/README.md) | bob-cli-18w.1 hood | waiting |
 | [bob-cli-18w.1.land](../bbugyi200.athena.bob-cli-18w.1.land/README.md) | bob-cli-18w.1 hood | waiting |
 | [bob-cli-18w.](../../users/bbugyi200/machines/athena/hoods/bob-cli-18w/README.md) | ancestor hood | — |
