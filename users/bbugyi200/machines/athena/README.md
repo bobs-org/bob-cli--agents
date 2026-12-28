@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / athena
 
-**Project:** bob-cli · **Hoods:** 904 · **Runs:** 8816
+**Project:** bob-cli · **Hoods:** 904 · **Runs:** 8819
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
@@ -554,7 +554,7 @@
 | [bob-cli-182](hoods/bob-cli-182/README.md) | 5 | 1 | active 1, completed 4 |
 | [bob-cli-183](hoods/bob-cli-183/README.md) | 14 | 1 | completed 13, failed 1 |
 | [bob-cli-18t](hoods/bob-cli-18t/README.md) | 7 | 1 | active 1, completed 5, failed 1 |
-| [bob-cli-18w](hoods/bob-cli-18w/README.md) | 14 | 1 | active 1, completed 8, waiting 5 |
+| [bob-cli-18w](hoods/bob-cli-18w/README.md) | 17 | 1 | active 1, completed 11, waiting 5 |
 | [bob-cli-1e](hoods/bob-cli-1e/README.md) | 10 | 3 | active 1, completed 3, dismissed 6 |
 | [bob-cli-1h](hoods/bob-cli-1h/README.md) | 1 | 0 | dismissed 1 |
 | [bob-cli-1l](hoods/bob-cli-1l/README.md) | 6 | 0 | dismissed 4, waiting 2 |
@@ -852,8 +852,8 @@
 | [research.bob-cli-15m](hoods/research.bob-cli-15m/README.md) | 9 | 1 | completed 8, dismissed 1 |
 | [research.bob-cli-15o](hoods/research.bob-cli-15o/README.md) | 8 | 1 | completed 7, dismissed 1 |
 | [research.bob-cli-16u](hoods/research.bob-cli-16u/README.md) | 9 | 1 | completed 8, dismissed 1 |
-| [research.bob-cli-183](hoods/research.bob-cli-183/README.md) | 10 | 1 | active 1, completed 9 |
-| [research.bob-cli-18w](hoods/research.bob-cli-18w/README.md) | 9 | 1 | active 1, completed 8 |
+| [research.bob-cli-183](hoods/research.bob-cli-183/README.md) | 10 | 1 | completed 9, dismissed 1 |
+| [research.bob-cli-18w](hoods/research.bob-cli-18w/README.md) | 9 | 1 | completed 9 |
 | [research.c](hoods/research.c/README.md) | 4 | 0 | completed 4 |
 | [research.cdx-10](hoods/research.cdx-10/README.md) | 1 | 0 | completed 1 |
 | [research.cdx-18](hoods/research.cdx-18/README.md) | 1 | 0 | completed 1 |
