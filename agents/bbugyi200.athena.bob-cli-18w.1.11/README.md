@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-18w](../../users/bbugyi200/machines/athena/hoods/bob-cli-18w/README.md) / bob-cli-18w.1.11
 
-**Global name:** `bbugyi200.athena.bob-cli-18w.1.11` · **State:** waiting · **Source run:** `run-72f755464d81be51ce9a0f119b160bcf`
+**Global name:** `bbugyi200.athena.bob-cli-18w.1.11` · **State:** completed · **Source run:** `run-72f755464d81be51ce9a0f119b160bcf`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-18w
 
@@ -10,14 +10,20 @@
 
 - Bead: [bob-cli-18w.1.11](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-18w/bob-cli-18w.1.11.md)
 - Epic: [bob-cli-18w.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-18w/bob-cli-18w.1.md)
-- Model: opus
-- Provider: claude
-- Timing: 20261227135114
-- Commits: 0
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 2026-12-28T02:41:07.635276+00:00 → 2026-12-28T03:59:58.212606+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`7aece58`](https://github.com/bobs-org/bob-cli/commit/7aece5868d9bd748176ef9385430ed2528e9b045) | docs(memory): explain nested block IDs and how demotion preserves links | 2026-12-27 22:59:02 EST |
 
 ## Neighbors
 
