@@ -44,5 +44,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-18w.1.7](../agents/bbugyi200.athena.bob-cli-18w.1.7/README.md) | bob-cli-18w.1 hood | completed |
 | [bob-cli-18w.1.8](../agents/bbugyi200.athena.bob-cli-18w.1.8/README.md) | bob-cli-18w.1 hood | completed |
 | [bob-cli-18w.1.9](../agents/bbugyi200.athena.bob-cli-18w.1.9/README.md) | bob-cli-18w.1 hood | completed |
-| [bob-cli-18w.1.land](../agents/bbugyi200.athena.bob-cli-18w.1.land/README.md) | bob-cli-18w.1 hood | waiting |
+| [bob-cli-18w.1.land](../agents/bbugyi200.athena.bob-cli-18w.1.land/README.md) | bob-cli-18w.1 hood | completed |
 | [bob-cli-18w.](../users/bbugyi200/machines/athena/hoods/bob-cli-18w/README.md) | ancestor hood | — |

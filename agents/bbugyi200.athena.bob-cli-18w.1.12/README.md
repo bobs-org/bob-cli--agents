@@ -54,5 +54,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [bob-cli-18w.1.7](../bbugyi200.athena.bob-cli-18w.1.7/README.md) | bob-cli-18w.1 hood | completed |
 | [bob-cli-18w.1.8](../bbugyi200.athena.bob-cli-18w.1.8/README.md) | bob-cli-18w.1 hood | completed |
 | [bob-cli-18w.1.9](../bbugyi200.athena.bob-cli-18w.1.9/README.md) | bob-cli-18w.1 hood | completed |
-| [bob-cli-18w.1.land](../bbugyi200.athena.bob-cli-18w.1.land/README.md) | bob-cli-18w.1 hood | waiting |
+| [bob-cli-18w.1.land](../bbugyi200.athena.bob-cli-18w.1.land/README.md) | bob-cli-18w.1 hood | completed |
 | [bob-cli-18w.](../../users/bbugyi200/machines/athena/hoods/bob-cli-18w/README.md) | ancestor hood | — |

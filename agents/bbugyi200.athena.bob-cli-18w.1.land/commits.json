@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-6e791c241b03c7d152378130e60fe3f3"}
+{"commits":[{"committed_at":1798436949,"sha":"8b028c5616de42b734ee9ea098e71fe1cc706306","subject":"fix(tasks): keep rows apart when a recurring task closes at the end of a note"}],"schema_version":2,"source_run_id":"run-6e791c241b03c7d152378130e60fe3f3"}
