@@ -1,0 +1,49 @@
+# Agent: bob-cli-195.cdx
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-195](../../users/bbugyi200/machines/apollo/hoods/bob-cli-195/README.md) / bob-cli-195.cdx
+
+**Global name:** `bbugyi200.apollo.bob-cli-195.cdx` · **State:** active · **Source run:** `run-1cf72fe09636edbfeb5b1b57f9bbf601`
+
+**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-195
+
+## Summary
+
+- Model: gpt-6.3-astra
+- Provider: codex
+- Timing: 2026-12-28T03:10:31.224601+00:00
+- Commits: 0
+- Variables: [1](#variables)
+
+## Files
+
+[Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/closed-after-task-relations\_\_cdx.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261227220928/closed-after-task-relations\_\_cdx-b04e352d701… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/closed-after-task-relations__cdx.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261227220928/closed-after-task-relations__cdx-b04e352d701a.md
+  ref: file:explicit:4af3f6d3b5e235d9318203e9
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_15/sase/repos/research/202612/closed-after-task-relations__cdx.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-195.cld](../bbugyi200.apollo.bob-cli-195.cld/README.md) | bob-cli-195 hood | completed |
+| [bob-cli-195.final](../bbugyi200.apollo.bob-cli-195.final/README.md) | bob-cli-195 hood | waiting |
+| [bob-cli-195.gem](../bbugyi200.apollo.bob-cli-195.gem/README.md) | bob-cli-195 hood | active |
+| [bob-cli-195.grk](../bbugyi200.apollo.bob-cli-195.grk/README.md) | bob-cli-195 hood | completed |
+| [bob-cli-195.image](../bbugyi200.apollo.bob-cli-195.image/README.md) | bob-cli-195 hood | waiting |
+| [bob-cli-195.linker](../bbugyi200.apollo.bob-cli-195.linker/README.md) | bob-cli-195 hood | waiting |
+| [bob-cli-195.plan](../bbugyi200.apollo.bob-cli-195.plan/README.md) | bob-cli-195 hood | waiting |
