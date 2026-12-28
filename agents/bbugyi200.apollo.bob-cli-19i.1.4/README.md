@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-19i](../../users/bbugyi200/machines/apollo/hoods/bob-cli-19i/README.md) / bob-cli-19i.1.4
 
-**Global name:** `bbugyi200.apollo.bob-cli-19i.1.4` · **State:** waiting · **Source run:** `run-7a76be6b96bf42490976c4188ebf3d5a`
+**Global name:** `bbugyi200.apollo.bob-cli-19i.1.4` · **State:** completed · **Source run:** `run-7a76be6b96bf42490976c4188ebf3d5a`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-19i
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-19i.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19i/bob-cli-19i.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261228111520
-- Commits: 0
+- Timing: 2026-12-28T20:05:00.996240+00:00 → 2026-12-28T20:58:05.163600+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`512bc9b`](https://github.com/bobs-org/bob-cli/commit/512bc9be93ba002302505f04ec4e3610a5ee58c7) | docs(freshness): describe the REF group in Obsidian | 2026-12-28 15:55:58 EST |
 
 ## Neighbors
 
