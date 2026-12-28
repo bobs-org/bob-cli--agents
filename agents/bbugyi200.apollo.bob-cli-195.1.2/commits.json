@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-50bab6d6b45b835265ee869fae0703d7"}
+{"commits":[{"committed_at":1798456952,"sha":"dfed65d120f8c1395891d9d7aee7747150918c8e","subject":"feat(tasks): close waiting tasks after capture and repair missed finishes"}],"schema_version":2,"source_run_id":"run-50bab6d6b45b835265ee869fae0703d7"}

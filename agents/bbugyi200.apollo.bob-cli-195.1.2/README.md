@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-195](../../users/bbugyi200/machines/apollo/hoods/bob-cli-195/README.md) / bob-cli-195.1.2
 
-**Global name:** `bbugyi200.apollo.bob-cli-195.1.2` · **State:** active · **Source run:** `run-50bab6d6b45b835265ee869fae0703d7`
+**Global name:** `bbugyi200.apollo.bob-cli-195.1.2` · **State:** completed · **Source run:** `run-50bab6d6b45b835265ee869fae0703d7`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-195
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-195.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-195/bob-cli-195.1.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-28T05:56:11.062891+00:00
-- Commits: 0
+- Timing: 2026-12-28T05:56:11.062891+00:00 → 2026-12-28T11:23:39.383899+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`dfed65d`](https://github.com/bobs-org/bob-cli/commit/dfed65d120f8c1395891d9d7aee7747150918c8e) | feat(tasks): close waiting tasks after capture and repair missed finishes | 2026-12-28 06:22:32 EST |
 
 ## Neighbors
 
