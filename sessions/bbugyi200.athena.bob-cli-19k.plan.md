@@ -2,23 +2,26 @@
 
 [Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [bob-cli-19k](../users/bbugyi200/machines/athena/hoods/bob-cli-19k/README.md) / bob-cli-19k.plan
 
-Owner: `bbugyi200.athena` · Hood: `bob-cli-19k` · Members: 2 · Bead: [bob-cli-19k](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19k/README.md)
+Owner: `bbugyi200.athena` · Hood: `bob-cli-19k` · Members: 3 · Bead: [bob-cli-19k](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19k/README.md)
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-19k.plan--plan [completed]"]
-  n1["bob-cli-19k.plan--gate [active]"]
+  n0["bob-cli-19k.plan--mon [active]"]
+  n1["bob-cli-19k.plan--plan [completed]"]
   n0 --> n1
+  n2["bob-cli-19k.plan--gate [completed]"]
+  n0 --> n2
 ```
 
 The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
+| <a id="member-mon"></a>mon | bob-cli-19k.plan--mon | active | opus / claude | 2026-12-28T16:36:47.525567+00:00 | 0 | — | — |
 | <a id="member-plan"></a>plan | bob-cli-19k.plan--plan | completed | opus / claude | 2026-12-28T16:22:29.819525+00:00 → 2026-12-28T16:31:33.070072+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-19k.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-19k.plan--plan/chat.md) |
-| <a id="member-gate"></a>gate | bob-cli-19k.plan--gate | active | opus / claude | 2026-12-28T16:31:27.191727+00:00 | 0 | — | — |
+| <a id="member-gate"></a>gate | bob-cli-19k.plan--gate | completed | opus / claude | 2026-12-28T16:36:29.689192+00:00 → 2026-12-28T16:36:56.816356+00:00 | 0 | — | [Chat](../agents/bbugyi200.athena.bob-cli-19k.plan--gate/chat.md) |
 
 ## Neighbors
 
@@ -30,4 +33,4 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-19k.gem](../agents/bbugyi200.athena.bob-cli-19k.gem/README.md) | bob-cli-19k hood | completed |
 | [bob-cli-19k.grk](../agents/bbugyi200.athena.bob-cli-19k.grk/README.md) | bob-cli-19k hood | completed |
 | [bob-cli-19k.image](../agents/bbugyi200.athena.bob-cli-19k.image/README.md) | bob-cli-19k hood | completed |
-| [bob-cli-19k.linker](../agents/bbugyi200.athena.bob-cli-19k.linker/README.md) | bob-cli-19k hood | waiting |
+| [bob-cli-19k.linker](../agents/bbugyi200.athena.bob-cli-19k.linker/README.md) | bob-cli-19k hood | completed |

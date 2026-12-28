@@ -45,5 +45,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [bob-cli-19k.gem](../bbugyi200.athena.bob-cli-19k.gem/README.md) | bob-cli-19k hood | completed |
 | [bob-cli-19k.grk](../bbugyi200.athena.bob-cli-19k.grk/README.md) | bob-cli-19k hood | completed |
 | [bob-cli-19k.image](../bbugyi200.athena.bob-cli-19k.image/README.md) | bob-cli-19k hood | completed |
-| [bob-cli-19k.linker](../bbugyi200.athena.bob-cli-19k.linker/README.md) | bob-cli-19k hood | waiting |
-| [bob-cli-19k.plan](../../sessions/bbugyi200.athena.bob-cli-19k.plan.md) (session · 2) | bob-cli-19k hood | active 1, completed 1 |
+| [bob-cli-19k.linker](../bbugyi200.athena.bob-cli-19k.linker/README.md) | bob-cli-19k hood | completed |
+| [bob-cli-19k.plan](../../sessions/bbugyi200.athena.bob-cli-19k.plan.md) (session · 3) | bob-cli-19k hood | active 1, completed 2 |
