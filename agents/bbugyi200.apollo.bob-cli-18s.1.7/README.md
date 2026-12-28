@@ -81,5 +81,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [bob-cli-18s.1.5](../bbugyi200.apollo.bob-cli-18s.1.5/README.md) | bob-cli-18s.1 hood | completed |
 | [bob-cli-18s.1.6](../bbugyi200.apollo.bob-cli-18s.1.6/README.md) | bob-cli-18s.1 hood | completed |
 | [bob-cli-18s.1.8](../../sessions/bbugyi200.apollo.bob-cli-18s.1.8.md) (session · 13) | bob-cli-18s.1 hood | completed 13 |
-| [bob-cli-18s.1.land](../../sessions/bbugyi200.apollo.bob-cli-18s.1.land.md) (session · 3) | bob-cli-18s.1 hood | active 2, completed 1 |
+| [bob-cli-18s.1.land](../../sessions/bbugyi200.apollo.bob-cli-18s.1.land.md) (session · 8) | bob-cli-18s.1 hood | active 1, completed 6, failed 1 |
 | [bob-cli-18s.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-18s/README.md) | ancestor hood | — |

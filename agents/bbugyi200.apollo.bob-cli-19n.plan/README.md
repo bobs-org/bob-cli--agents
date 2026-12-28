@@ -27,5 +27,5 @@
 | [bob-cli-19n.final](../bbugyi200.apollo.bob-cli-19n.final/README.md) | bob-cli-19n hood | completed |
 | [bob-cli-19n.gem](../bbugyi200.apollo.bob-cli-19n.gem/README.md) | bob-cli-19n hood | completed |
 | [bob-cli-19n.grk](../bbugyi200.apollo.bob-cli-19n.grk/README.md) | bob-cli-19n hood | completed |
-| [bob-cli-19n.image](../bbugyi200.apollo.bob-cli-19n.image/README.md) | bob-cli-19n hood | waiting |
+| [bob-cli-19n.image](../bbugyi200.apollo.bob-cli-19n.image/README.md) | bob-cli-19n hood | completed |
 | [bob-cli-19n.linker](../bbugyi200.apollo.bob-cli-19n.linker/README.md) | bob-cli-19n hood | waiting |
