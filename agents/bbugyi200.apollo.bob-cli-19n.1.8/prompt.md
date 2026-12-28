@@ -1,0 +1,7 @@
+#gh:gh_bobs-org__bob-cli
+%id(8, clan=bob-cli-19n.1, bead=bob-cli-19n.1.8)
+%model:@medium
+%auto
+%w(bob-cli-19n.1.5, for_epic=false)
+%w(bead=bob-cli-19n.1.5)
+#bd/work_phase_bead:bob-cli-19n.1.8

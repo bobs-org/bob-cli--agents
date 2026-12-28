@@ -9,6 +9,7 @@
 ## Summary
 
 - Bead: [bob-cli-19n](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19n/README.md)
+- Epic: [bob-cli-19n.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19n/bob-cli-19n.1.md)
 - Model: opus
 - Provider: claude
 - Timing: 2026-12-28T20:26:41.029777+00:00 → 2026-12-28T20:43:37.649011+00:00
@@ -22,10 +23,22 @@
 
 | Agent | Relation | State |
 |---|---|---|
+| [bob-cli-19n.1.1](../../sessions/bbugyi200.apollo.bob-cli-19n.1.1.md) (session · 2) | bob-cli-19n hood | active 1, completed 1 |
+| [bob-cli-19n.1.10](../bbugyi200.apollo.bob-cli-19n.1.10/README.md) | bob-cli-19n hood | waiting |
+| [bob-cli-19n.1.11](../bbugyi200.apollo.bob-cli-19n.1.11/README.md) | bob-cli-19n hood | waiting |
+| [bob-cli-19n.1.2](../../sessions/bbugyi200.apollo.bob-cli-19n.1.2.md) (session · 2) | bob-cli-19n hood | active 1, completed 1 |
+| [bob-cli-19n.1.3](../bbugyi200.apollo.bob-cli-19n.1.3/README.md) | bob-cli-19n hood | active |
+| [bob-cli-19n.1.4](../bbugyi200.apollo.bob-cli-19n.1.4/README.md) | bob-cli-19n hood | waiting |
+| [bob-cli-19n.1.5](../bbugyi200.apollo.bob-cli-19n.1.5/README.md) | bob-cli-19n hood | waiting |
+| [bob-cli-19n.1.6](../bbugyi200.apollo.bob-cli-19n.1.6/README.md) | bob-cli-19n hood | waiting |
+| [bob-cli-19n.1.7](../bbugyi200.apollo.bob-cli-19n.1.7/README.md) | bob-cli-19n hood | waiting |
+| [bob-cli-19n.1.8](../bbugyi200.apollo.bob-cli-19n.1.8/README.md) | bob-cli-19n hood | waiting |
+| [bob-cli-19n.1.9](../bbugyi200.apollo.bob-cli-19n.1.9/README.md) | bob-cli-19n hood | waiting |
+| [bob-cli-19n.1.land](../bbugyi200.apollo.bob-cli-19n.1.land/README.md) | bob-cli-19n hood | waiting |
 | [bob-cli-19n.cdx](../bbugyi200.apollo.bob-cli-19n.cdx/README.md) | bob-cli-19n hood | completed |
 | [bob-cli-19n.cld](../bbugyi200.apollo.bob-cli-19n.cld/README.md) | bob-cli-19n hood | completed |
 | [bob-cli-19n.final](../bbugyi200.apollo.bob-cli-19n.final/README.md) | bob-cli-19n hood | completed |
 | [bob-cli-19n.gem](../bbugyi200.apollo.bob-cli-19n.gem/README.md) | bob-cli-19n hood | completed |
 | [bob-cli-19n.grk](../bbugyi200.apollo.bob-cli-19n.grk/README.md) | bob-cli-19n hood | completed |
 | [bob-cli-19n.image](../bbugyi200.apollo.bob-cli-19n.image/README.md) | bob-cli-19n hood | completed |
-| [bob-cli-19n.linker](../bbugyi200.apollo.bob-cli-19n.linker/README.md) | bob-cli-19n hood | waiting |
+| [bob-cli-19n.linker](../bbugyi200.apollo.bob-cli-19n.linker/README.md) | bob-cli-19n hood | completed |
