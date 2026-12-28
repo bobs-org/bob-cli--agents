@@ -24,7 +24,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-19i](../../sessions/bbugyi200.apollo.bob-cli-19i.md) (session · 4) | ancestor | completed 4 |
-| [bob-cli-19i.1.1](../bbugyi200.apollo.bob-cli-19i.1.1/README.md) | bob-cli-19i.1 hood | active |
+| [bob-cli-19i.1.1](../bbugyi200.apollo.bob-cli-19i.1.1/README.md) | bob-cli-19i.1 hood | completed |
 | [bob-cli-19i.1.2](../bbugyi200.apollo.bob-cli-19i.1.2/README.md) | bob-cli-19i.1 hood | completed |
 | [bob-cli-19i.1.4](../bbugyi200.apollo.bob-cli-19i.1.4/README.md) | bob-cli-19i.1 hood | waiting |
 | [bob-cli-19i.1.5](../bbugyi200.apollo.bob-cli-19i.1.5/README.md) | bob-cli-19i.1 hood | waiting |
