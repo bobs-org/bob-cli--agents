@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-195](../../users/bbugyi200/machines/apollo/hoods/bob-cli-195/README.md) / [bob-cli-195.1.6](../../sessions/bbugyi200.apollo.bob-cli-195.1.6.md) / bob-cli-195.1.6--mon-0
 
-**Global name:** `bbugyi200.apollo.bob-cli-195.1.6--mon-0` · **State:** active · **Source run:** `run-ca7619e2a061e0c6f722b612967f6397`
+**Global name:** `bbugyi200.apollo.bob-cli-195.1.6--mon-0` · **State:** failed · **Source run:** `run-ca7619e2a061e0c6f722b612967f6397`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-195
 
@@ -12,8 +12,12 @@
 - Epic: [bob-cli-195.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-195/bob-cli-195.1.md)
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-28T12:53:04.014782+00:00
+- Timing: 2026-12-28T12:53:04.014782+00:00 → 2026-12-28T13:52:49.099425+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -24,7 +28,7 @@
 | [bob-cli-195.1.3](../bbugyi200.apollo.bob-cli-195.1.3/README.md) | bob-cli-195.1 hood | completed |
 | [bob-cli-195.1.4](../../sessions/bbugyi200.apollo.bob-cli-195.1.4.md) (session · 3) | bob-cli-195.1 hood | completed 3 |
 | [bob-cli-195.1.5](../bbugyi200.apollo.bob-cli-195.1.5/README.md) | bob-cli-195.1 hood | completed |
-| [bob-cli-195.1.7](../../sessions/bbugyi200.apollo.bob-cli-195.1.7.md) (session · 9) | bob-cli-195.1 hood | active 1, completed 6, failed 2 |
+| [bob-cli-195.1.7](../../sessions/bbugyi200.apollo.bob-cli-195.1.7.md) (session · 9) | bob-cli-195.1 hood | completed 7, failed 2 |
 | [bob-cli-195.1.8](../bbugyi200.apollo.bob-cli-195.1.8/README.md) | bob-cli-195.1 hood | waiting |
 | [bob-cli-195.1.land](../bbugyi200.apollo.bob-cli-195.1.land/README.md) | bob-cli-195.1 hood | waiting |
 | [bob-cli-195.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-195/README.md) | ancestor hood | — |
