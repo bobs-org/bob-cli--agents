@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-19k](../../users/bbugyi200/machines/athena/hoods/bob-cli-19k/README.md) / bob-cli-19k.cld
 
-**Global name:** `bbugyi200.athena.bob-cli-19k.cld` · **State:** active · **Source run:** `run-f53cd3c0183794e6fa4ded96fa90c4b6`
+**Global name:** `bbugyi200.athena.bob-cli-19k.cld` · **State:** completed · **Source run:** `run-f53cd3c0183794e6fa4ded96fa90c4b6`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-19k
 
@@ -10,13 +10,13 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-28T15:54:25.879452+00:00
+- Timing: 2026-12-28T15:54:25.879452+00:00 → 2026-12-28T16:09:28.293796+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -40,9 +40,9 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-19k.cdx](../bbugyi200.athena.bob-cli-19k.cdx/README.md) | bob-cli-19k hood | active |
+| [bob-cli-19k.cdx](../bbugyi200.athena.bob-cli-19k.cdx/README.md) | bob-cli-19k hood | completed |
 | [bob-cli-19k.final](../bbugyi200.athena.bob-cli-19k.final/README.md) | bob-cli-19k hood | waiting |
-| [bob-cli-19k.gem](../bbugyi200.athena.bob-cli-19k.gem/README.md) | bob-cli-19k hood | active |
+| [bob-cli-19k.gem](../bbugyi200.athena.bob-cli-19k.gem/README.md) | bob-cli-19k hood | completed |
 | [bob-cli-19k.grk](../bbugyi200.athena.bob-cli-19k.grk/README.md) | bob-cli-19k hood | completed |
 | [bob-cli-19k.image](../bbugyi200.athena.bob-cli-19k.image/README.md) | bob-cli-19k hood | waiting |
 | [bob-cli-19k.linker](../bbugyi200.athena.bob-cli-19k.linker/README.md) | bob-cli-19k hood | waiting |
