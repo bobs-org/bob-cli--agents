@@ -34,7 +34,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-195.1.5](../agents/bbugyi200.apollo.bob-cli-195.1.5/README.md) | bob-cli-195 hood | completed |
 | [bob-cli-195.1.6](bbugyi200.apollo.bob-cli-195.1.6.md) (session · 5) | bob-cli-195 hood | completed 3, failed 2 |
 | [bob-cli-195.1.7](bbugyi200.apollo.bob-cli-195.1.7.md) (session · 9) | bob-cli-195 hood | completed 7, failed 2 |
-| [bob-cli-195.1.8](../agents/bbugyi200.apollo.bob-cli-195.1.8/README.md) | bob-cli-195 hood | waiting |
+| [bob-cli-195.1.8](bbugyi200.apollo.bob-cli-195.1.8.md) (session · 2) | bob-cli-195 hood | active 1, completed 1 |
 | [bob-cli-195.1.land](../agents/bbugyi200.apollo.bob-cli-195.1.land/README.md) | bob-cli-195 hood | waiting |
 | [bob-cli-195.cdx](../agents/bbugyi200.apollo.bob-cli-195.cdx/README.md) | bob-cli-195 hood | completed |
 | [bob-cli-195.cld](../agents/bbugyi200.apollo.bob-cli-195.cld/README.md) | bob-cli-195 hood | completed |
