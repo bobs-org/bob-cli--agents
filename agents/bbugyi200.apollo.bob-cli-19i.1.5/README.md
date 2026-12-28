@@ -1,32 +1,6 @@
-# Agent: bob-cli-19i.1.5
+# Moved to sessions/bbugyi200.apollo.bob-cli-19i.1.5.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-19i](../../users/bbugyi200/machines/apollo/hoods/bob-cli-19i/README.md) / bob-cli-19i.1.5
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.apollo.bob-cli-19i.1.5` · **State:** waiting · **Source run:** `run-a9fa21c70569058545e4c0a2eeb36e25`
-
-**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-19i
-
-## Summary
-
-- Bead: [bob-cli-19i.1.5](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19i/bob-cli-19i.1.5.md)
-- Epic: [bob-cli-19i.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19i/bob-cli-19i.1.md)
-- Model: gemini-4-neon-xhigh
-- Provider: agy
-- Timing: 20261228111521
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [bob-cli-19i](../../sessions/bbugyi200.apollo.bob-cli-19i.md) (session · 4) | ancestor | completed 4 |
-| [bob-cli-19i.1.1](../bbugyi200.apollo.bob-cli-19i.1.1/README.md) | bob-cli-19i.1 hood | completed |
-| [bob-cli-19i.1.2](../bbugyi200.apollo.bob-cli-19i.1.2/README.md) | bob-cli-19i.1 hood | completed |
-| [bob-cli-19i.1.3](../../sessions/bbugyi200.apollo.bob-cli-19i.1.3.md) (session · 5) | bob-cli-19i.1 hood | completed 5 |
-| [bob-cli-19i.1.4](../bbugyi200.apollo.bob-cli-19i.1.4/README.md) | bob-cli-19i.1 hood | completed |
-| [bob-cli-19i.1.land](../bbugyi200.apollo.bob-cli-19i.1.land/README.md) | bob-cli-19i.1 hood | waiting |
-| [bob-cli-19i.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-19i/README.md) | ancestor hood | — |
+Session page: [`sessions/bbugyi200.apollo.bob-cli-19i.1.5.md`](../../sessions/bbugyi200.apollo.bob-cli-19i.1.5.md).
+First turn: [`agents/bbugyi200.apollo.bob-cli-19i.1.5--plan/README.md`](../bbugyi200.apollo.bob-cli-19i.1.5--plan/README.md).
