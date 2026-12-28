@@ -1,0 +1,49 @@
+# Agent: bob-cli-19k.grk
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-19k](../../users/bbugyi200/machines/athena/hoods/bob-cli-19k/README.md) / bob-cli-19k.grk
+
+**Global name:** `bbugyi200.athena.bob-cli-19k.grk` · **State:** completed · **Source run:** `run-6e40c04567b01f1949336b8a36105aa0`
+
+**Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-19k
+
+## Summary
+
+- Model: grok-4.7
+- Provider: grok
+- Timing: 2026-12-28T15:54:33.038908+00:00 → 2026-12-28T16:06:20.987062+00:00
+- Commits: 0
+- Variables: [1](#variables)
+
+## Files
+
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202612/capture\_panel\_spellcheck\_design\_\_grk.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20261228105242/capture\_panel\_spellcheck\_design\_\_grk-838… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202612/capture_panel_spellcheck_design__grk.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20261228105242/capture_panel_spellcheck_design__grk-838b7c2e3738.md
+  ref: file:explicit:b0f7b0f34501d41a6234d311
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_14/sase/repos/research/202612/capture_panel_spellcheck_design__grk.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-19k.cdx](../bbugyi200.athena.bob-cli-19k.cdx/README.md) | bob-cli-19k hood | active |
+| [bob-cli-19k.cld](../bbugyi200.athena.bob-cli-19k.cld/README.md) | bob-cli-19k hood | active |
+| [bob-cli-19k.final](../bbugyi200.athena.bob-cli-19k.final/README.md) | bob-cli-19k hood | waiting |
+| [bob-cli-19k.gem](../bbugyi200.athena.bob-cli-19k.gem/README.md) | bob-cli-19k hood | active |
+| [bob-cli-19k.image](../bbugyi200.athena.bob-cli-19k.image/README.md) | bob-cli-19k hood | waiting |
+| [bob-cli-19k.linker](../bbugyi200.athena.bob-cli-19k.linker/README.md) | bob-cli-19k hood | waiting |
+| [bob-cli-19k.plan](../bbugyi200.athena.bob-cli-19k.plan/README.md) | bob-cli-19k hood | waiting |
