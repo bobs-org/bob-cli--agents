@@ -30,8 +30,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-19k.1.1](bbugyi200.athena.bob-cli-19k.1.1.md) (session · 5) | bob-cli-19k hood | completed 3, failed 2 |
 | [bob-cli-19k.1.2](../agents/bbugyi200.athena.bob-cli-19k.1.2/README.md) | bob-cli-19k hood | completed |
 | [bob-cli-19k.1.3](bbugyi200.athena.bob-cli-19k.1.3.md) (session · 3) | bob-cli-19k hood | completed 3 |
-| [bob-cli-19k.1.4](bbugyi200.athena.bob-cli-19k.1.4.md) (session · 5) | bob-cli-19k hood | completed 4, waiting 1 |
-| [bob-cli-19k.1.5](../agents/bbugyi200.athena.bob-cli-19k.1.5/README.md) | bob-cli-19k hood | waiting |
+| [bob-cli-19k.1.4](bbugyi200.athena.bob-cli-19k.1.4.md) (session · 5) | bob-cli-19k hood | completed 5 |
+| [bob-cli-19k.1.5](bbugyi200.athena.bob-cli-19k.1.5.md) (session · 7) | bob-cli-19k hood | active 2, completed 4, failed 1 |
 | [bob-cli-19k.1.6](../agents/bbugyi200.athena.bob-cli-19k.1.6/README.md) | bob-cli-19k hood | waiting |
 | [bob-cli-19k.1.land](../agents/bbugyi200.athena.bob-cli-19k.1.land/README.md) | bob-cli-19k hood | waiting |
 | [bob-cli-19k.cdx](../agents/bbugyi200.athena.bob-cli-19k.cdx/README.md) | bob-cli-19k hood | completed |
