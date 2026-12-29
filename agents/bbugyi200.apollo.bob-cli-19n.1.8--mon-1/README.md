@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-19n](../../users/bbugyi200/machines/apollo/hoods/bob-cli-19n/README.md) / [bob-cli-19n.1.8](../../sessions/bbugyi200.apollo.bob-cli-19n.1.8.md) / bob-cli-19n.1.8--mon-1
 
-**Global name:** `bbugyi200.apollo.bob-cli-19n.1.8--mon-1` · **State:** active · **Source run:** `run-52802ae770a1a22c060fdf994a9fa56b`
+**Global name:** `bbugyi200.apollo.bob-cli-19n.1.8--mon-1` · **State:** completed · **Source run:** `run-52802ae770a1a22c060fdf994a9fa56b`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-19n
 
@@ -12,8 +12,12 @@
 - Epic: [bob-cli-19n.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19n/bob-cli-19n.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-29T06:14:34.736878+00:00
+- Timing: 2026-12-29T06:14:34.736878+00:00 → 2026-12-29T06:56:48.368356+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -28,6 +32,6 @@
 | [bob-cli-19n.1.5](../../sessions/bbugyi200.apollo.bob-cli-19n.1.5.md) (session · 9) | bob-cli-19n.1 hood | completed 7, failed 2 |
 | [bob-cli-19n.1.6](../bbugyi200.apollo.bob-cli-19n.1.6/README.md) | bob-cli-19n.1 hood | waiting |
 | [bob-cli-19n.1.7](../../sessions/bbugyi200.apollo.bob-cli-19n.1.7.md) (session · 3) | bob-cli-19n.1 hood | completed 3 |
-| [bob-cli-19n.1.9](../bbugyi200.apollo.bob-cli-19n.1.9/README.md) | bob-cli-19n.1 hood | waiting |
+| [bob-cli-19n.1.9](../../sessions/bbugyi200.apollo.bob-cli-19n.1.9.md) (session · 5) | bob-cli-19n.1 hood | active 1, completed 4 |
 | [bob-cli-19n.1.land](../bbugyi200.apollo.bob-cli-19n.1.land/README.md) | bob-cli-19n.1 hood | waiting |
 | [bob-cli-19n.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-19n/README.md) | ancestor hood | — |
