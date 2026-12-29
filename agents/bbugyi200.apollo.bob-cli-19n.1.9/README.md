@@ -31,7 +31,7 @@
 | [bob-cli-19n.1.4](../../sessions/bbugyi200.apollo.bob-cli-19n.1.4.md) (session · 5) | bob-cli-19n.1 hood | active 1, completed 4 |
 | [bob-cli-19n.1.5](../../sessions/bbugyi200.apollo.bob-cli-19n.1.5.md) (session · 9) | bob-cli-19n.1 hood | completed 7, failed 2 |
 | [bob-cli-19n.1.6](../bbugyi200.apollo.bob-cli-19n.1.6/README.md) | bob-cli-19n.1 hood | waiting |
-| [bob-cli-19n.1.7](../../sessions/bbugyi200.apollo.bob-cli-19n.1.7.md) (session · 2) | bob-cli-19n.1 hood | active 1, completed 1 |
+| [bob-cli-19n.1.7](../../sessions/bbugyi200.apollo.bob-cli-19n.1.7.md) (session · 3) | bob-cli-19n.1 hood | completed 3 |
 | [bob-cli-19n.1.8](../../sessions/bbugyi200.apollo.bob-cli-19n.1.8.md) (session · 4) | bob-cli-19n.1 hood | active 1, completed 2, failed 1 |
 | [bob-cli-19n.1.land](../bbugyi200.apollo.bob-cli-19n.1.land/README.md) | bob-cli-19n.1 hood | waiting |
 | [bob-cli-19n.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-19n/README.md) | ancestor hood | — |
