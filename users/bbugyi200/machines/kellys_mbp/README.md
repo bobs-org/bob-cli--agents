@@ -11,5 +11,5 @@
 | [1i](hoods/1i/README.md) | 2 | 0 | completed 2 |
 | [8](hoods/8/README.md) | 3 | 1 | completed 2, failed 1 |
 | [bob-cli-19t](hoods/bob-cli-19t/README.md) | 1 | 0 | completed 1 |
-| [bob-cli-19x](hoods/bob-cli-19x/README.md) | 3 | 1 | active 3 |
+| [bob-cli-19x](hoods/bob-cli-19x/README.md) | 3 | 1 | active 1, completed 2 |
 | [k](hoods/k/README.md) | 5 | 1 | completed 3, failed 2 |
