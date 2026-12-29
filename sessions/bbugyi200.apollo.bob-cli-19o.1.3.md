@@ -1,0 +1,40 @@
+# Session: bob-cli-19o.1.3
+
+[Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [apollo](../users/bbugyi200/machines/apollo/README.md) / [bob-cli-19o](../users/bbugyi200/machines/apollo/hoods/bob-cli-19o/README.md) / bob-cli-19o.1.3
+
+Owner: `bbugyi200.apollo` · Hood: `bob-cli-19o` · Members: 5 · Bead: [bob-cli-19o.1.3](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19o/bob-cli-19o.1.3.md)
+
+## Lineage
+
+```mermaid
+flowchart TD
+  n0["bob-cli-19o.1.3--1 [completed]"]
+  n1["bob-cli-19o.1.3--mon [completed]"]
+  n0 --> n1
+  n2["bob-cli-19o.1.3--2 [waiting]"]
+  n0 --> n2
+  n3["bob-cli-19o.1.3--plan [completed]"]
+  n0 --> n3
+  n4["bob-cli-19o.1.3--gate [completed]"]
+  n0 --> n4
+```
+
+The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
+
+| Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
+|---|---|---|---|---|---:|---|---|
+| <a id="member-1"></a>1 | bob-cli-19o.1.3--1 | completed | gemini-4-neon-xhigh / agy | 2026-12-29T03:18:44.719979+00:00 → 2026-12-29T03:26:28.869858+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-19o.1.3--1/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-19o.1.3--1/chat.md) |
+| <a id="member-mon"></a>mon | bob-cli-19o.1.3--mon | completed | gemini-4-neon-xhigh / agy | 2026-12-29T02:55:05.167519+00:00 → 2026-12-29T03:18:13.036502+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-19o.1.3--mon/chat.md) |
+| <a id="member-2"></a>2 | bob-cli-19o.1.3--2 | waiting | gemini-4-neon-xhigh / agy | 20261228224750 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-19o.1.3--2/prompt.md) | — |
+| <a id="member-plan"></a>plan | bob-cli-19o.1.3--plan | completed | gemini-4-neon-xhigh / agy | 2026-12-29T02:49:24.955257+00:00 → 2026-12-29T02:55:56.371354+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-19o.1.3--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-19o.1.3--plan/chat.md) |
+| <a id="member-gate"></a>gate | bob-cli-19o.1.3--gate | completed | gemini-4-neon-xhigh / agy | 2026-12-29T03:31:39.740772+00:00 → 2026-12-29T03:47:53.163247+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-19o.1.3--gate/chat.md) |
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-19o](bbugyi200.apollo.bob-cli-19o.md) (session · 4) | ancestor | completed 4 |
+| [bob-cli-19o.1.1](bbugyi200.apollo.bob-cli-19o.1.1.md) (session · 6) | bob-cli-19o.1 hood | completed 4, failed 2 |
+| [bob-cli-19o.1.2](../agents/bbugyi200.apollo.bob-cli-19o.1.2/README.md) | bob-cli-19o.1 hood | completed |
+| [bob-cli-19o.1.land](../agents/bbugyi200.apollo.bob-cli-19o.1.land/README.md) | bob-cli-19o.1 hood | waiting |
+| [bob-cli-19o.](../users/bbugyi200/machines/apollo/hoods/bob-cli-19o/README.md) | ancestor hood | — |
