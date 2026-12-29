@@ -1,30 +1,6 @@
-# Agent: bob-cli-19o.1.1
+# Moved to sessions/bbugyi200.apollo.bob-cli-19o.1.1.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-19o](../../users/bbugyi200/machines/apollo/hoods/bob-cli-19o/README.md) / bob-cli-19o.1.1
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.apollo.bob-cli-19o.1.1` · **State:** active · **Source run:** `run-304be970d477bba5b767b83c256656a5`
-
-**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-19o
-
-## Summary
-
-- Bead: [bob-cli-19o.1.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19o/bob-cli-19o.1.1.md)
-- Epic: [bob-cli-19o.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19o/bob-cli-19o.1.md)
-- Model: gemini-4-neon-xhigh
-- Provider: agy
-- Timing: 2026-12-28T21:22:42.906428+00:00
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [bob-cli-19o](../../sessions/bbugyi200.apollo.bob-cli-19o.md) (session · 4) | ancestor | completed 4 |
-| [bob-cli-19o.1.2](../bbugyi200.apollo.bob-cli-19o.1.2/README.md) | bob-cli-19o.1 hood | completed |
-| [bob-cli-19o.1.3](../bbugyi200.apollo.bob-cli-19o.1.3/README.md) | bob-cli-19o.1 hood | waiting |
-| [bob-cli-19o.1.land](../bbugyi200.apollo.bob-cli-19o.1.land/README.md) | bob-cli-19o.1 hood | waiting |
-| [bob-cli-19o.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-19o/README.md) | ancestor hood | — |
+Session page: [`sessions/bbugyi200.apollo.bob-cli-19o.1.1.md`](../../sessions/bbugyi200.apollo.bob-cli-19o.1.1.md).
+First turn: [`agents/bbugyi200.apollo.bob-cli-19o.1.1--plan/README.md`](../bbugyi200.apollo.bob-cli-19o.1.1--plan/README.md).
