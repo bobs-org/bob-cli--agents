@@ -11,7 +11,7 @@ flowchart TD
   n0["bob-cli-1a4--plan [completed]"]
   n1["bob-cli-1a4--review [completed]"]
   n0 --> n1
-  n2["bob-cli-1a4--code [active]"]
+  n2["bob-cli-1a4--code [completed]"]
   n0 --> n2
   n3["bob-cli-1a4--gate [completed]"]
   n0 --> n3
@@ -23,7 +23,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | bob-cli-1a4--plan | completed | opus / claude | 2026-12-29T15:46:19.325896+00:00 → 2026-12-29T16:12:02.470171+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-1a4--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-1a4--plan/chat.md) |
 | <a id="member-review"></a>review | bob-cli-1a4--review | completed | gpt-6.3-astra / codex | 2026-12-29T15:58:50.102856+00:00 → 2026-12-29T16:12:02.470171+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-1a4--review/chat.md) |
-| <a id="member-code"></a>code | bob-cli-1a4--code | active | opus / claude | 2026-12-29T16:26:25.102195+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-1a4--code/README.md#commits) | [Prompt](../agents/bbugyi200.apollo.bob-cli-1a4--code/prompt.md) | — |
+| <a id="member-code"></a>code | bob-cli-1a4--code | completed | opus / claude | 2026-12-29T16:26:25.102195+00:00 → 2026-12-29T20:38:16.401566+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-1a4--code/README.md#commits) | [Prompt](../agents/bbugyi200.apollo.bob-cli-1a4--code/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-1a4--code/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-1a4--gate | completed | gpt-6.3-astra / codex | 2026-12-29T16:23:06.916887+00:00 → 2026-12-29T16:25:23.139926+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-1a4--gate/chat.md) |
 
 ## Commits
