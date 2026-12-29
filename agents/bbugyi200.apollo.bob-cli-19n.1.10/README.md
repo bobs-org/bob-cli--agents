@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-19n](../../users/bbugyi200/machines/apollo/hoods/bob-cli-19n/README.md) / bob-cli-19n.1.10
 
-**Global name:** `bbugyi200.apollo.bob-cli-19n.1.10` · **State:** waiting · **Source run:** `run-dae879d9fe33b02a8732de8a7863063e`
+**Global name:** `bbugyi200.apollo.bob-cli-19n.1.10` · **State:** completed · **Source run:** `run-dae879d9fe33b02a8732de8a7863063e`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-19n
 
@@ -10,14 +10,14 @@
 
 - Bead: [bob-cli-19n.1.10](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19n/bob-cli-19n.1.10.md)
 - Epic: [bob-cli-19n.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19n/bob-cli-19n.1.md)
-- Model: gemini-4-neon-xhigh
-- Provider: agy
-- Timing: 20261228155312
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-29T03:47:17.643361+00:00 → 2026-12-29T04:47:08.640069+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
@@ -31,7 +31,7 @@
 | [bob-cli-19n.1.5](../../sessions/bbugyi200.apollo.bob-cli-19n.1.5.md) (session · 9) | bob-cli-19n.1 hood | completed 7, failed 2 |
 | [bob-cli-19n.1.6](../bbugyi200.apollo.bob-cli-19n.1.6/README.md) | bob-cli-19n.1 hood | waiting |
 | [bob-cli-19n.1.7](../bbugyi200.apollo.bob-cli-19n.1.7/README.md) | bob-cli-19n.1 hood | waiting |
-| [bob-cli-19n.1.8](../bbugyi200.apollo.bob-cli-19n.1.8/README.md) | bob-cli-19n.1 hood | waiting |
+| [bob-cli-19n.1.8](../../sessions/bbugyi200.apollo.bob-cli-19n.1.8.md) (session · 2) | bob-cli-19n.1 hood | active 1, completed 1 |
 | [bob-cli-19n.1.9](../bbugyi200.apollo.bob-cli-19n.1.9/README.md) | bob-cli-19n.1 hood | waiting |
 | [bob-cli-19n.1.land](../bbugyi200.apollo.bob-cli-19n.1.land/README.md) | bob-cli-19n.1 hood | waiting |
 | [bob-cli-19n.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-19n/README.md) | ancestor hood | — |

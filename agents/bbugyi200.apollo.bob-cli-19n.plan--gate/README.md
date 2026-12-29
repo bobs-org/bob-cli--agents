@@ -23,7 +23,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-19n.1.1](../../sessions/bbugyi200.apollo.bob-cli-19n.1.1.md) (session · 3) | bob-cli-19n hood | completed 3 |
-| [bob-cli-19n.1.10](../bbugyi200.apollo.bob-cli-19n.1.10/README.md) | bob-cli-19n hood | waiting |
+| [bob-cli-19n.1.10](../bbugyi200.apollo.bob-cli-19n.1.10/README.md) | bob-cli-19n hood | completed |
 | [bob-cli-19n.1.11](../bbugyi200.apollo.bob-cli-19n.1.11/README.md) | bob-cli-19n hood | waiting |
 | [bob-cli-19n.1.2](../../sessions/bbugyi200.apollo.bob-cli-19n.1.2.md) (session · 7) | bob-cli-19n hood | completed 7 |
 | [bob-cli-19n.1.3](../bbugyi200.apollo.bob-cli-19n.1.3/README.md) | bob-cli-19n hood | active |
@@ -31,7 +31,7 @@
 | [bob-cli-19n.1.5](../../sessions/bbugyi200.apollo.bob-cli-19n.1.5.md) (session · 9) | bob-cli-19n hood | completed 7, failed 2 |
 | [bob-cli-19n.1.6](../bbugyi200.apollo.bob-cli-19n.1.6/README.md) | bob-cli-19n hood | waiting |
 | [bob-cli-19n.1.7](../bbugyi200.apollo.bob-cli-19n.1.7/README.md) | bob-cli-19n hood | waiting |
-| [bob-cli-19n.1.8](../bbugyi200.apollo.bob-cli-19n.1.8/README.md) | bob-cli-19n hood | waiting |
+| [bob-cli-19n.1.8](../../sessions/bbugyi200.apollo.bob-cli-19n.1.8.md) (session · 2) | bob-cli-19n hood | active 1, completed 1 |
 | [bob-cli-19n.1.9](../bbugyi200.apollo.bob-cli-19n.1.9/README.md) | bob-cli-19n hood | waiting |
 | [bob-cli-19n.1.land](../bbugyi200.apollo.bob-cli-19n.1.land/README.md) | bob-cli-19n hood | waiting |
 | [bob-cli-19n.cdx](../bbugyi200.apollo.bob-cli-19n.cdx/README.md) | bob-cli-19n hood | completed |
