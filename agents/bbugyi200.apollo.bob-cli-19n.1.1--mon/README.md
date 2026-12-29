@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-19n](../../users/bbugyi200/machines/apollo/hoods/bob-cli-19n/README.md) / [bob-cli-19n.1.1](../../sessions/bbugyi200.apollo.bob-cli-19n.1.1.md) / bob-cli-19n.1.1--mon
 
-**Global name:** `bbugyi200.apollo.bob-cli-19n.1.1--mon` · **State:** active · **Source run:** `run-0bbfd5552f0efd5dfaab79dc6241b57b`
+**Global name:** `bbugyi200.apollo.bob-cli-19n.1.1--mon` · **State:** completed · **Source run:** `run-0bbfd5552f0efd5dfaab79dc6241b57b`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-19n
 
@@ -12,8 +12,12 @@
 - Epic: [bob-cli-19n.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19n/bob-cli-19n.1.md)
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-28T21:07:23.943079+00:00
+- Timing: 2026-12-28T21:07:23.943079+00:00 → 2026-12-28T21:13:40.547160+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
@@ -21,10 +25,10 @@
 |---|---|---|
 | [bob-cli-19n.1.10](../bbugyi200.apollo.bob-cli-19n.1.10/README.md) | bob-cli-19n.1 hood | waiting |
 | [bob-cli-19n.1.11](../bbugyi200.apollo.bob-cli-19n.1.11/README.md) | bob-cli-19n.1 hood | waiting |
-| [bob-cli-19n.1.2](../../sessions/bbugyi200.apollo.bob-cli-19n.1.2.md) (session · 2) | bob-cli-19n.1 hood | active 1, completed 1 |
+| [bob-cli-19n.1.2](../../sessions/bbugyi200.apollo.bob-cli-19n.1.2.md) (session · 7) | bob-cli-19n.1 hood | completed 7 |
 | [bob-cli-19n.1.3](../bbugyi200.apollo.bob-cli-19n.1.3/README.md) | bob-cli-19n.1 hood | active |
-| [bob-cli-19n.1.4](../bbugyi200.apollo.bob-cli-19n.1.4/README.md) | bob-cli-19n.1 hood | waiting |
-| [bob-cli-19n.1.5](../bbugyi200.apollo.bob-cli-19n.1.5/README.md) | bob-cli-19n.1 hood | waiting |
+| [bob-cli-19n.1.4](../../sessions/bbugyi200.apollo.bob-cli-19n.1.4.md) (session · 5) | bob-cli-19n.1 hood | active 1, completed 4 |
+| [bob-cli-19n.1.5](../../sessions/bbugyi200.apollo.bob-cli-19n.1.5.md) (session · 8) | bob-cli-19n.1 hood | active 1, completed 5, failed 2 |
 | [bob-cli-19n.1.6](../bbugyi200.apollo.bob-cli-19n.1.6/README.md) | bob-cli-19n.1 hood | waiting |
 | [bob-cli-19n.1.7](../bbugyi200.apollo.bob-cli-19n.1.7/README.md) | bob-cli-19n.1 hood | waiting |
 | [bob-cli-19n.1.8](../bbugyi200.apollo.bob-cli-19n.1.8/README.md) | bob-cli-19n.1 hood | waiting |
