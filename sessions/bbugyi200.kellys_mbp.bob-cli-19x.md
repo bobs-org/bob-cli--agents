@@ -11,7 +11,7 @@ flowchart TD
   n0["bob-cli-19x--review [active]"]
   n1["bob-cli-19x--final [active]"]
   n0 --> n1
-  n2["bob-cli-19x--plan [active]"]
+  n2["bob-cli-19x--plan [dismissed]"]
   n0 --> n2
 ```
 
@@ -21,7 +21,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-review"></a>review | bob-cli-19x--review | active | gpt-6.3-astra / codex | 2026-12-29T01:22:17.746293+00:00 | 0 | — | [Chat](../agents/bbugyi200.kellys_mbp.bob-cli-19x--review/chat.md) |
 | <a id="member-final"></a>final | bob-cli-19x--final | active | gemini-4-neon-xhigh / agy | 2026-12-29T01:33:57.901809+00:00 | 0 | — | — |
-| <a id="member-plan"></a>plan | bob-cli-19x--plan | active | opus / claude | 2026-12-29T01:10:15.784099+00:00 → 2026-12-29T01:33:59.118993+00:00 | 0 | [Prompt](../agents/bbugyi200.kellys_mbp.bob-cli-19x--plan/prompt.md) | [Chat](../agents/bbugyi200.kellys_mbp.bob-cli-19x--plan/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-19x--plan | dismissed | opus / claude | 2026-12-28T20:10:15.784099 → 2026-12-28T20:33:59.126376 | 0 | [Prompt](../agents/bbugyi200.kellys_mbp.bob-cli-19x--plan/prompt.md) | [Chat](../agents/bbugyi200.kellys_mbp.bob-cli-19x--plan/chat.md) |
 
 ## Variables
 

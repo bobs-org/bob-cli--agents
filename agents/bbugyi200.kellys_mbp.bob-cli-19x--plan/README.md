@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [kellys\_mbp](../../users/bbugyi200/machines/kellys_mbp/README.md) / [bob-cli-19x](../../users/bbugyi200/machines/kellys_mbp/hoods/bob-cli-19x/README.md) / [bob-cli-19x](../../sessions/bbugyi200.kellys_mbp.bob-cli-19x.md) / bob-cli-19x--plan
 
-**Global name:** `bbugyi200.kellys_mbp.bob-cli-19x--plan` · **State:** active · **Source run:** `run-aa601d8f28f1998bb484216a7545de00`
+**Global name:** `bbugyi200.kellys_mbp.bob-cli-19x--plan` · **State:** dismissed · **Source run:** `run-aa601d8f28f1998bb484216a7545de00`
 
 **Owner:** `bbugyi200.kellys_mbp` · **Project:** bob-cli · **Hood:** bob-cli-19x
 
@@ -11,7 +11,7 @@
 - Bead: [bob-cli-19x](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19x/README.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-29T01:10:15.784099+00:00 → 2026-12-29T01:33:59.118993+00:00
+- Timing: 2026-12-28T20:10:15.784099 → 2026-12-28T20:33:59.126376
 - Commits: 0
 - Variables: [1](#variables)
 
