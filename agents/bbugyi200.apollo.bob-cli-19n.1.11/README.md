@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-19n](../../users/bbugyi200/machines/apollo/hoods/bob-cli-19n/README.md) / bob-cli-19n.1.11
 
-**Global name:** `bbugyi200.apollo.bob-cli-19n.1.11` · **State:** waiting · **Source run:** `run-7e8f36e4bf61a69a55b9e008ba6e7f9a`
+**Global name:** `bbugyi200.apollo.bob-cli-19n.1.11` · **State:** completed · **Source run:** `run-7e8f36e4bf61a69a55b9e008ba6e7f9a`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-19n
 
@@ -12,12 +12,12 @@
 - Epic: [bob-cli-19n.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19n/bob-cli-19n.1.md)
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 20261228155314
+- Timing: 2026-12-29T04:47:36.596631+00:00 → 2026-12-29T05:19:23.500994+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
@@ -30,8 +30,8 @@
 | [bob-cli-19n.1.4](../../sessions/bbugyi200.apollo.bob-cli-19n.1.4.md) (session · 5) | bob-cli-19n.1 hood | active 1, completed 4 |
 | [bob-cli-19n.1.5](../../sessions/bbugyi200.apollo.bob-cli-19n.1.5.md) (session · 9) | bob-cli-19n.1 hood | completed 7, failed 2 |
 | [bob-cli-19n.1.6](../bbugyi200.apollo.bob-cli-19n.1.6/README.md) | bob-cli-19n.1 hood | waiting |
-| [bob-cli-19n.1.7](../bbugyi200.apollo.bob-cli-19n.1.7/README.md) | bob-cli-19n.1 hood | waiting |
-| [bob-cli-19n.1.8](../../sessions/bbugyi200.apollo.bob-cli-19n.1.8.md) (session · 2) | bob-cli-19n.1 hood | active 1, completed 1 |
+| [bob-cli-19n.1.7](../../sessions/bbugyi200.apollo.bob-cli-19n.1.7.md) (session · 2) | bob-cli-19n.1 hood | active 1, completed 1 |
+| [bob-cli-19n.1.8](../../sessions/bbugyi200.apollo.bob-cli-19n.1.8.md) (session · 4) | bob-cli-19n.1 hood | active 1, completed 2, failed 1 |
 | [bob-cli-19n.1.9](../bbugyi200.apollo.bob-cli-19n.1.9/README.md) | bob-cli-19n.1 hood | waiting |
 | [bob-cli-19n.1.land](../bbugyi200.apollo.bob-cli-19n.1.land/README.md) | bob-cli-19n.1 hood | waiting |
 | [bob-cli-19n.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-19n/README.md) | ancestor hood | — |
