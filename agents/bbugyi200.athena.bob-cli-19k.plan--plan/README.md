@@ -27,8 +27,8 @@
 | [bob-cli-19k.1.2](../bbugyi200.athena.bob-cli-19k.1.2/README.md) | bob-cli-19k hood | completed |
 | [bob-cli-19k.1.3](../../sessions/bbugyi200.athena.bob-cli-19k.1.3.md) (session · 3) | bob-cli-19k hood | completed 3 |
 | [bob-cli-19k.1.4](../../sessions/bbugyi200.athena.bob-cli-19k.1.4.md) (session · 5) | bob-cli-19k hood | completed 5 |
-| [bob-cli-19k.1.5](../../sessions/bbugyi200.athena.bob-cli-19k.1.5.md) (session · 7) | bob-cli-19k hood | active 2, completed 4, failed 1 |
-| [bob-cli-19k.1.6](../bbugyi200.athena.bob-cli-19k.1.6/README.md) | bob-cli-19k hood | waiting |
+| [bob-cli-19k.1.5](../../sessions/bbugyi200.athena.bob-cli-19k.1.5.md) (session · 7) | bob-cli-19k hood | completed 6, failed 1 |
+| [bob-cli-19k.1.6](../../sessions/bbugyi200.athena.bob-cli-19k.1.6.md) (session · 8) | bob-cli-19k hood | active 1, completed 5, failed 2 |
 | [bob-cli-19k.1.land](../bbugyi200.athena.bob-cli-19k.1.land/README.md) | bob-cli-19k hood | waiting |
 | [bob-cli-19k.cdx](../bbugyi200.athena.bob-cli-19k.cdx/README.md) | bob-cli-19k hood | completed |
 | [bob-cli-19k.cld](../bbugyi200.athena.bob-cli-19k.cld/README.md) | bob-cli-19k hood | completed |
