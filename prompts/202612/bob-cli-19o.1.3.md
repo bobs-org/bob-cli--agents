@@ -1,68 +1,58 @@
 - **AGENTS:**
   - [bbugyi200.apollo.bob-cli-19o.1.3](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-19o.1.3.md)
 
-#fork:bob-cli-19o.1.3 %model:gemini-4-neon-xhigh
+%queue(weight=1) #fork:bob-cli-19o.1.3--3 %model:gemini-4-neon-xhigh
 
 %macros_enabled:false
 
-# Gate answered
+# Monitored command finished
 
-**Decision:** Approve life.md vault cutover & rollback plan
+**Command:**
 
-|                  |                                                               |
-| ---------------- | ------------------------------------------------------------- |
-| **Outcome**      | ANSWERED — Approve cutover (config-only apply on all 3 hosts) |
-| **Answered via** | tui                                                           |
-| **Opened**       | 2026-12-29T04:38:41Z                                          |
-| **Answered**     | 2026-12-29T11:21:49Z                                          |
-| **Commands**     | 1 of 1 completed                                              |
-| **Gate**         | custom/custom-a1cb899c-f1ee-456c-9d65-02b43ddf78bf            |
-
-## Results
-
-### approve_config_only — `commands/approve_config_only`
-
-```json
-{
-  "apollo_chezmoi_mode": "config_only",
-  "apollo_last_error": null,
-  "apollo_open_conflicts": 0,
-  "est_time": "2026-12-29 06:21 EST",
-  "mac_awake": true,
-  "mac_lid": "open",
-  "status": "approved"
-}
+```text
+git -C sase/repos/linked/chezmoi rev-parse HEAD && git -C sase/repos/linked/chezmoi ls-remote origin refs/heads/master
 ```
+
+**Directory:**
+
+```text
+/home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_11
+```
+
+|              |                                                                                                                                                                                                                  |
+| ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Outcome**  | COMPLETED — exit 0                                                                                                                                                                                               |
+| **Started**  | 2026-12-29T11:44:57.392218+00:00                                                                                                                                                                                 |
+| **Finished** | 2026-12-29T11:47:01.508831Z                                                                                                                                                                                      |
+| **Elapsed**  | 1s of a 5m 0s budget                                                                                                                                                                                             |
+| **Output**   | 167 bytes · evidence refs: `file:monitor-diagnostic-manifest:ax70w1zd15k7`, `file:monitor-retained-log:ax70w1zd15k7` · raw output omitted: `facts_only` · full log: `sase monitor show ax70w1zd15k7 --all-lines` |
+
+**Why this was monitored:** Confirm pushed chezmoi vault.root_file=life commit before
+applying config on all 3 hosts
 
 ## Your next action
 
-Bryan approved the life.md vault cutover & rollback plan. Check the gate result's
-`apollo_chezmoi_mode` (`config_only` vs `full_apollo_update`) and any reviewer feedback.
-Complete cutover steps 4-7 of plan:202612/vault_root_named_life.md for bead
-bob-cli-19o.1.3 (vault_move=agent, glossary_updates=yes, decision_record=yes; saved Step
-2 baseline is in
-/home/bryan/.cache/sase/bob-cli-19o.1.3-baseline/{apollo,athena,mac}): 1) Recheck
-readiness across apollo, athena, and mac (0 conflicts, Mac awake, away from bob-nightly,
-re-query 13 children & zero life.md collisions). 2) Pause competing writers & capture
-across all 3 hosts (quit Obsidian & Bob Mac Capture on Mac, stop bob-vault-sync &
-bob-ref-intake.timer on apollo/athena, bootout com.bbugyi.bob-vault-sync on mac, keep
-clear of bob-tick/bob-gkeep-sync). 3) Execute Step 4 (vault_move=agent) in ~/bob on
-apollo: move root.md -> life.md (+ add `root` to aliases), update parent: "[[life]]" in
-the 13 children, update all_time.md nav line to [[life|↑ life]], area.md,
-_templates/new_note.md, _templates/new_prose.md, and done/bob_done.md line 2815 to
-[[life|root]]; leave bob.md (2 lines) and .bob/, _conflicts/, _meta/, _generated/
-untouched. 4) Step 5a: run `bob vault-sync` on apollo (vault sync owns the commit),
-converge athena & mac, confirm all 3 hosts have life.md, retargeted children, and no
-top-level root.md, then resume bob-vault-sync while keeping writers idle. 5) Step 5b:
-fast-forward linked chezmoi to origin/master, add `vault:\n  root_file: life` to
-home/dot_config/bob/config.yml, stage a short post-commit /sase_monitor, and submit
-/sase_final with commit on chezmoi (bead_action=keep) so the host publishes it. 6) In
-the post-push turn: pull the pushed chezmoi revision on apollo/athena/mac and apply per
-Bryan's approved mode (`config_only` applies only ~/.config/bob/config.yml on all 3
-hosts; `full_apollo_update` runs `chezmoi update -a --force` on apollo and applies only
-~/.config/bob/config.yml on athena/mac), run full Step 6 verification against the saved
-baseline on all 3 hosts, reload Obsidian & restart Bob Mac Capture on Mac, resume
-writers only on verified hosts, then complete Step 7 (8 glossary strands + 5 decision
-strands via /sase_memory_write, sase memory init, just docs-gen, just docs-check, close
-bob-cli-19o.1.3). On any failure or timeout during Steps 4-6, execute the approved
-rollback plan. %macros_enabled:true
+Verify the pushed chezmoi commit (vault.root_file: life in
+home/dot_config/bob/config.yml) is on origin/master. Then finish Steps 5b-7 of
+plan:202612/vault_root_named_life.md for bead bob-cli-19o.1.3: (1) Per Bryan approved
+mode (apollo_chezmoi_mode=config_only), pull origin/master in ~/.local/share/chezmoi on
+apollo, athena, and mac, inspect `chezmoi diff ~/.config/bob/config.yml` on each, and
+apply ONLY `~/.config/bob/config.yml` (`chezmoi apply --force ~/.config/bob/config.yml`)
+on all 3 hosts; confirm effective `vault.root_file: life` on each. (2) Run full Step 6
+verification on apollo, athena, and mac against the saved pre-move baseline
+(/home/bryan/.cache/sase/bob-cli-19o.1.3-baseline-pre-move/apollo and
+/home/bryan/.cache/sase/bob-cli-19o.1.3-baseline/{apollo,athena,mac}): areas
+list/check/sync -d, albums list/sync -d, types list, capture-targets, ready, periods
+list -p, periods show all_time, props show life.md, capture --dry-run @life (refuses
+root_holds_no_tasks) and @root (targets root.md), old link scan (only the 2 bob.md lines
+remain), and healthy vault-sync status. (3) Restart Obsidian and Bob Mac Capture on mac
+and verify them (UI/plugin config/Mac preview @life refusal if scriptable, plus
+open/running check). (4) Resume paused writers ONLY on verified hosts
+(`systemctl --user start bob-ref-intake.timer` on apollo and athena; bob-vault-sync is
+already resumed on all 3 hosts). (5) Complete Step 7 in bob-cli via /sase_memory_write:
+update the 8 authorized glossary strands and 5 authorized decision strands (new
+vault-root-file-is-configured + supersede-in-part the 4 records), run
+`sase memory init`, `just docs-gen`, `just docs-check`,
+`sase bead epic-symbols bob-cli-19o.1.3`, and verify/commit via /sase_final (closing
+bob-cli-19o.1.3 once verified, noting the 2 untouched bob.md lines). Execute the
+approved rollback plan on any failure. %macros_enabled:true

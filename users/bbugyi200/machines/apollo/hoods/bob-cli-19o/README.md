@@ -2,10 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / bob-cli-19o
 
-**Global hood:** `bbugyi200.apollo.bob-cli-19o` · **Runs:** 20 · **Sessions:** 3 · **States:** active 1, completed 16, failed 2, waiting 1
+**Global hood:** `bbugyi200.apollo.bob-cli-19o` · **Runs:** 21 · **Sessions:** 3 · **States:** completed 18, failed 2, waiting 1
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
+| [bob-cli-19o.1.3--4](../../../../../../sessions/bbugyi200.apollo.bob-cli-19o.1.3.md#member-4) | completed | gemini-4-neon-xhigh / agy | 2026-12-29T11:49:03.706411+00:00 → 2026-12-29T12:09:26.108308+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-19o.1.3--4/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-19o.1.3--4/chat.md) |
 | [bob-cli-19o.1.1--mon-0](../../../../../../sessions/bbugyi200.apollo.bob-cli-19o.1.1.md#member-mon-0) | failed | gemini-4-neon-xhigh / agy | 2026-12-29T00:49:49.454079+00:00 → 2026-12-29T00:49:50.262537+00:00 | 0 | — |
 | [bob-cli-19o.1.3--gate-0](../../../../../../sessions/bbugyi200.apollo.bob-cli-19o.1.3.md#member-gate-0) | completed | gemini-4-neon-xhigh / agy | 2026-12-29T11:21:47.041966+00:00 → 2026-12-29T11:23:47.357610+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-19o.1.3--gate-0/chat.md) |
 | [bob-cli-19o.1.3--1](../../../../../../sessions/bbugyi200.apollo.bob-cli-19o.1.3.md#member-1) | completed | gemini-4-neon-xhigh / agy | 2026-12-29T03:18:44.719979+00:00 → 2026-12-29T03:26:28.869858+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-19o.1.3--1/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-19o.1.3--1/chat.md) |
@@ -15,7 +16,7 @@
 | [bob-cli-19o.1.3--mon](../../../../../../sessions/bbugyi200.apollo.bob-cli-19o.1.3.md#member-mon) | completed | gemini-4-neon-xhigh / agy | 2026-12-29T02:55:05.167519+00:00 → 2026-12-29T03:18:13.036502+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-19o.1.3--mon/chat.md) |
 | [bob-cli-19o.1.3--2](../../../../../../sessions/bbugyi200.apollo.bob-cli-19o.1.3.md#member-2) | completed | gemini-4-neon-xhigh / agy | 2026-12-29T04:30:00.630681+00:00 → 2026-12-29T04:38:48.512316+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-19o.1.3--2/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-19o.1.3--2/chat.md) |
 | [bob-cli-19o.1.3--3](../../../../../../sessions/bbugyi200.apollo.bob-cli-19o.1.3.md#member-3) | completed | gemini-4-neon-xhigh / agy | 2026-12-29T11:39:26.482229+00:00 → 2026-12-29T11:47:08.900161+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-19o.1.3--3/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-19o.1.3--3/chat.md) |
-| [bob-cli-19o.1.3--mon-0](../../../../../../sessions/bbugyi200.apollo.bob-cli-19o.1.3.md#member-mon-0) | active | gemini-4-neon-xhigh / agy | 2026-12-29T11:44:57.392218+00:00 | 0 | — |
+| [bob-cli-19o.1.3--mon-0](../../../../../../sessions/bbugyi200.apollo.bob-cli-19o.1.3.md#member-mon-0) | completed | gemini-4-neon-xhigh / agy | 2026-12-29T11:44:57.392218+00:00 → 2026-12-29T11:49:04.168546+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-19o.1.3--mon-0/chat.md) |
 | [bob-cli-19o.1.1--1](../../../../../../sessions/bbugyi200.apollo.bob-cli-19o.1.1.md#member-1) | completed | gemini-4-neon-xhigh / agy | 2026-12-29T00:42:39.216981+00:00 → 2026-12-29T00:53:16.652397+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-19o.1.1--1/prompt.md) |
 | [bob-cli-19o.1.2](../../../../../../agents/bbugyi200.apollo.bob-cli-19o.1.2/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-28T21:32:14.922919+00:00 → 2026-12-28T22:26:13.480732+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-19o.1.2/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-19o.1.2/chat.md) |
 | [bob-cli-19o.1.3--plan](../../../../../../sessions/bbugyi200.apollo.bob-cli-19o.1.3.md#member-plan) | completed | gemini-4-neon-xhigh / agy | 2026-12-29T02:49:24.955257+00:00 → 2026-12-29T02:55:56.371354+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-19o.1.3--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-19o.1.3--plan/chat.md) |
