@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-10d4872e7cdbe96133228166220cae29"}
+{"commits":[{"committed_at":1798563773,"sha":"f5c002069e5f42433210911d862521e9d9e615d2","subject":"docs(memory): record what the capacity glance shows and where bob reads it"}],"schema_version":2,"source_run_id":"run-10d4872e7cdbe96133228166220cae29"}
