@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-19n](../../users/bbugyi200/machines/apollo/hoods/bob-cli-19n/README.md) / [bob-cli-19n.1.5](../../sessions/bbugyi200.apollo.bob-cli-19n.1.5.md) / bob-cli-19n.1.5--mon-2
 
-**Global name:** `bbugyi200.apollo.bob-cli-19n.1.5--mon-2` · **State:** active · **Source run:** `run-0c52c37bd3fb2d6cd43be05f0c121079`
+**Global name:** `bbugyi200.apollo.bob-cli-19n.1.5--mon-2` · **State:** completed · **Source run:** `run-0c52c37bd3fb2d6cd43be05f0c121079`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-19n
 
@@ -12,8 +12,12 @@
 - Epic: [bob-cli-19n.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-19n/bob-cli-19n.1.md)
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-29T01:01:04.301593+00:00
+- Timing: 2026-12-29T01:01:04.301593+00:00 → 2026-12-29T02:07:50.240969+00:00
 - Commits: 0
+
+## Files
+
+[Chat](chat.md)
 
 ## Neighbors
 
