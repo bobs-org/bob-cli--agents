@@ -9,7 +9,7 @@ Owner: `bbugyi200.apollo` · Hood: `bob-cli-19n` · Members: 5 · Bead: [bob-cli
 ```mermaid
 flowchart TD
   n0["bob-cli-19n.1.9--mon-0 [completed]"]
-  n1["bob-cli-19n.1.9--2 [active]"]
+  n1["bob-cli-19n.1.9--2 [completed]"]
   n0 --> n1
   n2["bob-cli-19n.1.9--plan [completed]"]
   n0 --> n2
@@ -24,7 +24,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-mon-0"></a>mon-0 | bob-cli-19n.1.9--mon-0 | completed | opus / claude | 2026-12-29T08:27:39.643215+00:00 → 2026-12-29T08:32:16.803033+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-19n.1.9--mon-0/chat.md) |
-| <a id="member-2"></a>2 | bob-cli-19n.1.9--2 | active | opus / claude | 2026-12-29T08:33:11.288302+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-19n.1.9--2/prompt.md) | — |
+| <a id="member-2"></a>2 | bob-cli-19n.1.9--2 | completed | opus / claude | 2026-12-29T08:33:11.288302+00:00 → 2026-12-29T08:39:25.918611+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-19n.1.9--2/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-19n.1.9--2/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-19n.1.9--plan | completed | opus / claude | 2026-12-29T07:03:25.036309+00:00 → 2026-12-29T07:40:34.521751+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-19n.1.9--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-19n.1.9--plan/chat.md) |
 | <a id="member-1"></a>1 | bob-cli-19n.1.9--1 | completed | opus / claude | 2026-12-29T08:23:30.121241+00:00 → 2026-12-29T08:29:39.530703+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-19n.1.9--1/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-19n.1.9--1/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-19n.1.9--mon | completed | opus / claude | 2026-12-29T07:39:50.520909+00:00 → 2026-12-29T08:22:25.905986+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-19n.1.9--mon/chat.md) |
@@ -37,7 +37,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-19n.1.10](../agents/bbugyi200.apollo.bob-cli-19n.1.10/README.md) | bob-cli-19n.1 hood | completed |
 | [bob-cli-19n.1.11](../agents/bbugyi200.apollo.bob-cli-19n.1.11/README.md) | bob-cli-19n.1 hood | completed |
 | [bob-cli-19n.1.2](bbugyi200.apollo.bob-cli-19n.1.2.md) (session · 7) | bob-cli-19n.1 hood | completed 7 |
-| [bob-cli-19n.1.3](../agents/bbugyi200.apollo.bob-cli-19n.1.3/README.md) | bob-cli-19n.1 hood | active |
+| [bob-cli-19n.1.3](../agents/bbugyi200.apollo.bob-cli-19n.1.3/README.md) | bob-cli-19n.1 hood | completed |
 | [bob-cli-19n.1.4](bbugyi200.apollo.bob-cli-19n.1.4.md) (session · 5) | bob-cli-19n.1 hood | active 1, completed 4 |
 | [bob-cli-19n.1.5](bbugyi200.apollo.bob-cli-19n.1.5.md) (session · 9) | bob-cli-19n.1 hood | completed 7, failed 2 |
 | [bob-cli-19n.1.6](../agents/bbugyi200.apollo.bob-cli-19n.1.6/README.md) | bob-cli-19n.1 hood | waiting |
