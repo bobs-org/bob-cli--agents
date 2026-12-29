@@ -25,4 +25,4 @@
 | [bob-cli-19o.1.1](../../sessions/bbugyi200.apollo.bob-cli-19o.1.1.md) (session · 6) | descendant | completed 4, failed 2 |
 | [bob-cli-19o.1.2](../bbugyi200.apollo.bob-cli-19o.1.2/README.md) | descendant | completed |
 | [bob-cli-19o.1.3](../../sessions/bbugyi200.apollo.bob-cli-19o.1.3.md) (session · 9) | descendant | completed 9 |
-| [bob-cli-19o.1.land](../bbugyi200.apollo.bob-cli-19o.1.land/README.md) | descendant | waiting |
+| [bob-cli-19o.1.land](../bbugyi200.apollo.bob-cli-19o.1.land/README.md) | descendant | completed |

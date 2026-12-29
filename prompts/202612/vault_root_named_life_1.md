@@ -1,0 +1,9 @@
+- **PLAN:**
+  [202612/vault_root_named_life.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202612/vault_root_named_life.md)
+- **AGENTS:**
+  - [bbugyi200.apollo.bob-cli-19o.1.land](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-19o.1.land/README.md)
+
+%auto #gh:gh_bobs-org__bob-cli %id(land, clan=bob-cli-19o.1, bead=bob-cli-19o.1)
+%model:@large %w(bob-cli-19o.1.1,bob-cli-19o.1.2,bob-cli-19o.1.3, for_epic=false)
+%w(bead=bob-cli-19o.1.1) %w(bead=bob-cli-19o.1.2) %w(bead=bob-cli-19o.1.3)
+#bd/land_epic:bob-cli-19o.1
