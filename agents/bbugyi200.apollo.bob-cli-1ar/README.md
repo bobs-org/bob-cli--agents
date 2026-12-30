@@ -23,8 +23,8 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-1ar.1.1](../bbugyi200.apollo.bob-cli-1ar.1.1/README.md) | descendant | completed |
-| [bob-cli-1ar.1.2](../../sessions/bbugyi200.apollo.bob-cli-1ar.1.2.md) (session · 6) | descendant | active 2, completed 3, failed 1 |
-| [bob-cli-1ar.1.3](../bbugyi200.apollo.bob-cli-1ar.1.3/README.md) | descendant | waiting |
+| [bob-cli-1ar.1.2](../../sessions/bbugyi200.apollo.bob-cli-1ar.1.2.md) (session · 7) | descendant | completed 6, failed 1 |
+| [bob-cli-1ar.1.3](../../sessions/bbugyi200.apollo.bob-cli-1ar.1.3.md) (session · 4) | descendant | active 1, completed 3 |
 | [bob-cli-1ar.1.4](../bbugyi200.apollo.bob-cli-1ar.1.4/README.md) | descendant | waiting |
 | [bob-cli-1ar.1.5](../bbugyi200.apollo.bob-cli-1ar.1.5/README.md) | descendant | waiting |
 | [bob-cli-1ar.1.land](../bbugyi200.apollo.bob-cli-1ar.1.land/README.md) | descendant | waiting |
