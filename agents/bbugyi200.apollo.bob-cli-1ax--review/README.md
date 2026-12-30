@@ -56,7 +56,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [bob-cli-1ax.1.4](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.4.md) (session · 7) | descendant | completed 6, failed 1 |
 | [bob-cli-1ax.1.5](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.5.md) (session · 3) | descendant | completed 2, failed 1 |
 | [bob-cli-1ax.1.6](../bbugyi200.apollo.bob-cli-1ax.1.6/README.md) | descendant | waiting |
-| [bob-cli-1ax.1.7](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.7.md) (session · 4) | descendant | active 1, completed 3 |
+| [bob-cli-1ax.1.7](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.7.md) (session · 6) | descendant | active 1, completed 5 |
 | [bob-cli-1ax.1.8](../bbugyi200.apollo.bob-cli-1ax.1.8/README.md) | descendant | completed |
 | [bob-cli-1ax.1.9](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.9.md) (session · 5) | descendant | completed 5 |
 | [bob-cli-1ax.1.land](../bbugyi200.apollo.bob-cli-1ax.1.land/README.md) | descendant | waiting |
