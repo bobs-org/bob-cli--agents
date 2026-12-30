@@ -46,5 +46,5 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [research.bob-cli-17p.gem](../bbugyi200.apollo.research.bob-cli-17p.gem/README.md) | research.bob-cli-17p hood | completed |
 | [research.bob-cli-17p.grk](../bbugyi200.apollo.research.bob-cli-17p.grk/README.md) | research.bob-cli-17p hood | completed |
 | [research.bob-cli-17p.image](../bbugyi200.apollo.research.bob-cli-17p.image/README.md) | research.bob-cli-17p hood | completed |
-| [research.bob-cli-17p.plan](../../sessions/bbugyi200.apollo.research.bob-cli-17p.plan.md) (session · 3) | research.bob-cli-17p hood | active 1, completed 2 |
+| [research.bob-cli-17p.plan](../../sessions/bbugyi200.apollo.research.bob-cli-17p.plan.md) (session · 3) | research.bob-cli-17p hood | completed 2, dismissed 1 |
 | [research.](../../users/bbugyi200/machines/apollo/README.md) (machine hood index) | ancestor hood | — |

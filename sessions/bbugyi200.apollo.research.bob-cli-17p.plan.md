@@ -11,7 +11,7 @@ flowchart TD
   n0["research.bob-cli-17p.plan--plan [completed]"]
   n1["research.bob-cli-17p.plan--gate [completed]"]
   n0 --> n1
-  n2["research.bob-cli-17p.plan--mon [active]"]
+  n2["research.bob-cli-17p.plan--mon [dismissed]"]
   n0 --> n2
 ```
 
@@ -21,7 +21,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | research.bob-cli-17p.plan--plan | completed | opus / claude | 2026-12-26T12:48:16.746600+00:00 → 2026-12-26T13:01:09.234789+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.research.bob-cli-17p.plan--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.research.bob-cli-17p.plan--plan/chat.md) |
 | <a id="member-gate"></a>gate | research.bob-cli-17p.plan--gate | completed | opus / claude | 2026-12-26T13:04:22.943370+00:00 → 2026-12-26T13:04:25.653529+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.research.bob-cli-17p.plan--gate/chat.md) |
-| <a id="member-mon"></a>mon | research.bob-cli-17p.plan--mon | active | opus / claude | 2026-12-26T13:04:41.601426+00:00 | 0 | — | — |
+| <a id="member-mon"></a>mon | research.bob-cli-17p.plan--mon | dismissed | opus / claude | 2026-12-26T08:04:41.601426 → 2026-12-26T08:10:02.013897 | 0 | — | — |
 
 ## Neighbors
 
