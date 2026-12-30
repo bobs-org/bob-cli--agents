@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-1ax](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1ax/README.md) / [bob-cli-1ax.1.2](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.2.md) / bob-cli-1ax.1.2--plan
 
-**Global name:** `bbugyi200.apollo.bob-cli-1ax.1.2--plan` · **State:** completed · **Source run:** `run-7ad69d94d2e5ba4022a8a0966c9c3031`
+**Global name:** `bbugyi200.apollo.bob-cli-1ax.1.2--plan` · **State:** completed · **Source run:** `run-8644244a14f7300ecc717b91f7b6a61b`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-1ax
 
@@ -12,7 +12,7 @@
 - Epic: [bob-cli-1ax.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1ax/bob-cli-1ax.1.md)
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 2026-12-30T06:24:23.906607+00:00 → 2026-12-30T07:46:25.233975+00:00
+- Timing: 2026-12-30T16:06:27.791452+00:00 → 2026-12-30T16:33:34.183474+00:00
 - Commits: 0
 
 ## Files
@@ -26,12 +26,12 @@
 | [bob-cli-1ax](../bbugyi200.apollo.bob-cli-1ax/README.md) | ancestor | active |
 | [bob-cli-1ax.1.1](../bbugyi200.apollo.bob-cli-1ax.1.1/README.md) | bob-cli-1ax.1 hood | completed |
 | [bob-cli-1ax.1.3](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.3.md) (session · 9) | bob-cli-1ax.1 hood | completed 4, failed 4, waiting 1 |
-| [bob-cli-1ax.1.3](../bbugyi200.apollo.bob-cli-1ax.1.3/README.md) | bob-cli-1ax.1 hood | active |
+| [bob-cli-1ax.1.3](../bbugyi200.apollo.bob-cli-1ax.1.3/README.md) | bob-cli-1ax.1 hood | completed |
 | [bob-cli-1ax.1.4](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.4.md) (session · 7) | bob-cli-1ax.1 hood | completed 6, failed 1 |
 | [bob-cli-1ax.1.5](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.5.md) (session · 3) | bob-cli-1ax.1 hood | completed 2, failed 1 |
 | [bob-cli-1ax.1.6](../bbugyi200.apollo.bob-cli-1ax.1.6/README.md) | bob-cli-1ax.1 hood | waiting |
 | [bob-cli-1ax.1.7](../bbugyi200.apollo.bob-cli-1ax.1.7/README.md) | bob-cli-1ax.1 hood | waiting |
 | [bob-cli-1ax.1.8](../bbugyi200.apollo.bob-cli-1ax.1.8/README.md) | bob-cli-1ax.1 hood | completed |
-| [bob-cli-1ax.1.9](../bbugyi200.apollo.bob-cli-1ax.1.9/README.md) | bob-cli-1ax.1 hood | waiting |
+| [bob-cli-1ax.1.9](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.9.md) (session · 2) | bob-cli-1ax.1 hood | active 1, completed 1 |
 | [bob-cli-1ax.1.land](../bbugyi200.apollo.bob-cli-1ax.1.land/README.md) | bob-cli-1ax.1 hood | waiting |
 | [bob-cli-1ax.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1ax/README.md) | ancestor hood | — |

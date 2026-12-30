@@ -24,13 +24,12 @@
 |---|---|---|
 | [bob-cli-1ax.1.1](../bbugyi200.apollo.bob-cli-1ax.1.1/README.md) | descendant | completed |
 | [bob-cli-1ax.1.2](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.2.md) (session · 4) | descendant | active 1, completed 2, failed 1 |
-| [bob-cli-1ax.1.2](../bbugyi200.apollo.bob-cli-1ax.1.2/README.md) | descendant | waiting |
 | [bob-cli-1ax.1.3](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.3.md) (session · 9) | descendant | completed 4, failed 4, waiting 1 |
-| [bob-cli-1ax.1.3](../bbugyi200.apollo.bob-cli-1ax.1.3/README.md) | descendant | active |
+| [bob-cli-1ax.1.3](../bbugyi200.apollo.bob-cli-1ax.1.3/README.md) | descendant | completed |
 | [bob-cli-1ax.1.4](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.4.md) (session · 7) | descendant | completed 6, failed 1 |
 | [bob-cli-1ax.1.5](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.5.md) (session · 3) | descendant | completed 2, failed 1 |
 | [bob-cli-1ax.1.6](../bbugyi200.apollo.bob-cli-1ax.1.6/README.md) | descendant | waiting |
 | [bob-cli-1ax.1.7](../bbugyi200.apollo.bob-cli-1ax.1.7/README.md) | descendant | waiting |
 | [bob-cli-1ax.1.8](../bbugyi200.apollo.bob-cli-1ax.1.8/README.md) | descendant | completed |
-| [bob-cli-1ax.1.9](../bbugyi200.apollo.bob-cli-1ax.1.9/README.md) | descendant | waiting |
+| [bob-cli-1ax.1.9](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.9.md) (session · 2) | descendant | active 1, completed 1 |
 | [bob-cli-1ax.1.land](../bbugyi200.apollo.bob-cli-1ax.1.land/README.md) | descendant | waiting |
