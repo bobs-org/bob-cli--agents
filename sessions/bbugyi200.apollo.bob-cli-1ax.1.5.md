@@ -36,8 +36,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-1ax](bbugyi200.apollo.bob-cli-1ax.md) (session · 4) | ancestor | completed 4 |
 | [bob-cli-1ax.1.1](../agents/bbugyi200.apollo.bob-cli-1ax.1.1/README.md) | bob-cli-1ax.1 hood | completed |
 | [bob-cli-1ax.1.2](bbugyi200.apollo.bob-cli-1ax.1.2.md) (session · 4) | bob-cli-1ax.1 hood | active 1, completed 2, failed 1 |
-| [bob-cli-1ax.1.3](bbugyi200.apollo.bob-cli-1ax.1.3.md) (session · 7) | bob-cli-1ax.1 hood | completed 3, failed 3, waiting 1 |
-| [bob-cli-1ax.1.4](bbugyi200.apollo.bob-cli-1ax.1.4.md) (session · 5) | bob-cli-1ax.1 hood | active 1, completed 3, failed 1 |
+| [bob-cli-1ax.1.3](bbugyi200.apollo.bob-cli-1ax.1.3.md) (session · 9) | bob-cli-1ax.1 hood | completed 4, failed 4, waiting 1 |
+| [bob-cli-1ax.1.4](bbugyi200.apollo.bob-cli-1ax.1.4.md) (session · 6) | bob-cli-1ax.1 hood | active 1, completed 4, failed 1 |
 | [bob-cli-1ax.1.6](../agents/bbugyi200.apollo.bob-cli-1ax.1.6/README.md) | bob-cli-1ax.1 hood | waiting |
 | [bob-cli-1ax.1.7](../agents/bbugyi200.apollo.bob-cli-1ax.1.7/README.md) | bob-cli-1ax.1 hood | waiting |
 | [bob-cli-1ax.1.8](../agents/bbugyi200.apollo.bob-cli-1ax.1.8/README.md) | bob-cli-1ax.1 hood | waiting |

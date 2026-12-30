@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-1ax](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1ax/README.md) / [bob-cli-1ax.1.3](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.3.md) / bob-cli-1ax.1.3--3
 
-**Global name:** `bbugyi200.apollo.bob-cli-1ax.1.3--3` · **State:** waiting · **Source run:** `run-1e4d428112afd8efa1cce9a10b717d41`
+**Global name:** `bbugyi200.apollo.bob-cli-1ax.1.3--3` · **State:** completed · **Source run:** `run-1e4d428112afd8efa1cce9a10b717d41`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-1ax
 
@@ -12,12 +12,12 @@
 - Epic: [bob-cli-1ax.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1ax/bob-cli-1ax.1.md)
 - Model: gemini-4-neon-xhigh
 - Provider: agy
-- Timing: 20261230044507
+- Timing: 2026-12-30T10:03:42.598862+00:00 → 2026-12-30T10:16:19.572505+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
@@ -26,7 +26,7 @@
 | [bob-cli-1ax](../../sessions/bbugyi200.apollo.bob-cli-1ax.md) (session · 4) | ancestor | completed 4 |
 | [bob-cli-1ax.1.1](../bbugyi200.apollo.bob-cli-1ax.1.1/README.md) | bob-cli-1ax.1 hood | completed |
 | [bob-cli-1ax.1.2](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.2.md) (session · 4) | bob-cli-1ax.1 hood | active 1, completed 2, failed 1 |
-| [bob-cli-1ax.1.4](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.4.md) (session · 5) | bob-cli-1ax.1 hood | active 1, completed 3, failed 1 |
+| [bob-cli-1ax.1.4](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.4.md) (session · 6) | bob-cli-1ax.1 hood | active 1, completed 4, failed 1 |
 | [bob-cli-1ax.1.5](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.5.md) (session · 3) | bob-cli-1ax.1 hood | completed 2, failed 1 |
 | [bob-cli-1ax.1.6](../bbugyi200.apollo.bob-cli-1ax.1.6/README.md) | bob-cli-1ax.1 hood | waiting |
 | [bob-cli-1ax.1.7](../bbugyi200.apollo.bob-cli-1ax.1.7/README.md) | bob-cli-1ax.1 hood | waiting |
