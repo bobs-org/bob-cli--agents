@@ -25,7 +25,7 @@
 |---|---|---|
 | [bob-cli-1ar](../bbugyi200.apollo.bob-cli-1ar/README.md) | ancestor | active |
 | [bob-cli-1ar.1.1](../bbugyi200.apollo.bob-cli-1ar.1.1/README.md) | bob-cli-1ar.1 hood | completed |
-| [bob-cli-1ar.1.2](../../sessions/bbugyi200.apollo.bob-cli-1ar.1.2.md) (session · 3) | bob-cli-1ar.1 hood | active 1, completed 1, failed 1 |
+| [bob-cli-1ar.1.2](../../sessions/bbugyi200.apollo.bob-cli-1ar.1.2.md) (session · 6) | bob-cli-1ar.1 hood | active 2, completed 3, failed 1 |
 | [bob-cli-1ar.1.4](../bbugyi200.apollo.bob-cli-1ar.1.4/README.md) | bob-cli-1ar.1 hood | waiting |
 | [bob-cli-1ar.1.5](../bbugyi200.apollo.bob-cli-1ar.1.5/README.md) | bob-cli-1ar.1 hood | waiting |
 | [bob-cli-1ar.1.land](../bbugyi200.apollo.bob-cli-1ar.1.land/README.md) | bob-cli-1ar.1 hood | waiting |
