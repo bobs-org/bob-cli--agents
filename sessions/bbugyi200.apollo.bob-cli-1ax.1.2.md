@@ -8,7 +8,7 @@ Owner: `bbugyi200.apollo` · Hood: `bob-cli-1ax` · Members: 4 · Bead: [bob-cli
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-1ax.1.2--mon-0 [active]"]
+  n0["bob-cli-1ax.1.2--mon-0 [completed]"]
   n1["bob-cli-1ax.1.2--mon [failed]"]
   n0 --> n1
   n2["bob-cli-1ax.1.2--plan [completed]"]
@@ -21,7 +21,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-mon-0"></a>mon-0 | bob-cli-1ax.1.2--mon-0 | active | gemini-4-neon-xhigh / agy | 2026-12-30T16:55:01.335307+00:00 | 0 | — | — |
+| <a id="member-mon-0"></a>mon-0 | bob-cli-1ax.1.2--mon-0 | completed | gemini-4-neon-xhigh / agy | 2026-12-30T16:55:01.335307+00:00 → 2026-12-30T18:17:43.200511+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-1ax.1.2--mon-0/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-1ax.1.2--mon | failed | gemini-4-neon-xhigh / agy | 2026-12-30T16:31:34.166460+00:00 → 2026-12-30T16:38:57.951022+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-1ax.1.2--mon/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-1ax.1.2--plan | completed | gemini-4-neon-xhigh / agy | 2026-12-30T16:06:27.791452+00:00 → 2026-12-30T16:33:34.183474+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-1ax.1.2--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-1ax.1.2--plan/chat.md) |
 | <a id="member-1"></a>1 | bob-cli-1ax.1.2--1 | completed | gemini-4-neon-xhigh / agy | 2026-12-30T16:48:59.260890+00:00 → 2026-12-30T16:56:22.677360+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-1ax.1.2--1/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-1ax.1.2--1/chat.md) |
@@ -37,8 +37,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-1ax.1.4](bbugyi200.apollo.bob-cli-1ax.1.4.md) (session · 7) | bob-cli-1ax.1 hood | completed 6, failed 1 |
 | [bob-cli-1ax.1.5](bbugyi200.apollo.bob-cli-1ax.1.5.md) (session · 3) | bob-cli-1ax.1 hood | completed 2, failed 1 |
 | [bob-cli-1ax.1.6](../agents/bbugyi200.apollo.bob-cli-1ax.1.6/README.md) | bob-cli-1ax.1 hood | waiting |
-| [bob-cli-1ax.1.7](../agents/bbugyi200.apollo.bob-cli-1ax.1.7/README.md) | bob-cli-1ax.1 hood | waiting |
+| [bob-cli-1ax.1.7](bbugyi200.apollo.bob-cli-1ax.1.7.md) (session · 2) | bob-cli-1ax.1 hood | active 1, completed 1 |
 | [bob-cli-1ax.1.8](../agents/bbugyi200.apollo.bob-cli-1ax.1.8/README.md) | bob-cli-1ax.1 hood | completed |
-| [bob-cli-1ax.1.9](bbugyi200.apollo.bob-cli-1ax.1.9.md) (session · 2) | bob-cli-1ax.1 hood | active 1, completed 1 |
+| [bob-cli-1ax.1.9](bbugyi200.apollo.bob-cli-1ax.1.9.md) (session · 4) | bob-cli-1ax.1 hood | active 2, completed 2 |
 | [bob-cli-1ax.1.land](../agents/bbugyi200.apollo.bob-cli-1ax.1.land/README.md) | bob-cli-1ax.1 hood | waiting |
 | [bob-cli-1ax.](../users/bbugyi200/machines/apollo/hoods/bob-cli-1ax/README.md) | ancestor hood | — |
