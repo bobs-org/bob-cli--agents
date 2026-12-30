@@ -50,7 +50,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-1aq.1.1](../bbugyi200.apollo.bob-cli-1aq.1.1/README.md) | descendant | completed |
-| [bob-cli-1aq.1.2](../bbugyi200.apollo.bob-cli-1aq.1.2/README.md) | descendant | waiting |
+| [bob-cli-1aq.1.2](../bbugyi200.apollo.bob-cli-1aq.1.2/README.md) | descendant | completed |
 | [bob-cli-1aq.1.3](../bbugyi200.apollo.bob-cli-1aq.1.3/README.md) | descendant | waiting |
 | [bob-cli-1aq.1.4](../bbugyi200.apollo.bob-cli-1aq.1.4/README.md) | descendant | waiting |
 | [bob-cli-1aq.1.land](../bbugyi200.apollo.bob-cli-1aq.1.land/README.md) | descendant | waiting |
