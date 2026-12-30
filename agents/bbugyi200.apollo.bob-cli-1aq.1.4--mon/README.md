@@ -27,5 +27,5 @@
 | [bob-cli-1aq.1.1](../bbugyi200.apollo.bob-cli-1aq.1.1/README.md) | bob-cli-1aq.1 hood | completed |
 | [bob-cli-1aq.1.2](../bbugyi200.apollo.bob-cli-1aq.1.2/README.md) | bob-cli-1aq.1 hood | completed |
 | [bob-cli-1aq.1.3](../../sessions/bbugyi200.apollo.bob-cli-1aq.1.3.md) (session · 5) | bob-cli-1aq.1 hood | completed 5 |
-| [bob-cli-1aq.1.land](../bbugyi200.apollo.bob-cli-1aq.1.land/README.md) | bob-cli-1aq.1 hood | waiting |
+| [bob-cli-1aq.1.land](../bbugyi200.apollo.bob-cli-1aq.1.land/README.md) | bob-cli-1aq.1 hood | completed |
 | [bob-cli-1aq.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1aq/README.md) | ancestor hood | — |
