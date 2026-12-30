@@ -51,6 +51,6 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 |---|---|---|
 | [bob-cli-1aq.1.1](../bbugyi200.apollo.bob-cli-1aq.1.1/README.md) | descendant | completed |
 | [bob-cli-1aq.1.2](../bbugyi200.apollo.bob-cli-1aq.1.2/README.md) | descendant | completed |
-| [bob-cli-1aq.1.3](../../sessions/bbugyi200.apollo.bob-cli-1aq.1.3.md) (session · 4) | descendant | active 1, completed 3 |
-| [bob-cli-1aq.1.4](../bbugyi200.apollo.bob-cli-1aq.1.4/README.md) | descendant | waiting |
+| [bob-cli-1aq.1.3](../../sessions/bbugyi200.apollo.bob-cli-1aq.1.3.md) (session · 5) | descendant | completed 5 |
+| [bob-cli-1aq.1.4](../../sessions/bbugyi200.apollo.bob-cli-1aq.1.4.md) (session · 4) | descendant | active 1, completed 3 |
 | [bob-cli-1aq.1.land](../bbugyi200.apollo.bob-cli-1aq.1.land/README.md) | descendant | waiting |
