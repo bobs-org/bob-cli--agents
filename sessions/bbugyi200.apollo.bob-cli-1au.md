@@ -57,5 +57,5 @@ Values are truncated for display; see each member's agent meta.json for the full
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-1au.1.1](../agents/bbugyi200.apollo.bob-cli-1au.1.1/README.md) | descendant | completed |
-| [bob-cli-1au.1.2](bbugyi200.apollo.bob-cli-1au.1.2.md) (session · 8) | descendant | active 1, completed 5, failed 2 |
-| [bob-cli-1au.1.land](../agents/bbugyi200.apollo.bob-cli-1au.1.land/README.md) | descendant | waiting |
+| [bob-cli-1au.1.2](bbugyi200.apollo.bob-cli-1au.1.2.md) (session · 9) | descendant | completed 7, failed 2 |
+| [bob-cli-1au.1.land](bbugyi200.apollo.bob-cli-1au.1.land.md) (session · 5) | descendant | active 1, completed 4 |
