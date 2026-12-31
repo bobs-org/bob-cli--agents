@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / bob-cli-1bq
 
-**Global hood:** `bbugyi200.apollo.bob-cli-1bq` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 4, waiting 4
+**Global hood:** `bbugyi200.apollo.bob-cli-1bq` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 5, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [bob-cli-1bq.final](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.final/README.md) | waiting | opus / claude | 20261231121448 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.final/prompt.md) |
+| [bob-cli-1bq.final](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.final/README.md) | completed | opus / claude | 2026-12-31T17:37:59.869698+00:00 → 2026-12-31T18:00:13.549323+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.final/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.final/chat.md) |
 | [bob-cli-1bq.grk](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.grk/README.md) | completed | grok-4.7 / grok | 2026-12-31T17:15:33.919064+00:00 → 2026-12-31T17:30:38.714530+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.grk/chat.md) |
 | [bob-cli-1bq.cdx](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.cdx/README.md) | completed | gpt-6.3-astra / codex | 2026-12-31T17:15:23.976941+00:00 → 2026-12-31T17:36:51.401255+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.cdx/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.cdx/chat.md) |
 | [bob-cli-1bq.gem](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2026-12-31T17:15:36.874414+00:00 → 2026-12-31T17:36:19.665063+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.gem/chat.md) |
