@@ -28,6 +28,6 @@
 | [bob-cli-1az.1.3](../bbugyi200.athena.bob-cli-1az.1.3/README.md) | bob-cli-1az.1 hood | completed |
 | [bob-cli-1az.1.4](../bbugyi200.athena.bob-cli-1az.1.4/README.md) | bob-cli-1az.1 hood | completed |
 | [bob-cli-1az.1.5](../../sessions/bbugyi200.athena.bob-cli-1az.1.5.md) (session · 3) | bob-cli-1az.1 hood | completed 3 |
-| [bob-cli-1az.1.6](../../sessions/bbugyi200.athena.bob-cli-1az.1.6.md) (session · 4) | bob-cli-1az.1 hood | active 1, completed 3 |
-| [bob-cli-1az.1.7](../bbugyi200.athena.bob-cli-1az.1.7/README.md) | bob-cli-1az.1 hood | waiting |
+| [bob-cli-1az.1.6](../../sessions/bbugyi200.athena.bob-cli-1az.1.6.md) (session · 5) | bob-cli-1az.1 hood | completed 5 |
+| [bob-cli-1az.1.7](../bbugyi200.athena.bob-cli-1az.1.7/README.md) | bob-cli-1az.1 hood | completed |
 | [bob-cli-1az.](../../users/bbugyi200/machines/athena/hoods/bob-cli-1az/README.md) | ancestor hood | — |
