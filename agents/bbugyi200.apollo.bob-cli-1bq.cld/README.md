@@ -40,10 +40,26 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
+| [bob-cli-1bq.1.1](../bbugyi200.apollo.bob-cli-1bq.1.1/README.md) | bob-cli-1bq hood | completed |
+| [bob-cli-1bq.1.10](../bbugyi200.apollo.bob-cli-1bq.1.10/README.md) | bob-cli-1bq hood | waiting |
+| [bob-cli-1bq.1.11](../bbugyi200.apollo.bob-cli-1bq.1.11/README.md) | bob-cli-1bq hood | waiting |
+| [bob-cli-1bq.1.12](../bbugyi200.apollo.bob-cli-1bq.1.12/README.md) | bob-cli-1bq hood | waiting |
+| [bob-cli-1bq.1.13](../bbugyi200.apollo.bob-cli-1bq.1.13/README.md) | bob-cli-1bq hood | waiting |
+| [bob-cli-1bq.1.14](../bbugyi200.apollo.bob-cli-1bq.1.14/README.md) | bob-cli-1bq hood | waiting |
+| [bob-cli-1bq.1.15](../bbugyi200.apollo.bob-cli-1bq.1.15/README.md) | bob-cli-1bq hood | waiting |
+| [bob-cli-1bq.1.2](../bbugyi200.apollo.bob-cli-1bq.1.2/README.md) | bob-cli-1bq hood | waiting |
+| [bob-cli-1bq.1.3](../bbugyi200.apollo.bob-cli-1bq.1.3/README.md) | bob-cli-1bq hood | waiting |
+| [bob-cli-1bq.1.4](../bbugyi200.apollo.bob-cli-1bq.1.4/README.md) | bob-cli-1bq hood | waiting |
+| [bob-cli-1bq.1.5](../bbugyi200.apollo.bob-cli-1bq.1.5/README.md) | bob-cli-1bq hood | waiting |
+| [bob-cli-1bq.1.6](../bbugyi200.apollo.bob-cli-1bq.1.6/README.md) | bob-cli-1bq hood | waiting |
+| [bob-cli-1bq.1.7](../bbugyi200.apollo.bob-cli-1bq.1.7/README.md) | bob-cli-1bq hood | waiting |
+| [bob-cli-1bq.1.8](../bbugyi200.apollo.bob-cli-1bq.1.8/README.md) | bob-cli-1bq hood | waiting |
+| [bob-cli-1bq.1.9](../bbugyi200.apollo.bob-cli-1bq.1.9/README.md) | bob-cli-1bq hood | waiting |
+| [bob-cli-1bq.1.land](../bbugyi200.apollo.bob-cli-1bq.1.land/README.md) | bob-cli-1bq hood | waiting |
 | [bob-cli-1bq.cdx](../bbugyi200.apollo.bob-cli-1bq.cdx/README.md) | bob-cli-1bq hood | completed |
 | [bob-cli-1bq.final](../bbugyi200.apollo.bob-cli-1bq.final/README.md) | bob-cli-1bq hood | completed |
 | [bob-cli-1bq.gem](../bbugyi200.apollo.bob-cli-1bq.gem/README.md) | bob-cli-1bq hood | completed |
 | [bob-cli-1bq.grk](../bbugyi200.apollo.bob-cli-1bq.grk/README.md) | bob-cli-1bq hood | completed |
 | [bob-cli-1bq.image](../bbugyi200.apollo.bob-cli-1bq.image/README.md) | bob-cli-1bq hood | completed |
 | [bob-cli-1bq.linker](../bbugyi200.apollo.bob-cli-1bq.linker/README.md) | bob-cli-1bq hood | completed |
-| [bob-cli-1bq.plan](../bbugyi200.apollo.bob-cli-1bq.plan/README.md) | bob-cli-1bq hood | waiting |
+| [bob-cli-1bq.plan](../../sessions/bbugyi200.apollo.bob-cli-1bq.plan.md) (session · 3) | bob-cli-1bq hood | completed 3 |

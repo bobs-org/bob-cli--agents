@@ -1,0 +1,41 @@
+# Agent: bob-cli-1bq.1.7
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-1bq](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1bq/README.md) / bob-cli-1bq.1.7
+
+**Global name:** `bbugyi200.apollo.bob-cli-1bq.1.7` · **State:** waiting · **Source run:** `run-258c61a6d1358f6bac11283e6d80f67a`
+
+**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-1bq
+
+## Summary
+
+- Bead: [bob-cli-1bq.1.7](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1bq/bob-cli-1bq.1.7.md)
+- Epic: [bob-cli-1bq.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1bq/bob-cli-1bq.1.md)
+- Model: opus
+- Provider: claude
+- Timing: 20261231132719
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-1bq.1.1](../bbugyi200.apollo.bob-cli-1bq.1.1/README.md) | bob-cli-1bq.1 hood | completed |
+| [bob-cli-1bq.1.10](../bbugyi200.apollo.bob-cli-1bq.1.10/README.md) | bob-cli-1bq.1 hood | waiting |
+| [bob-cli-1bq.1.11](../bbugyi200.apollo.bob-cli-1bq.1.11/README.md) | bob-cli-1bq.1 hood | waiting |
+| [bob-cli-1bq.1.12](../bbugyi200.apollo.bob-cli-1bq.1.12/README.md) | bob-cli-1bq.1 hood | waiting |
+| [bob-cli-1bq.1.13](../bbugyi200.apollo.bob-cli-1bq.1.13/README.md) | bob-cli-1bq.1 hood | waiting |
+| [bob-cli-1bq.1.14](../bbugyi200.apollo.bob-cli-1bq.1.14/README.md) | bob-cli-1bq.1 hood | waiting |
+| [bob-cli-1bq.1.15](../bbugyi200.apollo.bob-cli-1bq.1.15/README.md) | bob-cli-1bq.1 hood | waiting |
+| [bob-cli-1bq.1.2](../bbugyi200.apollo.bob-cli-1bq.1.2/README.md) | bob-cli-1bq.1 hood | waiting |
+| [bob-cli-1bq.1.3](../bbugyi200.apollo.bob-cli-1bq.1.3/README.md) | bob-cli-1bq.1 hood | waiting |
+| [bob-cli-1bq.1.4](../bbugyi200.apollo.bob-cli-1bq.1.4/README.md) | bob-cli-1bq.1 hood | waiting |
+| [bob-cli-1bq.1.5](../bbugyi200.apollo.bob-cli-1bq.1.5/README.md) | bob-cli-1bq.1 hood | waiting |
+| [bob-cli-1bq.1.6](../bbugyi200.apollo.bob-cli-1bq.1.6/README.md) | bob-cli-1bq.1 hood | waiting |
+| [bob-cli-1bq.1.8](../bbugyi200.apollo.bob-cli-1bq.1.8/README.md) | bob-cli-1bq.1 hood | waiting |
+| [bob-cli-1bq.1.9](../bbugyi200.apollo.bob-cli-1bq.1.9/README.md) | bob-cli-1bq.1 hood | waiting |
+| [bob-cli-1bq.1.land](../bbugyi200.apollo.bob-cli-1bq.1.land/README.md) | bob-cli-1bq.1 hood | waiting |
+| [bob-cli-1bq.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1bq/README.md) | ancestor hood | — |
