@@ -24,5 +24,5 @@
 |---|---|---|
 | [bob-cli-1au](../../sessions/bbugyi200.apollo.bob-cli-1au.md) (session · 4) | ancestor | active 1, completed 3 |
 | [bob-cli-1au.1.1](../bbugyi200.apollo.bob-cli-1au.1.1/README.md) | bob-cli-1au.1 hood | completed |
-| [bob-cli-1au.1.2](../bbugyi200.apollo.bob-cli-1au.1.2/README.md) | bob-cli-1au.1 hood | active |
+| [bob-cli-1au.1.2](../../sessions/bbugyi200.apollo.bob-cli-1au.1.2.md) (session · 8) | bob-cli-1au.1 hood | active 1, completed 5, failed 2 |
 | [bob-cli-1au.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1au/README.md) | ancestor hood | — |

@@ -1,29 +1,6 @@
-# Agent: bob-cli-1au.1.2
+# Moved to sessions/bbugyi200.apollo.bob-cli-1au.1.2.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-1au](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1au/README.md) / bob-cli-1au.1.2
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.apollo.bob-cli-1au.1.2` · **State:** active · **Source run:** `run-740451400c9156cefeeb4d74324da889`
-
-**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-1au
-
-## Summary
-
-- Bead: [bob-cli-1au.1.2](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1au/bob-cli-1au.1.2.md)
-- Epic: [bob-cli-1au.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1au/bob-cli-1au.1.md)
-- Model: opus
-- Provider: claude
-- Timing: 2026-12-30T22:28:17.093611+00:00
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [bob-cli-1au](../../sessions/bbugyi200.apollo.bob-cli-1au.md) (session · 4) | ancestor | active 1, completed 3 |
-| [bob-cli-1au.1.1](../bbugyi200.apollo.bob-cli-1au.1.1/README.md) | bob-cli-1au.1 hood | completed |
-| [bob-cli-1au.1.land](../bbugyi200.apollo.bob-cli-1au.1.land/README.md) | bob-cli-1au.1 hood | waiting |
-| [bob-cli-1au.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1au/README.md) | ancestor hood | — |
+Session page: [`sessions/bbugyi200.apollo.bob-cli-1au.1.2.md`](../../sessions/bbugyi200.apollo.bob-cli-1au.1.2.md).
+First turn: [`agents/bbugyi200.apollo.bob-cli-1au.1.2--plan/README.md`](../bbugyi200.apollo.bob-cli-1au.1.2--plan/README.md).

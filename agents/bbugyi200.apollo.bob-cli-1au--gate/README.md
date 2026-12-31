@@ -23,5 +23,5 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-1au.1.1](../bbugyi200.apollo.bob-cli-1au.1.1/README.md) | descendant | completed |
-| [bob-cli-1au.1.2](../bbugyi200.apollo.bob-cli-1au.1.2/README.md) | descendant | active |
+| [bob-cli-1au.1.2](../../sessions/bbugyi200.apollo.bob-cli-1au.1.2.md) (session · 8) | descendant | active 1, completed 5, failed 2 |
 | [bob-cli-1au.1.land](../bbugyi200.apollo.bob-cli-1au.1.land/README.md) | descendant | waiting |
