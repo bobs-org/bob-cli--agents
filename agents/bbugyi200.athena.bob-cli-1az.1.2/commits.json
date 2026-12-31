@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-33f7566c667ab7c3b83e717f07669034"}
+{"commits":[{"committed_at":1798712299,"sha":"6af63c33e6f84e818ba48b8ace49ed7dca2afdd4","subject":"feat(questions): let a question close without a record"}],"schema_version":2,"source_run_id":"run-33f7566c667ab7c3b83e717f07669034"}

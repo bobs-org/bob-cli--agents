@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-1az](../../users/bbugyi200/machines/athena/hoods/bob-cli-1az/README.md) / bob-cli-1az.1.2
 
-**Global name:** `bbugyi200.athena.bob-cli-1az.1.2` · **State:** waiting · **Source run:** `run-33f7566c667ab7c3b83e717f07669034`
+**Global name:** `bbugyi200.athena.bob-cli-1az.1.2` · **State:** completed · **Source run:** `run-33f7566c667ab7c3b83e717f07669034`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-1az
 
@@ -10,14 +10,20 @@
 
 - Bead: [bob-cli-1az.1.2](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1az/bob-cli-1az.1.2.md)
 - Epic: [bob-cli-1az.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1az/bob-cli-1az.1.md)
-- Model: gpt-6.3-astra
-- Provider: codex
-- Timing: 20261230230203
-- Commits: 0
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-31T07:20:53.328845+00:00 → 2026-12-31T10:18:57.673800+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`6af63c3`](https://github.com/bobs-org/bob-cli/commit/6af63c33e6f84e818ba48b8ace49ed7dca2afdd4) | feat(questions): let a question close without a record | 2026-12-31 05:18:19 EST |
 
 ## Neighbors
 
