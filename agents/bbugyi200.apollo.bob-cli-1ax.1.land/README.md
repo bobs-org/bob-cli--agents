@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-1ax](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1ax/README.md) / bob-cli-1ax.1.land
 
-**Global name:** `bbugyi200.apollo.bob-cli-1ax.1.land` · **State:** waiting · **Source run:** `run-3208a2df90a519ed170d571c0ffe6153`
+**Global name:** `bbugyi200.apollo.bob-cli-1ax.1.land` · **State:** completed · **Source run:** `run-3208a2df90a519ed170d571c0ffe6153`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-1ax
 
@@ -11,12 +11,12 @@
 - Bead: [bob-cli-1ax.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1ax/bob-cli-1ax.1.md)
 - Model: gemini-4-carbon-high
 - Provider: agy
-- Timing: 20261230104230
+- Timing: 2026-12-31T03:10:27.610513+00:00 → 2026-12-31T03:37:07.535747+00:00
 - Commits: 0
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Neighbors
 
@@ -29,7 +29,7 @@
 | [bob-cli-1ax.1.3](../bbugyi200.apollo.bob-cli-1ax.1.3/README.md) | bob-cli-1ax.1 hood | completed |
 | [bob-cli-1ax.1.4](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.4.md) (session · 7) | bob-cli-1ax.1 hood | completed 6, failed 1 |
 | [bob-cli-1ax.1.5](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.5.md) (session · 3) | bob-cli-1ax.1 hood | completed 2, failed 1 |
-| [bob-cli-1ax.1.6](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.6.md) (session · 8) | bob-cli-1ax.1 hood | active 1, completed 5, failed 2 |
+| [bob-cli-1ax.1.6](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.6.md) (session · 11) | bob-cli-1ax.1 hood | completed 8, failed 3 |
 | [bob-cli-1ax.1.7](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.7.md) (session · 11) | bob-cli-1ax.1 hood | completed 9, failed 2 |
 | [bob-cli-1ax.1.8](../bbugyi200.apollo.bob-cli-1ax.1.8/README.md) | bob-cli-1ax.1 hood | completed |
 | [bob-cli-1ax.1.9](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.9.md) (session · 5) | bob-cli-1ax.1 hood | completed 5 |
