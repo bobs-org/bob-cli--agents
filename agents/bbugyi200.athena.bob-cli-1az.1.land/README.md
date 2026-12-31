@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [athena](../../users/bbugyi200/machines/athena/README.md) / [bob-cli-1az](../../users/bbugyi200/machines/athena/hoods/bob-cli-1az/README.md) / bob-cli-1az.1.land
 
-**Global name:** `bbugyi200.athena.bob-cli-1az.1.land` · **State:** waiting · **Source run:** `run-27e17d1578d1c31623264c859695a284`
+**Global name:** `bbugyi200.athena.bob-cli-1az.1.land` · **State:** completed · **Source run:** `run-27e17d1578d1c31623264c859695a284`
 
 **Owner:** `bbugyi200.athena` · **Project:** bob-cli · **Hood:** bob-cli-1az
 
@@ -11,12 +11,18 @@
 - Bead: [bob-cli-1az.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1az/bob-cli-1az.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261230230209
-- Commits: 0
+- Timing: 2026-12-31T13:51:00.969194+00:00 → 2026-12-31T15:39:27.588942+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`5742713`](https://github.com/bobs-org/bob-cli/commit/57427139d254547711abe8ff2c7f0af5f5925c50) | fix(capture): split a bulk draft that closes a question without a record | 2026-12-31 10:37:17 EST |
 
 ## Neighbors
 

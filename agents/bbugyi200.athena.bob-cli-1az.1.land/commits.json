@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-27e17d1578d1c31623264c859695a284"}
+{"commits":[{"committed_at":1798731437,"sha":"57427139d254547711abe8ff2c7f0af5f5925c50","subject":"fix(capture): split a bulk draft that closes a question without a record"}],"schema_version":2,"source_run_id":"run-27e17d1578d1c31623264c859695a284"}

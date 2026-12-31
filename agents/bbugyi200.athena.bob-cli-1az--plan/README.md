@@ -29,4 +29,4 @@
 | [bob-cli-1az.1.5](../../sessions/bbugyi200.athena.bob-cli-1az.1.5.md) (session · 3) | descendant | completed 3 |
 | [bob-cli-1az.1.6](../../sessions/bbugyi200.athena.bob-cli-1az.1.6.md) (session · 5) | descendant | completed 5 |
 | [bob-cli-1az.1.7](../bbugyi200.athena.bob-cli-1az.1.7/README.md) | descendant | completed |
-| [bob-cli-1az.1.land](../bbugyi200.athena.bob-cli-1az.1.land/README.md) | descendant | waiting |
+| [bob-cli-1az.1.land](../bbugyi200.athena.bob-cli-1az.1.land/README.md) | descendant | completed |
