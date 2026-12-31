@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-1bq](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1bq/README.md) / bob-cli-1bq.cdx
 
-**Global name:** `bbugyi200.apollo.bob-cli-1bq.cdx` · **State:** active · **Source run:** `run-a15256725abf4058b0cc1860fad692b3`
+**Global name:** `bbugyi200.apollo.bob-cli-1bq.cdx` · **State:** completed · **Source run:** `run-a15256725abf4058b0cc1860fad692b3`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-1bq
 
@@ -10,13 +10,13 @@
 
 - Model: gpt-6.3-astra
 - Provider: codex
-- Timing: 2026-12-31T17:15:23.976941+00:00
+- Timing: 2026-12-31T17:15:23.976941+00:00 → 2026-12-31T17:36:51.401255+00:00
 - Commits: 0
 - Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Variables
 
@@ -45,9 +45,9 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-1bq.cld](../bbugyi200.apollo.bob-cli-1bq.cld/README.md) | bob-cli-1bq hood | active |
+| [bob-cli-1bq.cld](../bbugyi200.apollo.bob-cli-1bq.cld/README.md) | bob-cli-1bq hood | completed |
 | [bob-cli-1bq.final](../bbugyi200.apollo.bob-cli-1bq.final/README.md) | bob-cli-1bq hood | waiting |
-| [bob-cli-1bq.gem](../bbugyi200.apollo.bob-cli-1bq.gem/README.md) | bob-cli-1bq hood | active |
+| [bob-cli-1bq.gem](../bbugyi200.apollo.bob-cli-1bq.gem/README.md) | bob-cli-1bq hood | completed |
 | [bob-cli-1bq.grk](../bbugyi200.apollo.bob-cli-1bq.grk/README.md) | bob-cli-1bq hood | completed |
 | [bob-cli-1bq.image](../bbugyi200.apollo.bob-cli-1bq.image/README.md) | bob-cli-1bq hood | waiting |
 | [bob-cli-1bq.linker](../bbugyi200.apollo.bob-cli-1bq.linker/README.md) | bob-cli-1bq hood | waiting |
