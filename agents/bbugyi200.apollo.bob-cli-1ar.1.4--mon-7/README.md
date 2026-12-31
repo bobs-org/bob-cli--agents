@@ -1,0 +1,32 @@
+# Agent: bob-cli-1ar.1.4--mon-7
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-1ar](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1ar/README.md) / [bob-cli-1ar.1.4](../../sessions/bbugyi200.apollo.bob-cli-1ar.1.4.md) / bob-cli-1ar.1.4--mon-7
+
+**Global name:** `bbugyi200.apollo.bob-cli-1ar.1.4--mon-7` · **State:** completed · **Source run:** `run-84a2ea2c39665dfcaebf3dc016442c00`
+
+**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-1ar
+
+## Summary
+
+- Bead: [bob-cli-1ar.1.4](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1ar/bob-cli-1ar.1.4.md)
+- Epic: [bob-cli-1ar.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1ar/bob-cli-1ar.1.md)
+- Model: opus
+- Provider: claude
+- Timing: 2026-12-31T09:21:34.209341+00:00 → 2026-12-31T10:05:49.306849+00:00
+- Commits: 0
+
+## Files
+
+[Chat](chat.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-1ar](../bbugyi200.apollo.bob-cli-1ar/README.md) | ancestor | active |
+| [bob-cli-1ar.1.1](../bbugyi200.apollo.bob-cli-1ar.1.1/README.md) | bob-cli-1ar.1 hood | completed |
+| [bob-cli-1ar.1.2](../../sessions/bbugyi200.apollo.bob-cli-1ar.1.2.md) (session · 7) | bob-cli-1ar.1 hood | completed 6, failed 1 |
+| [bob-cli-1ar.1.3](../../sessions/bbugyi200.apollo.bob-cli-1ar.1.3.md) (session · 5) | bob-cli-1ar.1 hood | completed 5 |
+| [bob-cli-1ar.1.5](../bbugyi200.apollo.bob-cli-1ar.1.5/README.md) | bob-cli-1ar.1 hood | waiting |
+| [bob-cli-1ar.1.land](../bbugyi200.apollo.bob-cli-1ar.1.land/README.md) | bob-cli-1ar.1 hood | waiting |
+| [bob-cli-1ar.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1ar/README.md) | ancestor hood | — |

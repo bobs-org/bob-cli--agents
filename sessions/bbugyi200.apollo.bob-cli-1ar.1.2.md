@@ -41,8 +41,8 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [bob-cli-1ar](../agents/bbugyi200.apollo.bob-cli-1ar/README.md) | ancestor | active |
 | [bob-cli-1ar.1.1](../agents/bbugyi200.apollo.bob-cli-1ar.1.1/README.md) | bob-cli-1ar.1 hood | completed |
-| [bob-cli-1ar.1.3](bbugyi200.apollo.bob-cli-1ar.1.3.md) (session · 4) | bob-cli-1ar.1 hood | active 1, completed 3 |
-| [bob-cli-1ar.1.4](../agents/bbugyi200.apollo.bob-cli-1ar.1.4/README.md) | bob-cli-1ar.1 hood | waiting |
+| [bob-cli-1ar.1.3](bbugyi200.apollo.bob-cli-1ar.1.3.md) (session · 5) | bob-cli-1ar.1 hood | completed 5 |
+| [bob-cli-1ar.1.4](bbugyi200.apollo.bob-cli-1ar.1.4.md) (session · 20) | bob-cli-1ar.1 hood | active 1, completed 12, failed 7 |
 | [bob-cli-1ar.1.5](../agents/bbugyi200.apollo.bob-cli-1ar.1.5/README.md) | bob-cli-1ar.1 hood | waiting |
 | [bob-cli-1ar.1.land](../agents/bbugyi200.apollo.bob-cli-1ar.1.land/README.md) | bob-cli-1ar.1 hood | waiting |
 | [bob-cli-1ar.](../users/bbugyi200/machines/apollo/hoods/bob-cli-1ar/README.md) | ancestor hood | — |
