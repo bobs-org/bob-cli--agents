@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../README.md) / [bbugyi200](../../README.md) / apollo
 
-**Project:** bob-cli · **Hoods:** 841 · **Runs:** 7961
+**Project:** bob-cli · **Hoods:** 842 · **Runs:** 7962
 
 | Hood | Runs | Sessions | States |
 |---|---:|---:|---|
@@ -614,6 +614,7 @@
 | [jz](hoods/jz/README.md) | 3 | 1 | completed 3 |
 | [k1](hoods/k1/README.md) | 6 | 1 | completed 6 |
 | [ke](hoods/ke/README.md) | 4 | 1 | completed 4 |
+| [ku](hoods/ku/README.md) | 1 | 0 | completed 1 |
 | [m3](hoods/m3/README.md) | 1 | 0 | completed 1 |
 | [research.0](hoods/research.0/README.md) | 5 | 0 | completed 5 |
 | [research.00](hoods/research.00/README.md) | 8 | 0 | dismissed 8 |
