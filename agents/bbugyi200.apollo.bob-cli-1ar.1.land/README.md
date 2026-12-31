@@ -1,31 +1,6 @@
-# Agent: bob-cli-1ar.1.land
+# Moved to sessions/bbugyi200.apollo.bob-cli-1ar.1.land.md
 
-[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-1ar](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1ar/README.md) / bob-cli-1ar.1.land
+This agent became an agent session after it committed, and historical commit-footer links keep this path so old `SASE_AGENT` destinations continue to resolve.
 
-**Global name:** `bbugyi200.apollo.bob-cli-1ar.1.land` · **State:** waiting · **Source run:** `run-03bf778bbd8fa87908c048d775f36953`
-
-**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-1ar
-
-## Summary
-
-- Bead: [bob-cli-1ar.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1ar/bob-cli-1ar.1.md)
-- Model: opus
-- Provider: claude
-- Timing: 20261230085754
-- Commits: 0
-
-## Files
-
-[Prompt](prompt.md)
-
-## Neighbors
-
-| Agent | Relation | State |
-|---|---|---|
-| [bob-cli-1ar](../bbugyi200.apollo.bob-cli-1ar/README.md) | ancestor | active |
-| [bob-cli-1ar.1.1](../bbugyi200.apollo.bob-cli-1ar.1.1/README.md) | bob-cli-1ar.1 hood | completed |
-| [bob-cli-1ar.1.2](../../sessions/bbugyi200.apollo.bob-cli-1ar.1.2.md) (session · 7) | bob-cli-1ar.1 hood | completed 6, failed 1 |
-| [bob-cli-1ar.1.3](../../sessions/bbugyi200.apollo.bob-cli-1ar.1.3.md) (session · 5) | bob-cli-1ar.1 hood | completed 5 |
-| [bob-cli-1ar.1.4](../../sessions/bbugyi200.apollo.bob-cli-1ar.1.4.md) (session · 21) | bob-cli-1ar.1 hood | completed 14, failed 7 |
-| [bob-cli-1ar.1.5](../bbugyi200.apollo.bob-cli-1ar.1.5/README.md) | bob-cli-1ar.1 hood | completed |
-| [bob-cli-1ar.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1ar/README.md) | ancestor hood | — |
+Session page: [`sessions/bbugyi200.apollo.bob-cli-1ar.1.land.md`](../../sessions/bbugyi200.apollo.bob-cli-1ar.1.land.md).
+First turn: [`agents/bbugyi200.apollo.bob-cli-1ar.1.land--plan/README.md`](../bbugyi200.apollo.bob-cli-1ar.1.land--plan/README.md).
