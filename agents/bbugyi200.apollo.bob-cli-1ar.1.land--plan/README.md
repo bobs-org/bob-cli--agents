@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-1ar](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1ar/README.md) / [bob-cli-1ar.1.land](../../sessions/bbugyi200.apollo.bob-cli-1ar.1.land.md) / bob-cli-1ar.1.land--plan
 
-**Global name:** `bbugyi200.apollo.bob-cli-1ar.1.land--plan` · **State:** active · **Source run:** `run-03bf778bbd8fa87908c048d775f36953`
+**Global name:** `bbugyi200.apollo.bob-cli-1ar.1.land--plan` · **State:** completed · **Source run:** `run-03bf778bbd8fa87908c048d775f36953`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-1ar
 
@@ -11,7 +11,7 @@
 - Bead: [bob-cli-1ar.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1ar/bob-cli-1ar.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 2026-12-31T11:29:45.627182+00:00
+- Timing: 2026-12-31T11:29:45.627182+00:00 → 2026-12-31T13:38:43.634173+00:00
 - Commits: 0
 
 ## Files
