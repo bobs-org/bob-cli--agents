@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-160cf2b25fc4db9893e380a222a4a75f"}
+{"commits":[{"committed_at":1798717114,"sha":"896af0d0df316963c4bc0fdda579bccc193ca758","subject":"feat(capture)!: close a question without a record from a draft"}],"schema_version":2,"source_run_id":"run-160cf2b25fc4db9893e380a222a4a75f"}
