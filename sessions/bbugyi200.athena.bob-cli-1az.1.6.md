@@ -1,0 +1,35 @@
+# Session: bob-cli-1az.1.6
+
+[Agent Hoods](../README.md) / [bbugyi200](../users/bbugyi200/README.md) / [athena](../users/bbugyi200/machines/athena/README.md) / [bob-cli-1az](../users/bbugyi200/machines/athena/hoods/bob-cli-1az/README.md) / bob-cli-1az.1.6
+
+Owner: `bbugyi200.athena` · Hood: `bob-cli-1az` · Members: 2 · Bead: [bob-cli-1az.1.6](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1az/bob-cli-1az.1.6.md)
+
+## Lineage
+
+```mermaid
+flowchart TD
+  n0["bob-cli-1az.1.6--mon [active]"]
+  n1["bob-cli-1az.1.6--plan [completed]"]
+  n0 --> n1
+```
+
+The diagram is an optional enhancement; the ordered table below contains the same lineage in accessible text.
+
+| Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
+|---|---|---|---|---|---:|---|---|
+| <a id="member-mon"></a>mon | bob-cli-1az.1.6--mon | active | opus / claude | 2026-12-31T12:13:24.700549+00:00 | 0 | — | — |
+| <a id="member-plan"></a>plan | bob-cli-1az.1.6--plan | completed | opus / claude | 2026-12-31T11:39:52.106364+00:00 → 2026-12-31T12:14:16.944664+00:00 | 0 | [Prompt](../agents/bbugyi200.athena.bob-cli-1az.1.6--plan/prompt.md) | [Chat](../agents/bbugyi200.athena.bob-cli-1az.1.6--plan/chat.md) |
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-1az](bbugyi200.athena.bob-cli-1az.md) (session · 4) | ancestor | completed 4 |
+| [bob-cli-1az.1.1](../agents/bbugyi200.athena.bob-cli-1az.1.1/README.md) | bob-cli-1az.1 hood | completed |
+| [bob-cli-1az.1.2](../agents/bbugyi200.athena.bob-cli-1az.1.2/README.md) | bob-cli-1az.1 hood | completed |
+| [bob-cli-1az.1.3](../agents/bbugyi200.athena.bob-cli-1az.1.3/README.md) | bob-cli-1az.1 hood | completed |
+| [bob-cli-1az.1.4](../agents/bbugyi200.athena.bob-cli-1az.1.4/README.md) | bob-cli-1az.1 hood | completed |
+| [bob-cli-1az.1.5](bbugyi200.athena.bob-cli-1az.1.5.md) (session · 3) | bob-cli-1az.1 hood | completed 3 |
+| [bob-cli-1az.1.7](../agents/bbugyi200.athena.bob-cli-1az.1.7/README.md) | bob-cli-1az.1 hood | waiting |
+| [bob-cli-1az.1.land](../agents/bbugyi200.athena.bob-cli-1az.1.land/README.md) | bob-cli-1az.1 hood | waiting |
+| [bob-cli-1az.](../users/bbugyi200/machines/athena/hoods/bob-cli-1az/README.md) | ancestor hood | — |
