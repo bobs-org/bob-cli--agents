@@ -49,7 +49,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [bob-cli-1bq.1.10](../../sessions/bbugyi200.apollo.bob-cli-1bq.1.10.md) (session · 3) | bob-cli-1bq hood | completed 3 |
 | [bob-cli-1bq.1.11](../bbugyi200.apollo.bob-cli-1bq.1.11/README.md) | bob-cli-1bq hood | completed |
 | [bob-cli-1bq.1.12](../bbugyi200.apollo.bob-cli-1bq.1.12/README.md) | bob-cli-1bq hood | completed |
-| [bob-cli-1bq.1.13](../bbugyi200.apollo.bob-cli-1bq.1.13/README.md) | bob-cli-1bq hood | waiting |
+| [bob-cli-1bq.1.13](../bbugyi200.apollo.bob-cli-1bq.1.13/README.md) | bob-cli-1bq hood | completed |
 | [bob-cli-1bq.1.14](../bbugyi200.apollo.bob-cli-1bq.1.14/README.md) | bob-cli-1bq hood | waiting |
 | [bob-cli-1bq.1.15](../bbugyi200.apollo.bob-cli-1bq.1.15/README.md) | bob-cli-1bq hood | waiting |
 | [bob-cli-1bq.1.2](../bbugyi200.apollo.bob-cli-1bq.1.2/README.md) | bob-cli-1bq hood | completed |

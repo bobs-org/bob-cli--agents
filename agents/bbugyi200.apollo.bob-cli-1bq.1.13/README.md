@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-1bq](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1bq/README.md) / bob-cli-1bq.1.13
 
-**Global name:** `bbugyi200.apollo.bob-cli-1bq.1.13` · **State:** waiting · **Source run:** `run-8f94799de596edd72cf582d37445ca17`
+**Global name:** `bbugyi200.apollo.bob-cli-1bq.1.13` · **State:** completed · **Source run:** `run-8f94799de596edd72cf582d37445ca17`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-1bq
 
@@ -12,12 +12,12 @@
 - Epic: [bob-cli-1bq.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1bq/bob-cli-1bq.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261231132725
+- Timing: 2027-01-01T21:31:02.779959+00:00 → 2027-01-01T23:47:40.932987+00:00
 - Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
 
 ## Commits
 
