@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-1bq](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1bq/README.md) / bob-cli-1bq.1.11
 
-**Global name:** `bbugyi200.apollo.bob-cli-1bq.1.11` · **State:** waiting · **Source run:** `run-2199a4ddcde126f8517f790bb784ec34`
+**Global name:** `bbugyi200.apollo.bob-cli-1bq.1.11` · **State:** completed · **Source run:** `run-2199a4ddcde126f8517f790bb784ec34`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-1bq
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-1bq.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1bq/bob-cli-1bq.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261231132723
-- Commits: 0
+- Timing: 2027-01-01T19:56:09.212751+00:00 → 2027-01-01T21:30:48.009068+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`43b3eed`](https://github.com/bobs-org/bob-cli/commit/43b3eedd9280ae43977036084ee3d6a3499f6405) | feat(idea-notes): turn a pair on and off, and sync it from bob tick | 2027-01-01 16:29:34 EST |
 
 ## Neighbors
 
