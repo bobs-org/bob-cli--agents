@@ -29,7 +29,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|
 | [bob-cli-1bq.1.1](../agents/bbugyi200.apollo.bob-cli-1bq.1.1/README.md) | bob-cli-1bq.1 hood | completed |
 | [bob-cli-1bq.1.11](../agents/bbugyi200.apollo.bob-cli-1bq.1.11/README.md) | bob-cli-1bq.1 hood | waiting |
-| [bob-cli-1bq.1.12](../agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md) | bob-cli-1bq.1 hood | waiting |
+| [bob-cli-1bq.1.12](../agents/bbugyi200.apollo.bob-cli-1bq.1.12/README.md) | bob-cli-1bq.1 hood | completed |
 | [bob-cli-1bq.1.13](../agents/bbugyi200.apollo.bob-cli-1bq.1.13/README.md) | bob-cli-1bq.1 hood | waiting |
 | [bob-cli-1bq.1.14](../agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md) | bob-cli-1bq.1 hood | waiting |
 | [bob-cli-1bq.1.15](../agents/bbugyi200.apollo.bob-cli-1bq.1.15/README.md) | bob-cli-1bq.1 hood | waiting |
@@ -38,7 +38,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-1bq.1.4](bbugyi200.apollo.bob-cli-1bq.1.4.md) (session · 3) | bob-cli-1bq.1 hood | completed 3 |
 | [bob-cli-1bq.1.5](../agents/bbugyi200.apollo.bob-cli-1bq.1.5/README.md) | bob-cli-1bq.1 hood | completed |
 | [bob-cli-1bq.1.6](../agents/bbugyi200.apollo.bob-cli-1bq.1.6/README.md) | bob-cli-1bq.1 hood | completed |
-| [bob-cli-1bq.1.7](../agents/bbugyi200.apollo.bob-cli-1bq.1.7/README.md) | bob-cli-1bq.1 hood | waiting |
+| [bob-cli-1bq.1.7](../agents/bbugyi200.apollo.bob-cli-1bq.1.7/README.md) | bob-cli-1bq.1 hood | completed |
 | [bob-cli-1bq.1.8](../agents/bbugyi200.apollo.bob-cli-1bq.1.8/README.md) | bob-cli-1bq.1 hood | waiting |
 | [bob-cli-1bq.1.9](../agents/bbugyi200.apollo.bob-cli-1bq.1.9/README.md) | bob-cli-1bq.1 hood | completed |
 | [bob-cli-1bq.1.land](../agents/bbugyi200.apollo.bob-cli-1bq.1.land/README.md) | bob-cli-1bq.1 hood | waiting |
