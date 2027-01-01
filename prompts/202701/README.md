@@ -1,0 +1,5 @@
+# Prompt archive: 202701
+
+| Prompt | Title | Plan | Agent | Artifacts |
+| --- | --- | --- | --- | ---: |
+| [idea_notes_mover.md](idea_notes_mover.md) | Can you complete the work for bead bob-cli-1bq.1.10? The bead is already reserved for | [202701/idea_notes_mover.md](https://github.com/bobs-org/bob-cli--plans/blob/main/202701/idea_notes_mover.md) | [bbugyi200.apollo.bob-cli-1bq.1.10--plan](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.10.md) | 0 |
