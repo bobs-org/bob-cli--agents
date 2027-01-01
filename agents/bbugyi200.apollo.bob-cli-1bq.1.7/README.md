@@ -13,11 +13,17 @@
 - Model: opus
 - Provider: claude
 - Timing: 20261231132719
-- Commits: 0
+- Commits: [1](#commits)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`65532f7`](https://github.com/bobs-org/bob-cli/commit/65532f75fea41f4b9cd6b796983d7bc0dc0aa36f) | feat(projects): cancel, reopen, and count parked tasks with their project | 2027-01-01 09:20:53 EST |
 
 ## Neighbors
 
