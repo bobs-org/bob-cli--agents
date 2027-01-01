@@ -12,10 +12,29 @@
 - Provider: codex
 - Timing: 2027-01-01T22:33:47.336357+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202701/starts\_after\_machine\_choice\_\_cdx.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20270101173321/starts\_after\_machine\_choice\_\_cdx-9d1fac41574… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202701/starts_after_machine_choice__cdx.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20270101173321/starts_after_machine_choice__cdx-9d1fac41574e.md
+  ref: file:explicit:747488e0f1e19ed8e7475758
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_14/sase/repos/research/202701/starts_after_machine_choice__cdx.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
@@ -23,7 +42,7 @@
 |---|---|---|
 | [bob-cli-1by.cld](../bbugyi200.apollo.bob-cli-1by.cld/README.md) | bob-cli-1by hood | completed |
 | [bob-cli-1by.final](../bbugyi200.apollo.bob-cli-1by.final/README.md) | bob-cli-1by hood | waiting |
-| [bob-cli-1by.gem](../bbugyi200.apollo.bob-cli-1by.gem/README.md) | bob-cli-1by hood | active |
+| [bob-cli-1by.gem](../bbugyi200.apollo.bob-cli-1by.gem/README.md) | bob-cli-1by hood | completed |
 | [bob-cli-1by.grk](../bbugyi200.apollo.bob-cli-1by.grk/README.md) | bob-cli-1by hood | completed |
 | [bob-cli-1by.image](../bbugyi200.apollo.bob-cli-1by.image/README.md) | bob-cli-1by hood | waiting |
 | [bob-cli-1by.linker](../bbugyi200.apollo.bob-cli-1by.linker/README.md) | bob-cli-1by hood | waiting |
