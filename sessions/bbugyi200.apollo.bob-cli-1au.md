@@ -13,7 +13,7 @@ flowchart TD
   n0 --> n1
   n2["bob-cli-1au--gate [completed]"]
   n0 --> n2
-  n3["bob-cli-1au--plan [active]"]
+  n3["bob-cli-1au--plan [dismissed]"]
   n0 --> n3
 ```
 
@@ -24,7 +24,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-mon"></a>mon | bob-cli-1au--mon | completed | gpt-6.3-astra / codex | 2026-12-30T02:56:09.455020+00:00 → 2026-12-30T03:01:50.787586+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-1au--mon/chat.md) |
 | <a id="member-review"></a>review | bob-cli-1au--review | completed | gpt-6.3-astra / codex | 2026-12-30T02:44:40.420209+00:00 → 2026-12-30T02:53:26.667195+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-1au--review/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-1au--gate | completed | gpt-6.3-astra / codex | 2026-12-30T02:55:17.895651+00:00 → 2026-12-30T02:56:24.432051+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-1au--gate/chat.md) |
-| <a id="member-plan"></a>plan | bob-cli-1au--plan | active | opus / claude | 2026-12-30T02:29:44.797744+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-1au--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-1au--plan/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-1au--plan | dismissed | opus / claude | 2026-12-29T21:29:44.797744 → 2026-12-29T21:53:27.115452 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-1au--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-1au--plan/chat.md) |
 
 ## Variables
 
@@ -58,4 +58,4 @@ Values are truncated for display; see each member's agent meta.json for the full
 |---|---|---|
 | [bob-cli-1au.1.1](../agents/bbugyi200.apollo.bob-cli-1au.1.1/README.md) | descendant | completed |
 | [bob-cli-1au.1.2](bbugyi200.apollo.bob-cli-1au.1.2.md) (session · 9) | descendant | completed 7, failed 2 |
-| [bob-cli-1au.1.land](bbugyi200.apollo.bob-cli-1au.1.land.md) (session · 5) | descendant | active 1, completed 4 |
+| [bob-cli-1au.1.land](bbugyi200.apollo.bob-cli-1au.1.land.md) (session · 5) | descendant | completed 4, dismissed 1 |

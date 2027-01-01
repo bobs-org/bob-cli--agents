@@ -22,13 +22,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`18778a7`](https://github.com/bobs-org/bob-cli/commit/18778a709e5e5302ff134d30138d1001eee62411) | feat(capture): split the item at the caret from a bulk draft | 2026-12-30 11:33:40 EST |
+| — | `18778a7` | feat(capture): split the item at the caret from a bulk draft | 2026-12-30 11:33:40 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-1ar](../bbugyi200.apollo.bob-cli-1ar/README.md) | ancestor | active |
+| [bob-cli-1ar](../bbugyi200.apollo.bob-cli-1ar/README.md) | ancestor | dismissed |
 | [bob-cli-1ar.1.2](../../sessions/bbugyi200.apollo.bob-cli-1ar.1.2.md) (session · 7) | bob-cli-1ar.1 hood | completed 6, failed 1 |
 | [bob-cli-1ar.1.3](../../sessions/bbugyi200.apollo.bob-cli-1ar.1.3.md) (session · 5) | bob-cli-1ar.1 hood | completed 5 |
 | [bob-cli-1ar.1.4](../../sessions/bbugyi200.apollo.bob-cli-1ar.1.4.md) (session · 21) | bob-cli-1ar.1 hood | completed 14, failed 7 |

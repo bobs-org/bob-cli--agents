@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`10762f2`](https://github.com/bobs-org/bob-cli/commit/10762f23f178e3b6a1fd122ceb312261f51c44ea) | docs(capture): record one-item Ctrl-G Return split decision and guide | 2026-12-31 06:28:41 EST |
+| — | `10762f2` | docs(capture): record one-item Ctrl-G Return split decision and guide | 2026-12-31 06:28:41 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-1ar](../bbugyi200.apollo.bob-cli-1ar/README.md) | ancestor | active |
+| [bob-cli-1ar](../bbugyi200.apollo.bob-cli-1ar/README.md) | ancestor | dismissed |
 | [bob-cli-1ar.1.1](../bbugyi200.apollo.bob-cli-1ar.1.1/README.md) | bob-cli-1ar.1 hood | completed |
 | [bob-cli-1ar.1.2](../../sessions/bbugyi200.apollo.bob-cli-1ar.1.2.md) (session · 7) | bob-cli-1ar.1 hood | completed 6, failed 1 |
 | [bob-cli-1ar.1.3](../../sessions/bbugyi200.apollo.bob-cli-1ar.1.3.md) (session · 5) | bob-cli-1ar.1 hood | completed 5 |

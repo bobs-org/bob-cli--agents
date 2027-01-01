@@ -21,7 +21,7 @@ flowchart TD
   n0 --> n5
   n6["bob-cli-1am--mon-0 [completed]"]
   n0 --> n6
-  n7["bob-cli-1am--2 [active]"]
+  n7["bob-cli-1am--2 [completed]"]
   n0 --> n7
 ```
 
@@ -36,13 +36,13 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-1"></a>1 | bob-cli-1am--1 | completed | gemini-4-neon-xhigh / agy | 2026-12-29T23:50:45.302419+00:00 → 2026-12-29T23:55:38.362384+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-1am--1/README.md#commits) | [Prompt](../agents/bbugyi200.apollo.bob-cli-1am--1/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-1am--1/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-1am--mon | completed | gemini-4-neon-xhigh / agy | 2026-12-29T23:02:52.732575+00:00 → 2026-12-29T23:50:10.160877+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-1am--mon/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | bob-cli-1am--mon-0 | completed | gemini-4-neon-xhigh / agy | 2026-12-29T23:52:47.694034+00:00 → 2026-12-29T23:57:27.233833+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-1am--mon-0/chat.md) |
-| <a id="member-2"></a>2 | bob-cli-1am--2 | active | gemini-4-neon-xhigh / agy | 20261229185626 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-1am--2/prompt.md) | — |
+| <a id="member-2"></a>2 | bob-cli-1am--2 | completed | gemini-4-neon-xhigh / agy | 20261229185626 → 2026-12-30T00:12:32.341463+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-1am--2/prompt.md) | — |
 
 ## Commits
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 1 | bob-cli | [`0965716`](https://github.com/bobs-org/bob-cli/commit/096571663a4bded1dbed71c598746e15ff779e5e) | feat(ref): apply report\_task\_relation to question tasks | 2026-12-29 18:53:35 EST |
+| 1 | — | `0965716` | feat(ref): apply report\_task\_relation to question tasks | 2026-12-29 18:53:35 EST |
 
 ## Variables
 

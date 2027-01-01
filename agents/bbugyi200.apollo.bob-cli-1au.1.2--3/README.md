@@ -24,7 +24,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`fbafb59`](https://github.com/bobs-org/bob-cli/commit/fbafb59a5e267d07d33c52a54fdd09c5a2fd8f05) | docs(capture): record how the Mac Duplicate card copies a task | 2026-12-30 23:36:43 EST |
+| — | `fbafb59` | docs(capture): record how the Mac Duplicate card copies a task | 2026-12-30 23:36:43 EST |
 
 ## Variables
 
@@ -67,7 +67,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-1au](../../sessions/bbugyi200.apollo.bob-cli-1au.md) (session · 4) | ancestor | active 1, completed 3 |
+| [bob-cli-1au](../../sessions/bbugyi200.apollo.bob-cli-1au.md) (session · 4) | ancestor | completed 3, dismissed 1 |
 | [bob-cli-1au.1.1](../bbugyi200.apollo.bob-cli-1au.1.1/README.md) | bob-cli-1au.1 hood | completed |
-| [bob-cli-1au.1.land](../../sessions/bbugyi200.apollo.bob-cli-1au.1.land.md) (session · 5) | bob-cli-1au.1 hood | active 1, completed 4 |
+| [bob-cli-1au.1.land](../../sessions/bbugyi200.apollo.bob-cli-1au.1.land.md) (session · 5) | bob-cli-1au.1 hood | completed 4, dismissed 1 |
 | [bob-cli-1au.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1au/README.md) | ancestor hood | — |

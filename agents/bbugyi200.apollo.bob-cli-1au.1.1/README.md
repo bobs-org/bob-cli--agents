@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`13d76bf`](https://github.com/bobs-org/bob-cli/commit/13d76bf76085fec8cefc450ec59fac566774d66a) | feat(capture): copy a saved task into the draft being typed | 2026-12-30 17:25:54 EST |
+| — | `13d76bf` | feat(capture): copy a saved task into the draft being typed | 2026-12-30 17:25:54 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-1au](../../sessions/bbugyi200.apollo.bob-cli-1au.md) (session · 4) | ancestor | active 1, completed 3 |
+| [bob-cli-1au](../../sessions/bbugyi200.apollo.bob-cli-1au.md) (session · 4) | ancestor | completed 3, dismissed 1 |
 | [bob-cli-1au.1.2](../../sessions/bbugyi200.apollo.bob-cli-1au.1.2.md) (session · 9) | bob-cli-1au.1 hood | completed 7, failed 2 |
-| [bob-cli-1au.1.land](../../sessions/bbugyi200.apollo.bob-cli-1au.1.land.md) (session · 5) | bob-cli-1au.1 hood | active 1, completed 4 |
+| [bob-cli-1au.1.land](../../sessions/bbugyi200.apollo.bob-cli-1au.1.land.md) (session · 5) | bob-cli-1au.1 hood | completed 4, dismissed 1 |
 | [bob-cli-1au.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1au/README.md) | ancestor hood | — |

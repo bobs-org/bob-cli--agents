@@ -33,13 +33,13 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 1 | bob-cli | [`c5d320e`](https://github.com/bobs-org/bob-cli/commit/c5d320e357c8a8695291f45123da7e30f49bdd8d) | fix(capture-split): refuse reordering #agent tasks across Pomodoro changes | 2026-12-31 09:54:43 EST |
+| 1 | — | `c5d320e` | fix(capture-split): refuse reordering #agent tasks across Pomodoro changes | 2026-12-31 09:54:43 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-1ar](../agents/bbugyi200.apollo.bob-cli-1ar/README.md) | ancestor | active |
+| [bob-cli-1ar](../agents/bbugyi200.apollo.bob-cli-1ar/README.md) | ancestor | dismissed |
 | [bob-cli-1ar.1.1](../agents/bbugyi200.apollo.bob-cli-1ar.1.1/README.md) | bob-cli-1ar.1 hood | completed |
 | [bob-cli-1ar.1.2](bbugyi200.apollo.bob-cli-1ar.1.2.md) (session · 7) | bob-cli-1ar.1 hood | completed 6, failed 1 |
 | [bob-cli-1ar.1.3](bbugyi200.apollo.bob-cli-1ar.1.3.md) (session · 5) | bob-cli-1ar.1 hood | completed 5 |

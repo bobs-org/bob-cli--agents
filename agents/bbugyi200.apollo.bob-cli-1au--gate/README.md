@@ -24,4 +24,4 @@
 |---|---|---|
 | [bob-cli-1au.1.1](../bbugyi200.apollo.bob-cli-1au.1.1/README.md) | descendant | completed |
 | [bob-cli-1au.1.2](../../sessions/bbugyi200.apollo.bob-cli-1au.1.2.md) (session · 9) | descendant | completed 7, failed 2 |
-| [bob-cli-1au.1.land](../../sessions/bbugyi200.apollo.bob-cli-1au.1.land.md) (session · 5) | descendant | active 1, completed 4 |
+| [bob-cli-1au.1.land](../../sessions/bbugyi200.apollo.bob-cli-1au.1.land.md) (session · 5) | descendant | completed 4, dismissed 1 |
