@@ -13,11 +13,17 @@
 - Model: opus
 - Provider: claude
 - Timing: 20261231132725
-- Commits: 0
+- Commits: [1](#commits)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`4ae435d`](https://github.com/bobs-org/bob-cli/commit/4ae435d3085f506a02ed91249aa19036af4d161f) | feat(idea-notes): report the idea note as a settings row | 2027-01-01 18:38:34 EST |
 
 ## Neighbors
 
