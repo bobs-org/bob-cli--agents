@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-1bq](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1bq/README.md) / bob-cli-1bq.1.6
 
-**Global name:** `bbugyi200.apollo.bob-cli-1bq.1.6` · **State:** waiting · **Source run:** `run-7e8aa0426e8111ff3e4cf55b18e11dfe`
+**Global name:** `bbugyi200.apollo.bob-cli-1bq.1.6` · **State:** completed · **Source run:** `run-7e8aa0426e8111ff3e4cf55b18e11dfe`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-1bq
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-1bq.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1bq/bob-cli-1bq.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261231132718
-- Commits: 0
+- Timing: 2027-01-01T08:27:15.553385+00:00 → 2027-01-01T09:35:44.983912+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`d94f274`](https://github.com/bobs-org/bob-cli/commit/d94f274551a8cd8ed83b0d90bb3d2b87d6092174) | docs(idea-notes): say how the plugins treat an idea note | 2027-01-01 04:34:06 EST |
 
 ## Neighbors
 
