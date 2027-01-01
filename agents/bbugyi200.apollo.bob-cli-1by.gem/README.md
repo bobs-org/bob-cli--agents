@@ -12,10 +12,29 @@
 - Provider: agy
 - Timing: 2027-01-01T22:34:02.971024+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202701/starts\_after\_auto\_launch\_and\_deferred\_sase\_auto\_\_gem.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20270101173324/starts\_after\_auto\_launch… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202701/starts_after_auto_launch_and_deferred_sase_auto__gem.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20270101173324/starts_after_auto_launch_and_deferred_sase_auto__gem-24996cbfeacd.md
+  ref: file:explicit:5bb8eb43eb2cf91c281cddd7
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_20/sase/repos/research/202701/starts_after_auto_launch_and_deferred_sase_auto__gem.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
