@@ -22,13 +22,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`7e1173a`](https://github.com/bobs-org/bob-cli/commit/7e1173acd9e669513fc2a556c70e0c42e8b247cb) | feat(capture): show agent marks on task picker and similar-task rows | 2026-12-30 12:20:39 EST |
+| — | `7e1173a` | feat(capture): show agent marks on task picker and similar-task rows | 2026-12-30 12:20:39 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-1ax](../bbugyi200.apollo.bob-cli-1ax/README.md) | ancestor | active |
+| [bob-cli-1ax](../bbugyi200.apollo.bob-cli-1ax/README.md) | ancestor | dismissed |
 | [bob-cli-1ax.1.1](../bbugyi200.apollo.bob-cli-1ax.1.1/README.md) | bob-cli-1ax.1 hood | completed |
 | [bob-cli-1ax.1.2](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.2.md) (session · 5) | bob-cli-1ax.1 hood | completed 4, failed 1 |
 | [bob-cli-1ax.1.4](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.4.md) (session · 7) | bob-cli-1ax.1 hood | completed 6, failed 1 |

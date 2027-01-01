@@ -23,7 +23,7 @@
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-1ax](../bbugyi200.apollo.bob-cli-1ax/README.md) | ancestor | active |
+| [bob-cli-1ax](../bbugyi200.apollo.bob-cli-1ax/README.md) | ancestor | dismissed |
 | [bob-cli-1ax.1.1](../bbugyi200.apollo.bob-cli-1ax.1.1/README.md) | bob-cli-1ax.1 hood | completed |
 | [bob-cli-1ax.1.2](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.2.md) (session · 5) | bob-cli-1ax.1 hood | completed 4, failed 1 |
 | [bob-cli-1ax.1.4](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.4.md) (session · 7) | bob-cli-1ax.1 hood | completed 6, failed 1 |

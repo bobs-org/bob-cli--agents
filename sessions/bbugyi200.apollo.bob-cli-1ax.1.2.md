@@ -33,13 +33,13 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 2 | bob-cli | [`525aa8a`](https://github.com/bobs-org/bob-cli/commit/525aa8ab516fdfa1c6131a202cd9ca0c19d78c8e) | feat(capture): add task marks to capture previews | 2026-12-30 15:29:09 EST |
+| 2 | — | `525aa8a` | feat(capture): add task marks to capture previews | 2026-12-30 15:29:09 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-1ax](../agents/bbugyi200.apollo.bob-cli-1ax/README.md) | ancestor | active |
+| [bob-cli-1ax](../agents/bbugyi200.apollo.bob-cli-1ax/README.md) | ancestor | dismissed |
 | [bob-cli-1ax.1.1](../agents/bbugyi200.apollo.bob-cli-1ax.1.1/README.md) | bob-cli-1ax.1 hood | completed |
 | [bob-cli-1ax.1.3](bbugyi200.apollo.bob-cli-1ax.1.3.md) (session · 9) | bob-cli-1ax.1 hood | completed 4, failed 4, waiting 1 |
 | [bob-cli-1ax.1.3](../agents/bbugyi200.apollo.bob-cli-1ax.1.3/README.md) | bob-cli-1ax.1 hood | completed |

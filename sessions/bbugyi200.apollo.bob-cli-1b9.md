@@ -11,7 +11,7 @@ flowchart TD
   n0["bob-cli-1b9--plan [completed]"]
   n1["bob-cli-1b9--mon-0 [completed]"]
   n0 --> n1
-  n2["bob-cli-1b9--mon-1 [active]"]
+  n2["bob-cli-1b9--mon-1 [completed]"]
   n0 --> n2
   n3["bob-cli-1b9--gate [completed]"]
   n0 --> n3
@@ -31,7 +31,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 |---|---|---|---|---|---:|---|---|
 | <a id="member-plan"></a>plan | bob-cli-1b9--plan | completed | opus / claude | 2026-12-31T01:12:20.168178+00:00 → 2026-12-31T01:22:45.235474+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-1b9--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-1b9--plan/chat.md) |
 | <a id="member-mon-0"></a>mon-0 | bob-cli-1b9--mon-0 | completed | gemini-4-neon-xhigh / agy | 2026-12-31T03:22:36.883015+00:00 → 2026-12-31T04:08:54.247660+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-1b9--mon-0/chat.md) |
-| <a id="member-mon-1"></a>mon-1 | bob-cli-1b9--mon-1 | active | gemini-4-neon-xhigh / agy | 2026-12-31T04:12:27.896264+00:00 | 0 | — | — |
+| <a id="member-mon-1"></a>mon-1 | bob-cli-1b9--mon-1 | completed | gemini-4-neon-xhigh / agy | 2026-12-31T04:12:27.896264+00:00 → 2026-12-31T05:15:23.352588+00:00 | 0 | — | — |
 | <a id="member-gate"></a>gate | bob-cli-1b9--gate | completed | opus / claude | 2026-12-31T01:28:04.104118+00:00 → 2026-12-31T01:29:50.305011+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-1b9--gate/chat.md) |
 | <a id="member-code"></a>code | bob-cli-1b9--code | completed | gemini-4-neon-xhigh / agy | 2026-12-31T01:30:37.200734+00:00 → 2026-12-31T02:09:33.320338+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-1b9--code/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-1b9--code/chat.md) |
 | <a id="member-2"></a>2 | bob-cli-1b9--2 | completed | gemini-4-neon-xhigh / agy | 2026-12-31T04:09:32.721925+00:00 → 2026-12-31T04:14:09.735898+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-1b9--2/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-1b9--2/chat.md) |

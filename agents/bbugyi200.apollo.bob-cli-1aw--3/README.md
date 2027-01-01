@@ -22,4 +22,4 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`e013df2`](https://github.com/bobs-org/bob-cli/commit/e013df267b0ff8bc5c2fdcd30b4cbed289a0af43) | feat(capture): record zero-length past Pomodoros with x=name0 | 2026-12-30 18:26:57 EST |
+| — | `e013df2` | feat(capture): record zero-length past Pomodoros with x=name0 | 2026-12-30 18:26:57 EST |

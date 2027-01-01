@@ -21,7 +21,7 @@ flowchart TD
   n0 --> n5
   n6["bob-cli-1aw--2 [completed]"]
   n0 --> n6
-  n7["bob-cli-1aw--mon-3 [active]"]
+  n7["bob-cli-1aw--mon-3 [completed]"]
   n0 --> n7
   n8["bob-cli-1aw--review [completed]"]
   n0 --> n8
@@ -46,7 +46,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-mon-2"></a>mon-2 | bob-cli-1aw--mon-2 | completed | opus / claude | 2026-12-30T23:25:10.526473+00:00 → 2026-12-31T00:17:50.659647+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-1aw--mon-2/chat.md) |
 | <a id="member-1"></a>1 | bob-cli-1aw--1 | completed | opus / claude | 2026-12-30T20:49:56.539307+00:00 → 2026-12-30T21:06:45.661487+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-1aw--1/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-1aw--1/chat.md) |
 | <a id="member-2"></a>2 | bob-cli-1aw--2 | completed | opus / claude | 2026-12-30T22:04:14.111677+00:00 → 2026-12-30T22:56:40.455778+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-1aw--2/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-1aw--2/chat.md) |
-| <a id="member-mon-3"></a>mon-3 | bob-cli-1aw--mon-3 | active | opus / claude | 2026-12-31T00:22:20.264828+00:00 | 0 | — | — |
+| <a id="member-mon-3"></a>mon-3 | bob-cli-1aw--mon-3 | completed | opus / claude | 2026-12-31T00:22:20.264828+00:00 → 2026-12-31T01:33:59.302757+00:00 | 0 | — | — |
 | <a id="member-review"></a>review | bob-cli-1aw--review | completed | gpt-6.3-astra / codex | 2026-12-30T14:03:15.694164+00:00 → 2026-12-30T14:15:22.828229+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-1aw--review/chat.md) |
 | <a id="member-mon-1"></a>mon-1 | bob-cli-1aw--mon-1 | completed | opus / claude | 2026-12-30T22:55:36.451737+00:00 → 2026-12-30T23:21:37.988665+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-1aw--mon-1/chat.md) |
 | <a id="member-code"></a>code | bob-cli-1aw--code | completed | opus / claude | 2026-12-30T15:20:24.561409+00:00 → 2026-12-30T20:00:02.624030+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-1aw--code/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-1aw--code/chat.md) |
@@ -57,7 +57,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 3 | bob-cli | [`e013df2`](https://github.com/bobs-org/bob-cli/commit/e013df267b0ff8bc5c2fdcd30b4cbed289a0af43) | feat(capture): record zero-length past Pomodoros with x=name0 | 2026-12-30 18:26:57 EST |
+| 3 | — | `e013df2` | feat(capture): record zero-length past Pomodoros with x=name0 | 2026-12-30 18:26:57 EST |
 
 ## Variables
 

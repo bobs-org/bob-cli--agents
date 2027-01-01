@@ -39,7 +39,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-1ax](../agents/bbugyi200.apollo.bob-cli-1ax/README.md) | ancestor | active |
+| [bob-cli-1ax](../agents/bbugyi200.apollo.bob-cli-1ax/README.md) | ancestor | dismissed |
 | [bob-cli-1ax.1.1](../agents/bbugyi200.apollo.bob-cli-1ax.1.1/README.md) | bob-cli-1ax.1 hood | completed |
 | [bob-cli-1ax.1.2](bbugyi200.apollo.bob-cli-1ax.1.2.md) (session · 5) | bob-cli-1ax.1 hood | completed 4, failed 1 |
 | [bob-cli-1ax.1.3](bbugyi200.apollo.bob-cli-1ax.1.3.md) (session · 9) | bob-cli-1ax.1 hood | completed 4, failed 4, waiting 1 |

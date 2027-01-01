@@ -19,7 +19,7 @@ flowchart TD
   n0 --> n4
   n5["bob-cli-1b7--mon [completed]"]
   n0 --> n5
-  n6["bob-cli-1b7--mon-0 [active]"]
+  n6["bob-cli-1b7--mon-0 [failed]"]
   n0 --> n6
 ```
 
@@ -33,7 +33,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | <a id="member-1"></a>1 | bob-cli-1b7--1 | completed | gemini-4-neon-xhigh / agy | 2026-12-31T02:35:38.220422+00:00 → 2026-12-31T02:40:28.441212+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-1b7--1/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-1b7--1/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-1b7--plan | completed | opus / claude | 2026-12-31T00:54:52.255120+00:00 → 2026-12-31T01:06:37.935386+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-1b7--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-1b7--plan/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-1b7--mon | completed | gemini-4-neon-xhigh / agy | 2026-12-31T01:40:54.097957+00:00 → 2026-12-31T02:35:11.679585+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-1b7--mon/chat.md) |
-| <a id="member-mon-0"></a>mon-0 | bob-cli-1b7--mon-0 | active | gemini-4-neon-xhigh / agy | 2026-12-31T02:38:37.577195+00:00 | 0 | — | — |
+| <a id="member-mon-0"></a>mon-0 | bob-cli-1b7--mon-0 | failed | gemini-4-neon-xhigh / agy | 2026-12-31T02:38:37.577195+00:00 → 2026-12-31T03:53:42.541258+00:00 | 0 | — | — |
 
 ## Variables
 

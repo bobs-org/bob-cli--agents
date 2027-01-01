@@ -23,13 +23,13 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`c7e9051`](https://github.com/bobs-org/bob-cli/commit/c7e905110f46af2058e2d5504382f0ed25ad60f6) | feat(capture): send Obsidian's task marks with the agenda | 2026-12-30 01:23:18 EST |
+| — | `c7e9051` | feat(capture): send Obsidian's task marks with the agenda | 2026-12-30 01:23:18 EST |
 
 ## Neighbors
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-1ax](../bbugyi200.apollo.bob-cli-1ax/README.md) | ancestor | active |
+| [bob-cli-1ax](../bbugyi200.apollo.bob-cli-1ax/README.md) | ancestor | dismissed |
 | [bob-cli-1ax.1.2](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.2.md) (session · 5) | bob-cli-1ax.1 hood | completed 4, failed 1 |
 | [bob-cli-1ax.1.3](../../sessions/bbugyi200.apollo.bob-cli-1ax.1.3.md) (session · 9) | bob-cli-1ax.1 hood | completed 4, failed 4, waiting 1 |
 | [bob-cli-1ax.1.3](../bbugyi200.apollo.bob-cli-1ax.1.3/README.md) | bob-cli-1ax.1 hood | completed |
