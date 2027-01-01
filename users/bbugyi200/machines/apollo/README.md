@@ -313,11 +313,11 @@
 | [bob-cli-1ar](hoods/bob-cli-1ar/README.md) | 41 | 4 | completed 32, dismissed 1, failed 8 |
 | [bob-cli-1au](hoods/bob-cli-1au/README.md) | 19 | 3 | completed 15, dismissed 2, failed 2 |
 | [bob-cli-1av](hoods/bob-cli-1av/README.md) | 10 | 1 | completed 8, failed 2 |
-| [bob-cli-1aw](hoods/bob-cli-1aw/README.md) | 13 | 1 | active 1, completed 10, failed 2 |
-| [bob-cli-1ax](hoods/bob-cli-1ax/README.md) | 60 | 8 | active 1, completed 46, failed 12, waiting 1 |
+| [bob-cli-1aw](hoods/bob-cli-1aw/README.md) | 13 | 1 | completed 11, failed 2 |
+| [bob-cli-1ax](hoods/bob-cli-1ax/README.md) | 60 | 8 | completed 46, dismissed 1, failed 12, waiting 1 |
 | [bob-cli-1b6](hoods/bob-cli-1b6/README.md) | 1 | 0 | completed 1 |
-| [bob-cli-1b7](hoods/bob-cli-1b7/README.md) | 7 | 1 | active 1, completed 6 |
-| [bob-cli-1b9](hoods/bob-cli-1b9/README.md) | 8 | 1 | active 1, completed 6, failed 1 |
+| [bob-cli-1b7](hoods/bob-cli-1b7/README.md) | 7 | 1 | completed 6, failed 1 |
+| [bob-cli-1b9](hoods/bob-cli-1b9/README.md) | 8 | 1 | completed 7, failed 1 |
 | [bob-cli-1bp](hoods/bob-cli-1bp/README.md) | 6 | 1 | completed 6 |
 | [bob-cli-1bq](hoods/bob-cli-1bq/README.md) | 30 | 3 | completed 25, waiting 5 |
 | [bob-cli-1br](hoods/bob-cli-1br/README.md) | 8 | 1 | active 1, completed 7 |
