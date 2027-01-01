@@ -22,7 +22,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`02d04ed`](https://github.com/bobs-org/bob-cli/commit/02d04edd4daab24cb1300656f6c952ce00a1f1e5) | fix(templates): add a template with a named row more than once | 2026-12-28 15:34:17 EST |
+| — | `02d04ed` | fix(templates): add a template with a named row more than once | 2026-12-28 15:34:17 EST |
 
 ## Neighbors
 

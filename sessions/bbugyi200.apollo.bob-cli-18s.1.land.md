@@ -9,7 +9,7 @@ Owner: `bbugyi200.apollo` · Hood: `bob-cli-18s` · Members: 8 · Bead: [bob-cli
 ```mermaid
 flowchart TD
   n0["bob-cli-18s.1.land--mon-0 [completed]"]
-  n1["bob-cli-18s.1.land--mon-1 [active]"]
+  n1["bob-cli-18s.1.land--mon-1 [dismissed]"]
   n0 --> n1
   n2["bob-cli-18s.1.land--2 [completed]"]
   n0 --> n2
@@ -30,7 +30,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
 | <a id="member-mon-0"></a>mon-0 | bob-cli-18s.1.land--mon-0 | completed | opus / claude | 2026-12-28T18:32:34.147518+00:00 → 2026-12-28T19:28:07.311200+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-18s.1.land--mon-0/chat.md) |
-| <a id="member-mon-1"></a>mon-1 | bob-cli-18s.1.land--mon-1 | active | opus / claude | 2026-12-28T20:32:33.508286+00:00 | 0 | — | — |
+| <a id="member-mon-1"></a>mon-1 | bob-cli-18s.1.land--mon-1 | dismissed | opus / claude | 2026-12-28T15:32:33.508286 → 2026-12-28T16:34:15.195201 | 0 | — | — |
 | <a id="member-2"></a>2 | bob-cli-18s.1.land--2 | completed | opus / claude | 2026-12-28T19:28:48.079263+00:00 → 2026-12-28T20:38:11.416721+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-18s.1.land--2/README.md#commits) | [Prompt](../agents/bbugyi200.apollo.bob-cli-18s.1.land--2/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-18s.1.land--2/chat.md) |
 | <a id="member-mon"></a>mon | bob-cli-18s.1.land--mon | failed | opus / claude | 2026-12-28T17:54:11.603135+00:00 → 2026-12-28T18:24:17.483698+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-18s.1.land--mon/chat.md) |
 | <a id="member-plan"></a>plan | bob-cli-18s.1.land--plan | completed | opus / claude | 2026-12-28T14:50:53.944922+00:00 → 2026-12-28T17:55:32.834537+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-18s.1.land--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-18s.1.land--plan/chat.md) |
@@ -42,7 +42,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Repo | Commit | Subject | Committed |
 |---|---|---|---|---|
-| 2 | bob-cli | [`02d04ed`](https://github.com/bobs-org/bob-cli/commit/02d04edd4daab24cb1300656f6c952ce00a1f1e5) | fix(templates): add a template with a named row more than once | 2026-12-28 15:34:17 EST |
+| 2 | — | `02d04ed` | fix(templates): add a template with a named row more than once | 2026-12-28 15:34:17 EST |
 
 ## Neighbors
 

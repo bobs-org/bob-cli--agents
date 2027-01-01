@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`98ba6d5`](https://github.com/bobs-org/bob-cli/commit/98ba6d52bc9b03077de2211359ae2bb1723f9720) | feat(templates): add bob templates add | 2026-12-27 14:18:10 EST |
+| — | `98ba6d5` | feat(templates): add bob templates add | 2026-12-27 14:18:10 EST |
 
 ## Neighbors
 
@@ -36,5 +36,5 @@
 | [bob-cli-18s.1.6](../bbugyi200.apollo.bob-cli-18s.1.6/README.md) | bob-cli-18s.1 hood | completed |
 | [bob-cli-18s.1.7](../bbugyi200.apollo.bob-cli-18s.1.7/README.md) | bob-cli-18s.1 hood | completed |
 | [bob-cli-18s.1.8](../../sessions/bbugyi200.apollo.bob-cli-18s.1.8.md) (session · 13) | bob-cli-18s.1 hood | completed 13 |
-| [bob-cli-18s.1.land](../../sessions/bbugyi200.apollo.bob-cli-18s.1.land.md) (session · 8) | bob-cli-18s.1 hood | active 1, completed 6, failed 1 |
+| [bob-cli-18s.1.land](../../sessions/bbugyi200.apollo.bob-cli-18s.1.land.md) (session · 8) | bob-cli-18s.1 hood | completed 6, dismissed 1, failed 1 |
 | [bob-cli-18s.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-18s/README.md) | ancestor hood | — |

@@ -40,5 +40,5 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-18s.1.6](../agents/bbugyi200.apollo.bob-cli-18s.1.6/README.md) | bob-cli-18s.1 hood | completed |
 | [bob-cli-18s.1.7](../agents/bbugyi200.apollo.bob-cli-18s.1.7/README.md) | bob-cli-18s.1 hood | completed |
 | [bob-cli-18s.1.8](bbugyi200.apollo.bob-cli-18s.1.8.md) (session · 13) | bob-cli-18s.1 hood | completed 13 |
-| [bob-cli-18s.1.land](bbugyi200.apollo.bob-cli-18s.1.land.md) (session · 8) | bob-cli-18s.1 hood | active 1, completed 6, failed 1 |
+| [bob-cli-18s.1.land](bbugyi200.apollo.bob-cli-18s.1.land.md) (session · 8) | bob-cli-18s.1 hood | completed 6, dismissed 1, failed 1 |
 | [bob-cli-18s.](../users/bbugyi200/machines/apollo/hoods/bob-cli-18s/README.md) | ancestor hood | — |

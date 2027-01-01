@@ -23,7 +23,7 @@
 
 | Repo | Commit | Subject | Committed |
 |---|---|---|---|
-| bob-cli | [`b74eb45`](https://github.com/bobs-org/bob-cli/commit/b74eb4582db703caee354774202bcac91f437508) | feat(templates): say which tasks of a template start an agent | 2026-12-27 17:32:43 EST |
+| — | `b74eb45` | feat(templates): say which tasks of a template start an agent | 2026-12-27 17:32:43 EST |
 
 ## Neighbors
 
@@ -36,5 +36,5 @@
 | [bob-cli-18s.1.6](../bbugyi200.apollo.bob-cli-18s.1.6/README.md) | bob-cli-18s.1 hood | completed |
 | [bob-cli-18s.1.7](../bbugyi200.apollo.bob-cli-18s.1.7/README.md) | bob-cli-18s.1 hood | completed |
 | [bob-cli-18s.1.8](../../sessions/bbugyi200.apollo.bob-cli-18s.1.8.md) (session · 13) | bob-cli-18s.1 hood | completed 13 |
-| [bob-cli-18s.1.land](../../sessions/bbugyi200.apollo.bob-cli-18s.1.land.md) (session · 8) | bob-cli-18s.1 hood | active 1, completed 6, failed 1 |
+| [bob-cli-18s.1.land](../../sessions/bbugyi200.apollo.bob-cli-18s.1.land.md) (session · 8) | bob-cli-18s.1 hood | completed 6, dismissed 1, failed 1 |
 | [bob-cli-18s.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-18s/README.md) | ancestor hood | — |
