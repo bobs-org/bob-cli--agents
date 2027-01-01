@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-1by](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1by/README.md) / bob-cli-1by.final
 
-**Global name:** `bbugyi200.apollo.bob-cli-1by.final` · **State:** waiting · **Source run:** `run-2162be1f10ee9441c132f9c9aa0bbdd4`
+**Global name:** `bbugyi200.apollo.bob-cli-1by.final` · **State:** completed · **Source run:** `run-2162be1f10ee9441c132f9c9aa0bbdd4`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-1by
 
@@ -10,12 +10,31 @@
 
 - Model: opus
 - Provider: claude
-- Timing: 20270101173325
+- Timing: 2027-01-01T22:53:36.792282+00:00 → 2027-01-01T23:17:28.769748+00:00
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: markdown, label: research:202701/starts\_after\_deferred\_machine\_pick/starts\_after\_deferred\_machine\_pick\_\_final.md, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20270101173325/… |
+
+#### artifacts
+
+```yaml
+- kind: markdown
+  label: research:202701/starts_after_deferred_machine_pick/starts_after_deferred_machine_pick__final.md
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20270101173325/starts_after_deferred_machine_pick__final-7ac64a29b82c.md
+  ref: file:explicit:9c52a538490a1a7ee96c793f
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_11/sase/repos/research/202701/starts_after_deferred_machine_pick/starts_after_deferred_machine_pick__final.md
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 

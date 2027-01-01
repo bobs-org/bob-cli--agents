@@ -2,11 +2,11 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / bob-cli-1by
 
-**Global hood:** `bbugyi200.apollo.bob-cli-1by` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 4, waiting 4
+**Global hood:** `bbugyi200.apollo.bob-cli-1by` · **Runs:** 8 · **Sessions:** 0 · **States:** completed 5, waiting 3
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
-| [bob-cli-1by.final](../../../../../../agents/bbugyi200.apollo.bob-cli-1by.final/README.md) | waiting | opus / claude | 20270101173325 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-1by.final/prompt.md) |
+| [bob-cli-1by.final](../../../../../../agents/bbugyi200.apollo.bob-cli-1by.final/README.md) | completed | opus / claude | 2027-01-01T22:53:36.792282+00:00 → 2027-01-01T23:17:28.769748+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-1by.final/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-1by.final/chat.md) |
 | [bob-cli-1by.grk](../../../../../../agents/bbugyi200.apollo.bob-cli-1by.grk/README.md) | completed | grok-4.7 / grok | 2027-01-01T22:33:54.930967+00:00 → 2027-01-01T22:47:10.871535+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-1by.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-1by.grk/chat.md) |
 | [bob-cli-1by.gem](../../../../../../agents/bbugyi200.apollo.bob-cli-1by.gem/README.md) | completed | gemini-4-neon-xhigh / agy | 2027-01-01T22:34:02.971024+00:00 → 2027-01-01T22:50:02.421244+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-1by.gem/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-1by.gem/chat.md) |
 | [bob-cli-1by.linker](../../../../../../agents/bbugyi200.apollo.bob-cli-1by.linker/README.md) | waiting | opus / claude | 20270101173327 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-1by.linker/prompt.md) |
