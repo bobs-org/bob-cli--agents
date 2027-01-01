@@ -45,7 +45,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-1bq.1.5](../agents/bbugyi200.apollo.bob-cli-1bq.1.5/README.md) | bob-cli-1bq.1 hood | completed |
 | [bob-cli-1bq.1.6](../agents/bbugyi200.apollo.bob-cli-1bq.1.6/README.md) | bob-cli-1bq.1 hood | completed |
 | [bob-cli-1bq.1.7](../agents/bbugyi200.apollo.bob-cli-1bq.1.7/README.md) | bob-cli-1bq.1 hood | completed |
-| [bob-cli-1bq.1.8](../agents/bbugyi200.apollo.bob-cli-1bq.1.8/README.md) | bob-cli-1bq.1 hood | waiting |
+| [bob-cli-1bq.1.8](../agents/bbugyi200.apollo.bob-cli-1bq.1.8/README.md) | bob-cli-1bq.1 hood | completed |
 | [bob-cli-1bq.1.9](../agents/bbugyi200.apollo.bob-cli-1bq.1.9/README.md) | bob-cli-1bq.1 hood | completed |
 | [bob-cli-1bq.1.land](../agents/bbugyi200.apollo.bob-cli-1bq.1.land/README.md) | bob-cli-1bq.1 hood | waiting |
 | [bob-cli-1bq.](../users/bbugyi200/machines/apollo/hoods/bob-cli-1bq/README.md) | ancestor hood | — |

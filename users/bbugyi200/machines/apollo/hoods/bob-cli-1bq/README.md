@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../../../../../README.md) / [bbugyi200](../../../../README.md) / [apollo](../../README.md) / bob-cli-1bq
 
-**Global hood:** `bbugyi200.apollo.bob-cli-1bq` · **Runs:** 30 · **Sessions:** 3 · **States:** active 1, completed 22, waiting 7
+**Global hood:** `bbugyi200.apollo.bob-cli-1bq` · **Runs:** 30 · **Sessions:** 3 · **States:** active 1, completed 23, waiting 6
 
 | Agent | State | Model / provider | Timing | Commits | Files |
 |---|---|---|---|---:|---|
@@ -13,7 +13,7 @@
 | [bob-cli-1bq.1.10--plan](../../../../../../sessions/bbugyi200.apollo.bob-cli-1bq.1.10.md#member-plan) | active | opus / claude | 2027-01-01T11:38:33.800581+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.1.10--plan/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.1.10--plan/chat.md) |
 | [bob-cli-1bq.final](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.final/README.md) | completed | opus / claude | 2026-12-31T17:37:59.869698+00:00 → 2026-12-31T18:00:13.549323+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.final/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.final/chat.md) |
 | [bob-cli-1bq.1.14](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.1.14/README.md) | waiting | opus / claude | 20261231132726 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.1.14/prompt.md) |
-| [bob-cli-1bq.1.8](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.1.8/README.md) | waiting | opus / claude | 20261231132720 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.1.8/prompt.md) |
+| [bob-cli-1bq.1.8](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.1.8/README.md) | completed | opus / claude | 2027-01-01T10:19:07.702054+00:00 → 2027-01-01T16:55:43.038688+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.1.8/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.1.8/chat.md) |
 | [bob-cli-1bq.grk](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.grk/README.md) | completed | grok-4.7 / grok | 2026-12-31T17:15:33.919064+00:00 → 2026-12-31T17:30:38.714530+00:00 | 0 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.grk/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.grk/chat.md) |
 | [bob-cli-1bq.1.10--gate](../../../../../../sessions/bbugyi200.apollo.bob-cli-1bq.1.10.md#member-gate) | completed | opus / claude | 2027-01-01T11:45:41.238999+00:00 → 2027-01-01T11:45:59.328520+00:00 | 0 | [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.1.10--gate/chat.md) |
 | [bob-cli-1bq.1.3](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.1.3/README.md) | completed | opus / claude | 2027-01-01T06:48:59.796259+00:00 → 2027-01-01T10:13:25.141381+00:00 | 1 | [prompt](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.1.3/prompt.md), [chat](../../../../../../agents/bbugyi200.apollo.bob-cli-1bq.1.3/chat.md) |

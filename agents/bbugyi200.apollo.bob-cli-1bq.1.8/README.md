@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-1bq](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1bq/README.md) / bob-cli-1bq.1.8
 
-**Global name:** `bbugyi200.apollo.bob-cli-1bq.1.8` · **State:** waiting · **Source run:** `run-4f5760b88856d1a1b93590af417a4d65`
+**Global name:** `bbugyi200.apollo.bob-cli-1bq.1.8` · **State:** completed · **Source run:** `run-4f5760b88856d1a1b93590af417a4d65`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-1bq
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-1bq.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1bq/bob-cli-1bq.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20261231132720
-- Commits: 0
+- Timing: 2027-01-01T10:19:07.702054+00:00 → 2027-01-01T16:55:43.038688+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`3d9c40b`](https://github.com/bobs-org/bob-cli/commit/3d9c40b610c87f572ba3a6997dd4c1180ccecf0a) | feat(capture): list parked tasks under their owner in every picker | 2027-01-01 11:54:48 EST |
 
 ## Neighbors
 
