@@ -305,7 +305,7 @@
 | [bob-cli-19u](hoods/bob-cli-19u/README.md) | 1 | 0 | completed 1 |
 | [bob-cli-1a4](hoods/bob-cli-1a4/README.md) | 4 | 1 | completed 4 |
 | [bob-cli-1a5](hoods/bob-cli-1a5/README.md) | 6 | 1 | completed 6 |
-| [bob-cli-1ag](hoods/bob-cli-1ag/README.md) | 4 | 1 | active 1, completed 3 |
+| [bob-cli-1ag](hoods/bob-cli-1ag/README.md) | 4 | 1 | completed 4 |
 | [bob-cli-1ak](hoods/bob-cli-1ak/README.md) | 6 | 1 | completed 5, failed 1 |
 | [bob-cli-1al](hoods/bob-cli-1al/README.md) | 4 | 1 | completed 4 |
 | [bob-cli-1am](hoods/bob-cli-1am/README.md) | 8 | 1 | active 1, completed 7 |
