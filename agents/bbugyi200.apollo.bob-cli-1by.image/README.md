@@ -12,10 +12,29 @@
 - Provider: codex
 - Timing: 20270101173326
 - Commits: 0
+- Variables: [1](#variables)
 
 ## Files
 
 [Prompt](prompt.md)
+
+## Variables
+
+| Variable | Value |
+|---|---|
+| `artifacts` | \[{kind: image, label: starts\_after\_deferred\_machine\_pick\_infographic.png, path: /home/bryan/.sase/artifacts/agents/gh\_bobs-org\_\_bob-cli/20270101173326/starts\_after\_deferred\_machine\_pick\_infographic-9… |
+
+#### artifacts
+
+```yaml
+- kind: image
+  label: starts_after_deferred_machine_pick_infographic.png
+  path: /home/bryan/.sase/artifacts/agents/gh_bobs-org__bob-cli/20270101173326/starts_after_deferred_machine_pick_infographic-9f6085f9b075.png
+  ref: file:explicit:07a23f9af96992bd6839c174
+  source_path: /home/bryan/.local/state/sase/workspaces/bobs-org/bob-cli/bob-cli_11/sase/repos/research/202701/starts_after_deferred_machine_pick/starts_after_deferred_machine_pick_infographic.png
+```
+
+Values are truncated for display; see [meta.json](meta.json) for the full values.
 
 ## Neighbors
 
