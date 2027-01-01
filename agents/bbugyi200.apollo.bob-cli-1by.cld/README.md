@@ -40,7 +40,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
-| [bob-cli-1by.cdx](../bbugyi200.apollo.bob-cli-1by.cdx/README.md) | bob-cli-1by hood | active |
+| [bob-cli-1by.cdx](../bbugyi200.apollo.bob-cli-1by.cdx/README.md) | bob-cli-1by hood | completed |
 | [bob-cli-1by.final](../bbugyi200.apollo.bob-cli-1by.final/README.md) | bob-cli-1by hood | waiting |
 | [bob-cli-1by.gem](../bbugyi200.apollo.bob-cli-1by.gem/README.md) | bob-cli-1by hood | completed |
 | [bob-cli-1by.grk](../bbugyi200.apollo.bob-cli-1by.grk/README.md) | bob-cli-1by hood | completed |
