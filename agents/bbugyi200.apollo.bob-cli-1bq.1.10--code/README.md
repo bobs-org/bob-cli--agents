@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-1bq](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1bq/README.md) / [bob-cli-1bq.1.10](../../sessions/bbugyi200.apollo.bob-cli-1bq.1.10.md) / bob-cli-1bq.1.10--code
 
-**Global name:** `bbugyi200.apollo.bob-cli-1bq.1.10--code` · **State:** waiting · **Source run:** `run-c487c5d27d13dc4f1e6cb29cb7ae82d8`
+**Global name:** `bbugyi200.apollo.bob-cli-1bq.1.10--code` · **State:** completed · **Source run:** `run-c487c5d27d13dc4f1e6cb29cb7ae82d8`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-1bq
 
@@ -12,8 +12,18 @@
 - Epic: [bob-cli-1bq.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1bq/bob-cli-1bq.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20270101064606
-- Commits: 0
+- Timing: 2027-01-01T14:24:50.254040+00:00 → 2027-01-01T19:55:39.581424+00:00
+- Commits: [1](#commits)
+
+## Files
+
+[Chat](chat.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`5bdc7df`](https://github.com/bobs-org/bob-cli/commit/5bdc7df5e88ffd3d1598a3a0195562feddb88c28) | feat(idea-notes): move parked tasks with bob ideas sync, list, and check | 2027-01-01 14:54:20 EST |
 
 ## Neighbors
 

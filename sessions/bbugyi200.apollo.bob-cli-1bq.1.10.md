@@ -8,10 +8,10 @@ Owner: `bbugyi200.apollo` · Hood: `bob-cli-1bq` · Members: 3 · Bead: [bob-cli
 
 ```mermaid
 flowchart TD
-  n0["bob-cli-1bq.1.10--plan [active]"]
+  n0["bob-cli-1bq.1.10--plan [completed]"]
   n1["bob-cli-1bq.1.10--gate [completed]"]
   n0 --> n1
-  n2["bob-cli-1bq.1.10--code [waiting]"]
+  n2["bob-cli-1bq.1.10--code [completed]"]
   n0 --> n2
 ```
 
@@ -19,9 +19,15 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 
 | Role | Agent | State | Model / provider | Timing | Commits | Prompt | Chat |
 |---|---|---|---|---|---:|---|---|
-| <a id="member-plan"></a>plan | bob-cli-1bq.1.10--plan | active | opus / claude | 2027-01-01T11:38:33.800581+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-1bq.1.10--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-1bq.1.10--plan/chat.md) |
+| <a id="member-plan"></a>plan | bob-cli-1bq.1.10--plan | completed | opus / claude | 2027-01-01T11:38:33.800581+00:00 → 2027-01-01T19:55:39.581424+00:00 | 0 | [Prompt](../agents/bbugyi200.apollo.bob-cli-1bq.1.10--plan/prompt.md) | [Chat](../agents/bbugyi200.apollo.bob-cli-1bq.1.10--plan/chat.md) |
 | <a id="member-gate"></a>gate | bob-cli-1bq.1.10--gate | completed | opus / claude | 2027-01-01T11:45:41.238999+00:00 → 2027-01-01T11:45:59.328520+00:00 | 0 | — | [Chat](../agents/bbugyi200.apollo.bob-cli-1bq.1.10--gate/chat.md) |
-| <a id="member-code"></a>code | bob-cli-1bq.1.10--code | waiting | opus / claude | 20270101064606 | 0 | — | — |
+| <a id="member-code"></a>code | bob-cli-1bq.1.10--code | completed | opus / claude | 2027-01-01T14:24:50.254040+00:00 → 2027-01-01T19:55:39.581424+00:00 | [1](../agents/bbugyi200.apollo.bob-cli-1bq.1.10--code/README.md#commits) | — | [Chat](../agents/bbugyi200.apollo.bob-cli-1bq.1.10--code/chat.md) |
+
+## Commits
+
+| Role | Repo | Commit | Subject | Committed |
+|---|---|---|---|---|
+| code | bob-cli | [`5bdc7df`](https://github.com/bobs-org/bob-cli/commit/5bdc7df5e88ffd3d1598a3a0195562feddb88c28) | feat(idea-notes): move parked tasks with bob ideas sync, list, and check | 2027-01-01 14:54:20 EST |
 
 ## Neighbors
 

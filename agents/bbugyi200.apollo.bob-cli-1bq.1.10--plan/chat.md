@@ -4,6 +4,11 @@
 - **MODEL:** claude/opus
 - **AGENT:** bob-cli-1bq.1.10--plan
 
+## Linked Chats
+
+- **1. --plan** — `~/.sase/chats/202612/gh_bobs_org__bob_cli-ace_run-bob_cli_1bq_1_10__plan-261231_132722.md`
+- 2. --code — `~/.sase/chats/202612/gh_bobs_org__bob_cli-ace_run-bob_cli_1bq_1_10__code-261231_132722.md`
+
 **Plan:** /home/bryan/.sase/plans/202701/idea_notes_mover.md
 
 

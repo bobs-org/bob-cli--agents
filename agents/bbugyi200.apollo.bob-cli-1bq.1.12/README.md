@@ -30,7 +30,7 @@
 | Agent | Relation | State |
 |---|---|---|
 | [bob-cli-1bq.1.1](../bbugyi200.apollo.bob-cli-1bq.1.1/README.md) | bob-cli-1bq.1 hood | completed |
-| [bob-cli-1bq.1.10](../../sessions/bbugyi200.apollo.bob-cli-1bq.1.10.md) (session · 3) | bob-cli-1bq.1 hood | active 1, completed 1, waiting 1 |
+| [bob-cli-1bq.1.10](../../sessions/bbugyi200.apollo.bob-cli-1bq.1.10.md) (session · 3) | bob-cli-1bq.1 hood | completed 3 |
 | [bob-cli-1bq.1.11](../bbugyi200.apollo.bob-cli-1bq.1.11/README.md) | bob-cli-1bq.1 hood | waiting |
 | [bob-cli-1bq.1.13](../bbugyi200.apollo.bob-cli-1bq.1.13/README.md) | bob-cli-1bq.1 hood | waiting |
 | [bob-cli-1bq.1.14](../bbugyi200.apollo.bob-cli-1bq.1.14/README.md) | bob-cli-1bq.1 hood | waiting |
