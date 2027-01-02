@@ -1,0 +1,33 @@
+# Agent: bob-cli-1by.1.4
+
+[Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-1by](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1by/README.md) / bob-cli-1by.1.4
+
+**Global name:** `bbugyi200.apollo.bob-cli-1by.1.4` · **State:** waiting · **Source run:** `run-95f5e06f424fae5ccc01ac67e45e942b`
+
+**Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-1by
+
+## Summary
+
+- Bead: [bob-cli-1by.1.4](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1by/bob-cli-1by.1.4.md)
+- Epic: [bob-cli-1by.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1by/bob-cli-1by.1.md)
+- Model: opus
+- Provider: claude
+- Timing: 20270101185838
+- Commits: 0
+
+## Files
+
+[Prompt](prompt.md)
+
+## Neighbors
+
+| Agent | Relation | State |
+|---|---|---|
+| [bob-cli-1by.1.1](../bbugyi200.apollo.bob-cli-1by.1.1/README.md) | bob-cli-1by.1 hood | active |
+| [bob-cli-1by.1.2](../bbugyi200.apollo.bob-cli-1by.1.2/README.md) | bob-cli-1by.1 hood | waiting |
+| [bob-cli-1by.1.3](../bbugyi200.apollo.bob-cli-1by.1.3/README.md) | bob-cli-1by.1 hood | waiting |
+| [bob-cli-1by.1.5](../bbugyi200.apollo.bob-cli-1by.1.5/README.md) | bob-cli-1by.1 hood | waiting |
+| [bob-cli-1by.1.6](../bbugyi200.apollo.bob-cli-1by.1.6/README.md) | bob-cli-1by.1 hood | waiting |
+| [bob-cli-1by.1.7](../bbugyi200.apollo.bob-cli-1by.1.7/README.md) | bob-cli-1by.1 hood | waiting |
+| [bob-cli-1by.1.land](../bbugyi200.apollo.bob-cli-1by.1.land/README.md) | bob-cli-1by.1 hood | waiting |
+| [bob-cli-1by.](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1by/README.md) | ancestor hood | — |

@@ -40,10 +40,18 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 
 | Agent | Relation | State |
 |---|---|---|
+| [bob-cli-1by.1.1](../bbugyi200.apollo.bob-cli-1by.1.1/README.md) | bob-cli-1by hood | active |
+| [bob-cli-1by.1.2](../bbugyi200.apollo.bob-cli-1by.1.2/README.md) | bob-cli-1by hood | waiting |
+| [bob-cli-1by.1.3](../bbugyi200.apollo.bob-cli-1by.1.3/README.md) | bob-cli-1by hood | waiting |
+| [bob-cli-1by.1.4](../bbugyi200.apollo.bob-cli-1by.1.4/README.md) | bob-cli-1by hood | waiting |
+| [bob-cli-1by.1.5](../bbugyi200.apollo.bob-cli-1by.1.5/README.md) | bob-cli-1by hood | waiting |
+| [bob-cli-1by.1.6](../bbugyi200.apollo.bob-cli-1by.1.6/README.md) | bob-cli-1by hood | waiting |
+| [bob-cli-1by.1.7](../bbugyi200.apollo.bob-cli-1by.1.7/README.md) | bob-cli-1by hood | waiting |
+| [bob-cli-1by.1.land](../bbugyi200.apollo.bob-cli-1by.1.land/README.md) | bob-cli-1by hood | waiting |
 | [bob-cli-1by.cdx](../bbugyi200.apollo.bob-cli-1by.cdx/README.md) | bob-cli-1by hood | completed |
 | [bob-cli-1by.cld](../bbugyi200.apollo.bob-cli-1by.cld/README.md) | bob-cli-1by hood | completed |
 | [bob-cli-1by.final](../bbugyi200.apollo.bob-cli-1by.final/README.md) | bob-cli-1by hood | completed |
 | [bob-cli-1by.gem](../bbugyi200.apollo.bob-cli-1by.gem/README.md) | bob-cli-1by hood | completed |
-| [bob-cli-1by.image](../bbugyi200.apollo.bob-cli-1by.image/README.md) | bob-cli-1by hood | waiting |
-| [bob-cli-1by.linker](../bbugyi200.apollo.bob-cli-1by.linker/README.md) | bob-cli-1by hood | waiting |
-| [bob-cli-1by.plan](../bbugyi200.apollo.bob-cli-1by.plan/README.md) | bob-cli-1by hood | waiting |
+| [bob-cli-1by.image](../bbugyi200.apollo.bob-cli-1by.image/README.md) | bob-cli-1by hood | completed |
+| [bob-cli-1by.linker](../../sessions/bbugyi200.apollo.bob-cli-1by.linker.md) (session · 3) | bob-cli-1by hood | completed 3 |
+| [bob-cli-1by.plan](../../sessions/bbugyi200.apollo.bob-cli-1by.plan.md) (session · 3) | bob-cli-1by hood | completed 3 |
