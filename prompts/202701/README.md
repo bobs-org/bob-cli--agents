@@ -3,6 +3,7 @@
 | Prompt | Title | Plan | Agent | Artifacts |
 | --- | --- | --- | --- | ---: |
 | [bob-cli-1bu.md](bob-cli-1bu.md) | %model:@small #gh:gh_bobs-org__bob-cli [@plan:202701/remove_beads_closed_tally.md][1] | - | [bbugyi200.apollo.bob-cli-1bu](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bu.md) | 1 |
+| [bob-cli-1bv.md](bob-cli-1bv.md) | %model:@medium #gh:gh_bobs-org__bob-cli [@plan:202701/capture_deeper_note_bullets.md][1] | - | [bbugyi200.apollo.bob-cli-1bv](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bv.md) | 1 |
 | [bob-cli-1by.cdx.md](bob-cli-1by.cdx.md) | gh:gh_bobs-org__bob-cli %id(cdx, clan=bob-cli-1by) %m:codex/gpt-6.3-astra@xhigh | - | [bbugyi200.apollo.bob-cli-1by.cdx](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.cdx/README.md) | 0 |
 | [bob-cli-1by.cld.md](bob-cli-1by.cld.md) | gh:gh_bobs-org__bob-cli %id(cld, clan=bob-cli-1by) %m:claude/opus@xhigh | - | [bbugyi200.apollo.bob-cli-1by.cld](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.cld/README.md) | 0 |
 | [bob-cli-1by.final.md](bob-cli-1by.final.md) | gh:gh_bobs-org__bob-cli %id(final, clan=bob-cli-1by) %m:@xxlarge %wait:bob-cli-1by.cdx | - | [bbugyi200.apollo.bob-cli-1by.final](https://github.com/bobs-org/bob-cli--agents/blob/main/agents/bbugyi200.apollo.bob-cli-1by.final/README.md) | 0 |
