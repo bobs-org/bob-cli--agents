@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-8cf834b99f31fdf3dec78920197b2496"}
+{"commits":[{"committed_at":1798868134,"sha":"f55191d264bf390bc7e917dea9a3806943f50e8c","subject":"feat(agents): read `sase @auto` as a machine that is not picked yet"}],"schema_version":2,"source_run_id":"run-8cf834b99f31fdf3dec78920197b2496"}

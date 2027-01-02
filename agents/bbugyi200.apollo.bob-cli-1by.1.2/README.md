@@ -2,7 +2,7 @@
 
 [Agent Hoods](../../README.md) / [bbugyi200](../../users/bbugyi200/README.md) / [apollo](../../users/bbugyi200/machines/apollo/README.md) / [bob-cli-1by](../../users/bbugyi200/machines/apollo/hoods/bob-cli-1by/README.md) / bob-cli-1by.1.2
 
-**Global name:** `bbugyi200.apollo.bob-cli-1by.1.2` · **State:** waiting · **Source run:** `run-8cf834b99f31fdf3dec78920197b2496`
+**Global name:** `bbugyi200.apollo.bob-cli-1by.1.2` · **State:** completed · **Source run:** `run-8cf834b99f31fdf3dec78920197b2496`
 
 **Owner:** `bbugyi200.apollo` · **Project:** bob-cli · **Hood:** bob-cli-1by
 
@@ -12,12 +12,18 @@
 - Epic: [bob-cli-1by.1](https://github.com/bobs-org/bob-cli--beads/blob/main/pages/bob-cli-1by/bob-cli-1by.1.md)
 - Model: opus
 - Provider: claude
-- Timing: 20270101185835
-- Commits: 0
+- Timing: 2027-01-02T04:01:22.332863+00:00 → 2027-01-02T05:36:53.151602+00:00
+- Commits: [1](#commits)
 
 ## Files
 
-[Prompt](prompt.md)
+[Chat](chat.md) · [Prompt](prompt.md)
+
+## Commits
+
+| Repo | Commit | Subject | Committed |
+|---|---|---|---|
+| bob-cli | [`f55191d`](https://github.com/bobs-org/bob-cli/commit/f55191d264bf390bc7e917dea9a3806943f50e8c) | feat(agents): read \`sase @auto\` as a machine that is not picked yet | 2027-01-02 00:35:34 EST |
 
 ## Neighbors
 
