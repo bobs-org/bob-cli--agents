@@ -324,7 +324,7 @@
 | [bob-cli-1bu](hoods/bob-cli-1bu/README.md) | 5 | 1 | completed 5 |
 | [bob-cli-1bv](hoods/bob-cli-1bv/README.md) | 4 | 1 | completed 4 |
 | [bob-cli-1bx](hoods/bob-cli-1bx/README.md) | 15 | 1 | active 1, completed 10, failed 4 |
-| [bob-cli-1by](hoods/bob-cli-1by/README.md) | 24 | 3 | completed 20, failed 1, waiting 3 |
+| [bob-cli-1by](hoods/bob-cli-1by/README.md) | 24 | 3 | completed 21, failed 1, waiting 2 |
 | [bob-cli-1bz](hoods/bob-cli-1bz/README.md) | 7 | 1 | active 1, completed 6 |
 | [bob-cli-1e](hoods/bob-cli-1e/README.md) | 1 | 0 | completed 1 |
 | [bob-cli-1n](hoods/bob-cli-1n/README.md) | 4 | 0 | completed 4 |

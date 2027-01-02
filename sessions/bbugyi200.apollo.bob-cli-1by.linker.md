@@ -52,7 +52,7 @@ Values are truncated for display; see each member's agent meta.json for the full
 | [bob-cli-1by.1.3](../agents/bbugyi200.apollo.bob-cli-1by.1.3/README.md) | bob-cli-1by hood | completed |
 | [bob-cli-1by.1.4](../agents/bbugyi200.apollo.bob-cli-1by.1.4/README.md) | bob-cli-1by hood | completed |
 | [bob-cli-1by.1.5](../agents/bbugyi200.apollo.bob-cli-1by.1.5/README.md) | bob-cli-1by hood | completed |
-| [bob-cli-1by.1.6](../agents/bbugyi200.apollo.bob-cli-1by.1.6/README.md) | bob-cli-1by hood | waiting |
+| [bob-cli-1by.1.6](../agents/bbugyi200.apollo.bob-cli-1by.1.6/README.md) | bob-cli-1by hood | completed |
 | [bob-cli-1by.1.7](../agents/bbugyi200.apollo.bob-cli-1by.1.7/README.md) | bob-cli-1by hood | waiting |
 | [bob-cli-1by.1.land](../agents/bbugyi200.apollo.bob-cli-1by.1.land/README.md) | bob-cli-1by hood | waiting |
 | [bob-cli-1by.cdx](../agents/bbugyi200.apollo.bob-cli-1by.cdx/README.md) | bob-cli-1by hood | completed |

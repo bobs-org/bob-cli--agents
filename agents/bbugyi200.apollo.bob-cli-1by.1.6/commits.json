@@ -1,1 +1,1 @@
-{"commits":[],"schema_version":2,"source_run_id":"run-5549387b5cd20a9161fdb84fc253b5a1"}
+{"commits":[{"committed_at":1798887280,"sha":"4522f1d889ca92fc1227432d3f7c087f6cccca00","subject":"feat(capture): keep `sase @auto` for agents that cannot start yet"}],"schema_version":2,"source_run_id":"run-5549387b5cd20a9161fdb84fc253b5a1"}
