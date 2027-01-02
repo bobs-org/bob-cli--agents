@@ -2,6 +2,7 @@
 
 | Prompt | Title | Plan | Agent | Artifacts |
 | --- | --- | --- | --- | ---: |
+| [bob-cli-1bq.1.15.md](bob-cli-1bq.1.15.md) | %queue(weight=4) #fork:bob-cli-1bq.1.15--plan %model:gemini-4-neon-xhigh | - | [bbugyi200.apollo.bob-cli-1bq.1.15](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bq.1.15.md) | 0 |
 | [bob-cli-1bu.md](bob-cli-1bu.md) | %model:@small #gh:gh_bobs-org__bob-cli [@plan:202701/remove_beads_closed_tally.md][1] | - | [bbugyi200.apollo.bob-cli-1bu](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bu.md) | 1 |
 | [bob-cli-1bv.md](bob-cli-1bv.md) | %model:@medium #gh:gh_bobs-org__bob-cli [@plan:202701/capture_deeper_note_bullets.md][1] | - | [bbugyi200.apollo.bob-cli-1bv](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.apollo.bob-cli-1bv.md) | 1 |
 | [bob-cli-1bw.md](bob-cli-1bw.md) | %queue(weight=4) #fork:bob-cli-1bw--1 %model:opus@high | - | [bbugyi200.athena.bob-cli-1bw](https://github.com/bobs-org/bob-cli--agents/blob/main/sessions/bbugyi200.athena.bob-cli-1bw.md) | 0 |
