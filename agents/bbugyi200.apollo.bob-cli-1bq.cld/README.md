@@ -55,7 +55,7 @@ Values are truncated for display; see [meta.json](meta.json) for the full values
 | [bob-cli-1bq.1.7](../bbugyi200.apollo.bob-cli-1bq.1.7/README.md) | bob-cli-1bq hood | completed |
 | [bob-cli-1bq.1.8](../bbugyi200.apollo.bob-cli-1bq.1.8/README.md) | bob-cli-1bq hood | completed |
 | [bob-cli-1bq.1.9](../bbugyi200.apollo.bob-cli-1bq.1.9/README.md) | bob-cli-1bq hood | completed |
-| [bob-cli-1bq.1.land](../bbugyi200.apollo.bob-cli-1bq.1.land/README.md) | bob-cli-1bq hood | waiting |
+| [bob-cli-1bq.1.land](../../sessions/bbugyi200.apollo.bob-cli-1bq.1.land.md) (session · 2) | bob-cli-1bq hood | active 1, completed 1 |
 | [bob-cli-1bq.cdx](../bbugyi200.apollo.bob-cli-1bq.cdx/README.md) | bob-cli-1bq hood | completed |
 | [bob-cli-1bq.final](../bbugyi200.apollo.bob-cli-1bq.final/README.md) | bob-cli-1bq hood | completed |
 | [bob-cli-1bq.gem](../bbugyi200.apollo.bob-cli-1bq.gem/README.md) | bob-cli-1bq hood | completed |

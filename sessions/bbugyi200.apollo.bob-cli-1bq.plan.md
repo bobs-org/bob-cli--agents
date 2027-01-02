@@ -42,7 +42,7 @@ The diagram is an optional enhancement; the ordered table below contains the sam
 | [bob-cli-1bq.1.7](../agents/bbugyi200.apollo.bob-cli-1bq.1.7/README.md) | bob-cli-1bq hood | completed |
 | [bob-cli-1bq.1.8](../agents/bbugyi200.apollo.bob-cli-1bq.1.8/README.md) | bob-cli-1bq hood | completed |
 | [bob-cli-1bq.1.9](../agents/bbugyi200.apollo.bob-cli-1bq.1.9/README.md) | bob-cli-1bq hood | completed |
-| [bob-cli-1bq.1.land](../agents/bbugyi200.apollo.bob-cli-1bq.1.land/README.md) | bob-cli-1bq hood | waiting |
+| [bob-cli-1bq.1.land](bbugyi200.apollo.bob-cli-1bq.1.land.md) (session · 2) | bob-cli-1bq hood | active 1, completed 1 |
 | [bob-cli-1bq.cdx](../agents/bbugyi200.apollo.bob-cli-1bq.cdx/README.md) | bob-cli-1bq hood | completed |
 | [bob-cli-1bq.cld](../agents/bbugyi200.apollo.bob-cli-1bq.cld/README.md) | bob-cli-1bq hood | completed |
 | [bob-cli-1bq.final](../agents/bbugyi200.apollo.bob-cli-1bq.final/README.md) | bob-cli-1bq hood | completed |
